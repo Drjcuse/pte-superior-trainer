@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "fib-rw-003",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "The theory of plate tectonics transformed geology during the twentieth century. It proposes that the outer shell of the Earth is divided into rigid plates that move slowly over a hotter, more pliable layer beneath. When the notion of drifting continents was first put forward, most geologists {{dismissed}} it, largely because no one could explain what force might be capable of moving such enormous masses of rock. The evidence that eventually changed their minds came from the ocean floor. Surveys revealed long underwater mountain ranges where new crust is {{generated}} as molten material rises and cools. Rocks on either side of these ridges preserve a record of reversals in the Earth's magnetic field, arranged in matching stripes, and this pattern {{lent}} strong support to the view that the sea floor spreads outward over time. {{Whereas}} earlier models had treated mountain building and earthquakes as unrelated phenomena, plate tectonics offered a single framework that could account for both. Today the theory remains the {{cornerstone}} of the earth sciences.",
+    "distractors": [
+      [
+        "displaced",
+        "disclosed",
+        "dispatched"
+      ],
+      [
+        "degenerated",
+        "generalised",
+        "gestated"
+      ],
+      [
+        "leant",
+        "loaned",
+        "borrowed"
+      ],
+      [
+        "Unless",
+        "Provided",
+        "Lest"
+      ],
+      [
+        "milestone",
+        "millstone",
+        "headstone"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-004",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Among the most consequential events in the history of life was one that left almost no fossil trace. According to the endosymbiotic theory, the mitochondria that power complex cells were once free-living bacteria that came to reside inside a larger host cell. Rather than being digested, the guest {{persisted}}, and over countless generations the two partners became so {{interdependent}} that neither could survive alone. The theory was initially regarded with considerable scepticism, yet the evidence in its favour is now difficult to {{refute}}. Mitochondria possess their own small, circular genome, reminiscent of bacterial DNA, and they divide by a process resembling bacterial fission rather than being assembled from scratch by the cell. Moreover, the membranes {{enclosing}} them share structural features with those of certain bacteria. A comparable event appears to {{account}} for the chloroplasts of plants, which seem to descend from photosynthetic microbes. The implication is striking: the complex cell is less a single organism than an ancient and enduring partnership.",
+    "distractors": [
+      [
+        "perished",
+        "pertained",
+        "persuaded"
+      ],
+      [
+        "independent",
+        "interchangeable",
+        "intermittent"
+      ],
+      [
+        "refuse",
+        "repute",
+        "refine"
+      ],
+      [
+        "enclosed",
+        "disclosing",
+        "excluding"
+      ],
+      [
+        "count",
+        "amount",
+        "recount"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-005",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Twice a day, along most of the world's coasts, the sea rises and falls in a regular rhythm. These tides are {{caused}} mainly by the gravitational pull of the Moon. Because the force of gravity weakens with distance, the side of the Earth facing the Moon is pulled slightly more strongly than the centre of the planet, while the far side is pulled slightly less. The result is two bulges of water, one on each side, and as the Earth {{rotates}}, a given coastline passes through both of them each day. The Sun also plays a {{role}}, although its influence is less than half that of the Moon. When the Sun and Moon are aligned, at new and full moon, their pulls combine to produce exceptionally large tides. {{By contrast}}, when they are at right angles to each other, the tidal range is diminished. Local topography can greatly {{amplify}} these effects, which is why certain funnel-shaped bays experience differences of many metres between high and low water.",
+    "distractors": [
+      [
+        "cured",
+        "ceased",
+        "coursed"
+      ],
+      [
+        "reflects",
+        "retreats",
+        "recites"
+      ],
+      [
+        "roll",
+        "rule",
+        "rally"
+      ],
+      [
+        "As a result",
+        "Similarly",
+        "For instance"
+      ],
+      [
+        "simplify",
+        "nullify",
+        "clarify"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-006",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Every autumn, vast numbers of small songbirds leave their breeding grounds and fly thousands of kilometres to spend the winter in warmer regions. Many of them travel at night and alone, and young birds often {{undertake}} the journey without any experienced companion to follow. How they manage to orient themselves has puzzled naturalists for centuries. Experiments suggest that birds draw on several independent sources of information {{rather than}} a single sense. Some species use the position of the Sun during the day, while others take their {{bearings}} from the pattern of stars around the celestial pole. There is also persuasive evidence that many birds can detect the Earth's magnetic field, although precisely how they perceive it is still {{debated}}. Smell and familiar landmarks may assist in the final stages of the trip. Because these systems can corroborate one another, a bird deprived of one cue, perhaps on an overcast night, is still {{able}} to stay on course.",
+    "distractors": [
+      [
+        "overtake",
+        "understate",
+        "undermine"
+      ],
+      [
+        "instead",
+        "in place",
+        "as well"
+      ],
+      [
+        "bearers",
+        "burdens",
+        "baggage"
+      ],
+      [
+        "debuted",
+        "deleted",
+        "defeated"
+      ],
+      [
+        "capable",
+        "possible",
+        "enable"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-007",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Science is often described as self-correcting, but the mechanisms that are supposed to correct it do not always operate as smoothly as the phrase {{implies}}. In several disciplines, systematic attempts to repeat celebrated experiments have yielded effects considerably weaker than those originally reported, and occasionally no effect whatsoever. Researchers have identified a constellation of factors that {{contribute}} to the problem. Small samples render spurious findings more likely, while the pressure to publish striking results tempts investigators to analyse their data in multiple ways until something appears significant. Journals, for their part, have traditionally shown little {{appetite}} for studies that merely confirm or fail to confirm earlier work. In {{response}}, a growing number of researchers now register their hypotheses and analytical procedures before collecting any data, so that the analysis cannot be surreptitiously adjusted afterwards. Such reforms do not guarantee that every published finding is sound, but they make it considerably harder for errors to remain {{undetected}}.",
+    "distractors": [
+      [
+        "implores",
+        "impels",
+        "imposes"
+      ],
+      [
+        "attribute",
+        "distribute",
+        "constitute"
+      ],
+      [
+        "appetiser",
+        "aptitude",
+        "apathy"
+      ],
+      [
+        "respect",
+        "responsibility",
+        "resistance"
+      ],
+      [
+        "detectable",
+        "detecting",
+        "detracted"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-008",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Stars are not permanent fixtures but objects with life histories {{governed}} largely by their initial mass. Throughout most of its existence, a star sustains itself by fusing hydrogen into helium in its core, and the outward pressure generated by this process {{counterbalances}} the inward pull of gravity. Paradoxically, the most massive stars, despite possessing far more fuel, {{exhaust}} it within a few million years, because the intense conditions in their cores accelerate fusion enormously. A star comparable to the Sun, by contrast, may shine steadily for some ten billion years. Once the hydrogen in the core is depleted, the equilibrium is disrupted and the star undergoes a series of dramatic transformations. Sun-like stars swell into red giants before shedding their outer layers and leaving behind a dense, slowly cooling remnant. Far more massive stars end {{catastrophically}}, collapsing and then exploding as supernovae. These explosions are not merely destructive; they disperse the heavier elements forged within the star, {{seeding}} the interstellar clouds from which subsequent generations of stars and planets coalesce.",
+    "distractors": [
+      [
+        "grounded",
+        "garnered",
+        "guarded"
+      ],
+      [
+        "overbalances",
+        "counterfeits",
+        "countersigns"
+      ],
+      [
+        "exert",
+        "exalt",
+        "exhume"
+      ],
+      [
+        "categorically",
+        "chronologically",
+        "cathartically"
+      ],
+      [
+        "seceding",
+        "ceding",
+        "sealing"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-009",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "When the nineteenth-century chemist Dmitri Mendeleev arranged the known elements in order of atomic weight, he noticed that elements with similar properties recurred at regular intervals. What {{distinguished}} his table from earlier attempts was his willingness to leave gaps. Rather than forcing every element into the nearest available position, he argued that certain spaces {{corresponded}} to elements that had not yet been discovered, and he went so far as to predict their densities and chemical behaviour. When several of these elements were later isolated and found to match his {{predictions}} closely, the scientific community was persuaded that the pattern reflected something real. The underlying explanation, however, {{eluded}} chemists for decades. Only in the twentieth century, with the discovery of the atomic nucleus and the arrangement of electrons around it, did it become clear why the properties of the elements repeat. The table thus offers a striking example of a scientific model that proved useful long before anyone could explain why it worked.",
+    "distractors": [
+      [
+        "extinguished",
+        "distributed",
+        "disguised"
+      ],
+      [
+        "responded",
+        "corrected",
+        "corroded"
+      ],
+      [
+        "predicaments",
+        "predecessors",
+        "preferences"
+      ],
+      [
+        "alluded",
+        "deluded",
+        "eroded"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-010",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "In the dark depths of the ocean, where sunlight never reaches, a remarkable proportion of animals produce their own light. This ability, known as bioluminescence, results from a chemical reaction in which a light-emitting molecule is oxidised with the help of an enzyme. Unlike an ordinary bulb, the process wastes very little energy as heat, which is why the light it {{yields}} is sometimes described as cold. Marine organisms use it for a wide {{range}} of purposes. Some lure prey towards their jaws with a glowing appendage, while others release a cloud of luminous fluid to {{confuse}} predators and make their escape. Certain species even light up their undersides to match the faint glow from above, so that they cast no visible silhouette when {{viewed}} from below. Bioluminescence appears to have evolved independently many times, {{which}} suggests that it confers substantial advantages in an environment where vision would otherwise be almost useless.",
+    "distractors": [
+      [
+        "yearns",
+        "yokes",
+        "wields"
+      ],
+      [
+        "rank",
+        "ridge",
+        "reach"
+      ],
+      [
+        "confess",
+        "confine",
+        "confide"
+      ],
+      [
+        "reviewed",
+        "vied",
+        "voiced"
+      ],
+      [
+        "that",
+        "what",
+        "whose"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-011",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Living cells perform thousands of chemical reactions that, left to themselves, would proceed far too slowly to sustain life. Enzymes overcome this obstacle by lowering the energy barrier that molecules must surmount before they can react. Each enzyme possesses a precisely shaped pocket, the active site, into which only particular molecules fit; this {{specificity}} enables the cell to regulate individual reactions without interfering with others. Crucially, the enzyme itself emerges from the reaction {{unaltered}}, so a single molecule can catalyse the same transformation many thousands of times. Yet this efficiency comes at the {{expense}} of robustness. Because an enzyme's activity depends on its three-dimensional structure, conditions such as excessive heat or extreme acidity can {{distort}} the shape of the active site and render the protein inert. This vulnerability explains, {{in part}}, why organisms invest so heavily in maintaining stable internal conditions, and why a fever that climbs too high poses a genuine danger.",
+    "distractors": [
+      [
+        "specification",
+        "speciality",
+        "speculation"
+      ],
+      [
+        "altered",
+        "alternated",
+        "unalterable"
+      ],
+      [
+        "expanse",
+        "expenditure",
+        "expensive"
+      ],
+      [
+        "distract",
+        "dissert",
+        "distil"
+      ],
+      [
+        "in parts",
+        "on part",
+        "at part"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-012",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "For much of the history of medicine, the placebo was regarded as a nuisance: a source of misleading improvement that clinical trials had to {{control}} for. More recently, researchers have begun to treat the placebo response as a phenomenon worth studying in its own right. When patients expect a treatment to help, measurable changes can occur in the brain, including the release of the body's own pain-relieving chemicals. The effect is not confined to inert pills. The colour of a tablet, the price of a medicine and even the {{demeanour}} of the doctor who prescribes it can influence how much benefit a patient reports. Intriguingly, some studies have found that placebos may help even when patients are told openly that they are taking a {{dummy}} pill, a finding that challenges the assumption that deception is essential. {{Nonetheless}}, the effect has clear limits. Placebos may ease subjective symptoms such as pain or nausea, but they do not shrink tumours or cure infections, and they should never {{substitute}} for effective treatment.",
+    "distractors": [
+      [
+        "contrast",
+        "contend",
+        "consult"
+      ],
+      [
+        "demand",
+        "domain",
+        "dominance"
+      ],
+      [
+        "dumb",
+        "damp",
+        "dimmed"
+      ],
+      [
+        "Consequently",
+        "Likewise",
+        "Moreover"
+      ],
+      [
+        "replace",
+        "exchange",
+        "subscribe"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-013",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "health",
+    "text": "Vaccines protect not only the people who receive them but often the wider community as well. When a large enough proportion of a population is immune to an infectious disease, the germ finds it hard to {{spread}}, because each infected person is likely to meet mostly people who cannot catch it. This indirect protection is known as herd immunity. It is especially important for those who cannot be vaccinated, such as very young babies or people whose immune systems have been {{weakened}} by illness or medical treatment. The share of the population that needs to be immune {{depends}} on how contagious the disease is. For an illness that spreads very easily, such as measles, the figure is extremely high, which means that even a small fall in vaccination rates can {{lead}} to outbreaks. {{For this reason}}, public health agencies watch vaccination levels closely and try to answer people's concerns before gaps in protection appear.",
+    "distractors": [
+      [
+        "spend",
+        "sprout",
+        "splash"
+      ],
+      [
+        "wakened",
+        "widened",
+        "weighted"
+      ],
+      [
+        "defends",
+        "deepens",
+        "departs"
+      ],
+      [
+        "led",
+        "load",
+        "lend"
+      ],
+      [
+        "In contrast",
+        "Even so",
+        "For example"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-014",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "health",
+    "text": "The human gut harbours trillions of microorganisms whose collective influence on health has only recently begun to be appreciated. Far from being passive passengers, these microbes ferment dietary fibre that our own enzymes cannot break down, producing compounds that nourish the cells lining the intestine and appear to {{modulate}} inflammation throughout the body. The composition of this community is shaped by diet, medication and early-life exposures, and it can be {{profoundly}} disrupted by a course of broad-spectrum antibiotics. Associations have been reported between altered gut microbes and conditions ranging from obesity to depression, yet researchers caution against {{inferring}} causation from such correlations. It is entirely plausible that a disease alters the microbiome rather than the reverse, or that both are {{attributable}} to some third factor, such as dietary habits. Disentangling these possibilities requires carefully controlled experiments, many of which are still under way. In the meantime, claims that a particular supplement can restore a healthy gut should be treated with {{circumspection}}.",
+    "distractors": [
+      [
+        "mutate",
+        "mortify",
+        "motivate"
+      ],
+      [
+        "profusely",
+        "proficiently",
+        "prolifically"
+      ],
+      [
+        "deferring",
+        "conferring",
+        "referring"
+      ],
+      [
+        "attributive",
+        "tributary",
+        "distributable"
+      ],
+      [
+        "circumference",
+        "circumvention",
+        "circumstance"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-015",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Antibiotics rank among the most important medical advances of the last century, yet their effectiveness is steadily being {{eroded}}. Bacteria reproduce rapidly, and within any large population a few individuals may carry genetic changes that allow them to survive a particular drug. When an antibiotic kills their susceptible neighbours, these resistant cells are left to multiply, and the {{trait}} spreads. Some bacteria can even pass resistance genes directly to other species. The process is natural, but human behaviour has greatly {{accelerated}} it. Antibiotics are frequently prescribed for viral infections, against which they are useless, and patients sometimes stop taking them as soon as they feel better, {{thereby}} giving partially resistant bacteria a chance to recover. Large quantities are also used in farming to promote growth in healthy animals. {{Unless}} these practices change and new drugs are developed, routine operations and minor injuries could once again become seriously dangerous.",
+    "distractors": [
+      [
+        "erected",
+        "evaded",
+        "exploded"
+      ],
+      [
+        "trail",
+        "treat",
+        "trace"
+      ],
+      [
+        "acclimated",
+        "accumulated",
+        "accredited"
+      ],
+      [
+        "whereby",
+        "hereby",
+        "thereof"
+      ],
+      [
+        "Provided",
+        "Although",
+        "Because"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-016",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Almost every cell in the human body keeps time. An internal clock, coordinated by a small region of the brain, {{regulates}} daily cycles in hormone release, body temperature and alertness, and it is reset each morning chiefly by exposure to daylight. People who work at night must {{contend}} with a fundamental mismatch between their schedules and these rhythms. Sleep taken during the day tends to be shorter and lighter, and even workers who have done night shifts for years rarely adapt {{fully}}, partly because they revert to a daytime routine on their days off. Over the long term, such disruption has been {{linked}} to higher rates of metabolic disorders, including obesity and diabetes, as well as to digestive problems. Employers cannot abolish night work in hospitals or emergency services, but they can {{mitigate}} its effects, for example by rotating shifts in a forward direction, from mornings to afternoons to nights, and by providing bright lighting at work and opportunities for rest.",
+    "distractors": [
+      [
+        "relegates",
+        "regurgitates",
+        "reiterates"
+      ],
+      [
+        "content",
+        "contest",
+        "contain"
+      ],
+      [
+        "finely",
+        "faintly",
+        "freely"
+      ],
+      [
+        "inked",
+        "lined",
+        "limited"
+      ],
+      [
+        "militate",
+        "mediate",
+        "migrate"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-017",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "health",
+    "text": "Loneliness is usually thought of as an emotional problem, but a growing body of research suggests that it also {{affects}} physical health. People who feel socially isolated over long periods tend to sleep less well, have higher blood pressure and recover more slowly from illness. Some researchers argue that the effects of long-term loneliness on health may be {{comparable}} to those of well-known risks such as smoking or lack of exercise. One explanation is that humans evolved in groups, and being cut off from others was once genuinely dangerous; the body may therefore react to isolation as if it were under {{threat}}, keeping stress levels high. It is important to note that loneliness is not the same as being alone. Many people enjoy their own company, {{while}} others feel lonely in a crowded office. For this reason, simply putting people together is not always {{enough}}; what matters most is the quality of their relationships.",
+    "distractors": [
+      [
+        "effects",
+        "infects",
+        "affords"
+      ],
+      [
+        "compatible",
+        "competitive",
+        "compulsory"
+      ],
+      [
+        "thread",
+        "throat",
+        "treat"
+      ],
+      [
+        "whereby",
+        "unless",
+        "despite"
+      ],
+      [
+        "enormous",
+        "equal",
+        "enable"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-018",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "The benefits of regular exercise for the heart and muscles are well established, but its effects on the brain have attracted growing attention. In older adults, studies have found that sustained aerobic activity, such as brisk walking, is {{associated}} with better memory and a slower decline in mental abilities. Several mechanisms appear to be involved. Exercise increases blood flow to the brain, {{stimulates}} the release of substances that support the growth and survival of nerve cells, and may even encourage new neurons to form in a region important for learning. It also tends to improve sleep and mood, both of which {{bear}} on cognitive performance. Researchers are careful to point out that much of the evidence comes from observational studies, in which active people may differ from inactive ones in other {{respects}}. Even so, controlled trials have produced broadly encouraging results, and given its many other benefits, there is little reason to {{postpone}} becoming more active.",
+    "distractors": [
+      [
+        "assimilated",
+        "assorted",
+        "assembled"
+      ],
+      [
+        "simulates",
+        "stipulates",
+        "stigmatises"
+      ],
+      [
+        "bare",
+        "bore",
+        "beam"
+      ],
+      [
+        "respites",
+        "prospects",
+        "retrospects"
+      ],
+      [
+        "postulate",
+        "posture",
+        "post"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-019",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "health",
+    "text": "In the eighteen-forties, the Hungarian physician Ignaz Semmelweis observed that women giving birth in one ward of a Vienna hospital died of fever far more often than those in another. The ward with the higher mortality was staffed by doctors and medical students, who frequently came directly from performing autopsies. Semmelweis {{surmised}} that some material from the corpses was being carried on their hands, and when he insisted that staff wash in a chlorinated solution before examining patients, deaths fell {{precipitously}}. Yet his findings met with widespread resistance. The prevailing theories attributed disease to bad air or to imbalances within the individual, and the suggestion that physicians themselves were {{inadvertently}} spreading illness was, for many, professionally intolerable. Semmelweis's own combative temperament and his reluctance to publish his data promptly did little to {{further}} his cause. Only decades later, once the germ theory had been {{substantiated}} by laboratory evidence, was his insight widely vindicated.",
+    "distractors": [
+      [
+        "surpassed",
+        "surmounted",
+        "summoned"
+      ],
+      [
+        "precariously",
+        "presumptuously",
+        "precociously"
+      ],
+      [
+        "incoherently",
+        "inadequately",
+        "indelibly"
+      ],
+      [
+        "farther",
+        "furnish",
+        "forfeit"
+      ],
+      [
+        "substituted",
+        "subsisted",
+        "subsidised"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-020",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Short-sightedness, in which distant objects appear blurred, has become markedly more common among children in many parts of the world over recent decades. The speed of this change rules out genetics as the main {{explanation}}, since the genes of a population cannot shift so rapidly. Attention initially focused on close work such as reading, and more recently on screens, but the evidence points {{increasingly}} to another factor: the amount of time children spend outdoors. Several trials in schools have found that adding outdoor time to the school day reduces the number of children who become short-sighted. One leading hypothesis holds that bright natural light {{triggers}} the release of a chemical messenger in the retina that slows the excessive lengthening of the eyeball {{responsible}} for the condition. Since even modest increases in outdoor time appear to help, the findings carry a simple, inexpensive message for parents and schools, {{albeit}} one that can be difficult to act on in crowded cities.",
+    "distractors": [
+      [
+        "exploration",
+        "exclamation",
+        "expectation"
+      ],
+      [
+        "increasing",
+        "increased",
+        "increments"
+      ],
+      [
+        "trickles",
+        "tingles",
+        "trims"
+      ],
+      [
+        "responsive",
+        "respectable",
+        "resplendent"
+      ],
+      [
+        "whereas",
+        "despite",
+        "unless"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-021",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "On a calm summer evening, the centre of a large city can be several degrees warmer than the surrounding countryside. This phenomenon, known as the urban heat island effect, arises because dark roofs and paved surfaces {{absorb}} sunlight during the day and release the stored heat slowly after sunset. Buildings also trap warm air in narrow streets, while vehicles and air-conditioning units {{discharge}} waste heat directly into the atmosphere. The consequences are more than a matter of discomfort. During heatwaves, elevated night-time temperatures {{deprive}} the body of the chance to recover, and the risk is greatest for elderly residents and those living in poorly ventilated housing. Planners have a {{number}} of tools at their disposal. Light-coloured roofing reflects a larger share of incoming radiation, and street trees cool the air through shade and the evaporation of water from their leaves. Such measures are relatively inexpensive, {{yet}} they are often overlooked in favour of more conspicuous engineering projects.",
+    "distractors": [
+      [
+        "absolve",
+        "abstain",
+        "abhor"
+      ],
+      [
+        "disclose",
+        "discern",
+        "discredit"
+      ],
+      [
+        "derive",
+        "deplore",
+        "deploy"
+      ],
+      [
+        "numeral",
+        "numerous",
+        "numb"
+      ],
+      [
+        "so",
+        "nor",
+        "for"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-022",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "Reef-building corals owe much of their success to an intimate partnership with microscopic algae that live within their tissues. The algae photosynthesise, {{supplying}} the coral with the bulk of its energy, while the coral provides shelter and the nutrients its partners require. This relationship, however, is acutely {{sensitive}} to temperature. When the surrounding water remains even slightly warmer than usual for several weeks, the partnership breaks down and the coral expels the algae, exposing its pale skeleton beneath translucent tissue. Bleached corals are not necessarily dead, and if conditions return to normal {{promptly}}, the algae may recolonise them. Prolonged or repeated episodes, by contrast, leave insufficient time for recovery, and the corals gradually starve. The loss {{reverberates}} through the entire ecosystem, since reefs furnish food and refuge for a disproportionately large share of marine species. Although local measures such as curbing pollution can bolster resilience, they cannot {{offset}} sustained warming indefinitely.",
+    "distractors": [
+      [
+        "supplanting",
+        "supposing",
+        "suppressing"
+      ],
+      [
+        "sensible",
+        "sensual",
+        "sentient"
+      ],
+      [
+        "prominently",
+        "profoundly",
+        "prosperously"
+      ],
+      [
+        "reiterates",
+        "reverts",
+        "reverses"
+      ],
+      [
+        "onset",
+        "upset",
+        "outset"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-023",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "For centuries, wetlands such as marshes and swamps were regarded as unproductive wasteland, and huge areas were drained to make {{room}} for farms and towns. Today ecologists recognise that these habitats provide invaluable services. Wetlands act like natural sponges: during heavy rain they soak up water and release it gradually, which helps to {{reduce}} flooding further downstream. As water moves through them, plants and sediments filter out silt and pollutants, so that the water which leaves is often cleaner than the water that {{entered}}. Wetlands also support a rich variety of wildlife, including many birds that depend on them during migration. In addition, certain types of wetland store substantial amounts of carbon in their waterlogged soils. When they are drained, this carbon is gradually {{released}} into the atmosphere. {{As a result}}, many countries now endeavour to protect the wetlands that remain and, in some places, to restore those that have been lost.",
+    "distractors": [
+      [
+        "roof",
+        "rim",
+        "roam"
+      ],
+      [
+        "induce",
+        "deduce",
+        "produce"
+      ],
+      [
+        "entertained",
+        "intended",
+        "endured"
+      ],
+      [
+        "relieved",
+        "relayed",
+        "relented"
+      ],
+      [
+        "In contrast",
+        "Even though",
+        "By comparison"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-024",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "When a species is introduced to a region where it did not previously occur, the outcome is usually {{unremarkable}}: most newcomers fail to establish themselves, and many of those that do persist inflict little discernible harm. A small minority, however, become invasive, proliferating rapidly and {{displacing}} native wildlife. Such species frequently prosper because they have escaped the predators, parasites and pathogens that constrained their numbers in their original range. Islands are particularly vulnerable, as their indigenous fauna often evolved in the {{absence}} of ground-dwelling predators and lack any instinctive wariness of them. Once an invader is widespread, eradicating it is prohibitively difficult and expensive, which is why prevention is generally regarded as the most cost-effective {{strategy}}. Measures include inspecting cargo, cleaning the hulls of ships and restricting the trade in exotic pets and plants. Early detection matters too, since a nascent population can sometimes be removed before it becomes {{entrenched}}.",
+    "distractors": [
+      [
+        "unreasonable",
+        "unrecognisable",
+        "unrepentant"
+      ],
+      [
+        "disgracing",
+        "displaying",
+        "dispensing"
+      ],
+      [
+        "abstinence",
+        "absentee",
+        "absorbance"
+      ],
+      [
+        "statistic",
+        "stratum",
+        "strategist"
+      ],
+      [
+        "entranced",
+        "enriched",
+        "entrusted"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-025",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Soil is often treated as an inexhaustible resource, yet the fertile upper layer on which agriculture depends forms {{extraordinarily}} slowly, at a rate that is barely perceptible within a single human lifetime. Where fields are left bare between harvests, wind and rain can strip this layer away far faster than it is replaced. One increasingly popular {{remedy}} is the use of cover crops, plants such as clover or rye that are sown not for sale but to protect the ground during the off-season. Their roots bind the soil together and their leaves shield it from the {{impact}} of heavy rain. Some cover crops, notably legumes, also {{enrich}} the soil with nitrogen, reducing the need for artificial fertiliser. The practice is not without drawbacks: it requires additional labour and seed, and the benefits may take several seasons to become {{apparent}}. Nevertheless, a growing number of farmers regard it as a sound investment in the long-term productivity of their land.",
+    "distractors": [
+      [
+        "extraneously",
+        "extravagantly",
+        "extrinsically"
+      ],
+      [
+        "remnant",
+        "remark",
+        "remittance"
+      ],
+      [
+        "impart",
+        "impasse",
+        "implant"
+      ],
+      [
+        "enlist",
+        "enrol",
+        "enact"
+      ],
+      [
+        "appalling",
+        "appeasing",
+        "appendant"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-026",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "Artificial light at night is among the most pervasive yet least {{scrutinised}} forms of environmental change. Over much of the industrialised world, the natural cycle of light and darkness, which organisms have relied upon throughout their evolutionary history, has been fundamentally altered. The repercussions for wildlife are {{manifold}}. Newly hatched sea turtles, which instinctively crawl towards the brighter horizon over the sea, are lured inland by coastal illumination; migrating birds become disoriented around illuminated towers; and nocturnal insects congregate around streetlamps in such numbers that local populations may be {{depleted}}. There is also evidence that night-time lighting disrupts the hormonal rhythms of humans, {{though}} the implications for long-term health remain contested. Unlike many pollutants, light leaves no residue: the problem {{dissipates}} once the switch is turned off. Shielding fixtures, dimming them late at night and favouring warmer wavelengths could therefore yield substantial benefits at negligible cost.",
+    "distractors": [
+      [
+        "scrambled",
+        "scribbled",
+        "scuttled"
+      ],
+      [
+        "manicured",
+        "malleable",
+        "marginal"
+      ],
+      [
+        "deleted",
+        "deplored",
+        "deported"
+      ],
+      [
+        "therefore",
+        "hence",
+        "lest"
+      ],
+      [
+        "dissimulates",
+        "dissociates",
+        "disparages"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-027",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Conventional conservation has often concentrated on protecting particular species or maintaining habitats in a fixed state through careful management. Rewilding {{takes}} a different approach. Its advocates argue that, wherever possible, natural processes should be allowed to shape the landscape with minimal human {{intervention}}. In practice this can involve removing drainage channels, allowing rivers to flood, or reintroducing large animals that have disappeared from a region. Grazing animals, for example, create a {{mosaic}} of open ground and scrub that benefits a wide range of plants and insects, while beavers build dams that slow water and create new wetlands. Rewilding is not without controversy. Farmers may fear that returning predators will {{prey}} on their livestock, and some critics worry that abandoning management will lead to the loss of valued cultural landscapes. Supporters counter that the approach can be adapted to local circumstances and that, in {{degraded}} ecosystems, inaction is itself a choice with consequences.",
+    "distractors": [
+      [
+        "gives",
+        "does",
+        "makes"
+      ],
+      [
+        "invention",
+        "intention",
+        "interception"
+      ],
+      [
+        "mortar",
+        "motif",
+        "monologue"
+      ],
+      [
+        "pray",
+        "pry",
+        "pay"
+      ],
+      [
+        "graded",
+        "upgraded",
+        "decorated"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-028",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "Plastic was once prized precisely because it does not decay, and that very durability has become its principal environmental liability. Rather than {{decomposing}}, discarded plastic fragments into ever smaller particles under the influence of sunlight, heat and abrasion. These microplastics have now been detected in environments as {{disparate}} as deep-sea sediments, mountain snow and agricultural soil, as well as in drinking water and food. Their sheer {{ubiquity}} complicates efforts to assess the risks they pose. Laboratory studies indicate that some particles can carry adsorbed pollutants and may be ingested by organisms ranging from plankton to fish, but extrapolating from such experiments to real-world exposure is fraught with uncertainty, not least because the particles vary enormously in size, shape and chemistry. What is less contentious is that the quantity in circulation will continue to rise for decades, {{irrespective}} of future reductions in production, since the plastic already in the environment will go on breaking down. This {{inertia}} underscores the case for curbing waste at its source.",
+    "distractors": [
+      [
+        "decompressing",
+        "recomposing",
+        "decommissioning"
+      ],
+      [
+        "desperate",
+        "disparaging",
+        "dispassionate"
+      ],
+      [
+        "iniquity",
+        "uniformity",
+        "unanimity"
+      ],
+      [
+        "respective",
+        "irreverent",
+        "irresponsible"
+      ],
+      [
+        "inference",
+        "infancy",
+        "insertion"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-029",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "environment",
+    "text": "In many mountain regions, glaciers act as natural water towers. They store snow that falls in winter and release meltwater during the warm, dry months, when rivers would {{otherwise}} run low. Millions of people living downstream depend on this water for drinking, farming and producing electricity. As average temperatures rise, most of the world's mountain glaciers are {{shrinking}}. At first, faster melting actually increases the amount of water flowing in rivers, which can give a misleading {{impression}} that supplies are secure. However, once a glacier has become small enough, the summer flow begins to fall, and in the long term it may {{disappear}} altogether. Rapid melting also creates other hazards. Lakes can form behind unstable walls of rock and ice, and if these walls give way, the {{resulting}} floods can destroy villages far down the valley. Communities are therefore being encouraged to build reservoirs, use water more efficiently and monitor glacial lakes closely.",
+    "distractors": [
+      [
+        "likewise",
+        "therefore",
+        "nevertheless"
+      ],
+      [
+        "shrieking",
+        "shirking",
+        "striking"
+      ],
+      [
+        "expression",
+        "depression",
+        "compression"
+      ],
+      [
+        "disappoint",
+        "disapprove",
+        "displease"
+      ],
+      [
+        "resisting",
+        "restful",
+        "resorting"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-030",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Before the arrival of movable type in fifteenth-century Europe, books were copied by hand, a laborious process that kept them scarce and costly. The printing press {{transformed}} this situation within a few decades. Printers could now produce hundreds of identical copies of a text, and as prices fell, books became {{accessible}} to a far wider readership. The consequences extended well beyond the book trade. Because every copy of a printed text was the same, scholars in different cities could refer to identical page numbers and correct errors in later editions, which made knowledge more cumulative and {{reliable}}. Printed pamphlets allowed new religious and political ideas to {{circulate}} rapidly, often beyond the control of the authorities. Historians continue to debate how far the press caused these changes and how far it simply accelerated developments already under way. {{Either way}}, few technologies have had so broad an influence on the way information is shared.",
+    "distractors": [
+      [
+        "transported",
+        "transcribed",
+        "transfused"
+      ],
+      [
+        "excessive",
+        "accessory",
+        "assessable"
+      ],
+      [
+        "reliant",
+        "relatable",
+        "relieved"
+      ],
+      [
+        "calculate",
+        "circumvent",
+        "circumscribe"
+      ],
+      [
+        "All the way",
+        "By the way",
+        "On the way"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-031",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "The satellite navigation systems on which modern logistics depend {{hinge}} on the precise measurement of time. Each satellite continuously broadcasts a signal stamped with the moment of transmission, and a receiver on the ground calculates its distance from several satellites by noting how long each signal took to arrive. Because radio waves travel at the speed of light, an error of a mere millionth of a second would translate into a positional discrepancy of roughly three hundred metres. The satellites therefore carry atomic clocks of extraordinary accuracy. Intriguingly, these clocks would drift out of step with clocks on Earth unless engineers {{compensated}} for effects predicted by the theory of relativity. Because the satellites move at high speed, their clocks tick slightly slower; {{conversely}}, because they experience weaker gravity high above the planet, their clocks tick slightly faster. The second effect predominates, and the net discrepancy, left uncorrected, would {{accumulate}} into errors of several kilometres within a single day. Few everyday technologies offer so {{tangible}} a demonstration of a theory once regarded as abstruse.",
+    "distractors": [
+      [
+        "hedge",
+        "heave",
+        "hurl"
+      ],
+      [
+        "complemented",
+        "competed",
+        "compiled"
+      ],
+      [
+        "conversationally",
+        "consequently",
+        "conveniently"
+      ],
+      [
+        "accommodate",
+        "acclimatise",
+        "accentuate"
+      ],
+      [
+        "tangential",
+        "tenable",
+        "tactile"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-032",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Every time someone shops online or sends a private message, their data is protected by encryption, a technique that scrambles information so that only the intended recipient can read it. For most of history, encryption {{suffered}} from a basic problem: the sender and receiver needed to share a secret key in advance, and any attempt to exchange that key could be intercepted. Public-key cryptography, developed in the nineteen-seventies, offered an ingenious {{solution}}. Each user has two mathematically related keys. One is published openly and can be used by anyone to lock a message, while the other is kept private and is the only means of {{unlocking}} it. The system relies on mathematical problems that are easy to perform in one direction but extraordinarily difficult to {{reverse}}, such as multiplying two large prime numbers. Researchers are now preparing for the possibility that future quantum computers could solve these problems far more quickly, and new methods designed to {{withstand}} such attacks are already being developed.",
+    "distractors": [
+      [
+        "sustained",
+        "suffused",
+        "surfaced"
+      ],
+      [
+        "solvent",
+        "solace",
+        "soloist"
+      ],
+      [
+        "unloading",
+        "unlocked",
+        "unleashing"
+      ],
+      [
+        "revise",
+        "revere",
+        "revert"
+      ],
+      [
+        "withhold",
+        "withdraw",
+        "understand"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-033",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Many online platforms decide what users see by means of recommendation systems, which analyse past behaviour in order to predict what each person is most likely to click on, watch or buy. From a commercial point of view, the {{appeal}} is obvious: content that matches a user's interests keeps them engaged for longer. Critics argue, however, that such systems may gradually {{narrow}} the range of ideas people encounter, steering them towards material that confirms their existing views and away from perspectives they might find challenging. Some also worry that algorithms optimised for engagement tend to {{favour}} sensational or emotionally charged content, since it attracts more attention. The empirical picture is more {{nuanced}} than these concerns suggest. Several studies have found that many users still encounter a varied diet of information, partly because they rely on more than one source. Even so, the lack of transparency about how these systems work makes it difficult for outsiders to {{evaluate}} their effects.",
+    "distractors": [
+      [
+        "appal",
+        "apparel",
+        "appraisal"
+      ],
+      [
+        "narrate",
+        "harrow",
+        "furrow"
+      ],
+      [
+        "flavour",
+        "fervour",
+        "savour"
+      ],
+      [
+        "notional",
+        "nominal",
+        "numerous"
+      ],
+      [
+        "evacuate",
+        "evaporate",
+        "elevate"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-034",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "technology",
+    "text": "Rechargeable lithium-ion batteries power most mobile phones and laptops, and they are now playing a {{central}} part in electric vehicles and in storing energy from the sun and wind. Their main advantage is that they can store a large amount of energy in a small, light package. They are not perfect, however. Over hundreds of charging cycles, their capacity slowly {{declines}}, which is why an old phone battery runs out more quickly than a new one. They can also overheat if they are damaged or poorly made, and in rare cases this can {{result}} in fires. Another concern is the supply of raw materials. Some of the metals used in batteries are mined in only a few places, and mining can cause serious environmental and social problems. {{To address}} these issues, researchers are developing new battery chemistries, and companies are trying to improve recycling so that valuable materials can be {{recovered}} from old batteries and used again.",
+    "distractors": [
+      [
+        "centred",
+        "centric",
+        "centrifugal"
+      ],
+      [
+        "declares",
+        "declaims",
+        "reclines"
+      ],
+      [
+        "resort",
+        "resolve",
+        "relent"
+      ],
+      [
+        "To adhere",
+        "To adorn",
+        "To admit"
+      ],
+      [
+        "recounted",
+        "recoiled",
+        "recurred"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-035",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "As automated systems take over an ever larger share of skilled work, a counterintuitive problem has emerged: the more reliable the automation, the less {{equipped}} human operators may be to intervene when it fails. Aviation offers the most thoroughly documented examples. Autopilots now handle the overwhelming majority of a typical flight, and pilots consequently have fewer opportunities to {{hone}} the manual skills on which a safe recovery depends. Monitoring a system that almost never errs is, moreover, cognitively {{taxing}} in its own right; attention tends to wander precisely because nothing seems to require it. When an unexpected malfunction does occur, the operator must abruptly reconstruct the situation, often under severe time pressure. Designers have therefore begun to treat human performance not as an {{afterthought}} but as an integral element of the system, for instance by keeping operators engaged through periodic manual tasks. The broader lesson is that automation does not simply eliminate human error; it {{reconfigures}} it.",
+    "distractors": [
+      [
+        "equated",
+        "eclipsed",
+        "exempted"
+      ],
+      [
+        "home",
+        "hoard",
+        "honour"
+      ],
+      [
+        "taxable",
+        "taxied",
+        "toxic"
+      ],
+      [
+        "aftermath",
+        "aftertaste",
+        "afterlife"
+      ],
+      [
+        "reconciles",
+        "reconditions",
+        "reconnoitres"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-036",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Much of the software that underpins the internet is developed not by a single company but by loosely organised communities of volunteers and paid contributors who make their code freely available. Anyone may inspect this open-source code, modify it and share the changes, {{provided}} they respect the terms of the accompanying licence. Advocates argue that this openness produces more secure software, since a large community of reviewers is more likely to {{detect}} flaws than a small team working in private. Experience suggests that the argument holds only when people actually {{scrutinise}} the code. Some widely used projects have been maintained for years by a handful of unpaid individuals, and serious vulnerabilities in such projects have occasionally persisted for long periods without being discovered. These episodes have prompted businesses that rely {{heavily}} on open-source components to contribute funding and staff, in {{recognition}} that the digital infrastructure they depend on cannot be sustained by goodwill alone.",
+    "distractors": [
+      [
+        "provoked",
+        "proved",
+        "promised"
+      ],
+      [
+        "deflect",
+        "deter",
+        "detest"
+      ],
+      [
+        "sermonise",
+        "summarise",
+        "synthesise"
+      ],
+      [
+        "heavy",
+        "heavenly",
+        "heftily"
+      ],
+      [
+        "recognisance",
+        "reconnaissance",
+        "recollection"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-037",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "technology",
+    "text": "Three-dimensional printing, also known as additive manufacturing, builds objects layer by layer from a digital design. Traditional methods often {{involve}} cutting material away from a solid block, which can produce a great deal of waste. Additive techniques, {{on the other hand}}, use only the material that ends up in the final product. Another advantage is flexibility. Because each item is made directly from a computer file, changing the design does not require new tools or moulds, so it is affordable to produce small numbers of customised parts. Hospitals, for instance, can print models of a patient's organs to help surgeons {{plan}} complex operations, and engineers can test new ideas quickly before committing to mass production. {{Despite}} these benefits, the technology is still relatively slow, and for products made in very large quantities, conventional factories usually remain cheaper. For now, three-dimensional printing is best {{suited}} to situations where speed of design matters more than speed of production.",
+    "distractors": [
+      [
+        "evolve",
+        "revolve",
+        "devolve"
+      ],
+      [
+        "in other words",
+        "on the whole",
+        "in the end"
+      ],
+      [
+        "plane",
+        "plant",
+        "plain"
+      ],
+      [
+        "Although",
+        "Because of",
+        "In spite"
+      ],
+      [
+        "sorted",
+        "situated",
+        "saluted"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-038",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Painters in fifteenth-century Florence developed a technique that would {{reshape}} European art for centuries. Linear perspective allowed artists to create a convincing illusion of depth on a flat surface by making parallel lines, such as the edges of a floor or a road, {{converge}} on a single vanishing point near the horizon. Objects were drawn smaller in strict proportion to their distance from the viewer. The method was grounded in geometry, and its early practitioners regarded it {{as}} evidence that art could be a rational, even scientific, pursuit. Its influence was profound: for the first time, a painted scene could be organised around the fixed position of an observer, {{inviting}} the viewer to feel as though they were looking through a window. Yet perspective is a convention rather than a neutral record of vision. Many artistic traditions have depicted space quite differently, and in the twentieth century numerous painters deliberately {{abandoned}} it in search of other ways of representing the world.",
+    "distractors": [
+      [
+        "rehearse",
+        "rephrase",
+        "repossess"
+      ],
+      [
+        "converse",
+        "convert",
+        "convene"
+      ],
+      [
+        "like",
+        "for",
+        "to"
+      ],
+      [
+        "invited",
+        "invites",
+        "invitation"
+      ],
+      [
+        "abounded",
+        "abducted",
+        "abated"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-039",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "The invention of photography in the nineteenth century provoked considerable anxiety among painters, some of whom predicted that their art would be rendered {{obsolete}}. If a machine could record appearances with unerring fidelity, what purpose remained for the laborious transcription of a scene by hand? In retrospect, photography proved less a usurper than a catalyst. Relieved of the obligation to {{document}} the visible world with exactitude, many painters turned their attention to qualities that the camera of the day could not readily capture: the fleeting effects of light, the subjective experience of colour, and the expressive {{potential}} of brushwork itself. Photography also furnished painters with novel visual {{vocabularies}}, such as cropped compositions and unconventional viewpoints, which several artists appropriated with evident enthusiasm. The relationship, therefore, was {{reciprocal}} rather than merely competitive, and the subsequent history of both media is difficult to disentangle.",
+    "distractors": [
+      [
+        "obstinate",
+        "absolute",
+        "obscene"
+      ],
+      [
+        "doctor",
+        "dominate",
+        "domesticate"
+      ],
+      [
+        "potentate",
+        "portent",
+        "potion"
+      ],
+      [
+        "vocations",
+        "vocalists",
+        "vocatives"
+      ],
+      [
+        "recipient",
+        "recitative",
+        "reciprocated"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-040",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Restoring an old painting involves a series of delicate judgements. Over the centuries, the protective varnish applied to many works {{yellows}} and darkens, dulling the original colours and flattening the sense of depth. Removing it can reveal a surprisingly vivid image, but the process carries real {{risks}}, since solvents strong enough to dissolve old varnish may also harm the paint beneath. Earlier restorers sometimes {{compounded}} the damage by repainting large areas in their own style, and modern conservators often spend considerable time undoing these interventions. Today the guiding principle is that any addition should be reversible and clearly distinguishable from the original under close examination. Even so, restorations can {{provoke}} fierce public debate. Admirers of a familiar picture may feel that cleaning has robbed it of its character, while conservators argue that they are simply revealing what the artist intended. Such disputes are difficult to {{resolve}}, because no one can be entirely certain how a painting looked when it left the studio.",
+    "distractors": [
+      [
+        "hollows",
+        "swallows",
+        "follows"
+      ],
+      [
+        "rises",
+        "rifts",
+        "rites"
+      ],
+      [
+        "confounded",
+        "compensated",
+        "composed"
+      ],
+      [
+        "revoke",
+        "invoke",
+        "convoke"
+      ],
+      [
+        "revolve",
+        "absolve",
+        "reserve"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-041",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "arts",
+    "text": "Improvisation lies at the heart of jazz. When jazz musicians perform, they rarely play a piece exactly as it is written. Instead, they take a familiar melody and its chords as a starting point and create new musical lines on the spot. This might seem to {{require}} pure inspiration, but in fact it depends on years of careful practice. Players learn scales, patterns and phrases until they can use them without thinking, much as a fluent speaker can form sentences without {{planning}} each word in advance. Improvisation is also a social activity. Members of a group listen closely to one another and {{respond}} to each other's ideas, so that a performance can change direction in ways that none of them expected. {{Because}} no two performances are ever exactly the same, many fans prefer live concerts to recordings. For them, the excitement of hearing music being {{created}} in the moment is a large part of jazz's appeal.",
+    "distractors": [
+      [
+        "acquire",
+        "inquire",
+        "retire"
+      ],
+      [
+        "planting",
+        "panning",
+        "planing"
+      ],
+      [
+        "respect",
+        "resound",
+        "restore"
+      ],
+      [
+        "Although",
+        "Unless",
+        "Whereas"
+      ],
+      [
+        "creating",
+        "crated",
+        "cremated"
+      ]
+    ]
+  }
+]

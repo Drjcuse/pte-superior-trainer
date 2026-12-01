@@ -1,0 +1,1373 @@
+[
+  {
+    "id": "fib-rw-042",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Economists have long puzzled over why prices do not adjust instantly when demand changes. One explanation {{centres}} on so-called menu costs: the expense and inconvenience of reprinting catalogues, relabelling shelves and updating price lists. Even when these costs are small, firms may decide that altering prices is not worth the trouble, {{particularly}} if they expect conditions to change again soon. A second explanation concerns customer relations. Shoppers tend to {{resent}} frequent price rises, regarding them as unfair, so businesses often absorb modest increases in their own costs rather than pass them on immediately. {{Consequently}}, prices in many sectors move in occasional jumps rather than smooth adjustments. This stickiness matters for policy, because it means that changes in interest rates or government spending can affect real output in the short run instead of being {{dissipated}} entirely through higher prices.",
+    "distractors": [
+      [
+        "consists",
+        "insists",
+        "persists"
+      ],
+      [
+        "notwithstanding",
+        "nevertheless",
+        "albeit"
+      ],
+      [
+        "resemble",
+        "reserve",
+        "relent"
+      ],
+      [
+        "Nonetheless",
+        "Conversely",
+        "Whereas"
+      ],
+      [
+        "dispatched",
+        "disputed",
+        "disclosed"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-043",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "Before the middle of the fifteenth century, books in Europe were copied by hand, a slow and costly process that kept them {{beyond}} the reach of most people. The introduction of printing with movable metal type changed this {{dramatically}}. Within a few decades, presses had been set up in towns across much of Europe, and millions of volumes were in {{circulation}}. Cheaper books encouraged more people to learn to read, {{which}} in turn increased demand for printed material. Printing also made it easier to produce identical copies of a text, so scholars in different countries could refer to exactly the same words and page numbers. Some historians argue that this standardisation played an important part in the growth of modern science, because errors could be identified and corrected rather than {{copied}} again and again by tired scribes.",
+    "distractors": [
+      [
+        "above",
+        "across",
+        "besides"
+      ],
+      [
+        "dramatic",
+        "drama",
+        "dramatised"
+      ],
+      [
+        "circumference",
+        "circuit",
+        "circumstance"
+      ],
+      [
+        "who",
+        "what",
+        "whom"
+      ],
+      [
+        "coped",
+        "coupled",
+        "copies"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-044",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Teachers have always tested their students, but the purpose of assessment has come under {{renewed}} scrutiny in recent decades. A distinction is now commonly drawn between summative assessment, which measures what a learner has achieved at the end of a course, and formative assessment, which is {{designed}} to guide learning while it is still in progress. Formative practices include asking probing questions during lessons, giving written feedback without grades and encouraging students to evaluate drafts of their own work. Research reviews have suggested that such practices, when {{implemented}} well, can produce substantial gains in achievement, particularly among lower-attaining pupils. The key appears to be that feedback must be specific and actionable; comments that merely praise or criticise tend to have little effect. {{Indeed}}, a single mark at the top of an essay may actually discourage students from reading the comments beneath it, since their attention is {{diverted}} to how they performed relative to their peers.",
+    "distractors": [
+      [
+        "renowned",
+        "removed",
+        "reviewed"
+      ],
+      [
+        "deigned",
+        "designing",
+        "resigned"
+      ],
+      [
+        "implicated",
+        "impeded",
+        "imploded"
+      ],
+      [
+        "Conversely",
+        "Instead",
+        "Otherwise"
+      ],
+      [
+        "diverged",
+        "divested",
+        "diverting"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-045",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "It might seem paradoxical that people living in crowded cities frequently report feeling isolated. Yet urban density does not {{guarantee}} meaningful contact. Residents of large apartment blocks may pass dozens of neighbours each day without exchanging more than a nod, and frequent moves {{prevent}} the slow accumulation of familiarity on which friendships often depend. Sociologists have drawn attention to the decline of so-called third places, such as cafés, libraries and community halls, where people once gathered informally outside home and work. When such spaces close or become too expensive to {{frequent}}, opportunities for casual encounters shrink. Loneliness is not merely an emotional problem; prolonged social isolation has been {{linked}} to poorer physical health, including higher rates of heart disease. Some local authorities have responded by funding shared gardens, intergenerational activities and events designed to bring neighbours together, {{though}} it remains unclear how far such schemes can counteract broader patterns of urban life.",
+    "distractors": [
+      [
+        "guaranteed",
+        "guarantor",
+        "guaranteeing"
+      ],
+      [
+        "provoke",
+        "prevail",
+        "pretend"
+      ],
+      [
+        "frequently",
+        "frequency",
+        "frequented"
+      ],
+      [
+        "linking",
+        "inked",
+        "limited"
+      ],
+      [
+        "because",
+        "therefore",
+        "unless"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-046",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "The invention of the collapsible metal paint tube in the mid-nineteenth century had consequences that its inventor could scarcely have {{foreseen}}. Before then, artists generally {{ground}} their own pigments and stored them in pig bladders, which were difficult to carry and tended to burst. Painting was therefore largely confined to the studio, with outdoor sketches serving merely as preparation. Portable tubes of ready-mixed paint made it {{feasible}} to complete whole canvases in the open air. This practical change coincided with a growing artistic interest in capturing the fleeting effects of light and weather, an interest most closely associated with the Impressionists in France. Working outdoors {{obliged}} them to paint quickly, before the light shifted, and the resulting brushwork was looser and more visible than academic conventions {{permitted}}. Critics initially derided these pictures as unfinished, yet within a few decades the approach had transformed expectations of what a painting could be.",
+    "distractors": [
+      [
+        "foreseeing",
+        "forsaken",
+        "forgone"
+      ],
+      [
+        "grounded",
+        "grinded",
+        "grind"
+      ],
+      [
+        "feasibly",
+        "fallible",
+        "feeble"
+      ],
+      [
+        "obliterated",
+        "obliging",
+        "oblivious"
+      ],
+      [
+        "permeated",
+        "persisted",
+        "permuted"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-047",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "economics",
+    "text": "Imagine two neighbouring countries, one of which can produce both cloth and wine more efficiently than the other. It might seem that the more productive country has nothing to {{gain}} from trade. However, economists argue that each country should specialise in the good it produces at the lowest opportunity cost, that is, the good whose production requires it to {{give}} up the least of everything else. If both countries specialise in this way and then exchange their surplus, total output rises and both can consume more than they could on their own. This principle, first set out clearly in the early nineteenth century, {{underpins}} much of the case for free trade. Critics point out, however, that the gains are rarely shared evenly {{within}} each country. Workers in industries that shrink may lose their jobs, and retraining them for new sectors is often slower and more costly than simple models {{assume}}.",
+    "distractors": [
+      [
+        "gaining",
+        "gained",
+        "gains"
+      ],
+      [
+        "take",
+        "make",
+        "set"
+      ],
+      [
+        "undermines",
+        "underestimates",
+        "undergoes"
+      ],
+      [
+        "beyond",
+        "without",
+        "upon"
+      ],
+      [
+        "assure",
+        "resume",
+        "consume"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-048",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "The network of overland and maritime routes now known as the Silk Road was never a single road, nor was silk the only {{commodity}} it carried. Over many centuries, merchants moved spices, ceramics, horses, paper and precious metals between China, Central Asia, the Middle East and the Mediterranean. Few traders travelled the entire distance; goods were instead {{passed}} from one intermediary to the next, gaining value at each stage. Perhaps more significant than the merchandise, {{however}}, was the exchange of ideas that accompanied it. Religions such as Buddhism spread along these routes, as did techniques of papermaking and new crops. Diseases travelled too, {{notably}} the plague that devastated populations across Eurasia in the fourteenth century. Historians increasingly {{portray}} the Silk Road not as a road at all but as a shifting web of local connections that, taken together, linked distant societies.",
+    "distractors": [
+      [
+        "community",
+        "commonality",
+        "commodities"
+      ],
+      [
+        "passing",
+        "past",
+        "pass"
+      ],
+      [
+        "therefore",
+        "likewise",
+        "besides"
+      ],
+      [
+        "notable",
+        "noticeably",
+        "notoriously"
+      ],
+      [
+        "betray",
+        "portend",
+        "purport"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-049",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Children who are taught in a language they do not speak at home often face a double {{burden}}: they must learn new content while simultaneously acquiring the language in which it is presented. For this reason, many educational researchers favour bilingual programmes in which instruction begins in the mother tongue and the second language is introduced {{gradually}}. Studies in a range of countries have found that pupils in such programmes often {{outperform}} those placed directly into second-language classrooms, not only in literacy but in subjects such as mathematics. One explanation is that concepts learned in a familiar language can later be transferred to another; a child who understands what a fraction is does not need to learn the idea {{afresh}} when the vocabulary changes. Despite this evidence, bilingual education remains politically {{sensitive}}. Parents may worry that time spent on the home language will slow their children's progress in the language associated with higher education and better-paid employment.",
+    "distractors": [
+      [
+        "border",
+        "burrow",
+        "bundle"
+      ],
+      [
+        "gradual",
+        "graduated",
+        "gratuitously"
+      ],
+      [
+        "outlast",
+        "outnumber",
+        "outgrow"
+      ],
+      [
+        "afloat",
+        "aground",
+        "askew"
+      ],
+      [
+        "sensible",
+        "sensory",
+        "sensational"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-050",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Across much of the world, populations are ageing as birth rates fall and life expectancy {{rises}}. This shift presents governments with difficult choices. Pension systems that were designed when workers greatly {{outnumbered}} retirees now face growing pressure, since each pensioner is supported by the contributions of fewer people in employment. Health and social care costs also tend to rise, because older people are more likely to {{require}} long-term treatment. Policymakers have proposed a range of responses, from raising the retirement age to encouraging the immigration of working-age adults. Each option has drawbacks: later retirement is unpopular and may be unrealistic for those in physically demanding jobs, while immigration remains politically {{contested}} in many countries. Some economists argue that the picture is less bleak than it appears, {{given}} that many older people continue to contribute through part-time work, volunteering and caring for grandchildren.",
+    "distractors": [
+      [
+        "raises",
+        "arises",
+        "rouses"
+      ],
+      [
+        "outlived",
+        "outnumbering",
+        "outmoded"
+      ],
+      [
+        "acquire",
+        "inquire",
+        "retire"
+      ],
+      [
+        "contented",
+        "contrasted",
+        "congested"
+      ],
+      [
+        "despite",
+        "unless",
+        "lest"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-051",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Across much of the developing world, a substantial proportion of economic activity takes place outside the reach of formal regulation. Street vendors, unregistered workshops and casual labourers {{constitute}} what is often termed the informal economy, a sector that official statistics struggle to capture. For decades, policymakers {{tended}} to regard such activity as a symptom of underdevelopment, destined to wither as modern industry expanded. That expectation has proved {{unfounded}}: in many cities the informal sector has grown alongside, rather than instead of, formal employment. Some analysts now emphasise its resilience, noting that it absorbs workers whom the formal labour market cannot accommodate and provides goods at prices that poorer households can afford. Others caution against romanticising it, pointing out that informal workers typically lack contracts, pensions and legal {{recourse}} when wages go unpaid. Efforts to formalise such enterprises have therefore had to strike a delicate balance, {{lest}} heavy-handed registration requirements drive vulnerable traders out of business altogether.",
+    "distractors": [
+      [
+        "consist",
+        "substitute",
+        "institute"
+      ],
+      [
+        "intended",
+        "attended",
+        "pretended"
+      ],
+      [
+        "unbounded",
+        "unfunded",
+        "undaunted"
+      ],
+      [
+        "recurrence",
+        "discourse",
+        "concourse"
+      ],
+      [
+        "unless",
+        "whereby",
+        "albeit"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-052",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "In pre-industrial societies, the rhythm of work was largely {{dictated}} by tasks and seasons rather than by the clock. Farmers rose with the light, laboured intensively at harvest and worked {{intermittently}} during quieter months. The spread of mechanised factories in the late eighteenth and nineteenth centuries {{imposed}} an altogether different discipline. Expensive machinery was profitable only if it ran continuously, so employers required workers to arrive punctually and remain at their posts for fixed periods. Fines for lateness, factory bells and, eventually, clocking-in systems became {{emblematic}} of the new regime. Some historians have argued that this transformation was not merely economic but cultural, entailing the gradual internalisation of a time-conscious outlook in which idleness came to be seen as a moral failing. Workers did not accept the change passively; early labour movements campaigned {{vigorously}} for a shorter working day. The notion that time is a resource to be spent, saved or wasted {{bears}} the imprint of this history.",
+    "distractors": [
+      [
+        "indicated",
+        "dedicated",
+        "predicated"
+      ],
+      [
+        "intermediately",
+        "intimately",
+        "interminably"
+      ],
+      [
+        "composed",
+        "exposed",
+        "deposed"
+      ],
+      [
+        "enigmatic",
+        "emphatic",
+        "embryonic"
+      ],
+      [
+        "vicariously",
+        "vaguely",
+        "vacantly"
+      ],
+      [
+        "bares",
+        "bars",
+        "bores"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-053",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "education",
+    "text": "Many students prepare for exams by reading their notes again and again. Although this feels productive, research in psychology suggests it is one of the least {{effective}} ways to study. A much better strategy is retrieval practice, which simply means trying to recall information from memory {{instead}} of looking at it. Answering practice questions, explaining a topic to a friend or writing down everything you can remember about a lecture are all {{examples}} of this approach. The effort of remembering seems to strengthen memory, making the information easier to recall later. Spacing study sessions out over several days also helps, because a little forgetting between sessions makes each new attempt more {{demanding}} and therefore more useful. The main difficulty is that these methods feel harder than rereading, so students often {{assume}} they are learning less, when in fact the opposite is true.",
+    "distractors": [
+      [
+        "effected",
+        "effectively",
+        "affected"
+      ],
+      [
+        "rather",
+        "despite",
+        "regardless"
+      ],
+      [
+        "exams",
+        "exceptions",
+        "exemptions"
+      ],
+      [
+        "demanded",
+        "demands",
+        "demand"
+      ],
+      [
+        "assemble",
+        "assign",
+        "assist"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-054",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "society",
+    "text": "Surveys conducted in many democracies over the past half-century suggest a gradual {{erosion}} of public trust in institutions such as parliaments, the press and large corporations. Interpreting this trend is less straightforward than the headline figures imply. Some scholars regard declining trust as {{symptomatic}} of genuine institutional failings, citing scandals and policies perceived to serve narrow interests. Others contend that a degree of scepticism is healthy, indeed essential, in a democracy, and that earlier levels of deference were themselves {{anomalous}}. A further complication is that trust appears to be increasingly {{polarised}}: citizens often express confidence in institutions they associate with their own political allegiance while viewing others with hostility. This fragmentation may be more corrosive than a uniform decline, since it {{undermines}} the shared reference points on which public deliberation depends. Restoring trust is therefore unlikely to be achieved through communication campaigns alone; it may require institutions to demonstrate, consistently and over time, that they act {{impartially}}.",
+    "distractors": [
+      [
+        "eruption",
+        "evasion",
+        "erosive"
+      ],
+      [
+        "systematic",
+        "sympathetic",
+        "synonymous"
+      ],
+      [
+        "anonymous",
+        "analogous",
+        "autonomous"
+      ],
+      [
+        "polished",
+        "pollinated",
+        "popularised"
+      ],
+      [
+        "underlines",
+        "underwrites",
+        "underpins"
+      ],
+      [
+        "impartial",
+        "partially",
+        "imperially"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-055",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "Few questions in labour economics have provoked as much debate as the effect of minimum wages on employment. Standard textbook reasoning predicts that if the price of labour is set above the level the market would otherwise {{establish}}, employers will respond by hiring fewer workers. Yet a number of empirical studies, comparing neighbouring regions with different wage floors, have found the job losses to be small or even {{negligible}}. Several explanations have been proposed. Where a few large employers dominate a local labour market, they may hold wages below what workers {{contribute}} to output, so a modest legal minimum can raise pay without reducing jobs. Higher wages may also lower staff turnover, {{sparing}} firms the cost of recruiting and training replacements. None of this implies that a minimum wage can be raised indefinitely without harm, {{however}}. Most economists agree that the effects depend heavily on how high the floor is set relative to typical local earnings.",
+    "distractors": [
+      [
+        "estimate",
+        "install",
+        "enact"
+      ],
+      [
+        "negligent",
+        "neglected",
+        "negotiable"
+      ],
+      [
+        "attribute",
+        "distribute",
+        "constitute"
+      ],
+      [
+        "sparking",
+        "sharing",
+        "spurring"
+      ],
+      [
+        "moreover",
+        "whereas",
+        "otherwise"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-056",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "The plague that swept across Europe in the middle of the fourteenth century killed somewhere between a third and a half of the population. Its demographic consequences were {{catastrophic}}, yet its long-term economic effects were in some respects surprising. With far fewer people available to work the land, surviving labourers found themselves in a much stronger {{bargaining}} position. Many demanded higher wages or moved to estates whose owners offered better terms. Landowners and authorities in several kingdoms responded with laws that attempted to {{freeze}} wages at their pre-plague levels and to restrict the movement of workers. Such measures proved largely {{ineffective}}, as employers desperate for labour quietly ignored them. Over the following century, real wages for ordinary workers in parts of Western Europe rose considerably, and the obligations that had bound peasants to their lords gradually weakened. Some historians therefore {{regard}} the epidemic, for all its horror, as a turning point in the decline of feudal relations.",
+    "distractors": [
+      [
+        "catalytic",
+        "cataleptic",
+        "categorical"
+      ],
+      [
+        "bargained",
+        "borrowing",
+        "bartering"
+      ],
+      [
+        "froze",
+        "frozen",
+        "freezing"
+      ],
+      [
+        "ineffable",
+        "infective",
+        "inexpensive"
+      ],
+      [
+        "regale",
+        "retard",
+        "reward"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-057",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Reducing the number of pupils in each class is one of the most popular education reforms among parents, yet its effects are {{surprisingly}} difficult to measure. Smaller classes are expensive, since they require more teachers and more classrooms, so it matters whether the investment {{pays}} off. Some large-scale experiments, in which pupils were randomly {{assigned}} to classes of different sizes, found clear benefits in the early years of schooling, especially for children from disadvantaged backgrounds. Other studies, however, have detected little or no improvement once classes are reduced by only a few pupils. Part of the explanation may lie in how teachers use the extra time. If they continue to teach in exactly the same way, smaller groups make little difference; the benefits appear when teachers take {{advantage}} of the opportunity to give more individual attention. There is also a practical {{trade-off}}: hiring many new teachers quickly may lower the average quality of staff, {{offsetting}} some of the gains.",
+    "distractors": [
+      [
+        "surprising",
+        "surprised",
+        "surpassingly"
+      ],
+      [
+        "takes",
+        "sets",
+        "gives"
+      ],
+      [
+        "assessed",
+        "assisted",
+        "resigned"
+      ],
+      [
+        "advance",
+        "advent",
+        "avail"
+      ],
+      [
+        "take-off",
+        "trade-in",
+        "pay-off"
+      ],
+      [
+        "offsets",
+        "setting off",
+        "upsetting"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-058",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "society",
+    "text": "Volunteering is often described as good for the community, but research suggests it can also {{benefit}} the volunteers themselves. People who give their time regularly tend to report higher levels of life {{satisfaction}} and lower levels of stress than those who do not. Part of the reason may be that volunteering offers a sense of purpose and a chance to meet people {{outside}} one's usual social circle. For older adults in particular, it can replace some of the structure and social contact that are lost after retirement. It is worth noting, however, that most of these studies show a link rather than proving cause and effect. People who are already healthy and {{content}} may simply be more likely to volunteer in the first place. Even so, organisations that rely on volunteers have every reason to {{highlight}} these personal benefits when recruiting new members.",
+    "distractors": [
+      [
+        "beneficial",
+        "benefactor",
+        "benefited"
+      ],
+      [
+        "satisfactory",
+        "satisfied",
+        "satisfying"
+      ],
+      [
+        "beside",
+        "inside",
+        "upon"
+      ],
+      [
+        "contend",
+        "contest",
+        "context"
+      ],
+      [
+        "highlighting",
+        "highlights",
+        "highlighted"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-059",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "Few questions in the conservation of paintings provoke such sustained {{controversy}} as how much a restorer should intervene. Over centuries, varnish yellows, pigments fade and earlier repairs {{discolour}}, so that a work may look very different from the way it appeared when it left the artist's studio. One school of thought holds that the restorer's task is to recover that original appearance as closely as possible, removing later additions and {{retouching}} areas of loss. Its opponents warn that such ambitions rest on conjecture, since we can rarely know precisely what an artist intended, and that aggressive cleaning has at times stripped away delicate final glazes {{irretrievably}}. They favour a more cautious approach that stabilises the object, accepts the {{patina}} of age as part of its history and ensures that any intervention can be undone later. Most contemporary practice seeks a compromise, guided by the principle that treatment should be documented and, wherever possible, {{reversible}}.",
+    "distractors": [
+      [
+        "contrivance",
+        "contingency",
+        "convergence"
+      ],
+      [
+        "discourse",
+        "disclose",
+        "discount"
+      ],
+      [
+        "retracting",
+        "retreating",
+        "retaliating"
+      ],
+      [
+        "irreproachably",
+        "irritably",
+        "irresolutely"
+      ],
+      [
+        "patent",
+        "patio",
+        "pattern"
+      ],
+      [
+        "reverent",
+        "reversal",
+        "reversed"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-060",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "The argument for protecting young industries from foreign competition has a long and {{respectable}} history. Its proponents contend that a newly established manufacturer cannot hope to match the costs of experienced rivals abroad, and that temporary tariffs give it time to {{acquire}} the skills and scale it needs to compete. Once the industry has matured, the protection can, in theory, be {{withdrawn}}. Several economies that industrialised rapidly in the nineteenth and twentieth centuries did shelter key sectors behind trade barriers, which lends the argument some historical support. {{Nevertheless}}, the policy carries well-known risks. Protected firms may have little incentive to become efficient, and the political coalitions that benefit from tariffs tend to resist their removal long after any original justification has {{lapsed}}. Consumers, meanwhile, bear the cost in the form of higher prices and narrower choice.",
+    "distractors": [
+      [
+        "respective",
+        "respectful",
+        "resplendent"
+      ],
+      [
+        "inquire",
+        "require",
+        "acquit"
+      ],
+      [
+        "withstood",
+        "withdrew",
+        "withered"
+      ],
+      [
+        "Moreover",
+        "Accordingly",
+        "Likewise"
+      ],
+      [
+        "relapsed",
+        "eclipsed",
+        "lapsing"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-061",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "history",
+    "text": "At its height, the Roman Empire was connected by a network of paved roads stretching for tens of thousands of kilometres. These roads were built {{primarily}} for military purposes, allowing soldiers to march quickly to wherever they were needed. However, they also made it easier for merchants, officials and messengers to travel, and they helped to {{bind}} distant provinces to the capital. Roman engineers took great care over construction. A typical road was built in several layers, with large stones at the bottom and smaller material above, and its surface was slightly curved so that rainwater would {{drain}} away to the sides. Many roads followed remarkably straight lines, {{even}} across difficult terrain. Some of these routes are still in use today, and modern motorways in several European countries follow paths that were first {{laid}} out almost two thousand years ago.",
+    "distractors": [
+      [
+        "primary",
+        "primitively",
+        "primed"
+      ],
+      [
+        "blind",
+        "bend",
+        "bound"
+      ],
+      [
+        "drown",
+        "drag",
+        "dry"
+      ],
+      [
+        "just",
+        "ever",
+        "still"
+      ],
+      [
+        "lain",
+        "lied",
+        "led"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-062",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "education",
+    "text": "The lecture, in which a single expert addresses a large and largely silent audience, has {{endured}} as the staple of university teaching for centuries. Its persistence is partly economic: one lecturer can, in principle, reach hundreds of students at minimal additional cost. Yet a substantial body of research now {{calls}} into question the assumption that listening is an efficient way to learn. Comparative studies of science courses, for instance, have found that students in classes incorporating so-called active learning, such as problem-solving in small groups or responding to questions mid-lecture, tend to achieve higher examination scores and are less {{prone}} to failing. Proponents argue that grappling with a problem compels learners to {{reconcile}} new information with what they already know. Sceptics counter that active methods demand considerable preparation and that some students, accustomed to more passive formats, initially resist them. Moreover, the most {{compelling}} lectures, delivered by skilled speakers who interweave explanation with questions, may already incorporate many of the features that active learning advocates prize.",
+    "distractors": [
+      [
+        "ensured",
+        "endorsed",
+        "enduring"
+      ],
+      [
+        "sets",
+        "takes",
+        "holds"
+      ],
+      [
+        "prompt",
+        "prolific",
+        "prudent"
+      ],
+      [
+        "recount",
+        "recoil",
+        "reconvene"
+      ],
+      [
+        "compelled",
+        "compulsive",
+        "complacent"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-063",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "When higher-income households move into a historically working-class neighbourhood, the {{ensuing}} changes are often described as gentrification. Renovated housing, new cafés and improved public services may make the area more attractive, and long-standing homeowners can {{profit}} from rising property values. For tenants, however, the picture is less favourable. As demand grows, rents tend to climb, and residents on modest incomes may be gradually {{priced}} out of the community in which they grew up. Even those who manage to stay can feel {{alienated}} as familiar shops close and the character of the neighbourhood changes around them. Researchers disagree about how much direct displacement occurs; some studies find that low-income residents in gentrifying areas move no more often than those elsewhere. What seems clearer is that newcomers {{increasingly}} replace departing residents, so the social composition of the area shifts over time.",
+    "distractors": [
+      [
+        "ensuring",
+        "ensnaring",
+        "issuing"
+      ],
+      [
+        "profess",
+        "proceed",
+        "provide"
+      ],
+      [
+        "prized",
+        "pried",
+        "praised"
+      ],
+      [
+        "alleviated",
+        "alienating",
+        "aligned"
+      ],
+      [
+        "increasing",
+        "increased",
+        "increase"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-064",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Conventional economic models assume that people weigh gains and losses of equal size {{symmetrically}}. Experimental evidence suggests otherwise. When offered a bet with an even chance of winning or losing the same sum, most participants decline, and many require the potential gain to be roughly twice the potential loss before they will {{accept}}. This tendency, known as loss aversion, helps to explain a range of behaviour that otherwise looks irrational. Investors frequently hold on to falling shares far longer than is sensible, reluctant to {{crystallise}} a loss by selling. Homeowners in a weak market may refuse offers below the price they originally paid, even when that figure has no bearing on the property's current value. Policymakers have begun to take note. {{Framing}} a charge as the loss of a discount rather than as an extra fee, for example, has been found in some trials to change consumer choices markedly, {{even though}} the financial outcome is identical.",
+    "distractors": [
+      [
+        "sympathetically",
+        "symbolically",
+        "synthetically"
+      ],
+      [
+        "except",
+        "expect",
+        "adapt"
+      ],
+      [
+        "characterise",
+        "capitalise",
+        "catalyse"
+      ],
+      [
+        "Fronting",
+        "Forming",
+        "Flaunting"
+      ],
+      [
+        "as long as",
+        "so that",
+        "in case"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-065",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "For thousands of years, the agricultural prosperity of ancient Egypt {{depended}} on the annual flooding of the Nile. Each summer, heavy rains far to the south swelled the river, which overflowed its banks and {{deposited}} a layer of fertile silt across the surrounding plain. When the waters receded, farmers sowed their crops in the enriched soil. The scale of the flood, however, varied from year to year. An unusually low flood could {{trigger}} famine, while an excessively high one might sweep away villages and irrigation works. To anticipate these fluctuations, officials recorded the river's height using graduated markers, and these readings helped them to {{estimate}} the likely harvest and set taxes accordingly. The demands of managing water on such a scale may also have {{fostered}} the development of a centralised administration, {{although}} historians continue to debate how far irrigation itself shaped the early Egyptian state.",
+    "distractors": [
+      [
+        "dependent",
+        "depending",
+        "defended"
+      ],
+      [
+        "deposed",
+        "disposed",
+        "deported"
+      ],
+      [
+        "trickle",
+        "trouble",
+        "tangle"
+      ],
+      [
+        "esteem",
+        "estrange",
+        "escalate"
+      ],
+      [
+        "festered",
+        "forested",
+        "fostering"
+      ],
+      [
+        "because",
+        "unless",
+        "so that"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-066",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Few aspects of schooling generate as much disagreement among parents as homework. Some regard it as an {{indispensable}} means of reinforcing classroom learning and building habits of independent study; others see it as an intrusion on family life that {{breeds}} stress without improving results. The research evidence suggests that both positions contain some truth. Among older secondary students, moderate amounts of homework are associated with higher achievement, although the benefits {{level}} off beyond a certain point. For younger children, by contrast, the link between time spent on homework and academic performance is weak. The type of task appears to matter more than its {{duration}}. Assignments that ask pupils to practise skills already taught, or to prepare for an upcoming topic, tend to be more useful than lengthy projects that depend {{heavily}} on parental help, which may simply widen gaps between children from different backgrounds.",
+    "distractors": [
+      [
+        "indisposed",
+        "indiscreet",
+        "indiscriminate"
+      ],
+      [
+        "breathes",
+        "bleeds",
+        "broods"
+      ],
+      [
+        "head",
+        "pass",
+        "show"
+      ],
+      [
+        "durability",
+        "endurance",
+        "duress"
+      ],
+      [
+        "heavy",
+        "heavier",
+        "heaviness"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-067",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "society",
+    "text": "Of the several thousand languages spoken today, linguists estimate that a substantial proportion are {{endangered}}, with few or no children acquiring them as a first language. Language shift rarely results from a single cause. More commonly, speakers of a minority language come to {{associate}} a dominant language with economic opportunity and social mobility, and parents, acting with the best of intentions, cease to pass on their ancestral tongue. Within two or three generations, the language may survive only among elderly speakers. The loss is not merely symbolic. Each language {{embodies}} distinctive ways of classifying the natural world, expressing kinship and recounting history, much of which is never written down. Revitalisation efforts, ranging from immersion schools to digital archives, have achieved notable successes, yet their outcomes remain {{precarious}} where the language lacks a role in everyday economic life. Advocates therefore stress that documentation, however {{meticulous}}, is no substitute for a living community of speakers.",
+    "distractors": [
+      [
+        "endeared",
+        "engendered",
+        "endangering"
+      ],
+      [
+        "assimilate",
+        "assuage",
+        "accentuate"
+      ],
+      [
+        "embroils",
+        "emboldens",
+        "embarks"
+      ],
+      [
+        "precocious",
+        "precautionary",
+        "predatory"
+      ],
+      [
+        "meticulously",
+        "ridiculous",
+        "miraculous"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-068",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "arts",
+    "text": "In many cities, large painted murals have become a familiar feature of the urban landscape. Some are commissioned by local councils to {{brighten}} neglected streets, while others begin as unofficial projects by community groups. Supporters argue that murals make art {{accessible}} to people who rarely visit galleries, and that they can give a neighbourhood a stronger sense of identity. Many murals celebrate local history or well-known residents of the past, which encourages people to feel proud of where they live. However, murals can also {{spark}} disagreement. Residents may object to the subject chosen or feel that they were not properly {{consulted}} before the work began. There are practical questions too: outdoor paintings fade in sunlight and rain, so someone must decide who will pay for repairs and whether a damaged mural should be restored or {{replaced}} with a new design.",
+    "distractors": [
+      [
+        "brightness",
+        "bright",
+        "brightly"
+      ],
+      [
+        "access",
+        "accessing",
+        "accessory"
+      ],
+      [
+        "sparkle",
+        "spare",
+        "sparse"
+      ],
+      [
+        "consoled",
+        "consumed",
+        "constructed"
+      ],
+      [
+        "relapsed",
+        "repelled",
+        "replied"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-069",
+    "type": "fib-dropdown",
+    "difficulty": "B2",
+    "topic": "economics",
+    "text": "Some goods are very difficult to supply through ordinary markets. A lighthouse is the classic example: once its light is shining, every passing ship can {{benefit}} from it, and there is no practical way to charge only those ships that pay. Economists call such goods non-excludable. They are also often non-rival, {{meaning}} that one person's use does not reduce the amount left for others. Because people can enjoy these goods without paying, many are tempted to let others {{cover}} the cost. This is known as the free-rider problem, and it explains why private firms rarely provide street lighting, national defence or flood barriers {{on}} their own. In most countries such goods are funded through taxation instead. The difficulty for governments is deciding how much to spend, since there is no market price to {{reveal}} how highly citizens value the service.",
+    "distractors": [
+      [
+        "benefits",
+        "benefiting",
+        "beneficial"
+      ],
+      [
+        "meant",
+        "means",
+        "mean"
+      ],
+      [
+        "recover",
+        "discover",
+        "uncover"
+      ],
+      [
+        "at",
+        "in",
+        "to"
+      ],
+      [
+        "revel",
+        "revise",
+        "relieve"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-070",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "The transatlantic voyages of the late fifteenth century set in motion a {{transfer}} of plants, animals and pathogens between hemispheres on a scale without precedent. Historians now refer to this process as the Columbian exchange. Crops native to the Americas, including maize, potatoes and cassava, were eventually {{adopted}} across Europe, Africa and Asia, where their high yields supported substantial population growth. In the opposite direction, horses, cattle and wheat were introduced to the Americas, {{reshaping}} indigenous economies and landscapes. The exchange was, however, profoundly asymmetrical in its human costs. Infectious diseases such as smallpox, to which the inhabitants of the Americas had no acquired immunity, spread with devastating speed, and many communities suffered losses so severe that their social structures were {{irrevocably}} altered. Some scholars contend that this demographic collapse, rather than military superiority alone, goes far towards explaining the speed of European conquest. The episode thus {{illustrates}} how ecological forces, often overlooked in narratives centred on political events, can be decisive in shaping the course of history.",
+    "distractors": [
+      [
+        "transcript",
+        "transition",
+        "transgression"
+      ],
+      [
+        "adjoined",
+        "adorned",
+        "adjourned"
+      ],
+      [
+        "reshaped",
+        "reshapes",
+        "reshape"
+      ],
+      [
+        "irreverently",
+        "irrelevantly",
+        "irresistibly"
+      ],
+      [
+        "illustrious",
+        "illustrating",
+        "illustration"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-071",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "In many societies, the household in which grandparents, parents and children live under one roof was once the {{norm}} rather than the exception. Industrialisation and urbanisation {{encouraged}} a shift towards smaller households, as young adults moved away from their families in search of work and housing designed for nuclear families became standard. In recent years, however, the multigenerational household has made something of a {{comeback}} in several countries. Rising housing costs are one obvious factor, but they are not the only one. Longer life expectancy means that more families must make arrangements for elderly relatives, and pooling resources can reduce the cost of care. Cultural traditions also play a part, {{particularly}} among communities in which caring for older relatives is regarded as a family obligation. Living together is not without its tensions, {{however}}. Disagreements over privacy, household routines and child-rearing are common, and the burden of care frequently {{falls}} disproportionately on women.",
+    "distractors": [
+      [
+        "normal",
+        "norms",
+        "notion"
+      ],
+      [
+        "encountered",
+        "encroached",
+        "encased"
+      ],
+      [
+        "setback",
+        "drawback",
+        "outcome"
+      ],
+      [
+        "peculiarly",
+        "partially",
+        "particular"
+      ],
+      [
+        "moreover",
+        "hence",
+        "whereas"
+      ],
+      [
+        "fails",
+        "fells",
+        "folds"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-072",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "In many countries, children begin formal reading and arithmetic lessons at the age of five or even earlier. Elsewhere, schooling does not start until six or seven, and the early years are {{devoted}} largely to play. Supporters of the later start argue that play is not a waste of time but an important way for young children to {{develop}} language, cooperation and self-control. When children build a tower together or act out a story, they must listen to one another, take turns and solve problems. There is some evidence that children who start formal lessons later quickly {{catch}} up with those who started earlier, and may enjoy reading more as a result. Critics respond that structured teaching is especially valuable for children whose homes offer few books, {{since}} school may be their main chance to encounter written language. Most experts now agree that the quality of early education matters more than the precise age {{at}} which formal lessons begin.",
+    "distractors": [
+      [
+        "devote",
+        "devoting",
+        "devotion"
+      ],
+      [
+        "envelop",
+        "devolve",
+        "deliver"
+      ],
+      [
+        "take",
+        "hold",
+        "give"
+      ],
+      [
+        "although",
+        "unless",
+        "whereas"
+      ],
+      [
+        "in",
+        "on",
+        "for"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-073",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Microcredit, the practice of extending very small loans to borrowers who {{lack}} collateral or a credit history, was once hailed as a near-panacea for rural poverty. Early lenders reported repayment rates that {{rivalled}} those of conventional banks, and their model was soon replicated across several continents. Subsequent research has painted a more {{nuanced}} picture. Carefully designed field trials in a number of countries found that access to small loans did increase business investment among some households, but the effect on average incomes was modest and often statistically indistinguishable from zero. Critics also drew attention to interest rates that, while lower than those charged by informal moneylenders, could still be {{onerous}} for the poorest borrowers. None of this means the approach has failed outright. Rather, it suggests that credit alone is seldom sufficient to {{lift}} households out of poverty, and that its benefits depend heavily on complementary factors such as access to markets, basic infrastructure and financial training.",
+    "distractors": [
+      [
+        "lacking",
+        "lacks",
+        "to lack"
+      ],
+      [
+        "revelled",
+        "relied",
+        "ravelled"
+      ],
+      [
+        "nominal",
+        "nautical",
+        "notional"
+      ],
+      [
+        "odorous",
+        "erroneous",
+        "generous"
+      ],
+      [
+        "lifting",
+        "lifted",
+        "lifts"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-074",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "During the late Middle Ages, a loose association of merchant guilds and trading towns {{dominated}} commerce across the Baltic and North Seas. Known as the Hanseatic League, this alliance had no single ruler, no permanent army and no fixed {{membership}}. Its strength lay instead in the shared interests of its members, who cooperated to secure trading privileges, standardise commercial practices and protect ships from piracy. When a foreign ruler threatened their interests, the towns could impose a trade embargo, a weapon that proved {{remarkably}} effective against kingdoms dependent on Baltic grain and fish. The league maintained offices in major foreign ports, where its merchants lived under their own laws and enjoyed exemption from certain local taxes. Its decline from the sixteenth century onwards is usually {{attributed}} to the rise of powerful territorial states and to the shift of European trade towards the Atlantic. {{Even so}}, its legacy can still be seen in the brick architecture and civic traditions of many northern European towns.",
+    "distractors": [
+      [
+        "dominant",
+        "domineering",
+        "dominion"
+      ],
+      [
+        "membrane",
+        "memorandum",
+        "mentorship"
+      ],
+      [
+        "remarkable",
+        "remarked",
+        "remarking"
+      ],
+      [
+        "contributed",
+        "distributed",
+        "attribute"
+      ],
+      [
+        "As a result",
+        "In other words",
+        "For instance"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-075",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "education",
+    "text": "Over recent decades, the proportion of students awarded top grades at many universities has risen {{markedly}}, prompting concern about so-called grade inflation. Critics argue that when a growing share of graduates receive the highest classifications, those classifications lose their capacity to {{discriminate}} between candidates, leaving employers to rely on other signals. Defenders of current practice counter that rising grades may partly reflect genuine improvements, such as better teaching, more transparent assessment criteria and more {{diligent}} students. Disentangling these explanations is notoriously difficult, since the standards against which work is judged are not fixed but evolve with disciplinary norms. Institutional incentives complicate matters further. Universities competing for applicants may be reluctant to award lower grades than their rivals, {{for fear that}} their graduates will appear weaker by comparison. Some observers have proposed {{supplementing}} final grades with transcripts detailing performance in individual modules, a measure intended to restore some of the information that headline classifications no longer convey.",
+    "distractors": [
+      [
+        "marked",
+        "marketably",
+        "remarkable"
+      ],
+      [
+        "disseminate",
+        "discount",
+        "disintegrate"
+      ],
+      [
+        "diligence",
+        "dilettante",
+        "delinquent"
+      ],
+      [
+        "in order that",
+        "provided that",
+        "so long as"
+      ],
+      [
+        "supplicating",
+        "supplementary",
+        "supplemented"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-076",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "society",
+    "text": "Anthropologists have long observed that collective rituals, from religious festivals to national commemorations, serve to {{reinforce}} a sense of shared identity. Some sociologists contend that, in largely secular societies, spectator sport has come to fulfil a comparable function. Supporters gather at {{appointed}} times, wear distinctive colours, chant in unison and experience intense emotions in the company of strangers, behaviour that bears more than a passing {{resemblance}} to religious observance. Such occasions can generate what one early sociologist termed collective effervescence, a heightened state in which individuals feel themselves {{subsumed}} within something larger. The analogy should not be pressed too far, however. Sporting allegiances can foster exclusion as readily as solidarity, and rivalry between groups of fans has at times {{degenerated}} into violence. Moreover, the commercialisation of professional sport has transformed many supporters into consumers, a development that some observers believe has {{diluted}} the communal character of the spectacle.",
+    "distractors": [
+      [
+        "reimburse",
+        "rescind",
+        "relinquish"
+      ],
+      [
+        "appointing",
+        "disappointed",
+        "apportioned"
+      ],
+      [
+        "resemble",
+        "remembrance",
+        "reassurance"
+      ],
+      [
+        "subsided",
+        "subsidised",
+        "subscribed"
+      ],
+      [
+        "regenerated",
+        "denigrated",
+        "generated"
+      ],
+      [
+        "deluded",
+        "dilated",
+        "diluting"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-077",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Improvisation is often regarded as the defining feature of jazz, yet it is far less spontaneous than {{casual}} listeners may assume. A soloist who appears to invent a melody on the spot is in fact drawing on years of {{disciplined}} practice, during which phrases, patterns and harmonic progressions have been absorbed until they can be recalled without conscious thought. Musicians learn by transcribing recordings of earlier players, imitating their phrasing note by note before gradually {{developing}} a personal voice. Improvisation also depends on a shared framework. Performers typically agree in advance on a tune's chord sequence and structure, which allows each player to anticipate where the others are heading and to {{respond}} to them in real time. Within these {{constraints}}, however, there is considerable freedom, and no two performances of the same piece are identical. Some scholars have compared the process to conversation, in which speakers rely on familiar words and grammar yet still produce sentences that are entirely new.",
+    "distractors": [
+      [
+        "causal",
+        "casualty",
+        "casually"
+      ],
+      [
+        "disciplinary",
+        "discipline",
+        "disciples"
+      ],
+      [
+        "enveloping",
+        "devolving",
+        "deviating"
+      ],
+      [
+        "resound",
+        "repel",
+        "reside"
+      ],
+      [
+        "consternations",
+        "constituents",
+        "constellations"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-078",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Rent control is among the most {{contentious}} instruments of housing policy. Its advocates see it as a means of shielding tenants from sudden increases that would otherwise force them out of neighbourhoods where they have long {{resided}}. Its critics, drawing on basic supply-and-demand analysis, warn that capping rents below market levels {{erodes}} landlords' incentive to maintain existing properties or to build new ones, thereby {{exacerbating}} the very shortage that prompted intervention in the first place. The empirical record is mixed, partly because the term covers a wide variety of schemes. Strict freezes of the kind introduced in some cities during wartime differ markedly from modern systems that permit annual increases {{pegged}} to inflation. Studies of the latter suggest that sitting tenants do benefit from greater stability, but that landlords sometimes respond by converting rental units into owner-occupied housing, reducing the supply available to newcomers. The policy thus tends to redistribute advantage from prospective to existing renters, {{rather than}} expanding the overall stock of affordable homes.",
+    "distractors": [
+      [
+        "contemptuous",
+        "conscientious",
+        "contiguous"
+      ],
+      [
+        "presided",
+        "subsided",
+        "resigned"
+      ],
+      [
+        "erects",
+        "evokes",
+        "evades"
+      ],
+      [
+        "alleviating",
+        "exonerating",
+        "exaggerating"
+      ],
+      [
+        "pecked",
+        "pegging",
+        "plugged"
+      ],
+      [
+        "as well as",
+        "in addition to",
+        "by means of"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-079",
+    "type": "fib-dropdown",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "For much of the twentieth century, professional historians treated oral testimony with considerable {{suspicion}}. Memories, they argued, are selective and {{malleable}}, reshaped over time by later experiences and by the stories that communities tell about themselves. Written documents, by contrast, were assumed to offer a more reliable record because they were produced {{contemporaneously}} with the events they described. From the nineteen-sixties onwards, however, a growing number of scholars began to challenge this hierarchy of sources. They pointed out that archives are themselves partial, privileging the perspectives of the literate and the powerful while {{marginalising}} those of labourers, women and colonised peoples. Oral history, its proponents maintained, could recover experiences that would otherwise leave no trace. Moreover, the very distortions of memory could be {{illuminating}}, revealing how individuals made sense of their past. Few historians today would treat oral accounts as straightforward evidence of what happened, but fewer still would {{dismiss}} them altogether.",
+    "distractors": [
+      [
+        "suspense",
+        "suspension",
+        "supposition"
+      ],
+      [
+        "malignant",
+        "maladroit",
+        "malevolent"
+      ],
+      [
+        "temporarily",
+        "contemptuously",
+        "extemporaneously"
+      ],
+      [
+        "marginalised",
+        "maximising",
+        "magnifying"
+      ],
+      [
+        "illusory",
+        "illegible",
+        "illiterate"
+      ],
+      [
+        "dismay",
+        "dismantle",
+        "discuss"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-080",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "In several European countries, a large proportion of young people {{enter}} the workforce through apprenticeships rather than university. Under such systems, trainees divide their time between a workplace, where they learn {{practical}} skills under the guidance of experienced staff, and a vocational school, where they study related theory. Employers {{bear}} much of the cost but gain a pipeline of workers trained to their own standards. Advocates point to the relatively low youth unemployment in countries with strong apprenticeship traditions as evidence of the model's success. Transplanting it elsewhere, however, has proved difficult. The system relies on close cooperation between firms, trade unions and the state, and on a widespread belief that vocational routes {{carry}} as much prestige as academic ones. Where that belief is absent, talented students tend to {{shun}} apprenticeships, and employers in turn become reluctant to invest in training.",
+    "distractors": [
+      [
+        "entering",
+        "entry",
+        "entrance"
+      ],
+      [
+        "practicable",
+        "practitioner",
+        "prospective"
+      ],
+      [
+        "bare",
+        "bore",
+        "bar"
+      ],
+      [
+        "carries",
+        "carrying",
+        "to carry"
+      ],
+      [
+        "shunt",
+        "shine",
+        "shrug"
+      ]
+    ]
+  }
+]
