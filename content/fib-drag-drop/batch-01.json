@@ -1,0 +1,410 @@
+[
+  {
+    "id": "fib-r-003",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Tardigrades are microscopic animals renowned for their {{resilience}}. When their surroundings dry out, they retract their legs and enter a state in which metabolism almost {{ceases}}. In this condition they can withstand extreme cold, intense radiation and even the vacuum of space, then revive {{within}} hours once water returns. Researchers hope that understanding this process could help {{preserve}} vaccines without refrigeration.",
+    "distractors": [
+      "fragility",
+      "accelerates",
+      "dissolve"
+    ]
+  },
+  {
+    "id": "fib-r-004",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "health",
+    "text": "During deep sleep, the brain does not simply switch off. Instead, it {{replays}} patterns of activity from the day, a process thought to strengthen new memories. People who are {{deprived}} of this stage often find it harder to recall facts the next morning. For this reason, students who stay up all night before an exam may perform {{worse}} than those who rest {{properly}}.",
+    "distractors": [
+      "deletes",
+      "deserving",
+      "fewer"
+    ]
+  },
+  {
+    "id": "fib-r-005",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Mangrove forests occupy the narrow zone where land meets sea, and their tangled roots {{trap}} sediment carried by tides. This gradually builds up the shoreline and {{shields}} coastal communities from storm surges. Despite these benefits, mangroves have been cleared on a large {{scale}} for aquaculture and development, releasing carbon that had been stored in {{waterlogged}} soils for centuries.",
+    "distractors": [
+      "erode",
+      "exposes",
+      "volume"
+    ]
+  },
+  {
+    "id": "fib-r-006",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Satellite navigation depends on extraordinarily precise timing. Each satellite {{broadcasts}} a signal stamped with the moment it was sent, and a receiver calculates its distance from the delay. Because the clocks on board run slightly faster than those on the ground, engineers must {{compensate}} for effects predicted by relativity. Without this {{adjustment}}, positional errors would {{accumulate}} by several kilometres each day.",
+    "distractors": [
+      "absorbs",
+      "diminish",
+      "interference"
+    ]
+  },
+  {
+    "id": "fib-r-007",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "In true fresco, pigments are applied to wet lime plaster rather than to a dry wall. As the plaster cures, the colours become chemically {{bound}} to the surface, which explains why some murals have {{endured}} for centuries. The method, however, is {{unforgiving}}: an artist must complete each section before the plaster sets, so mistakes are difficult to {{conceal}}.",
+    "distractors": [
+      "faded",
+      "forgiving",
+      "dissolved"
+    ]
+  },
+  {
+    "id": "fib-r-008",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Convergent evolution occurs when unrelated lineages {{independently}} arrive at similar solutions to comparable environmental pressures. The streamlined bodies of dolphins and sharks, for instance, are not evidence of close kinship but of the {{constraints}} imposed by moving efficiently through water. Such resemblances can be {{deceptive}}, and early classifications that relied on outward form frequently {{conflated}} species whose ancestry was, in fact, remote.",
+    "distractors": [
+      "jointly",
+      "freedoms",
+      "transparent"
+    ]
+  },
+  {
+    "id": "fib-r-009",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Antibiotic resistance is a striking example of natural selection at work. Whenever these drugs are used, the most {{susceptible}} bacteria are killed first, while hardier ones survive and {{multiply}}. Over many generations, these survivors end up {{dominating}} the infection, rendering standard treatments {{obsolete}}. Careful prescribing is therefore essential to slow the spread of resistant strains.",
+    "distractors": [
+      "resistant",
+      "perish",
+      "curing"
+    ]
+  },
+  {
+    "id": "fib-r-010",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "environment",
+    "text": "Cities are often several degrees warmer than the countryside around them. Dark roofs and roads {{absorb}} sunlight during the day and release it slowly at night. In addition, there are fewer trees to provide {{shade}} and cool the air. Planting more greenery and painting roofs white are two {{simple}} ways to reduce this effect, {{especially}} in crowded neighbourhoods.",
+    "distractors": [
+      "reflect",
+      "heat",
+      "rarely"
+    ]
+  },
+  {
+    "id": "fib-r-011",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "A model that performs flawlessly on its training data may nonetheless {{falter}} when confronted with unfamiliar examples. This phenomenon, known as overfitting, arises when the model memorises incidental {{quirks}} of the data rather than the underlying regularities. Practitioners mitigate it by withholding a portion of the data for validation and by penalising {{excessive}} complexity, thereby favouring explanations whose validity {{extends}} beyond the sample at hand.",
+    "distractors": [
+      "excel",
+      "insufficient",
+      "collapses"
+    ]
+  },
+  {
+    "id": "fib-r-012",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "health",
+    "text": "The placebo effect complicates the evaluation of new treatments, since patients' expectations can {{alleviate}} symptoms even when a pill contains no active ingredient. To {{disentangle}} genuine pharmacological benefit from such responses, trials typically assign participants at random to receive either the drug or an {{inert}} substitute. Crucially, neither patients nor clinicians know who receives which, a {{safeguard}} against unconscious bias in reporting outcomes.",
+    "distractors": [
+      "conflate",
+      "potent",
+      "loophole"
+    ]
+  },
+  {
+    "id": "fib-r-013",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "science",
+    "text": "Most earthquakes happen near the edges of tectonic plates, the huge slabs of rock that form the outer layer of the Earth. These plates move only a few centimetres each year, but pressure {{builds}} up where they meet. When the rock finally {{gives}} way, energy is released as waves that travel through the ground. Buildings designed to {{flex}} rather than crack are much more likely to {{remain}} standing.",
+    "distractors": [
+      "breaks",
+      "collapse",
+      "takes"
+    ]
+  },
+  {
+    "id": "fib-r-014",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "As the oceans {{absorb}} a substantial fraction of the carbon dioxide emitted by human activity, their chemistry is being subtly but {{inexorably}} altered. Dissolved carbon dioxide forms carbonic acid, reducing the carbonate that corals, molluscs and certain plankton require to build their shells. The consequences may {{reverberate}} through entire food webs, since many of these organisms occupy a {{pivotal}} position near their base.",
+    "distractors": [
+      "release",
+      "marginal",
+      "abruptly"
+    ]
+  },
+  {
+    "id": "fib-r-015",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "technology",
+    "text": "Three-dimensional printing builds objects layer by layer from a digital design. Unlike traditional methods, which often cut material away from a solid block, it adds material only where it is {{needed}}, so very little is wasted. The technique is now used to {{produce}} everything from spare parts to medical implants. Its main {{drawback}} is speed: printing a large object can take many hours, {{although}} newer machines are faster.",
+    "distractors": [
+      "removed",
+      "advantage",
+      "because"
+    ]
+  },
+  {
+    "id": "fib-r-016",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "Equal temperament divides the octave into twelve identical intervals, a {{compromise}} that allows a keyboard instrument to modulate freely between keys. The cost is subtle: almost every interval deviates slightly from the acoustically {{pure}} ratios found in the harmonic series. Listeners {{accustomed}} to the system rarely notice, yet ensembles performing earlier repertoire sometimes revert to older tunings, which render certain chords {{strikingly}} resonant.",
+    "distractors": [
+      "contradiction",
+      "averse",
+      "impure"
+    ]
+  },
+  {
+    "id": "fib-r-017",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Bone is a living tissue that constantly remodels itself in response to the loads it {{bears}}. Activities such as running or climbing stairs stimulate cells that lay down new mineral, whereas prolonged inactivity tips the balance towards {{loss}}. Astronauts, for example, can lose bone density {{rapidly}} in weightlessness unless they follow a strict exercise {{regimen}}.",
+    "distractors": [
+      "gain",
+      "avoids",
+      "negligibly"
+    ]
+  },
+  {
+    "id": "fib-r-018",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Leaves appear green because chlorophyll absorbs red and blue light while {{reflecting}} most of the green. In autumn, many deciduous trees stop producing this pigment, and as it breaks down, other compounds that were present all along become {{visible}}. These yellow and orange pigments had simply been {{masked}}. The vivid reds of some species, by contrast, come from substances that the leaf {{synthesises}} afresh as the days shorten.",
+    "distractors": [
+      "absorbing",
+      "absence",
+      "revealed"
+    ]
+  },
+  {
+    "id": "fib-r-019",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "Public-key cryptography rests on mathematical operations that are easy to perform but prohibitively difficult to {{reverse}}. Multiplying two large prime numbers is trivial, whereas recovering those primes from their product would, with conventional computers, take an {{inordinate}} length of time. This asymmetry permits strangers to establish a secure channel without ever having {{exchanged}} a secret key in advance, a feat once regarded as a practical {{impossibility}}.",
+    "distractors": [
+      "compute",
+      "negligible",
+      "concealed"
+    ]
+  },
+  {
+    "id": "fib-r-020",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "When a species is introduced to a region outside its native range, it may leave behind the predators and diseases that once kept its numbers in {{check}}. Freed from these pressures, some newcomers spread {{aggressively}}, outcompeting local plants and animals for food and space. Islands are especially {{vulnerable}}, because their native wildlife has often evolved in isolation and lacks {{defences}} against unfamiliar threats.",
+    "distractors": [
+      "question",
+      "cautiously",
+      "resistant"
+    ]
+  },
+  {
+    "id": "fib-r-021",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "When a large enough proportion of a population is immune to an infectious disease, the pathogen struggles to find new hosts, and its {{transmission}} slows. This indirect protection {{extends}} to people who cannot be vaccinated, such as newborns or those with weakened immune systems. The precise threshold {{varies}} with how contagious the disease is: highly infectious illnesses require {{coverage}} approaching universal levels.",
+    "distractors": [
+      "dosage",
+      "declines",
+      "isolation"
+    ]
+  },
+  {
+    "id": "fib-r-022",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "The second law of thermodynamics holds that, in an isolated system, entropy never {{decreases}}. Although often glossed as a tendency towards disorder, the principle is more {{rigorously}} expressed in statistical terms: vastly more microscopic arrangements correspond to disordered states than to ordered ones. Spontaneous processes therefore proceed in the direction that is overwhelmingly more {{probable}}, which is why heat flows from hot bodies to cold ones and never the {{converse}}.",
+    "distractors": [
+      "increases",
+      "loosely",
+      "improbable"
+    ]
+  },
+  {
+    "id": "fib-r-023",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Most smartphone screens detect touch by measuring tiny changes in an electric field. Because the human body {{conducts}} electricity, a fingertip disturbs the field at the point of contact, and the device {{pinpoints}} that location many times per second. This also explains why ordinary gloves {{prevent}} the screen from responding, since fabric acts as an {{insulator}} between skin and glass.",
+    "distractors": [
+      "resists",
+      "allow",
+      "conductor"
+    ]
+  },
+  {
+    "id": "fib-r-024",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "environment",
+    "text": "Many of the crops we eat depend on insects to carry pollen from one flower to another. Bees are the best known of these {{pollinators}}, but moths, beetles and flies also play a part. In recent decades, habitat loss and the heavy use of pesticides have caused insect numbers to {{fall}} in many regions. Farmers can help by leaving {{strips}} of wildflowers along the edges of their fields, which provide food and {{shelter}}.",
+    "distractors": [
+      "predators",
+      "rise",
+      "poison"
+    ]
+  },
+  {
+    "id": "fib-r-025",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "health",
+    "text": "The trillions of microbes inhabiting the human gut were long regarded as {{passive}} passengers, but evidence increasingly suggests that they {{modulate}} processes ranging from digestion to immune regulation. Disrupting this community, for instance through repeated courses of antibiotics, may have {{repercussions}} that persist long after treatment ends. Nevertheless, much of the research remains correlational, and causal claims should be treated with {{caution}}.",
+    "distractors": [
+      "active",
+      "remedies",
+      "enthusiasm"
+    ]
+  },
+  {
+    "id": "fib-r-026",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "When a source of waves moves towards an observer, the waves are compressed and their frequency appears higher; when it moves away, they are {{stretched}}. This is why the pitch of a passing siren seems to drop {{abruptly}} as the vehicle goes by. Astronomers {{exploit}} the same principle with light: the spectra of distant galaxies are shifted towards longer wavelengths, which indicates that they are {{receding}} from us.",
+    "distractors": [
+      "squeezed",
+      "approaching",
+      "ignore"
+    ]
+  },
+  {
+    "id": "fib-r-027",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Gothic cathedrals are famous for their soaring height and enormous windows. These features were made possible by the flying buttress, an external support that {{transfers}} the outward push of the roof down to the ground. Because the walls no longer had to {{bear}} the full load, builders could replace large areas of stone with stained glass, flooding the interior with coloured {{light}}. The effect on medieval worshippers must have been {{overwhelming}}.",
+    "distractors": [
+      "chamber",
+      "admit",
+      "unremarkable"
+    ]
+  },
+  {
+    "id": "fib-r-028",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "An unreliable narrator is one whose account the reader gradually learns to {{distrust}}. The device {{hinges}} on a gap between what the narrator reports and what the text allows us to infer, so that meaning emerges from the friction between the two. Such narrators may be deliberately deceptive, but they are more often self-deluded, and the resulting {{irony}} invites readers to scrutinise their own {{credulity}}.",
+    "distractors": [
+      "endorse",
+      "embarks",
+      "harmony"
+    ]
+  },
+  {
+    "id": "fib-r-029",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Lossless compression shrinks a file by identifying patterns that {{recur}} and recording them more efficiently, so the original can be restored exactly. Lossy formats, by contrast, {{discard}} information that human senses are unlikely to notice, such as subtle shades in a photograph. The resulting files are far smaller, but each time one is edited and saved again, quality {{deteriorates}} a little {{further}}.",
+    "distractors": [
+      "preserve",
+      "improves",
+      "vanish"
+    ]
+  },
+  {
+    "id": "fib-r-030",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Radiometric dating exploits the fact that unstable isotopes decay at a rate that is {{impervious}} to temperature, pressure and chemical environment. By measuring the ratio of a parent isotope to its decay product, geologists can {{infer}} how much time has elapsed since a mineral crystallised. The reliability of the method, however, is {{contingent}} on the assumption that neither substance has entered or escaped the sample in the {{interim}}.",
+    "distractors": [
+      "susceptible",
+      "conceal",
+      "aftermath"
+    ]
+  },
+  {
+    "id": "fib-r-031",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Fresh snow reflects most of the sunlight that strikes it, which helps polar regions stay cold. As warming {{exposes}} darker ground and open water, more energy is absorbed rather than {{bounced}} back into space. This extra heat melts still more ice, creating a feedback {{loop}} that {{amplifies}} the original change. Such self-reinforcing processes help explain why the Arctic is warming faster than the global average.",
+    "distractors": [
+      "conceals",
+      "trapped",
+      "dampens"
+    ]
+  },
+  {
+    "id": "fib-r-032",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "The internal clock of the body is set chiefly by light entering the eyes. Exposure to bright screens late in the evening can {{delay}} the release of melatonin, a hormone that signals that it is time to sleep. Over weeks, this shift may leave people chronically {{fatigued}}, particularly if they must still rise early. Experts generally {{advise}} people to dim their devices an hour before bed and to seek natural daylight in the {{morning}}.",
+    "distractors": [
+      "trigger",
+      "refreshed",
+      "midnight"
+    ]
+  },
+  {
+    "id": "fib-r-033",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "Technical debt describes the accumulated cost of expedient shortcuts taken during software development. Like financial borrowing, it can be {{judicious}}: releasing a product swiftly may justify a provisional design. Yet unless the debt is eventually {{repaid}} through deliberate refactoring, the system grows increasingly {{brittle}}, and each subsequent modification demands disproportionate effort, a burden that {{erodes}} the capacity of a team to innovate.",
+    "distractors": [
+      "reckless",
+      "incurred",
+      "bolsters"
+    ]
+  },
+  {
+    "id": "fib-r-034",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Sound travels roughly four times faster in water than in air, partly because water is far less {{compressible}}. Whales take advantage of this property, producing low-frequency calls {{audible}} across hundreds of kilometres of ocean. Unfortunately, the same physics allows noise from shipping to spread widely too, and researchers worry that it may {{mask}} the signals these animals rely on for {{navigation}}.",
+    "distractors": [
+      "dense",
+      "amplify",
+      "buoyancy"
+    ]
+  },
+  {
+    "id": "fib-r-035",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "Trophic cascades occur when changes at the top of a food chain {{propagate}} downward through successive levels. The removal of a large predator, for example, can allow herbivore populations to swell, and intensified grazing may in turn {{deplete}} vegetation along riverbanks, destabilising the soil. Reintroducing the predator, however, seldom {{reinstates}} the earlier equilibrium; ecosystems are path-dependent, and the outcome is often {{idiosyncratic}}.",
+    "distractors": [
+      "replenish",
+      "predictable",
+      "abolishes"
+    ]
+  },
+  {
+    "id": "fib-r-036",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Active noise-cancelling headphones contain small microphones that {{monitor}} ambient sound. A processor then generates a wave that is the exact {{inverse}} of the incoming noise, so that when the two combine, they largely cancel each other out. The technique works most {{effectively}} against steady, low-pitched sounds such as engine hum, whereas sudden or high-pitched noises are {{harder}} to cancel.",
+    "distractors": [
+      "amplify",
+      "replica",
+      "easier"
+    ]
+  }
+]

@@ -1,0 +1,410 @@
+[
+  {
+    "id": "fib-r-037",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "When a central bank raises interest rates, borrowing becomes more {{expensive}} for households and firms alike. Consumers tend to {{postpone}} large purchases such as cars, while businesses scale back {{investment}} in new equipment. Over time, this cooling of demand is intended to bring {{inflation}} back toward its target, although the full effect may take more than a year to appear.",
+    "distractors": [
+      "cheaper",
+      "accelerate",
+      "tariffs"
+    ]
+  },
+  {
+    "id": "fib-r-038",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "Before the printing press reached Europe in the fifteenth century, books were copied by hand, a slow and {{costly}} process. Mechanical printing allowed identical copies to be produced {{rapidly}}, and prices fell sharply. As texts became more widely {{available}}, literacy spread beyond the clergy and the wealthy, and new ideas could {{circulate}} across borders within a few years.",
+    "distractors": [
+      "scarce",
+      "rarely",
+      "stagnate"
+    ]
+  },
+  {
+    "id": "fib-r-039",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Research on memory suggests that study sessions spread over several weeks produce more {{durable}} learning than the same hours crammed into one night. Each return to the material forces the brain to {{retrieve}} information that has partly faded, and this effort {{strengthens}} the memory trace. Students, however, often {{prefer}} cramming because it creates a misleading sense of fluency in the short term.",
+    "distractors": [
+      "fragile",
+      "weakens",
+      "erase"
+    ]
+  },
+  {
+    "id": "fib-r-040",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Although cities concentrate millions of people in a small area, many residents report feeling {{isolated}} from their neighbours. Sociologists attribute this partly to {{frequent}} relocation: tenants who move every few years have little incentive to build local ties. Shared spaces such as libraries and parks can {{counteract}} the trend by giving strangers repeated, low-pressure {{opportunities}} to interact.",
+    "distractors": [
+      "connected",
+      "reinforce",
+      "obstacles"
+    ]
+  },
+  {
+    "id": "fib-r-041",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "Renaissance painters did not merely {{imitate}} nature; they reorganised it according to mathematical principles. Linear perspective, codified in fifteenth-century Florence, allowed artists to create a {{convincing}} illusion of depth on a flat surface. Yet this apparent realism was profoundly {{artificial}}, since it presupposed a single, motionless viewer. Later movements would {{repudiate}} that assumption, fragmenting the picture plane into multiple simultaneous viewpoints.",
+    "distractors": [
+      "uphold",
+      "spontaneous",
+      "faithfully"
+    ]
+  },
+  {
+    "id": "fib-r-042",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "economics",
+    "text": "Small shops in a town centre often struggle to {{compete}} with large retailers that can buy goods in bulk. Because big chains pay lower prices to their suppliers, they can offer {{cheaper}} products and still make a profit. Some local councils try to {{support}} independent businesses by lowering rents or organising weekly markets, hoping to attract more {{visitors}} to their high streets.",
+    "distractors": [
+      "expensive",
+      "ignore",
+      "debts"
+    ]
+  },
+  {
+    "id": "fib-r-043",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "The collapse of the Western Roman Empire in the fifth century was less a sudden catastrophe than a protracted {{erosion}} of central authority. Fiscal strain made it increasingly difficult to {{sustain}} professional armies, and provincial elites, finding imperial protection {{unreliable}}, negotiated directly with incoming groups. Some historians therefore {{describe}} the period as one of transformation rather than outright decline.",
+    "distractors": [
+      "expansion",
+      "disband",
+      "indispensable"
+    ]
+  },
+  {
+    "id": "fib-r-044",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Many universities now record their lectures and post them online. Supporters argue that recordings help students {{review}} difficult material at their own pace, which is especially {{valuable}} for those studying in a second language. Critics worry that attendance will {{decline}} if students know they can watch later. In practice, most students seem to use recordings as a {{supplement}} to live classes rather than a substitute for them.",
+    "distractors": [
+      "skip",
+      "harmful",
+      "obstacle"
+    ]
+  },
+  {
+    "id": "fib-r-045",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "society",
+    "text": "Social mobility is often measured by comparing the incomes of parents and their adult children. Where this correlation is strong, economic {{advantage}} tends to be transmitted across generations, and opportunity is effectively {{inherited}}. Scholars caution, however, that mobility statistics can {{obscure}} as much as they reveal, since averages may conceal sharply {{divergent}} trajectories among regions, ethnic groups and genders.",
+    "distractors": [
+      "recession",
+      "illuminate",
+      "identical"
+    ]
+  },
+  {
+    "id": "fib-r-046",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Jazz emerged in the early twentieth century from a blend of African American musical traditions, including blues and ragtime. Its most {{distinctive}} feature is improvisation: performers invent melodies on the spot rather than reading them from a {{score}}. This freedom is not chaos, however. Musicians must {{master}} complex harmonic structures before they can depart from them {{convincingly}}.",
+    "distractors": [
+      "ordinary",
+      "abandon",
+      "audience"
+    ]
+  },
+  {
+    "id": "fib-r-047",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Behavioural economists have documented numerous ways in which actual decisions {{deviate}} from the predictions of rational-choice theory. Individuals, for instance, tend to weigh potential losses more heavily than {{equivalent}} gains, a bias that can make them reluctant to sell assets that have fallen in value. Such findings do not render conventional models {{obsolete}}, but they do {{complicate}} the assumption that markets reliably correct individual error.",
+    "distractors": [
+      "conform",
+      "reinforce",
+      "profitable"
+    ]
+  },
+  {
+    "id": "fib-r-048",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "The Silk Road was never a single route but a shifting {{network}} of overland and maritime paths linking China with the Mediterranean. Merchants rarely travelled its full length; instead, goods passed through many hands, with each intermediary adding a {{margin}} to the price. Beyond silk and spices, the roads also {{transmitted}} religions, technologies and, at times, devastating {{epidemics}}.",
+    "distractors": [
+      "barrier",
+      "prohibited",
+      "harvests"
+    ]
+  },
+  {
+    "id": "fib-r-049",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "education",
+    "text": "Proponents of standardised testing contend that uniform examinations provide an {{impartial}} basis for comparing schools. Critics counter that high-stakes assessment {{distorts}} the very behaviour it purports to measure: teachers, under pressure, narrow the curriculum to tested content, and scores rise without a {{commensurate}} gain in underlying competence. This pattern illustrates how quantitative indicators become {{corrupted}} once they are used for consequential decisions.",
+    "distractors": [
+      "arbitrary",
+      "enhances",
+      "pristine"
+    ]
+  },
+  {
+    "id": "fib-r-050",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "society",
+    "text": "Volunteering is often described as good for the community, but it can also {{benefit}} the volunteers themselves. People who give their time regularly tend to report {{higher}} levels of life satisfaction. Helping others provides a sense of purpose and makes it {{easier}} to meet new people. For retired adults in particular, volunteering can replace the daily {{routine}} that work once provided.",
+    "distractors": [
+      "ignore",
+      "lower",
+      "harder"
+    ]
+  },
+  {
+    "id": "fib-r-051",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "Brutalist architecture, which flourished in the decades after the Second World War, favoured raw concrete and {{monumental}} geometric forms. Its advocates {{regarded}} this candour about materials as an ethical stance, a rejection of decorative pretension. Public opinion proved less {{sympathetic}}: by the late twentieth century many such buildings were derided as bleak, and several were {{demolished}}. Recently, however, a reappraisal has revived interest in their austere ambition.",
+    "distractors": [
+      "concealed",
+      "ornamental",
+      "hostile"
+    ]
+  },
+  {
+    "id": "fib-r-052",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "Minimum wage laws {{provoke}} lively debate among economists. Traditional models predict that raising the wage floor will reduce employment, since firms respond to higher costs by hiring fewer workers. Several empirical studies, however, have found the effect to be {{modest}}, particularly when increases are gradual. One {{explanation}} is that employers in some markets hold enough power to {{suppress}} wages below the competitive level.",
+    "distractors": [
+      "severe",
+      "inflate",
+      "consumer"
+    ]
+  },
+  {
+    "id": "fib-r-053",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "The building of railways in the nineteenth century changed daily life in many countries. Journeys that once took days could be {{completed}} in hours, and fresh food reached cities before it spoiled. Railways also created a need for {{standard}} time, because each town had previously set its clocks by the sun. Timetables only {{worked}} if everyone agreed on the hour, so governments eventually introduced national time {{zones}}.",
+    "distractors": [
+      "delayed",
+      "local",
+      "failed"
+    ]
+  },
+  {
+    "id": "fib-r-054",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Early childhood programmes that emphasise play are sometimes {{dismissed}} as mere entertainment, yet developmental research suggests otherwise. Pretend play requires children to hold rules in mind, {{regulate}} their impulses and take another person's perspective. These skills, collectively known as executive function, are strong {{predictors}} of later academic achievement. Replacing play with formal instruction too early may therefore prove {{counterproductive}}.",
+    "distractors": [
+      "praised",
+      "exaggerate",
+      "consequences"
+    ]
+  },
+  {
+    "id": "fib-r-055",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Remote work has {{reshaped}} the relationship between where people live and where they earn a living. Freed from daily commutes, some employees have relocated to smaller towns where housing is more {{affordable}}. This shift could revitalise rural economies, but it also raises concerns: newcomers on city salaries may push up local prices, effectively {{displacing}} long-term residents. Policymakers are only beginning to grasp the {{implications}}.",
+    "distractors": [
+      "preserved",
+      "scarce",
+      "welcoming"
+    ]
+  },
+  {
+    "id": "fib-r-056",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "economics",
+    "text": "A budget is a simple plan that compares your {{income}} with your spending. By tracking their spending for a month, many people are {{surprised}} by how much they pay for small items such as coffee or snacks. Once these habits are visible, it becomes easier to {{reduce}} unnecessary costs and put money aside for larger goals. Experts also recommend keeping an emergency {{fund}} for unexpected bills.",
+    "distractors": [
+      "pleased",
+      "increase",
+      "receipt"
+    ]
+  },
+  {
+    "id": "fib-r-057",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "The Black Death, which swept across Europe in the mid-fourteenth century, killed perhaps a third of the population. Its demographic shock had paradoxical consequences. With labour suddenly {{scarce}}, surviving peasants could demand higher wages, and lords who sought to {{enforce}} older obligations frequently provoked unrest. Some historians argue that the plague thereby {{hastened}} the decline of serfdom in Western Europe, although regional {{variation}} was considerable.",
+    "distractors": [
+      "plentiful",
+      "abolish",
+      "delayed"
+    ]
+  },
+  {
+    "id": "fib-r-058",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Feedback is most useful when it tells learners not only what went wrong but how to {{improve}}. A grade on its own offers little guidance, and students who receive only marks tend to {{compare}} themselves with classmates rather than reflect on their work. Comments that are specific, timely and linked to clear {{criteria}} give learners something concrete to act on, which makes later progress more {{likely}}.",
+    "distractors": [
+      "ignore",
+      "opinions",
+      "unlikely"
+    ]
+  },
+  {
+    "id": "fib-r-059",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "society",
+    "text": "Collective memory is not a passive record of the past but an {{active}} reconstruction shaped by present concerns. Commemorations, monuments and school curricula {{privilege}} certain narratives while marginalising others, and the resulting consensus can appear deceptively {{natural}}. When previously silenced groups contest these accounts, the ensuing disputes are rarely about historical accuracy alone; they are also struggles over {{recognition}} and belonging.",
+    "distractors": [
+      "accidental",
+      "memorise",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "fib-r-060",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Economists distinguish between risk, where probabilities can be {{estimated}}, and uncertainty, where they cannot. The distinction matters because conventional financial models {{presuppose}} that future outcomes follow stable distributions. Crises frequently arise precisely when this assumption breaks down and investors, confronting genuinely {{unprecedented}} conditions, abandon diversified strategies in favour of a {{frantic}} search for liquidity. The resulting sell-offs can deepen the very instability that investors fear.",
+    "distractors": [
+      "ignored",
+      "reject",
+      "leisurely"
+    ]
+  },
+  {
+    "id": "fib-r-061",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "In the eighteenth century, the Enlightenment encouraged thinkers to {{question}} traditional sources of authority, including monarchy and the church. Writers argued that human reason, rather than {{custom}}, should guide political and moral life. Their ideas circulated {{widely}} through books, pamphlets and coffeehouse debates, and they later {{inspired}} revolutionary movements in America and France. Critics, however, warned that reason alone could not secure social harmony.",
+    "distractors": [
+      "obey",
+      "evidence",
+      "prevented"
+    ]
+  },
+  {
+    "id": "fib-r-062",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "education",
+    "text": "Proponents of inquiry-based learning maintain that students grasp scientific concepts more {{profoundly}} when they formulate and test their own hypotheses. Sceptics counter that novices, lacking the requisite background knowledge, are easily {{overwhelmed}} by open-ended tasks and may {{consolidate}} misconceptions rather than correct them. The emerging consensus favours a judicious {{synthesis}}: explicit instruction to build foundations, followed by progressively less structured investigation.",
+    "distractors": [
+      "superficially",
+      "reassured",
+      "dichotomy"
+    ]
+  },
+  {
+    "id": "fib-r-063",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "society",
+    "text": "Public libraries offer much more than books. In many communities they provide free internet {{access}}, which people need when applying for jobs or government services online. Libraries also run classes for adults who want to {{improve}} their digital skills, as well as reading groups for children. Because they are open to everyone, they help {{reduce}} inequality and give residents a {{safe}} place to study.",
+    "distractors": [
+      "forget",
+      "noisy",
+      "charges"
+    ]
+  },
+  {
+    "id": "fib-r-064",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "Globalisation has allowed manufacturers to {{relocate}} production to countries where labour is cheaper, lowering prices for consumers worldwide. The gains, however, have not been evenly {{distributed}}. Workers in industries exposed to foreign competition have often faced job losses and stagnant wages, and their communities have struggled to find new sources of {{employment}}. This uneven pattern helps explain the growing political {{backlash}} against free trade.",
+    "distractors": [
+      "concentrate",
+      "rejected",
+      "enthusiasm"
+    ]
+  },
+  {
+    "id": "fib-r-065",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "Historians of the Industrial Revolution have long debated whether it improved living standards for ordinary workers. Optimists point to rising aggregate output; pessimists emphasise the squalid conditions of {{burgeoning}} industrial towns, where mortality was {{markedly}} higher than in the countryside. Anthropometric evidence, such as the stature of military recruits, has lent the pessimistic view {{credence}}, suggesting that early gains were {{offset}} by deteriorating health.",
+    "distractors": [
+      "dwindling",
+      "scarcely",
+      "doubt"
+    ]
+  },
+  {
+    "id": "fib-r-066",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "arts",
+    "text": "Museums today do much more than display objects behind glass. Many now offer interactive {{exhibits}} that invite visitors to touch, listen and experiment. Curators hope these activities will {{attract}} younger audiences who might otherwise find galleries dull. Some traditionalists worry that the focus on entertainment could {{distract}} from the artworks themselves, but most visitors seem to {{enjoy}} the variety.",
+    "distractors": [
+      "discourage",
+      "fees",
+      "dislike"
+    ]
+  },
+  {
+    "id": "fib-r-067",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Misinformation spreads quickly online partly because false stories are often more {{novel}} and emotionally charged than accurate ones. Platforms that rank content by engagement may {{amplify}} such material without intending to. Fact-checking can help, but corrections rarely travel as far as the original claims. Some researchers therefore advocate teaching users to {{scrutinise}} sources before sharing, an approach sometimes described as building psychological {{resilience}}.",
+    "distractors": [
+      "tedious",
+      "suppress",
+      "vulnerability"
+    ]
+  },
+  {
+    "id": "fib-r-068",
+    "type": "fib-drag-drop",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Under conditions of hyperinflation, money ceases to {{perform}} its basic functions. As prices escalate daily, currency becomes useless as a store of value, and households {{hasten}} to convert their wages into goods. Commerce may revert to barter or foreign currencies. Restoring confidence typically requires not merely monetary {{restraint}} but a {{credible}} institutional commitment, since expectations, once unanchored, are notoriously difficult to stabilise.",
+    "distractors": [
+      "postpone",
+      "expansion",
+      "lenient"
+    ]
+  },
+  {
+    "id": "fib-r-069",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "Ancient Egyptian civilisation depended on the annual flooding of the Nile. Each summer the river rose and {{deposited}} a layer of fertile silt across the surrounding fields. Farmers learned to {{predict}} the flood by observing the stars, and officials measured its height to estimate the coming harvest and set {{taxes}} accordingly. A weak flood could mean famine, whereas an {{excessive}} one might destroy villages.",
+    "distractors": [
+      "removed",
+      "prevent",
+      "modest"
+    ]
+  },
+  {
+    "id": "fib-r-070",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Peer tutoring, in which students teach one another, benefits the tutor as well as the learner. Explaining a concept {{obliges}} tutors to organise their own understanding and to notice gaps they had previously {{overlooked}}. Learners, meanwhile, may feel more comfortable asking questions of a classmate than of a teacher. For such schemes to succeed, however, tutors need {{adequate}} training and ongoing {{supervision}}.",
+    "distractors": [
+      "forbids",
+      "memorised",
+      "excessive"
+    ]
+  }
+]
