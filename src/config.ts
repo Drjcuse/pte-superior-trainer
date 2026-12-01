@@ -1,7 +1,10 @@
 /**
- * Rules Pearson has not published or confirmed. Each one is a setting, never a
- * hard-coded assumption. Defaults follow docs/pte-research-report.md.
+ * Rules Pearson has not published or confirmed, and the thresholds behind every
+ * heuristic estimate. Each one is a setting, never a hard-coded assumption.
+ * Defaults follow the project research report.
  */
+export type SpellingVariant = 'en-AU' | 'en-GB' | 'en-US';
+
 export interface AppConfig {
   /** Apply the 3-second silence cutoff to Summarize Group Discussion. */
   silenceCutoffOnSgd: boolean;
@@ -9,31 +12,55 @@ export interface AppConfig {
   silenceCutoffOnRts: boolean;
   /** When the Respond to a Situation 10 s think time starts. */
   rtsPrepStarts: 'after-audio' | 'on-load';
-  /** Read Aloud content maximum. Pearson gives no formula. */
-  readAloudContentMax: 'words-in-passage';
+  /**
+   * Read Aloud content maximum. Pearson gives no formula: the default is one point
+   * per word in the passage; `fixed` uses a set maximum instead. Either way each
+   * replaced, omitted or inserted word costs one point.
+   */
+  readAloudContentMax: { kind: 'words-in-passage' } | { kind: 'fixed'; max: number };
+  /**
+   * Repeat Sentence: a response with fewer than this share of the words, in
+   * sequence, counts as "almost nothing" and scores Content 0.
+   */
+  repeatSentenceZeroBelowShare: number;
   /** Write from Dictation: must words be in the original order to score? */
   wfdOrderSensitive: boolean;
   /** Write from Dictation and typed blanks: case and punctuation handling. */
   typedAnswersCaseSensitive: boolean;
   typedAnswersPunctuationSensitive: boolean;
   /** Spelling variants accepted as correct. */
-  spellingVariants: { 'en-AU': boolean; 'en-GB': boolean; 'en-US': boolean };
+  spellingVariants: Record<SpellingVariant, boolean>;
   /** Pooled raw percentage -> reported scale (linear), plus a per-skill offset from calibration. */
   scale: { min: number; max: number };
   calibrationOffset: { listening: number; reading: number; writing: number; speaking: number };
+  /** Thresholds for the heuristic estimates. None of these come from Pearson. */
+  heuristics: {
+    /** A content point counts as covered when this share of its keywords appears. */
+    keywordCoverage: number;
+    /** Essay Form 0: the typical (median) sentence is shorter than this many words. */
+    veryShortSentenceWords: number;
+    /** Template risk: flagged when more than this share of sentences is generic. */
+    templateRiskShare: number;
+  };
 }
 
 export const defaultConfig: AppConfig = {
   silenceCutoffOnSgd: true,
   silenceCutoffOnRts: true,
   rtsPrepStarts: 'after-audio',
-  readAloudContentMax: 'words-in-passage',
+  readAloudContentMax: { kind: 'words-in-passage' },
+  repeatSentenceZeroBelowShare: 0.1,
   wfdOrderSensitive: false,
   typedAnswersCaseSensitive: false,
   typedAnswersPunctuationSensitive: false,
   spellingVariants: { 'en-AU': true, 'en-GB': true, 'en-US': true },
   scale: { min: 10, max: 90 },
   calibrationOffset: { listening: 0, reading: 0, writing: 0, speaking: 0 },
+  heuristics: {
+    keywordCoverage: 0.5,
+    veryShortSentenceWords: 5,
+    templateRiskShare: 0.5,
+  },
 };
 
 /** Home Affairs score tables. Only the post-7-Aug-2025 tables apply to the current test. */
