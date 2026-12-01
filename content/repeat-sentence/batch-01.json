@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "rs-003",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Please return all borrowed microscopes to the cabinet before the lab closes."
+    }
+  },
+  {
+    "id": "rs-004",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The campus health centre offers free flu vaccinations throughout the winter term."
+    }
+  },
+  {
+    "id": "rs-005",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Recycling bins for paper and plastic are located beside every library entrance."
+    }
+  },
+  {
+    "id": "rs-006",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Laptops can be borrowed from the library help desk for three days."
+    }
+  },
+  {
+    "id": "rs-007",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Safety goggles must be worn at all times inside the chemistry laboratory."
+    }
+  },
+  {
+    "id": "rs-008",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Regular exercise can improve both sleep quality and concentration during the day."
+    }
+  },
+  {
+    "id": "rs-009",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The ecology field trip will leave from the main gate at eight o'clock."
+    }
+  },
+  {
+    "id": "rs-010",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Remember to back up your work regularly to avoid losing important files."
+    }
+  },
+  {
+    "id": "rs-011",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The physics tutorial this week will focus on the basics of electric circuits."
+    }
+  },
+  {
+    "id": "rs-012",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Nursing students must bring their uniforms to the clinical skills session tomorrow morning."
+    }
+  },
+  {
+    "id": "rs-013",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Planting trees along city streets can help keep neighbourhoods cooler in summer."
+    }
+  },
+  {
+    "id": "rs-014",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The ground floor computer lab will be closed for maintenance next week."
+    }
+  },
+  {
+    "id": "rs-015",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Students should submit their lab reports through the online portal by tomorrow afternoon."
+    }
+  },
+  {
+    "id": "rs-016",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Drinking enough water is especially important during long periods of study."
+    }
+  },
+  {
+    "id": "rs-017",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Please bring waterproof boots for tomorrow's practical session at the wetland."
+    }
+  },
+  {
+    "id": "rs-018",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Your university password must be changed every few months for security reasons."
+    }
+  },
+  {
+    "id": "rs-019",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Light from distant stars can take thousands of years to reach the surface of our planet."
+    }
+  },
+  {
+    "id": "rs-020",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Chronic stress has been linked to a weakened immune response in many adults."
+    }
+  },
+  {
+    "id": "rs-021",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Coral reefs support an extraordinary diversity of marine life despite covering a tiny fraction of the ocean floor."
+    }
+  },
+  {
+    "id": "rs-022",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Machine learning systems can only be as reliable as the data used to train them."
+    }
+  },
+  {
+    "id": "rs-023",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Before the practical begins, check that every reagent bottle is clearly labelled with its contents."
+    }
+  },
+  {
+    "id": "rs-024",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The anatomy practical will now take place in the simulation suite rather than the lecture theatre."
+    }
+  },
+  {
+    "id": "rs-025",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Wetlands act as natural filters, removing pollutants before they reach rivers and lakes."
+    }
+  },
+  {
+    "id": "rs-026",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Coding assignments must pass through the plagiarism checker before the deadline."
+    }
+  },
+  {
+    "id": "rs-027",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Volcanic activity has shaped the chemistry of the atmosphere over vast stretches of geological time."
+    }
+  },
+  {
+    "id": "rs-028",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Antibiotics are ineffective against viral infections such as the common cold."
+    }
+  },
+  {
+    "id": "rs-029",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Students in the sustainability module must keep a weekly journal of their household energy use."
+    }
+  },
+  {
+    "id": "rs-030",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Smartphones have transformed the way people navigate cities and access information."
+    }
+  },
+  {
+    "id": "rs-031",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Each group will critique the experimental design of a published paper."
+    }
+  },
+  {
+    "id": "rs-032",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "One study suggested that brief walks after meals help regulate blood sugar levels."
+    }
+  },
+  {
+    "id": "rs-033",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Bees and other pollinators are essential to the production of many food crops."
+    }
+  },
+  {
+    "id": "rs-034",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Engineers often test designs with computer simulations before building a physical prototype."
+    }
+  },
+  {
+    "id": "rs-035",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Catalysts speed up chemical reactions without being consumed during the process."
+    }
+  },
+  {
+    "id": "rs-036",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Please read the case study on patient consent before next week's ethics seminar."
+    }
+  },
+  {
+    "id": "rs-037",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Invasive species can disrupt local ecosystems by outcompeting native plants for light and nutrients."
+    }
+  },
+  {
+    "id": "rs-038",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In this seminar, you will evaluate the ethical implications of facial recognition in public spaces."
+    }
+  },
+  {
+    "id": "rs-039",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The geology field trip has been postponed because of heavy rain forecast for the weekend."
+    }
+  },
+  {
+    "id": "rs-040",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Public health campaigns are most effective when they address the social causes of unhealthy behaviour."
+    }
+  },
+  {
+    "id": "rs-041",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In the next seminar, each group will propose a realistic plan to reduce waste on campus."
+    }
+  },
+  {
+    "id": "rs-042",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Encryption protects sensitive information by converting it into a code that only authorised users can read."
+    }
+  },
+  {
+    "id": "rs-043",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Many marine organisms produce their own light through a chemical reaction known as bioluminescence."
+    }
+  },
+  {
+    "id": "rs-044",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The gut microbiome appears to influence not only digestion but also mood and immunity."
+    }
+  },
+  {
+    "id": "rs-045",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Melting permafrost may release large quantities of greenhouse gases that have been stored for millennia."
+    }
+  },
+  {
+    "id": "rs-046",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "In the robotics workshop, students will work in pairs and share one kit."
+    }
+  },
+  {
+    "id": "rs-047",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Replication is the surest way to confirm that a surprising result is genuine."
+    }
+  },
+  {
+    "id": "rs-048",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Medical students are reminded that clinical placement forms must be signed by a supervisor."
+    }
+  },
+  {
+    "id": "rs-049",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Soil erosion accelerates rapidly once the vegetation protecting the ground has been removed."
+    }
+  },
+  {
+    "id": "rs-050",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Storing renewable energy efficiently remains one of the greatest technical challenges facing engineers today."
+    }
+  },
+  {
+    "id": "rs-051",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Tectonic plates move only a few centimetres each year, roughly as fast as fingernails grow."
+    }
+  },
+  {
+    "id": "rs-052",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Some researchers have found that persistent loneliness can be as damaging to health as many familiar physical risk factors."
+    }
+  },
+  {
+    "id": "rs-053",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The deadline for the environmental impact assessment has been extended by one week."
+    }
+  },
+  {
+    "id": "rs-054",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Automation is likely to change the nature of many jobs rather than eliminate them entirely."
+    }
+  },
+  {
+    "id": "rs-055",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Any spilled acid should be reported to the lab technician immediately."
+    }
+  },
+  {
+    "id": "rs-056",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Vaccination protects not only individuals but also vulnerable people who cannot be immunised themselves."
+    }
+  },
+  {
+    "id": "rs-057",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Urban planners increasingly design green roofs to absorb rainfall and reduce the risk of flooding."
+    }
+  },
+  {
+    "id": "rs-058",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Online journals can be accessed from home through the library website."
+    }
+  },
+  {
+    "id": "rs-059",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Fossil evidence suggests that feathers evolved long before birds were capable of flight."
+    }
+  },
+  {
+    "id": "rs-060",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In today's workshop, you will practise taking a patient history with a trained actor."
+    }
+  },
+  {
+    "id": "rs-061",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Microplastics have now been detected in places as remote as deep ocean trenches and mountain snow."
+    }
+  },
+  {
+    "id": "rs-062",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Three-dimensional printing allows designers to produce complex components quickly and at relatively low cost."
+    }
+  },
+  {
+    "id": "rs-063",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The library has extended its opening hours for students preparing for the physics examination."
+    }
+  },
+  {
+    "id": "rs-064",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Sleep deprivation impairs memory consolidation, which is why cramming the night before an exam rarely works."
+    }
+  },
+  {
+    "id": "rs-065",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Overfishing can trigger a chain reaction that alters the entire structure of a marine food web."
+    }
+  },
+  {
+    "id": "rs-066",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Social media algorithms tend to show users content that reinforces their existing opinions."
+    }
+  },
+  {
+    "id": "rs-067",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Researchers often find that small changes in temperature can dramatically alter the rate of a reaction."
+    }
+  },
+  {
+    "id": "rs-068",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Overuse of antibiotics in farming contributes to the spread of drug resistant bacteria among humans."
+    }
+  },
+  {
+    "id": "rs-069",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Water samples collected from the river must be refrigerated within two hours."
+    }
+  },
+  {
+    "id": "rs-070",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Research suggests that constant notifications can significantly reduce our ability to concentrate on demanding tasks."
+    }
+  },
+  {
+    "id": "rs-071",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Quantum mechanics describes a realm in which the properties of particles remain indeterminate until they are measured."
+    }
+  },
+  {
+    "id": "rs-072",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Epidemiologists repeatedly caution that a correlation in observational data does not by itself establish a causal relationship."
+    }
+  },
+  {
+    "id": "rs-073",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Conservationists increasingly argue that protecting whole habitats is more effective than attempting to rescue individual species in isolation."
+    }
+  },
+  {
+    "id": "rs-074",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Algorithmic decision making can quietly perpetuate historical biases precisely because it appears to be neutral and objective."
+    }
+  },
+  {
+    "id": "rs-075",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The apparent fine tuning of physical constants has provoked considerable philosophical debate among cosmologists and theologians alike."
+    }
+  },
+  {
+    "id": "rs-076",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The placebo effect vividly demonstrates that a patient's expectations can exert a measurable influence on physiological outcomes."
+    }
+  },
+  {
+    "id": "rs-077",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The tragedy of the commons illustrates how individually rational decisions can, taken together, deplete a shared resource."
+    }
+  },
+  {
+    "id": "rs-078",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The rapid obsolescence of consumer electronics raises troubling questions about resource consumption and the disposal of electronic waste."
+    }
+  },
+  {
+    "id": "rs-079",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Although the hypothesis was elegant, it collapsed once researchers accounted for the systematic error in their instruments."
+    }
+  },
+  {
+    "id": "rs-080",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Persistent disparities in life expectancy often reflect entrenched socioeconomic inequalities rather than differences in individual lifestyle choices."
+    }
+  },
+  {
+    "id": "rs-081",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Rewilding initiatives seek to restore self-sustaining ecosystems rather than preserve landscapes in a fixed and idealised state."
+    }
+  },
+  {
+    "id": "rs-082",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Technological determinism assumes that innovation drives social change, an assumption that many historians of technology dispute."
+    }
+  },
+  {
+    "id": "rs-083",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Peer reviewers are expected to scrutinise not only the conclusions but also the statistical assumptions underpinning them."
+    }
+  },
+  {
+    "id": "rs-084",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Randomised controlled trials remain the gold standard, although their findings cannot always be generalised to wider populations."
+    }
+  },
+  {
+    "id": "rs-085",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Feedback loops, such as the loss of reflective sea ice, can amplify warming far beyond initial projections."
+    }
+  },
+  {
+    "id": "rs-086",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Designers of autonomous vehicles must anticipate rare but catastrophic scenarios that no amount of routine testing will reveal."
+    }
+  },
+  {
+    "id": "rs-087",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Entropy offers a compelling explanation for why certain physical processes appear to unfold in only one temporal direction."
+    }
+  },
+  {
+    "id": "rs-088",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Genetic predisposition seldom determines disease outright; it typically interacts with environmental exposures over the course of a lifetime."
+    }
+  },
+  {
+    "id": "rs-089",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Environmental policy must somehow reconcile the urgency of ecological degradation with the economic anxieties of affected communities."
+    }
+  },
+  {
+    "id": "rs-090",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The convenience of digital platforms frequently obscures the extent to which our personal data is harvested and monetised."
+    }
+  },
+  {
+    "id": "rs-091",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Paradigm shifts rarely occur abruptly; anomalies tend to accumulate quietly until the prevailing framework can no longer accommodate them."
+    }
+  },
+  {
+    "id": "rs-092",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Clinicians must constantly balance respect for patient autonomy against their professional obligation to prevent foreseeable harm."
+    }
+  },
+  {
+    "id": "rs-093",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Biodiversity loss is often insidious, unfolding so gradually that nobody notices until an ecosystem crosses an irreversible threshold."
+    }
+  },
+  {
+    "id": "rs-094",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Interoperability between competing systems is technically feasible but is often deliberately undermined by firms seeking commercial advantage."
+    }
+  },
+  {
+    "id": "rs-095",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Spectroscopic analysis allows astronomers to infer the chemical composition of celestial bodies they will never physically visit."
+    }
+  },
+  {
+    "id": "rs-096",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Applications for ethics approval involving human participants must be submitted at least a month before data collection begins."
+    }
+  },
+  {
+    "id": "rs-097",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Carbon offsetting schemes have been criticised for allowing polluters to defer meaningful reductions in their own emissions."
+    }
+  },
+  {
+    "id": "rs-098",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Before submitting your dissertation, ensure that any software or datasets you have used are properly cited in the bibliography."
+    }
+  },
+  {
+    "id": "rs-099",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Students who intend to use the electron microscope must first complete the mandatory induction and obtain written authorisation."
+    }
+  },
+  {
+    "id": "rs-100",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The proliferation of unverified health advice online has made scientific literacy an increasingly urgent public concern."
+    }
+  },
+  {
+    "id": "rs-101",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The supposedly pristine wilderness that early conservationists revered had in fact been shaped by human activity for centuries."
+    }
+  },
+  {
+    "id": "rs-102",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Quantum computing promises to revolutionise cryptography, although practical machines capable of doing so have so far remained elusive."
+    }
+  },
+  {
+    "id": "rs-103",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Seemingly trivial contamination of a single sample can entirely invalidate months of painstaking measurement and careful statistical analysis."
+    }
+  },
+  {
+    "id": "rs-104",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Inflammation is an essential defensive response, yet when it persists indefinitely it can quietly damage healthy tissue."
+    }
+  },
+  {
+    "id": "rs-105",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Ocean acidification poses a serious threat to shell-forming organisms, whose decline could reverberate throughout entire coastal ecosystems."
+    }
+  },
+  {
+    "id": "rs-106",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Paradoxically, labour-saving devices have not always reduced working hours, since expectations tend to expand alongside capability."
+    }
+  }
+]

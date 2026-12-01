@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "rs-107",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Students needing help with the budgeting assignment should book a tutor session."
+    }
+  },
+  {
+    "id": "rs-108",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The deadline for the archive project has been extended by one week."
+    }
+  },
+  {
+    "id": "rs-109",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The library will close early tonight because of scheduled maintenance work."
+    }
+  },
+  {
+    "id": "rs-110",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Young adults now often live with their parents for longer than before."
+    }
+  },
+  {
+    "id": "rs-111",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The student gallery is looking for new artwork to display next month."
+    }
+  },
+  {
+    "id": "rs-112",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Small businesses often struggle to borrow money when interest rates rise quickly."
+    }
+  },
+  {
+    "id": "rs-113",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Many ancient cities grew near rivers because water made farming possible."
+    }
+  },
+  {
+    "id": "rs-114",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "All first-year students must complete their enrolment online before classes begin."
+    }
+  },
+  {
+    "id": "rs-115",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Volunteers are needed to help run the welcome stall during orientation week."
+    }
+  },
+  {
+    "id": "rs-116",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Music practice rooms can be reserved for up to two hours each day."
+    }
+  },
+  {
+    "id": "rs-117",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The economics lecture this week will start fifteen minutes later than usual."
+    }
+  },
+  {
+    "id": "rs-118",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Historians often compare letters and diaries to build a fuller picture of daily life."
+    }
+  },
+  {
+    "id": "rs-119",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Your student card lets you borrow up to ten books at once."
+    }
+  },
+  {
+    "id": "rs-120",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Public libraries offer a quiet space for people who cannot study at home."
+    }
+  },
+  {
+    "id": "rs-121",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Many famous paintings were not valued highly when the artists were still alive."
+    }
+  },
+  {
+    "id": "rs-122",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Rising rents can push young workers away from the cities where most jobs are found."
+    }
+  },
+  {
+    "id": "rs-123",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The invention of the printing press allowed ideas to spread far beyond the wealthy elite."
+    }
+  },
+  {
+    "id": "rs-124",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Group study rooms can be booked at the front desk downstairs."
+    }
+  },
+  {
+    "id": "rs-125",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Studies show that people who feel connected to their neighbours report higher levels of wellbeing."
+    }
+  },
+  {
+    "id": "rs-126",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In this lecture we will look at how photography changed the way painters approached realism."
+    }
+  },
+  {
+    "id": "rs-127",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Economists generally agree that trade benefits both partners, though not every group within them."
+    }
+  },
+  {
+    "id": "rs-128",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Primary sources must be read critically, since every author writes with a particular purpose in mind."
+    }
+  },
+  {
+    "id": "rs-129",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Students missing the final exam must provide medical evidence within five days."
+    }
+  },
+  {
+    "id": "rs-130",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Urban planners increasingly design streets that encourage walking rather than driving."
+    }
+  },
+  {
+    "id": "rs-131",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Learning a musical instrument may strengthen memory and attention in children."
+    }
+  },
+  {
+    "id": "rs-132",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Please submit your market analysis through the online portal by the end of the week."
+    }
+  },
+  {
+    "id": "rs-133",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "In the next lecture we will consider why so many medieval towns grew around markets."
+    }
+  },
+  {
+    "id": "rs-134",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Research indicates that regular low-stakes testing improves long-term retention more effectively than rereading."
+    }
+  },
+  {
+    "id": "rs-135",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "This week's sociology seminar will discuss how social media shapes political opinions."
+    }
+  },
+  {
+    "id": "rs-136",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Tonight's film screening has moved to the main lecture theatre."
+    }
+  },
+  {
+    "id": "rs-137",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Research suggests that consumers value a discount more when it is framed as a loss avoided."
+    }
+  },
+  {
+    "id": "rs-138",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Chemical traces in human bones can reveal what ancient people ate."
+    }
+  },
+  {
+    "id": "rs-139",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Your tutor will return the marked essays with written feedback at the start of next week."
+    }
+  },
+  {
+    "id": "rs-140",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "As populations age, governments face growing pressure to fund pensions and long-term care."
+    }
+  },
+  {
+    "id": "rs-141",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Folk songs were often passed down orally, so many versions of the same tune exist."
+    }
+  },
+  {
+    "id": "rs-142",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today we will examine why some currencies remain stable while others collapse."
+    }
+  },
+  {
+    "id": "rs-143",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The rare manuscripts collection may only be consulted in the reading room under supervision."
+    }
+  },
+  {
+    "id": "rs-144",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Learners tend to remember more when they explain new material to someone else in their own words."
+    }
+  },
+  {
+    "id": "rs-145",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Migration often benefits receiving communities, though the gains may be unevenly distributed."
+    }
+  },
+  {
+    "id": "rs-146",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Please bring your own sketchbooks, as the drawing workshop provides no materials."
+    }
+  },
+  {
+    "id": "rs-147",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Higher minimum wages may raise living standards without necessarily reducing overall employment."
+    }
+  },
+  {
+    "id": "rs-148",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Early industrial factories drew workers from the countryside with the promise of regular wages."
+    }
+  },
+  {
+    "id": "rs-149",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Late submissions will lose five percent of the available marks for each day they are overdue."
+    }
+  },
+  {
+    "id": "rs-150",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Researchers found that trust in institutions tends to decline during periods of economic uncertainty."
+    }
+  },
+  {
+    "id": "rs-151",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Public funding for the arts is frequently debated whenever government budgets come under pressure."
+    }
+  },
+  {
+    "id": "rs-152",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Many households save less than they intend because spending feels more urgent than planning."
+    }
+  },
+  {
+    "id": "rs-153",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Oral histories capture perspectives that are frequently absent from official government records."
+    }
+  },
+  {
+    "id": "rs-154",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Before the seminar, please read the assigned chapter and note two questions for discussion."
+    }
+  },
+  {
+    "id": "rs-155",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Please sign the consent form before taking part in the housing survey."
+    }
+  },
+  {
+    "id": "rs-156",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Architecture reflects the values of a society as much as its technical capabilities."
+    }
+  },
+  {
+    "id": "rs-157",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The tutorial covers how central banks use interest rates to control inflation."
+    }
+  },
+  {
+    "id": "rs-158",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Please bring a printed copy of your chosen source to tomorrow's history tutorial."
+    }
+  },
+  {
+    "id": "rs-159",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Requests to change your course must be approved by the faculty office before the census date."
+    }
+  },
+  {
+    "id": "rs-160",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The gap between rich and poor neighbourhoods is often visible in average life expectancy."
+    }
+  },
+  {
+    "id": "rs-161",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "For your portfolio review, select pieces that demonstrate how your style has developed over time."
+    }
+  },
+  {
+    "id": "rs-162",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "When productivity grows slowly, wages tend to stagnate even in periods of low unemployment."
+    }
+  },
+  {
+    "id": "rs-163",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Empires that expanded too rapidly often struggled to govern their distant provinces effectively."
+    }
+  },
+  {
+    "id": "rs-164",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Smaller class sizes appear to benefit younger pupils most, particularly those from disadvantaged backgrounds."
+    }
+  },
+  {
+    "id": "rs-165",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Remote working has changed not only where people work but also where they choose to live."
+    }
+  },
+  {
+    "id": "rs-166",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The distinction between high art and popular culture has become increasingly difficult to sustain in contemporary criticism."
+    }
+  },
+  {
+    "id": "rs-167",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Firms that invest heavily in training often find that their staff stay with them longer."
+    }
+  },
+  {
+    "id": "rs-168",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The spread of railways transformed not only travel but also the way people measured time."
+    }
+  },
+  {
+    "id": "rs-169",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The plagiarism checker compares your submission against a large database of published work."
+    }
+  },
+  {
+    "id": "rs-170",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Participants in the focus group will receive a small payment to cover their travel costs."
+    }
+  },
+  {
+    "id": "rs-171",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Conservators must balance the desire to restore an artwork's original appearance against the risk of irreversible intervention."
+    }
+  },
+  {
+    "id": "rs-172",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "For the seminar, each group should prepare a brief critique of one pricing strategy."
+    }
+  },
+  {
+    "id": "rs-173",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Students should identify two competing interpretations of the event before writing their essay."
+    }
+  },
+  {
+    "id": "rs-174",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Students may request an extension, provided they apply before the original deadline has passed."
+    }
+  },
+  {
+    "id": "rs-175",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Family structures have become more diverse as attitudes towards marriage have gradually shifted."
+    }
+  },
+  {
+    "id": "rs-176",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Modernist writers deliberately fragmented narrative structure in order to convey the disorientation of rapidly changing urban life."
+    }
+  },
+  {
+    "id": "rs-177",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Persistent inequality, some economists argue, undermines growth by limiting the opportunities available to talented but impoverished individuals."
+    }
+  },
+  {
+    "id": "rs-178",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Historiography reminds us that each generation inevitably reinterprets the past through the particular preoccupations of its own era."
+    }
+  },
+  {
+    "id": "rs-179",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Assessment practices that reward rote memorisation inadvertently discourage the deeper conceptual understanding that higher education ostensibly prizes."
+    }
+  },
+  {
+    "id": "rs-180",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Social mobility, once largely taken for granted, appears to have stalled in many industrialised societies over recent decades."
+    }
+  },
+  {
+    "id": "rs-181",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The commodification of art, some critics contend, subordinates aesthetic judgement to the speculative logic of the marketplace."
+    }
+  },
+  {
+    "id": "rs-182",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Although markets are often efficient at allocating resources, they rarely account for costs borne by third parties."
+    }
+  },
+  {
+    "id": "rs-183",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The collapse of long-distance trade routes may have contributed as much to imperial decline as military defeat did."
+    }
+  },
+  {
+    "id": "rs-184",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Students intending to defer their enrolment should be aware that scholarship eligibility is not automatically preserved during their absence."
+    }
+  },
+  {
+    "id": "rs-185",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Sociologists caution that statistics on crime reflect patterns of reporting and policing as much as actual offending."
+    }
+  },
+  {
+    "id": "rs-186",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Translations of poetry inevitably involve compromise, since rhythm, sound and meaning can seldom all be preserved at the same time."
+    }
+  },
+  {
+    "id": "rs-187",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The paradox of thrift suggests that prudent saving by individuals can, when practised collectively, deepen an economic downturn."
+    }
+  },
+  {
+    "id": "rs-188",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Far from being a period of stagnation, the early medieval era witnessed considerable innovation in agriculture and governance."
+    }
+  },
+  {
+    "id": "rs-189",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Evidence suggests that teacher expectations, even when unspoken, can subtly shape the academic trajectories of their students."
+    }
+  },
+  {
+    "id": "rs-190",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The erosion of shared public spaces may be quietly undermining the informal encounters on which civic life depends."
+    }
+  },
+  {
+    "id": "rs-191",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Patronage shaped the subject matter of much early painting, constraining artists to themes that flattered their wealthy sponsors."
+    }
+  },
+  {
+    "id": "rs-192",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Speculative bubbles tend to form when investors extrapolate recent gains indefinitely, disregarding the underlying value of assets."
+    }
+  },
+  {
+    "id": "rs-193",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Colonial administrators frequently codified local customs in ways that hardened what had previously been remarkably fluid social hierarchies."
+    }
+  },
+  {
+    "id": "rs-194",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The proliferation of online courses has prompted universities to reconsider what distinctive value campus-based learning actually provides."
+    }
+  },
+  {
+    "id": "rs-195",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Although meritocracy is widely endorsed as an ideal, critics argue that it legitimises inequalities rooted in inherited advantage."
+    }
+  },
+  {
+    "id": "rs-196",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Minimalist composers rejected elaborate harmonic development in favour of gradual, almost imperceptible transformations of repetitive patterns."
+    }
+  },
+  {
+    "id": "rs-197",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Monetary policy operates with considerable lags, so decisions taken today may only affect prices well into the following year."
+    }
+  },
+  {
+    "id": "rs-198",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Revisionist scholars contend that the revolution was driven less by ideology than by an acute fiscal crisis."
+    }
+  },
+  {
+    "id": "rs-199",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Formative feedback is most effective when it is specific, timely and explicitly linked to criteria students can act upon."
+    }
+  },
+  {
+    "id": "rs-200",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Rapid urbanisation can fragment traditional support networks, leaving recent arrivals from rural areas more vulnerable to isolation and exploitation."
+    }
+  },
+  {
+    "id": "rs-201",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Museums are increasingly being asked to reconsider how objects acquired during periods of conquest should be displayed or returned."
+    }
+  },
+  {
+    "id": "rs-202",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Where informal employment predominates, conventional measures of output almost certainly underestimate the true scale of economic activity."
+    }
+  },
+  {
+    "id": "rs-203",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Because surviving records were largely produced by literate elites, the experiences of ordinary people must often be inferred indirectly."
+    }
+  },
+  {
+    "id": "rs-204",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Candidates whose dissertations involve human participants must obtain ethical clearance before any data collection commences."
+    }
+  },
+  {
+    "id": "rs-205",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Ethnographic research requires the investigator to remain reflexive about how their own presence may influence the community observed."
+    }
+  },
+  {
+    "id": "rs-206",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Theatre audiences have declined in some regions, while community productions continue to attract enthusiastic participants."
+    }
+  },
+  {
+    "id": "rs-207",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Protectionist tariffs, while politically appealing, frequently impose hidden costs on the very consumers they purport to shield."
+    }
+  },
+  {
+    "id": "rs-208",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The abolition of serfdom, though legally decisive, did little at first to alter the economic dependence of peasants."
+    }
+  },
+  {
+    "id": "rs-209",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Debates about standardised testing often conflate the measurement of achievement with the far more elusive measurement of potential."
+    }
+  },
+  {
+    "id": "rs-210",
+    "type": "repeat-sentence",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Moral panics typically amplify isolated incidents into perceived threats, thereby justifying disproportionate responses from the authorities."
+    }
+  }
+]
