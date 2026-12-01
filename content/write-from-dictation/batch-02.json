@@ -1,0 +1,926 @@
+[
+  {
+    "id": "wfd-087",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Prices usually rise when demand grows faster than supply."
+    }
+  },
+  {
+    "id": "wfd-088",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The ancient city was built beside a wide and fertile river."
+    }
+  },
+  {
+    "id": "wfd-089",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Students should check their timetable before the first week of classes."
+    }
+  },
+  {
+    "id": "wfd-090",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "More people now choose to live alone than in the past."
+    }
+  },
+  {
+    "id": "wfd-091",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The gallery is free to visit on the first weekend."
+    }
+  },
+  {
+    "id": "wfd-092",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Small businesses often struggle to borrow money during a downturn."
+    }
+  },
+  {
+    "id": "wfd-093",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Many families left the countryside to find work in factories."
+    }
+  },
+  {
+    "id": "wfd-094",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The library will stay open late during the examination period."
+    }
+  },
+  {
+    "id": "wfd-095",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Volunteers play an important role in many local communities."
+    }
+  },
+  {
+    "id": "wfd-096",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Many famous painters were poor during their own lifetimes."
+    }
+  },
+  {
+    "id": "wfd-097",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The government announced new taxes on imported goods last spring."
+    }
+  },
+  {
+    "id": "wfd-098",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The old castle was finally opened to visitors last year."
+    }
+  },
+  {
+    "id": "wfd-099",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Please return all borrowed books before the end of the semester."
+    }
+  },
+  {
+    "id": "wfd-100",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Rising rents have pushed many young families away from the inner city."
+    }
+  },
+  {
+    "id": "wfd-101",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The orchestra performed a new symphony to an enthusiastic audience."
+    }
+  },
+  {
+    "id": "wfd-102",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Had interest rates remained low, investment would have recovered sooner."
+    }
+  },
+  {
+    "id": "wfd-103",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The treaty was signed after months of difficult negotiation."
+    }
+  },
+  {
+    "id": "wfd-104",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Applicants who miss the deadline will not be considered for funding."
+    }
+  },
+  {
+    "id": "wfd-105",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Social media has changed the way people form friendships."
+    }
+  },
+  {
+    "id": "wfd-106",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Photography was initially dismissed as a mechanical rather than artistic process."
+    }
+  },
+  {
+    "id": "wfd-107",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Consumers spend less when they expect their incomes to fall."
+    }
+  },
+  {
+    "id": "wfd-108",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Historians still debate why the empire collapsed so suddenly."
+    }
+  },
+  {
+    "id": "wfd-109",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Feedback is most useful when it is specific and given promptly."
+    }
+  },
+  {
+    "id": "wfd-110",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "If public transport were cheaper, fewer residents would rely on cars."
+    }
+  },
+  {
+    "id": "wfd-111",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Novels written in the first person can feel strikingly intimate."
+    }
+  },
+  {
+    "id": "wfd-112",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Trade barriers can protect domestic jobs but frequently raise consumer prices."
+    }
+  },
+  {
+    "id": "wfd-113",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Printing made books far cheaper and spread literacy across the continent."
+    }
+  },
+  {
+    "id": "wfd-114",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Students may request an extension if they provide medical evidence."
+    }
+  },
+  {
+    "id": "wfd-115",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Older citizens are increasingly active in community and political life."
+    }
+  },
+  {
+    "id": "wfd-116",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The festival attracts performers whose work challenges conventional ideas of beauty."
+    }
+  },
+  {
+    "id": "wfd-117",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Markets in which a few firms dominate are rarely truly competitive."
+    }
+  },
+  {
+    "id": "wfd-118",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Had the harvest not failed, the rebellion might never have begun."
+    }
+  },
+  {
+    "id": "wfd-119",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Group projects demand careful planning among members with different schedules."
+    }
+  },
+  {
+    "id": "wfd-120",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Trust in public institutions has declined steadily in many democracies."
+    }
+  },
+  {
+    "id": "wfd-121",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Ticket sales for the final performance were disappointingly low."
+    }
+  },
+  {
+    "id": "wfd-122",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Wages in the service sector have stagnated despite rising productivity."
+    }
+  },
+  {
+    "id": "wfd-123",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The railway transformed how goods and people moved between distant towns."
+    }
+  },
+  {
+    "id": "wfd-124",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Reading widely outside the syllabus can deepen understanding considerably."
+    }
+  },
+  {
+    "id": "wfd-125",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Migration has enriched many cities while also creating new tensions."
+    }
+  },
+  {
+    "id": "wfd-126",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Few sculptures from that era have survived in their original condition."
+    }
+  },
+  {
+    "id": "wfd-127",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Under certain conditions, a weaker currency can actually boost exports."
+    }
+  },
+  {
+    "id": "wfd-128",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Few written records survive from this period of early settlement."
+    }
+  },
+  {
+    "id": "wfd-129",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Unless otherwise stated, all essays must include a full reference list."
+    }
+  },
+  {
+    "id": "wfd-130",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Remote work has blurred the boundary between home and office."
+    }
+  },
+  {
+    "id": "wfd-131",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Unless funding is restored, the small touring company may have to close."
+    }
+  },
+  {
+    "id": "wfd-132",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Economists disagree about whether minimum wages reduce overall employment."
+    }
+  },
+  {
+    "id": "wfd-133",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Merchants who controlled the trade routes accumulated enormous wealth and influence."
+    }
+  },
+  {
+    "id": "wfd-134",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Tutorials give students an opportunity to question established interpretations."
+    }
+  },
+  {
+    "id": "wfd-135",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Those who feel excluded are less likely to participate in elections."
+    }
+  },
+  {
+    "id": "wfd-136",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The composer reworked a traditional melody for a full string ensemble."
+    }
+  },
+  {
+    "id": "wfd-137",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Inflation erodes the purchasing power of savings held in cash."
+    }
+  },
+  {
+    "id": "wfd-138",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Surviving letters reveal how ordinary soldiers experienced the long campaign."
+    }
+  },
+  {
+    "id": "wfd-139",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Attendance at the introductory lecture is compulsory for all new students."
+    }
+  },
+  {
+    "id": "wfd-140",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Charities rely heavily on donations collected from ordinary households."
+    }
+  },
+  {
+    "id": "wfd-141",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The playwright juxtaposes comic and tragic scenes to unsettling effect."
+    }
+  },
+  {
+    "id": "wfd-142",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Entrepreneurial activity tends to flourish where regulation is predictable and transparent."
+    }
+  },
+  {
+    "id": "wfd-143",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The feudal system bound peasants to land owned by a hereditary aristocracy."
+    }
+  },
+  {
+    "id": "wfd-144",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Plagiarism, whether deliberate or inadvertent, carries serious academic consequences."
+    }
+  },
+  {
+    "id": "wfd-145",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Gentrification frequently displaces established residents who can no longer afford rent."
+    }
+  },
+  {
+    "id": "wfd-146",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "A connoisseur can often distinguish a genuine canvas from a forgery."
+    }
+  },
+  {
+    "id": "wfd-147",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The persistent fiscal deficit eventually undermined confidence in the national currency."
+    }
+  },
+  {
+    "id": "wfd-148",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Monarchy gradually ceded its authority to an increasingly assertive parliament."
+    }
+  },
+  {
+    "id": "wfd-149",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Pedagogical research indicates that frequent quizzes substantially improve retention."
+    }
+  },
+  {
+    "id": "wfd-150",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Bureaucracy can discourage citizens from claiming benefits to which they are entitled."
+    }
+  },
+  {
+    "id": "wfd-151",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The choreographer drew on folk traditions to create something entirely new."
+    }
+  },
+  {
+    "id": "wfd-152",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Monopolistic firms may exploit their dominance to extract excessive profits."
+    }
+  },
+  {
+    "id": "wfd-153",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Contemporary chroniclers frequently exaggerated the scale of military victories."
+    }
+  },
+  {
+    "id": "wfd-154",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Accommodation for international students is allocated according to strict criteria."
+    }
+  },
+  {
+    "id": "wfd-155",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Persistent disparities in wealth tend to weaken social cohesion over time."
+    }
+  },
+  {
+    "id": "wfd-156",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Satire has long served as a vehicle for subversive political commentary."
+    }
+  },
+  {
+    "id": "wfd-157",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Speculative bubbles are notoriously difficult to identify before they collapse."
+    }
+  },
+  {
+    "id": "wfd-158",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Archival evidence suggests the famine was worsened by administrative negligence."
+    }
+  },
+  {
+    "id": "wfd-159",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "A questionnaire will be distributed to evaluate the effectiveness of teaching."
+    }
+  },
+  {
+    "id": "wfd-160",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Surveillance in public spaces raises difficult questions about privacy and consent."
+    }
+  },
+  {
+    "id": "wfd-161",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Her idiosyncratic style resisted classification within any established movement."
+    }
+  },
+  {
+    "id": "wfd-162",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Agricultural subsidies can distort markets and disadvantage producers in poorer countries."
+    }
+  },
+  {
+    "id": "wfd-163",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Colonial expansion was justified by a rhetoric of moral superiority."
+    }
+  },
+  {
+    "id": "wfd-164",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Conscientious study habits are often more decisive than innate ability."
+    }
+  },
+  {
+    "id": "wfd-165",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Xenophobic sentiment often intensifies during periods of economic uncertainty."
+    }
+  },
+  {
+    "id": "wfd-166",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The ephemeral nature of street art complicates efforts to preserve it."
+    }
+  },
+  {
+    "id": "wfd-167",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Rising household indebtedness may precipitate a prolonged and painful recession."
+    }
+  },
+  {
+    "id": "wfd-168",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The manuscript had lain unnoticed in a monastery for several centuries."
+    }
+  },
+  {
+    "id": "wfd-169",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Postgraduate candidates must demonstrate an original and substantial contribution to knowledge."
+    }
+  },
+  {
+    "id": "wfd-170",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Many communities reluctantly acquiesce to policies imposed without genuine consultation."
+    }
+  }
+]

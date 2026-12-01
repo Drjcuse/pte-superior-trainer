@@ -1,0 +1,926 @@
+[
+  {
+    "id": "wfd-003",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Under certain conditions, some metals become excellent conductors of electricity."
+    }
+  },
+  {
+    "id": "wfd-004",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Not until the epidemic subsided were the temporary restrictions finally lifted."
+    }
+  },
+  {
+    "id": "wfd-005",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Intensive fishing has caused dramatic declines in several commercially important species."
+    }
+  },
+  {
+    "id": "wfd-006",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Semiconductor fabrication requires an immaculately clean and precisely regulated environment."
+    }
+  },
+  {
+    "id": "wfd-007",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Desiccated specimens were preserved in sealed containers to prevent further deterioration."
+    }
+  },
+  {
+    "id": "wfd-008",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "A balanced diet provides most of the nutrients that the body requires."
+    }
+  },
+  {
+    "id": "wfd-009",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Seldom do environmental regulations keep pace with rapid industrial expansion."
+    }
+  },
+  {
+    "id": "wfd-010",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Without reliable electricity, modern communication networks would quickly stop functioning."
+    }
+  },
+  {
+    "id": "wfd-011",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Rarely have such anomalous readings been reproduced under rigorously controlled conditions."
+    }
+  },
+  {
+    "id": "wfd-012",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Vitamin deficiencies can lead to fatigue, poor concentration and weakened bones."
+    }
+  },
+  {
+    "id": "wfd-013",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Desert regions receive so little rainfall that few plants can survive there."
+    }
+  },
+  {
+    "id": "wfd-014",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Advances in robotics have transformed manufacturing in many industries."
+    }
+  },
+  {
+    "id": "wfd-015",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The phenomenon was observed repeatedly yet defied every existing explanation."
+    }
+  },
+  {
+    "id": "wfd-016",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Inoculation against infectious diseases was once regarded with deep suspicion."
+    }
+  },
+  {
+    "id": "wfd-017",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Students are encouraged to switch off lights when they leave classrooms."
+    }
+  },
+  {
+    "id": "wfd-018",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Algorithms trained on unrepresentative data may inadvertently perpetuate existing inequalities."
+    }
+  },
+  {
+    "id": "wfd-019",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Gravity determines the orbits of planets moving around their nearest star."
+    }
+  },
+  {
+    "id": "wfd-020",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Smoking remains one of the leading preventable causes of premature death."
+    }
+  },
+  {
+    "id": "wfd-021",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Biodiversity is declining at a rate unprecedented in recorded human history."
+    }
+  },
+  {
+    "id": "wfd-022",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Artificial intelligence is increasingly used to support decisions in medicine and finance."
+    }
+  },
+  {
+    "id": "wfd-023",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Students who missed the induction session cannot use the equipment unsupervised."
+    }
+  },
+  {
+    "id": "wfd-024",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Excessive consumption of sugar has been associated with numerous metabolic disorders."
+    }
+  },
+  {
+    "id": "wfd-025",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Rising sea levels pose a serious threat to low coastal communities."
+    }
+  },
+  {
+    "id": "wfd-026",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Should the server fail, all transactions will be suspended until further notice."
+    }
+  },
+  {
+    "id": "wfd-027",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Had the apparatus been calibrated properly, the discrepancy would have been negligible."
+    }
+  },
+  {
+    "id": "wfd-028",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The treatment was tested on volunteers before it was approved."
+    }
+  },
+  {
+    "id": "wfd-029",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Pollution from factories has gradually reduced the quality of local rivers."
+    }
+  },
+  {
+    "id": "wfd-030",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Students can borrow laptops from the library for up to one week."
+    }
+  },
+  {
+    "id": "wfd-031",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Fossils provide valuable evidence about organisms that lived millions of years ago."
+    }
+  },
+  {
+    "id": "wfd-032",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Mental illness affects people of all ages, regardless of their background."
+    }
+  },
+  {
+    "id": "wfd-033",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "If current trends continue, many glaciers could disappear within a century."
+    }
+  },
+  {
+    "id": "wfd-034",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Please remember to save your work regularly to avoid losing data."
+    }
+  },
+  {
+    "id": "wfd-035",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Photosynthesis converts sunlight into chemical energy stored within glucose molecules."
+    }
+  },
+  {
+    "id": "wfd-036",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Chronic stress may weaken the immune system and slow down recovery."
+    }
+  },
+  {
+    "id": "wfd-037",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Acid rain gradually erodes limestone buildings and damages surrounding vegetation."
+    }
+  },
+  {
+    "id": "wfd-038",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Encryption ensures that intercepted messages remain unintelligible to eavesdroppers."
+    }
+  },
+  {
+    "id": "wfd-039",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The hypothesis, though elegant, rests on several questionable and unverified assumptions."
+    }
+  },
+  {
+    "id": "wfd-040",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Doctors recommend that antibiotics should only be taken when genuinely necessary."
+    }
+  },
+  {
+    "id": "wfd-041",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Urban trees provide shade and significantly lower summer temperatures in crowded streets."
+    }
+  },
+  {
+    "id": "wfd-042",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Miniature sensors embedded in clothing can continuously monitor physiological indicators."
+    }
+  },
+  {
+    "id": "wfd-043",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Mitochondria are often described as the powerhouses that sustain cellular respiration."
+    }
+  },
+  {
+    "id": "wfd-044",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The campus clinic offers free vaccinations to all registered students."
+    }
+  },
+  {
+    "id": "wfd-045",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Recycling paper and glass helps to reduce the amount of household waste."
+    }
+  },
+  {
+    "id": "wfd-046",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Obsolete equipment is frequently discarded rather than repaired or responsibly recycled."
+    }
+  },
+  {
+    "id": "wfd-047",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Many chemical reactions occur more rapidly when the temperature is increased."
+    }
+  },
+  {
+    "id": "wfd-048",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Unless infections are treated promptly, they can spread rapidly through hospitals."
+    }
+  },
+  {
+    "id": "wfd-049",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Wetlands act as natural filters, removing impurities from the water passing through."
+    }
+  },
+  {
+    "id": "wfd-050",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The proliferation of connected devices has introduced serious security vulnerabilities."
+    }
+  },
+  {
+    "id": "wfd-051",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Students should wear safety glasses whenever they work in the laboratory."
+    }
+  },
+  {
+    "id": "wfd-052",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Pneumonia can be particularly dangerous for elderly people with compromised immunity."
+    }
+  },
+  {
+    "id": "wfd-053",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Many species of birds migrate south when the weather becomes colder."
+    }
+  },
+  {
+    "id": "wfd-054",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Batteries that store energy efficiently are essential for electric vehicles."
+    }
+  },
+  {
+    "id": "wfd-055",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The theory remained controversial until new observations supported its central claims."
+    }
+  },
+  {
+    "id": "wfd-056",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Asymptomatic carriers may unwittingly transmit the virus to vulnerable acquaintances."
+    }
+  },
+  {
+    "id": "wfd-057",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Coral reefs are extraordinarily susceptible to even slight increases in water temperature."
+    }
+  },
+  {
+    "id": "wfd-058",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The software update will be installed automatically when the computer restarts."
+    }
+  },
+  {
+    "id": "wfd-059",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "If the sample is contaminated, the entire experiment must be repeated."
+    }
+  },
+  {
+    "id": "wfd-060",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Regular exercise can significantly reduce the risk of developing heart disease."
+    }
+  },
+  {
+    "id": "wfd-061",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Plastic waste that enters the ocean can persist for hundreds of years."
+    }
+  },
+  {
+    "id": "wfd-062",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Quantum computers could theoretically solve problems that conventional machines cannot handle."
+    }
+  },
+  {
+    "id": "wfd-063",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Lightning is seen before thunder because light travels faster than sound."
+    }
+  },
+  {
+    "id": "wfd-064",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Nurses play an essential role in monitoring recovery after surgery."
+    }
+  },
+  {
+    "id": "wfd-065",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Prolonged drought has precipitated widespread crop failure across the region."
+    }
+  },
+  {
+    "id": "wfd-066",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Mobile phones have changed the way people communicate with each other."
+    }
+  },
+  {
+    "id": "wfd-067",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Each group must submit a written report after every practical session."
+    }
+  },
+  {
+    "id": "wfd-068",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The pharmaceutical industry invests heavily in developing medicines for uncommon ailments."
+    }
+  },
+  {
+    "id": "wfd-069",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Farmers are increasingly adopting methods that conserve soil and water resources."
+    }
+  },
+  {
+    "id": "wfd-070",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Only after years of refinement did the invention become commercially viable."
+    }
+  },
+  {
+    "id": "wfd-071",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Water expands when it freezes, which is why pipes sometimes burst."
+    }
+  },
+  {
+    "id": "wfd-072",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Symptoms often disappear within a week, although some patients need further treatment."
+    }
+  },
+  {
+    "id": "wfd-073",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Solar and wind power are becoming increasingly important sources of energy."
+    }
+  },
+  {
+    "id": "wfd-074",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Passwords should be changed frequently to protect sensitive personal information."
+    }
+  },
+  {
+    "id": "wfd-075",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Genetic variation allows populations to adapt gradually to changing surroundings."
+    }
+  },
+  {
+    "id": "wfd-076",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Getting enough sleep helps the body recover after periods of stress."
+    }
+  },
+  {
+    "id": "wfd-077",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Indigenous communities possess detailed knowledge of local ecosystems and seasonal cycles."
+    }
+  },
+  {
+    "id": "wfd-078",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Many routine tasks that once required human workers are now automated."
+    }
+  },
+  {
+    "id": "wfd-079",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The findings were later confirmed by an independent team of researchers."
+    }
+  },
+  {
+    "id": "wfd-080",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Psychiatric conditions are frequently misdiagnosed because their symptoms overlap considerably."
+    }
+  },
+  {
+    "id": "wfd-081",
+    "type": "write-from-dictation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Melting permafrost releases methane, which exacerbates the warming of the atmosphere."
+    }
+  },
+  {
+    "id": "wfd-082",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Students experiencing technical difficulties should contact the support desk immediately."
+    }
+  },
+  {
+    "id": "wfd-083",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Conscientious researchers record every measurement to ensure their results are reliable."
+    }
+  },
+  {
+    "id": "wfd-084",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Patients are advised to drink plenty of water during hot weather."
+    }
+  },
+  {
+    "id": "wfd-085",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Deforestation has destroyed vast areas of habitat that once supported diverse wildlife."
+    }
+  },
+  {
+    "id": "wfd-086",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Satellites transmit signals that allow navigation systems to determine precise locations."
+    }
+  }
+]
