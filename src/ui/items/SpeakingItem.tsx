@@ -8,6 +8,7 @@ import { runSpeakingItem, type Recording, type RunStatus } from '../../engine/ru
 import { countWords } from '../../lib/text.ts';
 import { useConfig } from '../../settings.tsx';
 import { itemSpec } from '../../spec/index.ts';
+import { IosAudioNote } from '../IosAudioNote.tsx';
 import { PlayRecording } from '../PlayRecording.tsx';
 import styles from '../ui.module.css';
 
@@ -101,6 +102,7 @@ export function SpeakingItem({ item, onDone }: Props) {
   return (
     <div>
       <p className={styles.instructions}>{INSTRUCTIONS[item.type]}</p>
+      {'audio' in item && <IosAudioNote itemId={item.id} />}
       {item.type === 'read-aloud' && <p className={styles.passage}>{item.text}</p>}
       {item.type === 'respond-to-situation' && <p className={styles.passage}>{item.audio.text}</p>}
 

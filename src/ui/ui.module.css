@@ -329,3 +329,12 @@
 .setting input[type='number'] {
   width: 6rem;
 }
+
+.note {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--focus);
+  border-radius: 4px;
+  font-size: 0.85rem;
+}

@@ -1,4 +1,5 @@
 import type { VOICES } from '../content/schemas.ts';
+import { countWords, words } from '../lib/text.ts';
 import { sentences } from '../scoring/tokens.ts';
 
 export type VoiceSlot = (typeof VOICES)[number];
@@ -13,7 +14,68 @@ export interface Turn {
  * routed through Web Audio.
  */
 export function ttsAvailable(): boolean {
-  return 'speechSynthesis' in window;
+  return 'speechSynthesis' in globalThis;
+}
+
+/**
+ * Chrome stops an utterance after about 14 seconds, so no utterance may run that long.
+ * 25 words is about 10 seconds at a normal rate and still under 14 at the slowest (0.8).
+ */
+export const MAX_WORDS_PER_UTTERANCE = 25;
+
+function splitLong(sentence: string): string[] {
+  if (countWords(sentence) <= MAX_WORDS_PER_UTTERANCE) return [sentence];
+  // Prefer to break at commas and semicolons; fall back to a plain word count.
+  const clauses = sentence.split(/(?<=[,;:])\s+/);
+  const pieces: string[] = [];
+  let current = '';
+  for (const clause of clauses.flatMap((c) => (countWords(c) > MAX_WORDS_PER_UTTERANCE ? byWordCount(c) : [c]))) {
+    const joined = current ? `${current} ${clause}` : clause;
+    if (countWords(joined) > MAX_WORDS_PER_UTTERANCE) {
+      pieces.push(current);
+      current = clause;
+    } else current = joined;
+  }
+  pieces.push(current);
+  return pieces;
+}
+
+function byWordCount(text: string): string[] {
+  const all = words(text);
+  const pieces: string[] = [];
+  for (let i = 0; i < all.length; i += MAX_WORDS_PER_UTTERANCE) pieces.push(all.slice(i, i + MAX_WORDS_PER_UTTERANCE).join(' '));
+  return pieces;
+}
+
+/** Cuts the turns into short utterances: one sentence each, long sentences split further. */
+export function toUtterances(turns: readonly Turn[]): Turn[] {
+  return turns.flatMap((turn) => sentences(turn.text).flatMap(splitLong).map((text) => ({ voice: turn.voice, text })));
+}
+
+export interface Voicing<V> {
+  voice: V | undefined;
+  pitch: number;
+}
+
+/**
+ * Gives each voice slot used by an item its own browser voice, preferring the slot's
+ * accent. Browsers do not say whether a voice is male or female, and some offer a
+ * single English voice, so every slot also gets its own pitch: speakers stay
+ * distinguishable even when they have to share a voice.
+ */
+export function assignVoices<V extends { lang: string }>(slots: readonly VoiceSlot[], available: readonly V[]): Map<VoiceSlot, Voicing<V>> {
+  const english = available.filter((voice) => voice.lang.toLowerCase().startsWith('en'));
+  const used = new Set<V>();
+  const pitches = [1, 0.8, 1.2, 0.65];
+  const assigned = new Map<VoiceSlot, Voicing<V>>();
+  [...new Set(slots)].forEach((slot, index) => {
+    const lang = slot.startsWith('uk') ? 'en-gb' : 'en-us';
+    const free = english.filter((voice) => !used.has(voice));
+    const voice = free.find((v) => v.lang.toLowerCase().replace('_', '-') === lang) ?? free[0] ?? english[0];
+    if (voice) used.add(voice);
+    assigned.set(slot, { voice, pitch: pitches[index % pitches.length]! });
+  });
+  return assigned;
 }
 
 function loadVoices(): Promise<SpeechSynthesisVoice[]> {
@@ -23,27 +85,17 @@ function loadVoices(): Promise<SpeechSynthesisVoice[]> {
   return new Promise((resolve) => {
     const finish = () => resolve(speechSynthesis.getVoices());
     speechSynthesis.addEventListener('voiceschanged', finish, { once: true });
-    window.setTimeout(finish, 2000);
+    setTimeout(finish, 2000);
   });
 }
 
-function chooseVoice(voices: SpeechSynthesisVoice[], slot: VoiceSlot): SpeechSynthesisVoice | undefined {
-  const lang = slot.startsWith('uk') ? 'en-GB' : 'en-US';
-  const english = voices.filter((voice) => voice.lang.startsWith('en'));
-  const matching = english.filter((voice) => voice.lang.replace('_', '-') === lang);
-  const pool = matching.length > 0 ? matching : english;
-  // Gender is not exposed, so the two slots of an accent simply take different voices.
-  return pool[slot.endsWith('female') ? 0 : Math.min(1, pool.length - 1)];
-}
-
-function speakOne(text: string, slot: VoiceSlot, speed: number, voices: SpeechSynthesisVoice[], signal: AbortSignal): Promise<void> {
+function speakOne(text: string, voicing: Voicing<SpeechSynthesisVoice>, speed: number, signal: AbortSignal): Promise<void> {
   return new Promise((resolve, reject) => {
     const utterance = new SpeechSynthesisUtterance(text);
-    const voice = chooseVoice(voices, slot);
-    if (voice) utterance.voice = voice;
-    utterance.lang = voice?.lang ?? 'en-GB';
+    if (voicing.voice) utterance.voice = voicing.voice;
+    utterance.lang = voicing.voice?.lang ?? 'en-GB';
     utterance.rate = speed;
-    utterance.pitch = slot.endsWith('female') ? 1.1 : 0.85;
+    utterance.pitch = voicing.pitch;
     const onAbort = () => {
       speechSynthesis.cancel();
       reject(signal.reason as Error);
@@ -62,14 +114,12 @@ function speakOne(text: string, slot: VoiceSlot, speed: number, voices: SpeechSy
   });
 }
 
-/** Speaks the turns in order, one sentence per utterance (Chrome cuts long utterances short). */
+/** Speaks the turns in order as short utterances, each speaker in a voice of their own. */
 export async function speak(turns: readonly Turn[], speed: number, signal: AbortSignal): Promise<void> {
   signal.throwIfAborted();
-  const voices = await loadVoices();
-  for (const turn of turns) {
-    for (const sentence of sentences(turn.text)) {
-      signal.throwIfAborted();
-      await speakOne(sentence, turn.voice, speed, voices, signal);
-    }
+  const voicing = assignVoices(turns.map((turn) => turn.voice), await loadVoices());
+  for (const utterance of toUtterances(turns)) {
+    signal.throwIfAborted();
+    await speakOne(utterance.text, voicing.get(utterance.voice)!, speed, signal);
   }
 }

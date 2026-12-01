@@ -21,6 +21,11 @@ function loadManifest(): Promise<Record<string, string>> {
   return manifest;
 }
 
+/** True when the item has a pre-generated MP3 (so it does not depend on speech synthesis). */
+export async function hasAudioFile(itemId: string): Promise<boolean> {
+  return itemId in (await loadManifest());
+}
+
 /**
  * Plays an item's prompt once: the pre-generated MP3 through Web Audio when there is
  * one, otherwise live speech synthesis. Select Missing Word ends with the beep.

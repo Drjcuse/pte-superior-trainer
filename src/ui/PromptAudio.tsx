@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ContentItem } from '../content/schemas.ts';
 import { playItemAudio } from '../engine/itemAudio.ts';
+import { IosAudioNote } from './IosAudioNote.tsx';
 import styles from './ui.module.css';
 
 type Status = { kind: 'waiting'; secondsLeft: number } | { kind: 'playing' } | { kind: 'done' } | { kind: 'error'; message: string };
@@ -59,7 +60,9 @@ export function PromptAudio({ item, prepSeconds, allowReplay, onEnded }: Props) 
   }, [item, prepSeconds, plays]);
 
   return (
-    <div className={styles.statusBox} role="status">
+    <>
+      <IosAudioNote itemId={item.id} />
+      <div className={styles.statusBox} role="status">
       <strong>Audio</strong>
       <span>
         {status.kind === 'waiting' && `Beginning in ${status.secondsLeft} seconds`}
@@ -72,6 +75,7 @@ export function PromptAudio({ item, prepSeconds, allowReplay, onEnded }: Props) 
           Replay
         </button>
       )}
-    </div>
+      </div>
+    </>
   );
 }

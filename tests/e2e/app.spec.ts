@@ -97,3 +97,23 @@ test('Answer Short Question stops recording when no speech starts within 3 secon
   await expect(page.getByText('no speech was detected within 3 seconds')).toBeVisible({ timeout: 15000 });
   await expect(page.getByText(/Length: 3\.\d s/)).toBeVisible();
 });
+
+const IPHONE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1';
+const NOTE = 'iOS: listening items unreliable until audio pack is generated.';
+
+test.describe('on an iPhone', () => {
+  test.use({ userAgent: IPHONE });
+  test('listening items carry the iOS audio note, reading items do not', async ({ page }) => {
+    await page.goto('./#/drill/mc-single-listening');
+    await expect(page.getByText(NOTE)).toBeVisible();
+    await page.goto('./#/drill/mc-single-reading');
+    await expect(page.getByRole('button', { name: 'Check answer' })).toBeVisible();
+    await expect(page.getByText(NOTE)).toHaveCount(0);
+  });
+});
+
+test('other devices do not see the iOS audio note', async ({ page }) => {
+  await page.goto('./#/drill/mc-single-listening');
+  await expect(page.getByRole('button', { name: 'Check answer' })).toBeVisible();
+  await expect(page.getByText(NOTE)).toHaveCount(0);
+});

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { defaultConfig } from '../config.ts';
 import { itemSpec } from '../spec/index.ts';
+import { isIOS } from './platform.ts';
 import { planSpeaking, secondsByLength, type Phase } from './plan.ts';
 import { pickRecordingFormat } from './recorder.ts';
 import { runSpeakingItem, type Recording, type RunnerDeps, type RunStatus } from './runner.ts';
@@ -196,5 +197,21 @@ describe('speaking item run', () => {
 
   it('refuses a plan with no recording', async () => {
     await expect(runSpeakingItem([{ kind: 'tone' }], fakeDeps([]), () => {}, new AbortController().signal)).rejects.toThrow('no recording');
+  });
+});
+
+describe('iOS detection', () => {
+  const device = (userAgent: string, maxTouchPoints = 0) => ({ userAgent, maxTouchPoints });
+
+  it('recognises iPhone and iPad, including an iPad that reports itself as a Mac', () => {
+    expect(isIOS(device('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)', 5))).toBe(true);
+    expect(isIOS(device('Mozilla/5.0 (iPad; CPU OS 17_0 like Mac OS X)', 5))).toBe(true);
+    expect(isIOS(device('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Version/18.0 Safari', 5))).toBe(true);
+  });
+
+  it('does not flag a Mac laptop, Windows or Android', () => {
+    expect(isIOS(device('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Version/18.0 Safari', 0))).toBe(false);
+    expect(isIOS(device('Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/140', 10))).toBe(false);
+    expect(isIOS(device('Mozilla/5.0 (Linux; Android 15) Chrome/140 Mobile', 5))).toBe(false);
   });
 });
