@@ -1,0 +1,331 @@
+[
+  {
+    "id": "ra-003",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Photosynthesis is the process by which green plants convert light energy into chemical energy stored in sugars. Chlorophyll, a pigment that absorbs mainly red and blue wavelengths, sits within tiny structures called chloroplasts, and it is the reflection of unused green light that gives most leaves their familiar colour. Oxygen, released as a waste product, sustains most animal life."
+  },
+  {
+    "id": "ra-004",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Vaccination works by presenting the immune system with a harmless version or fragment of a pathogen, allowing the body to rehearse its defence before any genuine infection occurs. Memory cells produced during this rehearsal can persist for years, and when enough members of a community are protected, the circulation of the disease, which depends on reaching susceptible hosts, is interrupted."
+  },
+  {
+    "id": "ra-005",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Coral reefs depend on a partnership between coral animals and microscopic algae living within their tissues. When ocean temperatures remain unusually high for several weeks, the corals expel these algae, losing both their colour and their main source of nutrition. If the water cools in time, the reef may recover, but repeated bleaching events leave little opportunity for regeneration."
+  },
+  {
+    "id": "ra-006",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Modern computers rely on billions of transistors, tiny switches that either permit or block the flow of electric current. By combining these switches into logic circuits, engineers can perform arithmetic and store information as sequences of ones and zeros. As manufacturers have shrunk transistors towards atomic dimensions, however, controlling heat and electrical leakage has become remarkably difficult."
+  },
+  {
+    "id": "ra-007",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Entropy is often described loosely as disorder, although physicists prefer to define it as the number of microscopic arrangements consistent with the observable state of a system. Because isolated systems tend to evolve towards the most probable configurations, which vastly outnumber the orderly ones, entropy almost always increases, and this asymmetry is often invoked to explain the direction of time."
+  },
+  {
+    "id": "ra-008",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "health",
+    "text": "Sleep is not simply a period of rest for the body. During the night, the brain moves through several stages, and some of these appear to help us store new memories and remove waste from nerve tissue. People who regularly sleep too little often find it harder to concentrate, control their mood and resist infections."
+  },
+  {
+    "id": "ra-009",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "environment",
+    "text": "Recycling reduces the amount of waste sent to landfill, but it is not without costs. Materials must be collected, sorted, cleaned and transported before they can be processed, and each stage uses energy. For this reason, many environmental groups argue that reducing consumption and reusing everyday items, such as bags and bottles, should come before recycling."
+  },
+  {
+    "id": "ra-010",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "technology",
+    "text": "Satellite navigation allows a phone or car to work out its position almost anywhere on the planet. The receiver listens for signals from several satellites, each of which sends the exact time it transmitted its message. By comparing how long the different signals took to arrive, the device can calculate its distance from each satellite and therefore its location."
+  },
+  {
+    "id": "ra-011",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "science",
+    "text": "Earthquakes occur when stress builds up along faults, the cracks where large sections of the crust meet. When the rocks finally slip, energy travels outwards as seismic waves, which scientists record with sensitive instruments called seismometers. By comparing the arrival times of these waves at different stations, researchers can locate where the earthquake began."
+  },
+  {
+    "id": "ra-012",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "health",
+    "text": "Antimicrobial resistance arises through a straightforward evolutionary mechanism. Whenever an antibiotic is administered, susceptible bacteria perish while variants possessing a protective mutation survive and proliferate, so the indiscriminate prescription of these drugs, particularly for viral illnesses on which they have no effect, accelerates the selection of strains that conventional treatments can no longer eradicate."
+  },
+  {
+    "id": "ra-013",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "A keystone species exerts an influence on its ecosystem out of all proportion to its abundance. When sea otters, which prey on sea urchins, were hunted almost to extinction along certain coastlines, unchecked urchin populations devoured the kelp forests, and the subsequent collapse of habitat showed how the removal of a single predator can reverberate through an entire food web."
+  },
+  {
+    "id": "ra-014",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "Machine learning systems infer patterns from historical data rather than following explicitly programmed rules. Consequently, any prejudice embedded in the records on which they are trained, whether in past hiring decisions or in lending practices, may be reproduced and even amplified, and because the reasoning of complex models is often opaque, such distortions can prove difficult to detect or contest."
+  },
+  {
+    "id": "ra-015",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "The periodic table arranges the chemical elements according to their atomic number, which is the count of protons in each nucleus. Elements that appear in the same vertical column, known as a group, tend to share chemical properties, because the arrangement of their outermost electrons, which governs how atoms bond with one another, follows a repeating pattern."
+  },
+  {
+    "id": "ra-016",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "The placebo effect refers to genuine improvements in symptoms that follow a treatment with no active ingredient. Expectation appears to play a central role, since patients who believe they are receiving effective care may experience measurable changes in pain perception. For this reason, clinical trials usually compare a new medicine against an inactive substitute rather than against no treatment."
+  },
+  {
+    "id": "ra-017",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Topsoil forms extraordinarily slowly, sometimes requiring centuries to accumulate a few centimetres, yet it can be stripped away within a single season. Ploughing, overgrazing and deforestation expose the ground to wind and rain, which carry fertile particles into rivers. Farmers who plant cover crops and leave the remains of harvests on their fields, however, can substantially reduce these losses."
+  },
+  {
+    "id": "ra-018",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Public key cryptography allows two parties who have never met to communicate securely over an open network. Each user possesses a pair of mathematically related keys: one is shared freely, while the other remains private. A message encrypted with the public key can only be decrypted with its private counterpart, which is why online banking depends on this technique."
+  },
+  {
+    "id": "ra-019",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Epigenetics investigates heritable changes in gene activity that occur without any alteration to the underlying genetic sequence. Chemical tags attached to genetic material can silence or activate particular genes, and the possibility that such modifications, acquired in response to environmental conditions, might occasionally be transmitted to offspring remains a contentious area of research."
+  },
+  {
+    "id": "ra-020",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Regular aerobic exercise strengthens the heart muscle, allowing it to pump a larger volume of blood with each contraction. Over time, the resting heart rate tends to fall, and blood vessels become more flexible. Physical activity, which also improves the response of the body to insulin, is therefore recommended as a safeguard against several chronic conditions."
+  },
+  {
+    "id": "ra-021",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Cities are frequently several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island. Asphalt, concrete and dark roofing absorb solar radiation during the day and release it slowly after sunset, while the scarcity of vegetation limits cooling through evaporation. Planting street trees and installing reflective surfaces are among the most effective remedies."
+  },
+  {
+    "id": "ra-022",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Rechargeable batteries store energy by moving charged particles between two electrodes. During charging, an external current drives these ions into one electrode, and when the battery powers a device, they flow back again, releasing energy. Each cycle causes minor structural damage, which explains why the capacity of a laptop battery gradually diminishes over several years of use."
+  },
+  {
+    "id": "ra-023",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Refraction occurs when light passes from one transparent medium into another and changes speed, bending as it crosses the boundary. This phenomenon explains why a straw standing in a glass of water appears broken at the surface. Lenses in cameras, microscopes and spectacles exploit the same principle, curving their surfaces precisely so that rays converge on a single point."
+  },
+  {
+    "id": "ra-024",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "health",
+    "text": "The human gut harbours a vast community of microorganisms whose collective metabolic activity rivals that of an organ. These microbes ferment dietary fibre that our own enzymes cannot digest, yielding compounds that nourish the intestinal lining, and researchers are investigating whether disturbances to this delicate ecosystem, provoked by diet or medication, contribute to inflammatory and metabolic disorders."
+  },
+  {
+    "id": "ra-025",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "A substantial share of the carbon dioxide released by human activity dissolves into the oceans, where it forms carbonic acid and gradually makes seawater more acidic. This chemical shift reduces the availability of carbonate ions, which molluscs, corals and certain plankton require to construct their shells, so organisms at the foundation of marine food chains may find calcification increasingly costly."
+  },
+  {
+    "id": "ra-026",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "Additive manufacturing constructs objects layer by layer from a digital design, inverting the logic of conventional machining, which removes material from a solid block. Because geometric complexity adds little expense, engineers can fabricate lattice structures and internal channels that would otherwise be impossible, although the mechanical properties of printed components, particularly their resistance to fatigue, still require rigorous verification."
+  },
+  {
+    "id": "ra-027",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Astronomers can determine the chemical composition of distant stars without ever collecting a sample. When starlight is spread into a spectrum, dark lines appear at particular wavelengths, and each line corresponds to an element in the outer layers of the star that has absorbed light of that exact energy. Spectroscopy therefore transformed astronomy into an analytical discipline."
+  },
+  {
+    "id": "ra-028",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "health",
+    "text": "Water makes up a large part of the human body, and even mild dehydration can cause headaches, tiredness and difficulty concentrating. Most healthy adults get enough fluid from ordinary drinks and food, but needs rise during hot weather, illness or hard exercise. Thirst, which develops gradually, is usually a reliable signal that the body requires more water."
+  },
+  {
+    "id": "ra-029",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "environment",
+    "text": "Many of the fruits and vegetables we eat depend on insects to carry pollen from one flower to another. Bees are the best known pollinators, but butterflies, moths, beetles and flies also play an important role. Habitat loss, pesticides and disease have reduced insect numbers in many regions, which could affect both wild plants and farm harvests."
+  },
+  {
+    "id": "ra-030",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "Optical fibres transmit information as pulses of light through strands of glass thinner than a human hair. The light remains trapped inside the core because of total internal reflection, which occurs when it strikes the boundary at a sufficiently shallow angle. Since these signals weaken very little over long distances, fibres now carry most international data traffic."
+  },
+  {
+    "id": "ra-031",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "A hypothesis acquires scientific standing not because it can be confirmed but because it could, in principle, be refuted by observation. Theories that accommodate every conceivable outcome, however persuasive they may appear, are consequently regarded with suspicion, since an explanation that forbids nothing offers no genuine prediction against which the evidence might be tested."
+  },
+  {
+    "id": "ra-032",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Epidemiology investigates how diseases are distributed across populations and which factors influence their spread. Rather than treating individual patients, epidemiologists analyse patterns in large groups, comparing those who become ill with those who remain healthy. Their findings, which frequently reveal associations invisible within a single clinic, shape public policy on matters ranging from sanitation to tobacco control."
+  },
+  {
+    "id": "ra-033",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Invasive species are organisms introduced, deliberately or accidentally, into regions where they did not evolve. Freed from the predators and diseases that restrained them at home, some multiply rapidly and outcompete native wildlife for food and space. Island ecosystems, which have often developed in prolonged isolation, are especially vulnerable, and eradication programmes there can be costly and controversial."
+  },
+  {
+    "id": "ra-034",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "technology",
+    "text": "Most smartphone screens detect touch by measuring tiny changes in an electrical field. The human body conducts electricity, so when a finger approaches the glass, it alters the charge stored at that point. The processor notices this change, works out exactly where it happened and responds, which is why ordinary gloves usually stop the screen from working."
+  },
+  {
+    "id": "ra-035",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "science",
+    "text": "Every magnet has two poles, usually called north and south. Opposite poles attract each other, while similar poles push apart. The planet itself behaves like an enormous magnet, which is why the needle of a compass, balanced so that it can turn freely, points roughly towards the north and has guided travellers for centuries."
+  },
+  {
+    "id": "ra-036",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "health",
+    "text": "Acute stress triggers a cascade of hormonal signals that mobilise energy, sharpen attention and temporarily suppress functions such as digestion. This response is adaptive in the short term, yet when it is activated persistently, as can happen under prolonged financial or occupational pressure, elevated cortisol may impair immunity, disrupt sleep and contribute to the gradual deterioration of cardiovascular health."
+  },
+  {
+    "id": "ra-037",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "Albedo, the proportion of incoming sunlight that a surface reflects, plays a disproportionate role in polar climates. Fresh snow reflects most radiation, whereas open water absorbs the majority of it, so the retreat of sea ice, by exposing darker ocean that warms and melts further ice, establishes a feedback loop that reinforces itself and amplifies warming at high latitudes."
+  },
+  {
+    "id": "ra-038",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "The apparent weightlessness of cloud computing obscures a profoundly material infrastructure. Every stored photograph and streamed film resides in data centres that consume substantial quantities of electricity and water, the latter used for cooling, and as demand escalates, operators face mounting pressure to locate facilities near renewable energy sources and to recover the waste heat they inevitably generate."
+  },
+  {
+    "id": "ra-039",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Catalysts accelerate chemical reactions without being consumed by them. They work by offering an alternative pathway that requires less activation energy, so a greater proportion of colliding molecules possess enough energy to react. In living organisms, specialised proteins known as enzymes perform this role with remarkable precision, each one typically binding only to a particular molecule."
+  },
+  {
+    "id": "ra-040",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Prolonged exposure to loud noise can permanently damage the delicate hair cells inside the inner ear, which convert vibrations into electrical signals for the brain. Unlike many other cells, these sensory receptors do not regenerate once destroyed. Consequently, audiologists recommend limiting the volume of personal listening devices and wearing protective equipment in noisy workplaces."
+  },
+  {
+    "id": "ra-041",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Large dams provide electricity, irrigation and protection from floods, but they fundamentally alter the rivers they obstruct. Sediment that would naturally nourish downstream deltas becomes trapped in reservoirs, and migratory fish may be prevented from reaching their spawning grounds. Engineers increasingly install fish passages and plan controlled releases of water, which imitate seasonal floods, to soften these impacts."
+  },
+  {
+    "id": "ra-042",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "technology",
+    "text": "An algorithm is a precise sequence of instructions for solving a problem, and its efficiency often matters more than the speed of the hardware running it. Sorting a large list by repeatedly comparing every possible pair, for example, becomes impractical as the list grows, whereas more economical methods, which divide the task into smaller parts, finish dramatically faster."
+  },
+  {
+    "id": "ra-043",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "science",
+    "text": "Convergent evolution describes the independent emergence of similar traits in lineages that are only distantly related. The streamlined bodies of dolphins and sharks, for instance, arose separately, because the demands of moving rapidly through water, which penalise drag regardless of ancestry, favoured comparable solutions. Such parallels reveal how physical constraints can channel natural selection."
+  },
+  {
+    "id": "ra-044",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "health",
+    "text": "Accurate diagnosis depends on more than sophisticated laboratory equipment. A physician must interpret test results in the context of the history, symptoms and circumstances of each patient, because the same abnormal reading may be trivial in one individual and alarming in another. Diagnostic reasoning, which combines probability with clinical experience, develops gradually throughout a medical career."
+  },
+  {
+    "id": "ra-045",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "environment",
+    "text": "Rewilding seeks to restore ecosystems that sustain themselves by reintroducing absent species and then largely withdrawing human management. Proponents contend that grazing, predation and flooding generate habitats more heterogeneous than any conservation plan could design, although critics caution that reintroduced animals, particularly large carnivores, may provoke legitimate conflict with communities whose livelihoods share the same landscape."
+  },
+  {
+    "id": "ra-046",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "technology",
+    "text": "The most sophisticated technical defences can be undermined by a single persuasive message. Social engineering exploits trust, urgency and deference to authority rather than flaws in software, inducing employees to disclose passwords or authorise fraudulent payments, and organisations have therefore come to regard security awareness, cultivated through regular and realistic training, as no less indispensable than firewalls."
+  },
+  {
+    "id": "ra-047",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "The Doppler effect explains why the pitch of a passing siren seems to fall abruptly as the vehicle moves away. Sound waves ahead of a moving source are compressed, which raises their frequency, while those behind it are stretched. Astronomers apply the identical principle to light, measuring how far the spectra of galaxies have shifted towards longer wavelengths."
+  },
+  {
+    "id": "ra-048",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "health",
+    "text": "Pharmacogenomics examines how inherited variation influences the response of an individual to medication. Two patients prescribed an identical dose may metabolise the drug at strikingly different rates, so that one experiences toxic side effects while the other derives little therapeutic benefit. Tailoring prescriptions to genetic profiles, though still constrained by cost and incomplete evidence, promises considerably more precise treatment."
+  },
+  {
+    "id": "ra-049",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Artificial lighting has transformed the night across much of the inhabited world. Migratory birds that navigate by the stars can become disoriented near brightly illuminated buildings, and newly hatched turtles, which instinctively crawl towards the brightest horizon, may wander inland instead of reaching the sea. Shielded fixtures and warmer colours of light can reduce these effects considerably."
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "ra-050",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "Inflation erodes the purchasing power of savings, but its effects are rarely distributed evenly across a population. Households that hold most of their wealth in cash suffer quietly, while borrowers whose debts are fixed in nominal terms may actually benefit, which is why economists describe moderate inflation as a hidden transfer between creditors and debtors."
+  },
+  {
+    "id": "ra-051",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "The Silk Road was never a single route but a shifting network of caravan trails linking China with the Mediterranean world. Along these paths travelled not only silk and spices but also religions, technologies and diseases, so that the exchange of ideas proved at least as consequential as the exchange of goods."
+  },
+  {
+    "id": "ra-052",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Formative assessment differs from traditional examinations in its purpose rather than its format. Instead of simply ranking students at the end of a course, it provides continuous feedback that teachers and learners can act upon immediately, and research consistently suggests that this kind of responsive evaluation produces larger gains in achievement than grading alone."
+  },
+  {
+    "id": "ra-053",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Urbanisation has reshaped family structures in many parts of the world. As young adults migrate to cities in search of employment, extended households that once spanned three generations are giving way to smaller nuclear units, a shift that brings greater personal independence but can leave elderly relatives without the daily support they traditionally received."
+  },
+  {
+    "id": "ra-054",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Impressionist painters rejected the polished finish favoured by official academies. Working outdoors, they tried to capture the fleeting effects of light and atmosphere with quick, visible brushstrokes, and although early critics dismissed their canvases as unfinished sketches, the movement eventually transformed the way audiences understood the purpose of painting itself."
+  },
+  {
+    "id": "ra-055",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "economics",
+    "text": "A market is said to be competitive when no single seller can set the price on its own. If one baker charges far more than the others, customers simply walk to the next shop. This pressure keeps prices close to the cost of production and rewards firms that find cheaper ways of working."
+  },
+  {
+    "id": "ra-056",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "history",
+    "text": "The ancient Egyptians depended almost entirely on the River Nile. Each year the river flooded its banks and left behind a layer of rich black soil. Farmers planted their crops as the water fell away, and the success of the harvest decided whether the kingdom would enjoy plenty or suffer hunger."
+  },
+  {
+    "id": "ra-057",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "education",
+    "text": "Learning a second language is usually easier for young children than for adults. Children are less afraid of making mistakes and often copy new sounds without effort. Adults, however, have important advantages of their own, such as a larger vocabulary in their first language and a better understanding of grammar."
+  },
+  {
+    "id": "ra-058",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "society",
+    "text": "Volunteering brings benefits to both the community and the volunteer. Local charities depend on people who give their time freely to run events, visit lonely neighbours or clean public spaces. In return, volunteers often report feeling happier and more connected, and they sometimes gain experience that helps them find paid work."
+  },
+  {
+    "id": "ra-059",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "arts",
+    "text": "A symphony orchestra is usually divided into four main families of instruments. The strings form the largest group, while the woodwind, brass and percussion sections add colour and power. The conductor stands in front of the musicians and guides them so that they play together at the right speed and volume."
+  },
+  {
+    "id": "ra-060",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Comparative advantage remains one of the least intuitive propositions in economic theory. Even a nation that produces every commodity more efficiently than its neighbours can gain from trade, provided it specialises in those goods whose relative cost is lowest, an argument that, despite its apparent abstraction, underpins much of the modern case for open markets."
+  },
+  {
+    "id": "ra-061",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "The Industrial Revolution transformed not merely the means of production but the very rhythm of daily existence. Workers who had once organised their labour around daylight and the agricultural calendar found themselves governed by the factory bell, a discipline that historians regard as foundational to the modern, and peculiarly rigid, conception of time."
+  },
+  {
+    "id": "ra-062",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "education",
+    "text": "Proponents of constructivist pedagogy maintain that knowledge cannot be transmitted intact from teacher to pupil but must instead be actively assembled by the learner. Critics counter that novices, lacking the conceptual frameworks that experts take for granted, benefit considerably from explicit instruction, and this disagreement continues to animate debates about curriculum design."
+  },
+  {
+    "id": "ra-063",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "society",
+    "text": "Sociologists distinguish between social capital that bonds members of a homogeneous group and capital that bridges otherwise disconnected communities. Although tightly knit networks provide indispensable mutual support, bonding without bridging may entrench suspicion of outsiders, which suggests that cohesive societies need institutions designed to foster contact across lines of class and ethnicity."
+  },
+  {
+    "id": "ra-064",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "Architecture occupies an ambiguous position among the arts because its aesthetic ambitions are perpetually constrained by practical necessity. A building must shelter its occupants, withstand the weather and satisfy a budget, yet the most celebrated structures transcend these obligations, persuading us that utility and beauty, far from being antagonists, can reinforce one another."
+  },
+  {
+    "id": "ra-065",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "Central banks influence the economy chiefly by adjusting the interest rate at which commercial lenders borrow. When rates rise, mortgages and business loans become more expensive, spending slows, and inflationary pressure gradually eases. The difficulty lies in timing, because the consequences of any decision may not become visible for many months."
+  },
+  {
+    "id": "ra-066",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "Medieval monasteries served as far more than places of worship. Monks copied manuscripts, cultivated extensive estates, cared for the sick and offered shelter to travellers, so that a wealthy and well managed abbey often functioned as the economic and intellectual centre of its region for several centuries."
+  },
+  {
+    "id": "ra-067",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Universities in medieval Europe began as associations of teachers and students who governed their own affairs, rather than as institutions founded by rulers. Their curriculum centred on grammar, logic and rhetoric, followed by advanced study in law, medicine or theology, and the degrees they awarded gradually gained recognition far beyond the cities in which they were granted."
+  },
+  {
+    "id": "ra-068",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Demographers describe a demographic transition through which societies move from high birth and death rates to low ones. Death rates usually fall first, owing to improvements in sanitation and medicine, and because fertility declines only later, populations expand rapidly during the intervening period before eventually stabilising."
+  },
+  {
+    "id": "ra-069",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Photography was initially regarded by many critics as a mechanical process incapable of genuine artistry. Because the camera appeared to record whatever was placed before it, photographers had to demonstrate that framing, timing and the manipulation of light involved deliberate choices, and only gradually did museums begin to collect photographs alongside paintings and sculpture."
+  },
+  {
+    "id": "ra-070",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "Behavioural economists have challenged the assumption that consumers always act in their own rational interest. People frequently overvalue what they already own, postpone decisions that would clearly benefit them, and react more strongly to potential losses than to equivalent gains. Such tendencies help explain why automatic enrolment in pension schemes tends to raise participation."
+  },
+  {
+    "id": "ra-071",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "Roman engineers built aqueducts that carried fresh water across valleys and through hills for considerable distances. Relying on a gentle and remarkably consistent gradient, these structures supplied public baths, fountains and private households, and several of them, repaired and adapted over the centuries, continued to serve their cities long after the empire itself had collapsed."
+  },
+  {
+    "id": "ra-072",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Spaced repetition exploits a feature of human memory that psychologists have documented extensively. Information reviewed at gradually increasing intervals is retained far longer than material studied intensively in a single session, which is why students who distribute their revision across several weeks typically outperform those who rely on a final, exhausting night of preparation."
+  },
+  {
+    "id": "ra-073",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Public libraries occupy an unusual position in civic life. They are among the few indoor spaces where anyone may remain for hours without being expected to purchase anything, and for that reason they have quietly evolved into places where job seekers, students and isolated older residents find not only information but also companionship."
+  },
+  {
+    "id": "ra-074",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Traditional storytelling relied heavily on repetition, rhythm and formulaic phrases. These devices were not signs of limited imagination but practical aids to memory, allowing performers to recite lengthy epics without a written text, and they also helped listeners, who heard the story only once, to follow its structure and anticipate its turning points."
+  },
+  {
+    "id": "ra-075",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Externalities arise whenever a transaction imposes costs or confers benefits on parties who played no part in it. A factory that discharges effluent into a river, for instance, shifts part of its production cost onto communities downstream, and unless regulation or taxation intervenes, the market price of its output will systematically understate the true social cost."
+  },
+  {
+    "id": "ra-076",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "Historians of the Black Death increasingly emphasise its paradoxical consequences. By drastically reducing the labouring population, the pandemic strengthened the bargaining position of surviving peasants, who could demand higher wages or abandon oppressive landlords altogether, thereby accelerating the decline of a feudal order that had seemed, only a generation earlier, virtually unassailable."
+  },
+  {
+    "id": "ra-077",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "education",
+    "text": "The hidden curriculum refers to the norms and values that schools transmit implicitly rather than through formal instruction. Punctuality, deference to authority and the acceptance of hierarchical evaluation are rarely taught as subjects, yet sociologists argue that pupils absorb them so thoroughly that the classroom functions, in effect, as a rehearsal for the disciplines of adult employment."
+  },
+  {
+    "id": "ra-078",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "society",
+    "text": "The concept of meritocracy, popularised by a work of satire, has come to be embraced as an unambiguous ideal. Critics observe, however, that when success is attributed entirely to individual talent and effort, those who fail may be judged deserving of their circumstances, as though inherited advantage exerted no profound influence at all."
+  },
+  {
+    "id": "ra-079",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "Minimalist composers deliberately constrained their musical material to a handful of repeated patterns that shift almost imperceptibly over time. Listeners accustomed to dramatic contrast sometimes find the effect monotonous, yet others describe a hypnotic absorption in which attention is drawn towards subtle variations of texture and phase that a more eventful composition would obscure."
+  },
+  {
+    "id": "ra-080",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "economics",
+    "text": "Supply and demand explain why the price of fresh fruit changes with the seasons. In summer, when farmers harvest large quantities, shops have plenty to sell and prices fall. During winter, the fruit must be stored or imported from distant regions, so the cost rises and buyers often choose cheaper alternatives."
+  },
+  {
+    "id": "ra-081",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "Before the electric telegraph, information could travel no faster than the horse or the sailing ship that carried it. A diplomatic dispatch crossing an ocean might take several weeks, so ambassadors often acted on instructions that were already obsolete. Once submarine cables were laid, the same distance could be bridged within minutes, transforming commerce, journalism and statecraft alike."
+  },
+  {
+    "id": "ra-082",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Collaborative projects have become a prominent feature of many classrooms. Rather than receiving information passively, pupils negotiate responsibilities, investigate open questions and present their conclusions to an audience, developing communication skills that employers prize. Sceptics caution, however, that without careful structuring, the most confident students may dominate while quieter classmates contribute very little."
+  },
+  {
+    "id": "ra-083",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Remote working has altered the geography of employment for many professionals. Eliminating the daily commute grants employees considerable flexibility, yet the arrangement carries less obvious costs, since newcomers who never share an office with experienced colleagues may miss the informal conversations through which organisational knowledge has traditionally been absorbed."
+  },
+  {
+    "id": "ra-084",
+    "type": "read-aloud",
+    "difficulty": "B2",
+    "topic": "arts",
+    "text": "Many towns now invite artists to paint large murals on the walls of old buildings. These colourful pictures often tell the history of the local area or celebrate the people who live there. Visitors come to photograph them, and residents say that the murals make their streets feel brighter and safer."
+  },
+  {
+    "id": "ra-085",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "Microfinance emerged from the observation that many poor entrepreneurs were excluded from conventional banking because they lacked collateral. By lending small sums to groups whose members shared responsibility for repayment, early programmes showed that the very poor could be reliable borrowers, although later evaluations suggested that the effect on household income was more modest than once hoped."
+  },
+  {
+    "id": "ra-086",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "The Renaissance is often portrayed as a sudden rebirth of classical learning, yet its roots reached deep into the preceding centuries. Scholars in many cities had preserved and translated ancient texts long before the fifteenth century, and the movement owed much of its vitality to wealthy merchant families who competed to sponsor artists and philosophers."
+  },
+  {
+    "id": "ra-087",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "education",
+    "text": "Literacy rates rose dramatically during the nineteenth century as many countries introduced compulsory schooling. Governments justified the expense by arguing that an educated population would be more productive and more loyal, although reformers often emphasised a different benefit, namely that reading allowed ordinary citizens to participate more fully in political life."
+  },
+  {
+    "id": "ra-088",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "society",
+    "text": "Rumours spread through communities in patterns that closely resemble the transmission of infectious disease. Each person who passes on a story increases the number of potential carriers, and because people tend to share information that confirms their existing beliefs, inaccurate claims can circulate widely long before any reliable correction reaches the same audience."
+  },
+  {
+    "id": "ra-089",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Theatre in ancient Athens was a civic rather than a commercial undertaking. Plays were performed during religious festivals before thousands of citizens, wealthy individuals were expected to finance the productions as a public duty, and the tragedies staged on these occasions frequently explored questions of justice and authority that the democratic assembly itself was debating."
+  },
+  {
+    "id": "ra-090",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Monopolistic firms, unconstrained by rivals, can restrict output and charge prices well above marginal cost. Yet economists remain divided over how harshly such dominance should be treated, since the prospect of temporary monopoly profits, granted through patents, for example, may be precisely what motivates the costly research on which technological progress ultimately depends."
+  },
+  {
+    "id": "ra-091",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "history",
+    "text": "Decolonisation in the twentieth century rarely followed a single trajectory. In some territories independence was negotiated through constitutional conferences, while elsewhere it emerged only after prolonged armed struggle, and the borders inherited from colonial administrators, frequently drawn with scant regard for linguistic or ethnic realities, continued to shape political conflict for decades afterwards."
+  },
+  {
+    "id": "ra-092",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "education",
+    "text": "Metacognition, the capacity to monitor and regulate thinking itself, is increasingly recognised as a decisive predictor of academic success. Students who habitually ask whether they have genuinely understood a passage, and who adjust their strategies when comprehension falters, tend to outperform peers of comparable intelligence who lack such reflective habits."
+  },
+  {
+    "id": "ra-093",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "society",
+    "text": "Anthropologists have long observed that gift exchange creates obligations as binding as any formal contract. A present that cannot be reciprocated may humiliate rather than gratify its recipient, and in many societies the ceremonial circulation of valuables serves less to transfer wealth than to establish, affirm and occasionally contest the relative standing of participating households."
+  },
+  {
+    "id": "ra-094",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "arts",
+    "text": "Art historians increasingly question the notion of the solitary genius. Workshops in many periods were collaborative enterprises in which assistants prepared pigments, painted backgrounds and sometimes completed entire figures, so that attributing a canvas exclusively to the master whose name it bears may reflect the priorities of the modern art market more than historical practice."
+  },
+  {
+    "id": "ra-095",
+    "type": "read-aloud",
+    "difficulty": "C2",
+    "topic": "economics",
+    "text": "Productivity, the quantity of output generated per hour of labour, is widely regarded as the principal determinant of long term living standards. Wages can rise sustainably only when workers produce more value, which is why governments invest heavily in infrastructure, education and research, hoping to enlarge the productive capacity of the entire economy."
+  }
+]
