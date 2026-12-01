@@ -1,0 +1,381 @@
+{
+  "formatVersion": "post-2025-08-07",
+  "source": "Project research report, from the Pearson Score Guide 2026 and Pearson test-format pages",
+  "test": {
+    "scoredItemTypes": 22,
+    "totalQuestions": { "min": 65, "max": 75 },
+    "approxMinutes": 120,
+    "maxMinutes": 135,
+    "scoreScale": { "min": 10, "max": 90 }
+  },
+  "parts": [
+    { "id": "speaking-writing", "name": "Part 1: Speaking & Writing", "minutes": { "min": 76, "max": 84 }, "timer": "per-item" },
+    { "id": "reading", "name": "Part 2: Reading", "minutes": { "min": 23, "max": 30 }, "timer": "shared" },
+    { "id": "listening", "name": "Part 3: Listening", "minutes": { "min": 31, "max": 39 }, "timer": "shared", "note": "Summarize Spoken Text runs on its own 10-minute timer, outside the shared section timer." }
+  ],
+  "items": [
+    {
+      "id": "personal-introduction", "number": 0, "name": "Personal Introduction", "abbr": "PI", "part": "speaking-writing",
+      "countPerMock": { "min": 1, "max": 1 },
+      "input": { "kind": "prompt" },
+      "prep": { "kind": "fixed", "seconds": 25, "starts": "on-load" },
+      "response": { "kind": "record", "maxSeconds": 30 },
+      "recording": { "tone": true, "silenceCutoffSeconds": 3, "silenceRule": "general" },
+      "interaction": "speak", "notes": false,
+      "skills": [],
+      "scoring": { "method": "unscored", "traits": [], "rawMax": 0, "zeroTriggers": [] }
+    },
+    {
+      "id": "read-aloud", "number": 1, "name": "Read Aloud", "abbr": "RA", "part": "speaking-writing",
+      "countPerMock": { "min": 6, "max": 7 },
+      "input": { "kind": "text", "maxWords": 60 },
+      "prep": { "kind": "by-length", "minSeconds": 30, "maxSeconds": 40 },
+      "response": { "kind": "record", "maxSeconds": null, "note": "Varies with text length; Pearson gives no formula (config)." },
+      "recording": { "tone": true, "silenceCutoffSeconds": 3, "silenceRule": "general" },
+      "interaction": "speak", "notes": false,
+      "skills": ["speaking"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": null, "humanReviewed": false, "note": "Varies with passage length; each replaced, omitted or inserted word is 1 error. Pearson gives no formula for the maximum (config)." },
+          { "id": "pronunciation", "max": 5, "humanReviewed": false },
+          { "id": "oral-fluency", "max": 5, "humanReviewed": false }
+        ],
+        "rawMax": null, "rawMaxBasis": "content maximum (varies) + 10",
+        "gateTraits": ["content"],
+        "zeroTriggers": ["Content 0 means the item scores 0"]
+      }
+    },
+    {
+      "id": "repeat-sentence", "number": 2, "name": "Repeat Sentence", "abbr": "RS", "part": "speaking-writing",
+      "countPerMock": { "min": 10, "max": 12 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 3, "max": 9 } },
+      "prep": { "kind": "none" },
+      "response": { "kind": "record", "maxSeconds": 15 },
+      "recording": { "tone": true, "silenceCutoffSeconds": 3, "silenceRule": "general" },
+      "interaction": "speak", "notes": false,
+      "skills": ["listening", "speaking"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": 3, "humanReviewed": false, "note": "3 = all words in sequence; 2 = at least 50%; 1 = under 50%; 0 = almost nothing. Hesitations and pauses are ignored for Content." },
+          { "id": "pronunciation", "max": 5, "humanReviewed": false },
+          { "id": "oral-fluency", "max": 5, "humanReviewed": false }
+        ],
+        "rawMax": 13,
+        "gateTraits": ["content"],
+        "zeroTriggers": ["Content 0 means the item scores 0"]
+      }
+    },
+    {
+      "id": "describe-image", "number": 3, "name": "Describe Image", "abbr": "DI", "part": "speaking-writing",
+      "countPerMock": { "min": 5, "max": 6 },
+      "input": { "kind": "image" },
+      "prep": { "kind": "fixed", "seconds": 25, "starts": "on-load" },
+      "response": { "kind": "record", "maxSeconds": 40 },
+      "recording": { "tone": true, "silenceCutoffSeconds": 3, "silenceRule": "general" },
+      "interaction": "speak", "notes": false,
+      "skills": ["speaking"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": 6, "humanReviewed": true },
+          { "id": "pronunciation", "max": 5, "humanReviewed": false },
+          { "id": "oral-fluency", "max": 5, "humanReviewed": false }
+        ],
+        "rawMax": 16,
+        "gateTraits": ["content"],
+        "zeroTriggers": ["Content 0, including significant memorised material"]
+      }
+    },
+    {
+      "id": "retell-lecture", "number": 4, "name": "Re-tell Lecture", "abbr": "RL", "part": "speaking-writing",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 0, "max": 90 }, "imageLeadSeconds": 3 },
+      "prep": { "kind": "fixed", "seconds": 10, "starts": "after-audio" },
+      "response": { "kind": "record", "maxSeconds": 40 },
+      "recording": { "tone": true, "silenceCutoffSeconds": 3, "silenceRule": "general" },
+      "interaction": "speak", "notes": true,
+      "skills": ["listening", "speaking"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": 6, "humanReviewed": true },
+          { "id": "pronunciation", "max": 5, "humanReviewed": false },
+          { "id": "oral-fluency", "max": 5, "humanReviewed": false }
+        ],
+        "rawMax": 16,
+        "gateTraits": ["content"],
+        "zeroTriggers": ["Content 0, including memorised material"]
+      }
+    },
+    {
+      "id": "answer-short-question", "number": 5, "name": "Answer Short Question", "abbr": "ASQ", "part": "speaking-writing",
+      "countPerMock": { "min": 5, "max": 6 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 3, "max": 9 }, "optionalImage": true },
+      "prep": { "kind": "none" },
+      "response": { "kind": "record", "maxSeconds": 10 },
+      "recording": { "tone": false, "silenceCutoffSeconds": 3, "silenceRule": "confirmed" },
+      "interaction": "speak", "notes": false,
+      "skills": ["listening"],
+      "scoring": {
+        "method": "single-answer",
+        "traits": [{ "id": "vocabulary", "max": 1, "humanReviewed": false }],
+        "rawMax": 1,
+        "zeroTriggers": ["Wrong or inappropriate word"]
+      }
+    },
+    {
+      "id": "summarize-group-discussion", "number": 6, "name": "Summarize Group Discussion", "abbr": "SGD", "part": "speaking-writing",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 0, "max": 180 }, "speakers": 3 },
+      "prep": { "kind": "fixed", "seconds": 10, "starts": "after-audio" },
+      "response": { "kind": "record", "maxSeconds": 120 },
+      "recording": { "tone": true, "silenceCutoffSeconds": 3, "silenceRule": "unconfirmed" },
+      "interaction": "speak", "notes": true,
+      "skills": ["listening", "speaking"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": 6, "humanReviewed": true },
+          { "id": "pronunciation", "max": 5, "humanReviewed": false },
+          { "id": "oral-fluency", "max": 5, "humanReviewed": false }
+        ],
+        "rawMax": 16,
+        "gateTraits": ["content"],
+        "zeroTriggers": ["Content 0, including memorised material"]
+      }
+    },
+    {
+      "id": "respond-to-situation", "number": 7, "name": "Respond to a Situation", "abbr": "RTS", "part": "speaking-writing",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "audio+text", "maxWords": 60 },
+      "prep": { "kind": "fixed", "seconds": 10, "starts": "after-audio", "note": "Pearson does not say when the 10 s starts (config; default after audio)." },
+      "response": { "kind": "record", "maxSeconds": 40 },
+      "recording": { "tone": true, "silenceCutoffSeconds": 3, "silenceRule": "unconfirmed" },
+      "interaction": "speak", "notes": true,
+      "skills": ["speaking"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": 6, "humanReviewed": true },
+          { "id": "pronunciation", "max": 5, "humanReviewed": false },
+          { "id": "oral-fluency", "max": 5, "humanReviewed": false }
+        ],
+        "rawMax": 16,
+        "gateTraits": ["content"],
+        "zeroTriggers": ["Content 0, including memorised material"]
+      }
+    },
+    {
+      "id": "summarize-written-text", "number": 8, "name": "Summarize Written Text", "abbr": "SWT", "part": "speaking-writing",
+      "countPerMock": { "min": 2, "max": 2 },
+      "input": { "kind": "text", "maxWords": 300 },
+      "prep": { "kind": "none" },
+      "response": { "kind": "item-timer", "seconds": 600 },
+      "interaction": "type", "notes": true,
+      "skills": ["reading", "writing"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": 4, "humanReviewed": true },
+          { "id": "form", "max": 1, "humanReviewed": false },
+          { "id": "grammar", "max": 2, "humanReviewed": false },
+          { "id": "vocabulary", "max": 2, "humanReviewed": false }
+        ],
+        "rawMax": 9,
+        "gateTraits": ["content", "form"],
+        "form": {
+          "singleSentence": true,
+          "bands": [{ "score": 1, "minWords": 5, "maxWords": 75 }],
+          "zeroIf": ["all-caps"]
+        },
+        "zeroTriggers": ["Content 0", "Form 0: not one sentence, under 5 or over 75 words, or all capitals"]
+      }
+    },
+    {
+      "id": "write-essay", "number": 9, "name": "Write Essay", "abbr": "WE", "part": "speaking-writing",
+      "countPerMock": { "min": 1, "max": 1 },
+      "input": { "kind": "prompt", "note": "Prompt of 2-3 sentences." },
+      "prep": { "kind": "none" },
+      "response": { "kind": "item-timer", "seconds": 1200 },
+      "interaction": "type", "notes": true,
+      "skills": ["writing"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": 6, "humanReviewed": true },
+          { "id": "form", "max": 2, "humanReviewed": false },
+          { "id": "development-structure-coherence", "max": 6, "humanReviewed": true },
+          { "id": "grammar", "max": 2, "humanReviewed": false },
+          { "id": "general-linguistic-range", "max": 6, "humanReviewed": true },
+          { "id": "vocabulary-range", "max": 2, "humanReviewed": false },
+          { "id": "spelling", "max": 2, "humanReviewed": false, "note": "2 = no errors; 1 = one error; 0 = more than one error." }
+        ],
+        "rawMax": 26,
+        "gateTraits": ["content", "form"],
+        "form": {
+          "singleSentence": false,
+          "bands": [
+            { "score": 2, "minWords": 200, "maxWords": 300 },
+            { "score": 1, "minWords": 120, "maxWords": 199 },
+            { "score": 1, "minWords": 301, "maxWords": 380 }
+          ],
+          "zeroIf": ["all-caps", "no-punctuation", "bullets-or-very-short-sentences"]
+        },
+        "zeroTriggers": ["Content 0", "Form 0: under 120 or over 380 words, all capitals, no punctuation, or only bullets / very short sentences"]
+      }
+    },
+    {
+      "id": "fib-dropdown", "number": 10, "name": "Reading & Writing: Fill in the Blanks", "abbr": "FIB-RW", "part": "reading",
+      "countPerMock": { "min": 5, "max": 6 },
+      "input": { "kind": "text", "maxWords": 200 },
+      "prep": { "kind": "none" },
+      "response": { "kind": "section-timer" },
+      "interaction": "dropdown", "notes": true,
+      "skills": ["reading"],
+      "scoring": { "method": "per-blank", "traits": [], "rawMax": null, "rawMaxBasis": "number of blanks", "zeroTriggers": [] }
+    },
+    {
+      "id": "mc-multiple-reading", "number": 11, "name": "Multiple Choice, Multiple Answers (Reading)", "abbr": "MCM-R", "part": "reading",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "text", "maxWords": 350 },
+      "prep": { "kind": "none" },
+      "response": { "kind": "section-timer" },
+      "interaction": "multi-select", "notes": true,
+      "skills": ["reading"],
+      "scoring": { "method": "plus-minus", "traits": [], "rawMax": null, "rawMaxBasis": "number of correct options", "zeroTriggers": ["Each wrong option cancels a correct one; floor 0"] }
+    },
+    {
+      "id": "reorder-paragraphs", "number": 12, "name": "Re-order Paragraphs", "abbr": "RO", "part": "reading",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "text", "maxWords": 110 },
+      "prep": { "kind": "none" },
+      "response": { "kind": "section-timer" },
+      "interaction": "reorder", "notes": true,
+      "skills": ["reading"],
+      "scoring": { "method": "adjacent-pairs", "traits": [], "rawMax": null, "rawMaxBasis": "number of paragraphs - 1", "zeroTriggers": [] }
+    },
+    {
+      "id": "fib-drag-drop", "number": 13, "name": "Reading: Fill in the Blanks", "abbr": "FIB-R", "part": "reading",
+      "countPerMock": { "min": 4, "max": 5 },
+      "input": { "kind": "text", "maxWords": 80 },
+      "prep": { "kind": "none" },
+      "response": { "kind": "section-timer" },
+      "interaction": "drag-drop", "notes": true,
+      "skills": ["reading"],
+      "scoring": { "method": "per-blank", "traits": [], "rawMax": null, "rawMaxBasis": "number of blanks", "zeroTriggers": [] }
+    },
+    {
+      "id": "mc-single-reading", "number": 14, "name": "Multiple Choice, Single Answer (Reading)", "abbr": "MCS-R", "part": "reading",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "text", "maxWords": 110 },
+      "prep": { "kind": "none" },
+      "response": { "kind": "section-timer" },
+      "interaction": "single-select", "notes": true,
+      "skills": ["reading"],
+      "scoring": { "method": "single-answer", "traits": [], "rawMax": 1, "zeroTriggers": ["Wrong answer"] }
+    },
+    {
+      "id": "summarize-spoken-text", "number": 15, "name": "Summarize Spoken Text", "abbr": "SST", "part": "listening",
+      "countPerMock": { "min": 1, "max": 1 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 60, "max": 90 } },
+      "prep": { "kind": "none" },
+      "response": { "kind": "item-timer", "seconds": 600, "note": "10 minutes to listen and write." },
+      "interaction": "type", "notes": true,
+      "skills": ["listening", "writing"],
+      "scoring": {
+        "method": "traits",
+        "traits": [
+          { "id": "content", "max": 4, "humanReviewed": true },
+          { "id": "form", "max": 2, "humanReviewed": false },
+          { "id": "grammar", "max": 2, "humanReviewed": false },
+          { "id": "vocabulary", "max": 2, "humanReviewed": false },
+          { "id": "spelling", "max": 2, "humanReviewed": false, "note": "2 = no errors; 1 = one error; 0 = more than one error." }
+        ],
+        "rawMax": 12,
+        "gateTraits": ["content", "form"],
+        "form": {
+          "singleSentence": false,
+          "bands": [
+            { "score": 2, "minWords": 50, "maxWords": 70 },
+            { "score": 1, "minWords": 40, "maxWords": 49 },
+            { "score": 1, "minWords": 71, "maxWords": 100 }
+          ],
+          "zeroIf": ["all-caps", "no-punctuation", "bullets"]
+        },
+        "zeroTriggers": ["Content 0", "Form 0: under 40 or over 100 words, all capitals, no punctuation, or bullets"]
+      }
+    },
+    {
+      "id": "mc-multiple-listening", "number": 16, "name": "Multiple Choice, Multiple Answers (Listening)", "abbr": "MCM-L", "part": "listening",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 80, "max": 120 } },
+      "prep": { "kind": "fixed", "seconds": 7, "starts": "before-audio" },
+      "response": { "kind": "section-timer" },
+      "interaction": "multi-select", "notes": true,
+      "skills": ["listening"],
+      "scoring": { "method": "plus-minus", "traits": [], "rawMax": null, "rawMaxBasis": "number of correct options", "zeroTriggers": ["Each wrong option cancels a correct one; floor 0"] }
+    },
+    {
+      "id": "fib-listening", "number": 17, "name": "Fill in the Blanks (Listening)", "abbr": "FIB-L", "part": "listening",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 30, "max": 60 } },
+      "prep": { "kind": "fixed", "seconds": 7, "starts": "before-audio" },
+      "response": { "kind": "section-timer" },
+      "interaction": "type-gaps", "notes": true,
+      "skills": ["listening"],
+      "scoring": { "method": "per-blank", "traits": [], "rawMax": null, "rawMaxBasis": "number of blanks", "zeroTriggers": ["A misspelled word scores 0 for that blank"] }
+    },
+    {
+      "id": "highlight-correct-summary", "number": 18, "name": "Highlight Correct Summary", "abbr": "HCS", "part": "listening",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 30, "max": 90 } },
+      "prep": { "kind": "none" },
+      "response": { "kind": "section-timer" },
+      "interaction": "single-select", "notes": true,
+      "skills": ["listening", "reading"],
+      "scoring": { "method": "single-answer", "traits": [], "rawMax": 1, "zeroTriggers": ["Wrong answer"] }
+    },
+    {
+      "id": "mc-single-listening", "number": 19, "name": "Multiple Choice, Single Answer (Listening)", "abbr": "MCS-L", "part": "listening",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 30, "max": 60 } },
+      "prep": { "kind": "fixed", "seconds": 5, "starts": "before-audio" },
+      "response": { "kind": "section-timer" },
+      "interaction": "single-select", "notes": true,
+      "skills": ["listening"],
+      "scoring": { "method": "single-answer", "traits": [], "rawMax": 1, "zeroTriggers": ["Wrong answer"] }
+    },
+    {
+      "id": "select-missing-word", "number": 20, "name": "Select Missing Word", "abbr": "SMW", "part": "listening",
+      "countPerMock": { "min": 1, "max": 2 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 20, "max": 70 }, "note": "The last word or phrase is replaced by a beep; 3-5 options." },
+      "prep": { "kind": "none" },
+      "response": { "kind": "section-timer" },
+      "interaction": "single-select", "notes": true,
+      "skills": ["listening"],
+      "scoring": { "method": "single-answer", "traits": [], "rawMax": 1, "zeroTriggers": ["Wrong answer"] }
+    },
+    {
+      "id": "highlight-incorrect-words", "number": 21, "name": "Highlight Incorrect Words", "abbr": "HIW", "part": "listening",
+      "countPerMock": { "min": 2, "max": 3 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 15, "max": 50 } },
+      "prep": { "kind": "fixed", "seconds": 10, "starts": "before-audio" },
+      "response": { "kind": "section-timer" },
+      "interaction": "highlight-words", "notes": true,
+      "skills": ["listening", "reading"],
+      "scoring": { "method": "plus-minus", "traits": [], "rawMax": null, "rawMaxBasis": "number of changed words", "zeroTriggers": ["Each wrong word cancels a correct one; floor 0"] }
+    },
+    {
+      "id": "write-from-dictation", "number": 22, "name": "Write from Dictation", "abbr": "WFD", "part": "listening",
+      "countPerMock": { "min": 3, "max": 4 },
+      "input": { "kind": "audio", "audioSeconds": { "min": 3, "max": 5 } },
+      "prep": { "kind": "none" },
+      "response": { "kind": "section-timer" },
+      "interaction": "type", "notes": true,
+      "skills": ["listening", "writing"],
+      "scoring": { "method": "per-word", "traits": [], "rawMax": null, "rawMaxBasis": "number of words in the sentence", "zeroTriggers": ["A misspelled word scores 0 for that word"] }
+    }
+  ]
+}
