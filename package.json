@@ -16,7 +16,8 @@
     "build": "pnpm validate:content && tsc --noEmit && vite build",
     "preview": "vite preview",
     "e2e": "playwright test",
-    "e2e:whisper": "WHISPER=1 playwright test --project=whisper"
+    "e2e:whisper": "WHISPER=1 playwright test --project=whisper",
+    "content:report": "node scripts/content-report.ts"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",

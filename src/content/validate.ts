@@ -1,5 +1,6 @@
 import { z } from 'zod';
-import { CONTENT_TYPE_IDS, contentSchemas, isContentTypeId, type ContentTypeId } from './schemas.ts';
+import { findDuplicates } from './duplicates.ts';
+import { CONTENT_TYPE_IDS, contentSchemas, isContentTypeId, type ContentItem, type ContentTypeId } from './schemas.ts';
 
 /** One parsed file from content/<itemType>/<name>.json. */
 export interface ContentFile {
@@ -15,11 +16,15 @@ export interface ValidationResult {
   counts: Record<ContentTypeId, number>;
 }
 
-/** Validates every content file against its item type's schema and checks ids are unique. */
+/**
+ * Validates every content file against its item type's schema, checks ids are unique,
+ * and rejects near-duplicates across the whole bank (see duplicates.ts for the rules).
+ */
 export function validateContent(files: ContentFile[]): ValidationResult {
   const errors: string[] = [];
   const counts = Object.fromEntries(CONTENT_TYPE_IDS.map((id) => [id, 0])) as Record<ContentTypeId, number>;
   const firstSeenIn = new Map<string, string>();
+  const valid: ContentItem[] = [];
 
   for (const file of files) {
     const type = file.directory;
@@ -40,9 +45,15 @@ export function validateContent(files: ContentFile[]): ValidationResult {
       const { id } = result.data;
       const earlier = firstSeenIn.get(id);
       if (earlier) errors.push(`${file.path}[${index}]: id "${id}" is already used in ${earlier}`);
-      else firstSeenIn.set(id, file.path);
+      else {
+        firstSeenIn.set(id, file.path);
+        valid.push(result.data as ContentItem);
+      }
       counts[type] += 1;
     });
+  }
+  for (const pair of findDuplicates(valid)) {
+    errors.push(`near-duplicate: ${pair.a} and ${pair.b} ${pair.reason}`);
   }
   return { errors, counts };
 }
