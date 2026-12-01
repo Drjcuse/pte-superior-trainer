@@ -1,0 +1,486 @@
+[
+  {
+    "id": "hiw-002",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The idea that continents might move was dismissed by most geologists for decades. That view began to {{shift|collapse}} when researchers mapped the ocean floor and found a long {{ridge|trench}} running through the middle of the Atlantic. Rock samples taken on either side showed matching bands of magnetic {{orientation|intensity}}, which suggested that new crust was forming at the centre and slowly spreading {{outward|downward}}. This evidence supplied the missing {{mechanism|foundation}} for an old theory, namely that whole continents drift across the surface of the planet."
+    }
+  },
+  {
+    "id": "hiw-003",
+    "type": "highlight-incorrect-words",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Most adults need between seven and nine hours of sleep each night, yet many regularly get far less. During deep sleep, the body repairs {{muscle|tissue}} and the brain sorts the memories of the day, deciding which to keep. When rest is cut short, people often feel {{irritable|anxious}} and find it harder to {{concentrate|cooperate}}. Over months, poor sleep has also been linked to weight gain and weaker {{immunity|digestion}}. Simple habits help, such as going to bed at the same time and keeping screens out of the {{bedroom|kitchen}}."
+    }
+  },
+  {
+    "id": "hiw-004",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Peatlands cover only a small fraction of the land surface, yet they hold a disproportionate share of the carbon stored in soils. Their capacity to do so depends on waterlogging, which starves the ground of {{oxygen|nutrients}} and so slows the decomposition of dead plant matter almost to a {{standstill|crawl}}. When such land is drained for agriculture or forestry, that equilibrium is {{reversed|disturbed}}, and carbon accumulated over millennia escapes into the atmosphere. Restoration therefore hinges less on {{planting|fencing}} than on rewetting, a deceptively simple intervention whose long-term success is nonetheless difficult to {{verify|predict}}."
+    }
+  },
+  {
+    "id": "hiw-005",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "When prices rise steadily, the money people hold loses part of its purchasing power each year. Savers who keep cash in an ordinary account can therefore fall {{behind|short}} without noticing, because the figure on their statement never {{shrinks|changes}}. Borrowers, by contrast, may quietly {{benefit|gain}}, since the debt they repay is worth less than the sum they originally borrowed. Central banks usually respond by raising interest rates, which makes borrowing more {{expensive|difficult}} and encourages households to {{save|invest}} rather than spend."
+    }
+  },
+  {
+    "id": "hiw-006",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The arrival of movable type in fifteenth-century Europe did not immediately transform how ordinary people lived. Printed books were still costly, and most of the population could not {{read|write}}. What changed more quickly was the {{speed|scale}} at which scholars could share and compare texts. Errors that had crept into handwritten copies over centuries could now be {{identified|corrected}} by checking several identical editions side by side. Within a few generations, printed pamphlets were also fuelling religious and political {{debate|reform}} across much of the {{continent|region}}."
+    }
+  },
+  {
+    "id": "hiw-007",
+    "type": "highlight-incorrect-words",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Many university courses now include group projects, partly because employers value people who can work well with others. These assignments teach students to divide tasks, agree on {{deadlines|goals}} and resolve disagreements. However, they can also feel {{unfair|stressful}} when one member does far less than the rest. To reduce this problem, some lecturers ask each student to {{assess|describe}} the contribution of their teammates privately. Others hold short {{meetings|interviews}} with every group halfway through the {{term|project}}, so that problems are noticed early."
+    }
+  },
+  {
+    "id": "hiw-008",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Every digital transmission is vulnerable to noise, which occasionally flips individual bits and renders a message {{unreadable|incomplete}}. Error-correcting codes counter this by adding carefully structured {{redundancy|padding}} to the data before it is sent. The receiver can then infer not merely that a fault has occurred but which bit is {{responsible|missing}}, and repair it without requesting a fresh copy. The inevitable cost is {{efficiency|security}}: every extra bit devoted to protection is one fewer available for content, so engineers must calibrate the scheme to the reliability of the {{channel|network}}."
+    }
+  },
+  {
+    "id": "hiw-009",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Before the fifteenth century, European painters rarely attempted to show depth in a {{consistent|convincing}} way. Figures in the background were often the same size as those in front, or were arranged according to their {{importance|wealth}} rather than their distance. The development of linear perspective changed this by making all parallel lines appear to {{meet|join}} at a single point on the horizon. Artists quickly realised that the technique could also {{guide|hold}} the viewer's eye toward the most significant part of a {{scene|canvas}}."
+    }
+  },
+  {
+    "id": "hiw-010",
+    "type": "highlight-incorrect-words",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Volunteering is often described as something people do purely to help others. Surveys, however, suggest that volunteers themselves {{gain|learn}} a great deal in return. Many report feeling less {{lonely|tired}}, particularly after retirement, when daily contact with colleagues has ended. Younger volunteers frequently say that the experience gave them {{confidence|direction}} and practical skills that later helped them find {{work|housing}}. For local organisations, the challenge is keeping people involved once the initial {{enthusiasm|excitement}} fades."
+    }
+  },
+  {
+    "id": "hiw-011",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Enzymes accelerate biochemical reactions by factors that can exceed many millions, yet they emerge from each reaction chemically {{unaltered|unharmed}}. Their potency stems largely from the geometry of the active site, a pocket whose contours {{complement|resemble}} the transition state of the reaction rather than the starting {{molecule|compound}}. By stabilising that fleeting configuration, the enzyme lowers the energy {{barrier|threshold}} that must be overcome. Even modest changes in temperature or acidity can distort this pocket, which is why most enzymes function only within a {{narrow|stable}} range of conditions."
+    }
+  },
+  {
+    "id": "hiw-012",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Antibiotics transformed medicine in the twentieth century, turning many once fatal infections into minor {{inconveniences|complaints}}. Yet every course of treatment also exerts selective {{pressure|force}}: bacteria that happen to survive pass their resistance on to later generations. The problem is made worse when patients stop taking tablets as soon as they feel {{better|stronger}}, or when the drugs are routinely given to healthy {{livestock|poultry}}. Researchers are now exploring alternatives, including viruses that infect only {{bacteria|fungi}}, but none is yet ready to replace conventional treatment."
+    }
+  },
+  {
+    "id": "hiw-013",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Green roofs, which cover a building with a thin layer of soil and hardy plants, are becoming a familiar sight in dense urban districts. The vegetation absorbs much of the {{rainwater|runoff}} that would otherwise rush straight into overloaded drains during a storm. The soil also acts as {{insulation|decoration}}, so the rooms below need less heating in winter. Engineers caution, however, that older structures may not be {{strong|solid}} enough to carry the extra weight when the soil is {{saturated|frozen}}, so a careful {{survey|budget}} is essential before any planting begins."
+    }
+  },
+  {
+    "id": "hiw-014",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The principle of comparative advantage holds that trade can benefit both parties even when one of them is more {{productive|efficient}} at everything. What matters is not absolute capability but {{relative|opportunity}} cost, the value of whatever must be {{sacrificed|produced}} to make one more unit of a given good. The insight is elegant, yet its {{assumptions|conclusions}} are demanding: it presumes that workers displaced from one industry can move frictionlessly into another. In practice, such transitions are often protracted and geographically {{concentrated|scattered}}, which helps explain why the gains from trade can feel abstract to the communities that bear its costs."
+    }
+  },
+  {
+    "id": "hiw-015",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The plague that swept across Europe in the fourteenth century killed perhaps a third of the population, and its consequences outlasted the epidemic by generations. With labour suddenly {{scarce|precious}}, surviving peasants could demand higher wages and more favourable {{tenancies|contracts}}. Landowners responded with legislation intended to {{freeze|reduce}} pay at earlier levels, but enforcement proved {{sporadic|impossible}}. Some historians argue that these tensions {{hastened|triggered}} the decline of serfdom in western Europe, though the pace of change varied considerably from one region to another."
+    }
+  },
+  {
+    "id": "hiw-016",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Feedback is among the most powerful influences on learning, but not all feedback is equally {{useful|welcome}}. Comments that simply rank a student against classmates tend to {{discourage|confuse}} those near the bottom without telling them how to improve. By contrast, specific remarks about what to change in the next draft give learners a clear {{direction|deadline}}. Timing also matters: feedback that arrives weeks after an assignment is often {{ignored|forgotten}}, because the student has already moved on to other {{topics|courses}}."
+    }
+  },
+  {
+    "id": "hiw-017",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Satellite navigation works by measuring how long signals take to travel from orbit to a receiver on the ground. Because those signals move at the speed of light, even a tiny timing {{error|delay}} translates into a position mistake of many metres. Each satellite therefore carries an extremely precise {{clock|antenna}}. Remarkably, engineers must also correct for effects predicted by relativity, since time passes slightly {{faster|differently}} at high altitude than on the {{surface|planet}}. Without these adjustments, location estimates would {{drift|vary}} by kilometres every day."
+    }
+  },
+  {
+    "id": "hiw-018",
+    "type": "highlight-incorrect-words",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Jazz musicians are famous for improvising, but their freedom rests on years of careful {{practice|study}}. Before a performance, the band usually agrees on a tune and a basic {{structure|rhythm}}. Within that framework, each player takes turns to create a new melody on the {{spot|stage}}, responding to what the others have just played. Listeners often find this exciting because no two performances are ever {{identical|perfect}}. Many musicians compare it to a lively {{conversation|argument}} among old friends."
+    }
+  },
+  {
+    "id": "hiw-019",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Long commutes have become a defining feature of life in many expanding cities. Because housing near city centres is often {{unaffordable|unavailable}}, workers move further out and accept journeys of an hour or more each way. Researchers who study wellbeing have found that time spent commuting is among the least {{enjoyable|productive}} parts of the day. It also erodes the hours available for exercise, sleep and {{family|community}} life. Some employers now allow staff to work from home on certain days, a change that has {{reshaped|revived}} demand for office space and suburban {{property|transport}}."
+    }
+  },
+  {
+    "id": "hiw-020",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The rise and fall of ocean tides is caused mainly by the gravitational pull of the Moon. As the Earth rotates, different coastlines pass beneath the region where the water is drawn {{upward|outward}}, producing high tide. The Sun exerts a {{smaller|weaker}} influence, and when the Sun and Moon line up, tides become especially {{large|strong}}. These are known as spring tides, although they have nothing to do with the {{season|weather}}. In certain narrow bays, the difference between high and low water can exceed ten {{metres|feet}}."
+    }
+  },
+  {
+    "id": "hiw-021",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The placebo effect is frequently dismissed as mere {{suggestion|imagination}}, yet its physiological correlates are measurable. When patients expect relief, the brain can release its own pain-suppressing {{chemicals|signals}}, and these responses are attenuated when such pathways are pharmacologically {{blocked|disrupted}}. Intriguingly, some trials suggest that placebos can retain a modest {{benefit|influence}} even when patients are told openly that the pill is inert. Such findings complicate the design of clinical research, since the comparison group is never truly {{passive|untreated}}."
+    }
+  },
+  {
+    "id": "hiw-022",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Species introduced to new regions sometimes thrive precisely because they have left their natural {{predators|competitors}} behind. Freed from those constraints, a plant or animal can spread rapidly and {{displace|consume}} native wildlife. Islands are particularly {{vulnerable|exposed}}, as their species often evolved without defences against ground-dwelling {{mammals|reptiles}}. Eradication programmes have succeeded on some smaller islands, but they demand years of monitoring, because a single surviving {{pair|nest}} can rebuild the entire population."
+    }
+  },
+  {
+    "id": "hiw-023",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Many new businesses fail not because their products are unpopular but because they run out of {{cash|stock}}. A company may have plenty of orders, yet still struggle if customers take months to {{pay|reply}}. Meanwhile, rent, wages and supplier invoices continue to arrive on {{schedule|time}}. For this reason, advisers encourage owners to forecast their spending {{weekly|carefully}} and to maintain a reserve that could cover at least three months of {{expenses|losses}}."
+    }
+  },
+  {
+    "id": "hiw-024",
+    "type": "highlight-incorrect-words",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The Romans built a vast network of roads that linked distant provinces to the {{capital|coast}}. These roads were designed mainly for soldiers, allowing armies to {{march|travel}} quickly to troubled areas. Their builders dug deep foundations and laid layers of stone and {{gravel|sand}}, so that many routes survived for {{centuries|decades}}. Even today, several modern highways across Europe still follow almost exactly the same {{path|line}} as the original Roman roads."
+    }
+  },
+  {
+    "id": "hiw-025",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Learners who can monitor their own understanding tend to outperform peers of comparable {{ability|background}}. This capacity, often termed metacognition, involves recognising when comprehension has {{faltered|improved}} and selecting a more {{appropriate|ambitious}} strategy in response. Paradoxically, the weakest students are often the most {{confident|anxious}}, since the very knowledge they lack is what they would need to detect their {{errors|limits}}. Explicitly teaching self-questioning techniques can narrow this gap, although the benefits appear to depend on sustained practice rather than brief instruction."
+    }
+  },
+  {
+    "id": "hiw-026",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Rechargeable batteries power almost every portable device we use. Over time, however, they gradually lose {{capacity|strength}}, so a phone that once lasted two days may need charging by the {{afternoon|evening}}. Heat accelerates this deterioration, which is why leaving a device in a hot car is a bad {{idea|habit}}. Engineers also advise against letting the battery run completely {{flat|empty}}, as this places extra {{stress|strain}} on its internal chemistry."
+    }
+  },
+  {
+    "id": "hiw-027",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Translating poetry poses difficulties that prose rarely presents, because meaning in verse is inseparable from sound. A translator who preserves the literal {{sense|content}} of a line may sacrifice its rhythm, while one who reproduces the metre may be forced into {{awkward|archaic}} phrasing. Some practitioners therefore abandon fidelity altogether and produce what they candidly call {{versions|imitations}}, poems that respond to the original rather than replicate it. Critics remain {{divided|sceptical}} about this approach, but it has yielded some of the most {{vivid|enduring}} poetry in many languages."
+    }
+  },
+  {
+    "id": "hiw-028",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Generalised trust, the willingness to assume good faith in strangers, varies considerably between societies and appears remarkably {{persistent|fragile}} over time. Where it is high, transactions require fewer formal {{safeguards|contracts}}, and citizens are more inclined to {{cooperate|comply}} with collective endeavours such as recycling schemes or public health campaigns. Its origins are contested: some scholars emphasise the {{integrity|efficiency}} of institutions, whereas others trace it to patterns of association in clubs, congregations and neighbourhood {{networks|councils}}."
+    }
+  },
+  {
+    "id": "hiw-029",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Large volcanic eruptions can cool the planet for a year or two after they occur. The effect comes not from the ash, which falls out of the sky {{quickly|eventually}}, but from sulphur gases that rise into the upper atmosphere. There they form tiny droplets that {{reflect|scatter}} sunlight back into space. One major eruption in the early nineteenth century was followed by failed {{harvests|crops}} across parts of Europe and North America, in what became known as the year without a summer. Scientists now use records of such events to test how {{sensitive|accurate}} climate models are."
+    }
+  },
+  {
+    "id": "hiw-030",
+    "type": "highlight-incorrect-words",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Regular walking is one of the simplest ways to protect long-term health. It strengthens the heart, helps control {{weight|stress}}, and can improve {{mood|sleep}}. Unlike many sports, it needs no special {{equipment|training}} and fits easily into a busy day. Doctors often recommend at least thirty minutes on most days, at a pace that leaves you slightly out of {{breath|energy}}. Walking with friends or a dog also makes people more likely to keep the habit {{going|alive}}."
+    }
+  },
+  {
+    "id": "hiw-031",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Beneath most forests lies an intricate web of fungal filaments that intertwine with the roots of trees. In this partnership the fungi extend the reach of the root system, supplying {{phosphorus|nitrogen}} and water, while the trees reciprocate with sugars {{manufactured|stored}} through photosynthesis. Some researchers contend that these networks also allow resources to pass between {{neighbouring|competing}} trees, though the extent of such transfer remains {{contentious|uncertain}}. What is less disputed is that disturbing the soil, through intensive {{ploughing|grazing}}, for instance, can sever these connections for years."
+    }
+  },
+  {
+    "id": "hiw-032",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Behavioural economists have shown that small details in the way choices are presented can have surprisingly large {{effects|costs}}. When employees are automatically enrolled in a pension scheme, for example, participation rates are far {{higher|greater}} than when workers must actively sign up. Few people bother to change the default, often simply because doing so feels like {{effort|work}}. Critics warn, however, that such techniques can be used to {{steer|pressure}} people toward options that benefit companies rather than {{consumers|employees}}."
+    }
+  },
+  {
+    "id": "hiw-033",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The trade routes later known as the Silk Road carried far more than luxury {{fabrics|spices}}. Along with goods, merchants transported religious ideas, artistic {{styles|techniques}} and agricultural knowledge between China, Central Asia and the Mediterranean. Few traders travelled the entire {{distance|journey}}; instead, goods passed through many hands, changing in price at each {{stage|market}}. Unfortunately, the same routes could also spread {{disease|conflict}}, and historians believe that plague reached Europe partly along these {{paths|lines}}."
+    }
+  },
+  {
+    "id": "hiw-034",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "For much of the twentieth century, educators worried that raising children with two languages would {{confuse|slow}} them. Early studies seemed to confirm this, but they often compared children from very different social {{backgrounds|classes}}. More careful research has since found that bilingual pupils may be better at {{switching|moving}} between tasks and at ignoring irrelevant {{information|noise}}. The size of these advantages is still {{debated|growing}}, but there is little evidence that learning two languages causes lasting {{harm|delay}}."
+    }
+  },
+  {
+    "id": "hiw-035",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Recommendation algorithms infer preferences from behaviour, treating each click or pause as a {{signal|measure}} of interest. Because they optimise for engagement, they may {{amplify|reward}} material that provokes strong reactions, irrespective of its accuracy. Over time, this can narrow the range of content a user {{encounters|trusts}}, a phenomenon whose magnitude researchers continue to {{dispute|investigate}}. Some designers now inject deliberate {{diversity|randomness}} into their systems, accepting a marginal {{decline|drop}} in engagement for the sake of a healthier information environment."
+    }
+  },
+  {
+    "id": "hiw-036",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Gothic cathedrals were designed to fill their interiors with {{light|sound}}. Earlier churches had relied on thick walls to support heavy stone roofs, which left little room for {{windows|decoration}}. Builders solved this problem with flying buttresses, external supports that carried the {{weight|pressure}} of the vaulting outward and down to the {{ground|foundations}}. Freed from that burden, walls could be opened up with enormous {{panels|sheets}} of stained glass, which told biblical stories to congregations who mostly could not {{read|follow}} them."
+    }
+  },
+  {
+    "id": "hiw-037",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In many wealthy countries, people over sixty-five now make up a {{growing|larger}} share of the population. This shift reflects both longer life expectancy and falling birth {{rates|numbers}}. Governments worry about how a smaller workforce will fund {{pensions|hospitals}} and care services. Yet older people also contribute in less visible ways, for instance by looking after {{grandchildren|neighbours}} or volunteering for local {{charities|schools}}. Some economists argue that raising the retirement age is {{inevitable|unpopular}}, while others prefer to encourage flexible, part-time work."
+    }
+  },
+  {
+    "id": "hiw-038",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Convergent evolution occurs when unrelated lineages independently arrive at strikingly similar {{solutions|structures}} to comparable environmental challenges. The streamlined bodies of dolphins and the extinct marine reptiles known as ichthyosaurs, for example, are {{superficially|remarkably}} alike despite being separated by vast evolutionary {{distances|periods}}. Such parallels are instructive because they imply that the range of viable designs is {{constrained|limited}} by physics. Yet they also pose a methodological {{hazard|puzzle}}, since features that look inherited from a common ancestor may in fact have arisen {{separately|gradually}}."
+    }
+  },
+  {
+    "id": "hiw-039",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Vaccination protects not only the person who receives it but also those around them. When enough people in a community are immune, a disease struggles to find new {{hosts|victims}} and outbreaks fade {{rapidly|naturally}}. This indirect protection matters most for people who cannot be vaccinated, such as newborn {{babies|children}} or patients whose immune systems have been weakened by {{treatment|age}}. The proportion of the population that must be immune {{depends|varies}} on how easily the disease spreads, and for highly {{contagious|dangerous}} infections it can be well above ninety percent."
+    }
+  },
+  {
+    "id": "hiw-040",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Coral reefs occupy a tiny fraction of the ocean floor, yet they support an extraordinary variety of marine {{species|life}}. The corals themselves depend on microscopic algae living inside their tissues, which supply most of their {{food|colour}}. When the surrounding water becomes too {{warm|acidic}}, corals expel these partners and turn white, a process known as bleaching. Reefs can recover if conditions {{improve|stabilise}} quickly, but repeated episodes leave too little time for {{regrowth|breeding}}."
+    }
+  },
+  {
+    "id": "hiw-041",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Insurance creates a subtle dilemma known as moral hazard: once protected against loss, people may behave less {{cautiously|honestly}}. A driver with comprehensive cover might park in a riskier {{location|manner}}, and a bank confident of rescue might extend credit more {{liberally|cheaply}}. Insurers mitigate this through deductibles and co-payments, which ensure that policyholders still bear a {{portion|fraction}} of any loss. The concept has since been applied well beyond insurance, notably to debates about whether rescuing failing {{institutions|industries}} merely encourages future {{recklessness|borrowing}}."
+    }
+  },
+  {
+    "id": "hiw-042",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Before railways, canals were the most efficient way to move heavy goods across Britain. A single horse walking along the towpath could pull a barge carrying many times the {{load|cargo}} it could manage on a rough road. As a result, the price of coal in growing industrial towns {{fell|changed}} sharply, which encouraged further {{investment|expansion}} in factories. Within a few decades, however, the canals were {{overtaken|abandoned}} by railways, which were faster and less affected by {{drought|traffic}} or frost."
+    }
+  },
+  {
+    "id": "hiw-043",
+    "type": "highlight-incorrect-words",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Reading for pleasure is one of the best predictors of success at school. Children who read widely build a larger {{vocabulary|library}} and become more {{comfortable|patient}} with complex sentences. Teachers can encourage this habit by letting pupils choose their own {{books|topics}} rather than always assigning them. Short, regular sessions of quiet reading in {{class|groups}} also help a great deal, especially for children who have few books at {{home|hand}}."
+    }
+  },
+  {
+    "id": "hiw-044",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Every online search, video stream and stored photograph depends on vast data centres filled with servers. These buildings consume enormous amounts of electricity, not only to run the machines but also to keep them {{cool|safe}}. Some operators have responded by locating facilities in colder {{climates|countries}}, where outside air can do much of the work. Others reuse the waste heat to warm nearby {{homes|offices}} or swimming pools. Even so, as demand for online services keeps {{rising|shifting}}, the industry's total energy {{footprint|budget}} is expected to grow."
+    }
+  },
+  {
+    "id": "hiw-045",
+    "type": "highlight-incorrect-words",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Early film theorists argued that the essence of cinema lay not in individual shots but in their {{juxtaposition|composition}}. In one celebrated experiment, the same expressionless face was intercut with different images, and audiences {{perceived|imagined}} quite different emotions depending on the image it was {{paired|contrasted}} with. The lesson, that meaning is {{constructed|discovered}} by the viewer rather than contained in the frame, has shaped editing practice ever since, from the brisk cutting of action sequences to the {{deliberate|patient}} restraint of contemplative drama."
+    }
+  }
+]
