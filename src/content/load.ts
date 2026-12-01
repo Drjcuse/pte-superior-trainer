@@ -11,8 +11,9 @@ function typeOf(path: string): string {
 /** Item types that have at least one content file. */
 export const typesWithContent = new Set(Object.keys(files).map(typeOf));
 
+/** Every item of one type, in id order (ids are zero-padded, so the order is stable as batches are added). */
 export async function loadItems<T extends ContentTypeId>(type: T): Promise<ContentItem<T>[]> {
   const loaders = Object.entries(files).filter(([path]) => typeOf(path) === type);
   const batches = await Promise.all(loaders.map(([, load]) => load()));
-  return batches.flat() as ContentItem<T>[];
+  return (batches.flat() as ContentItem<T>[]).toSorted((a, b) => a.id.localeCompare(b.id));
 }
