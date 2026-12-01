@@ -1,6 +1,6 @@
 import type { AppConfig } from '../config.ts';
 import { decodeAudio } from '../engine/audio.ts';
-import type { Transcript, TranscribeRequest, WorkerMessage } from './protocol.ts';
+import type { AsrDiagnostics, Transcript, TranscribeRequest, WorkerMessage } from './protocol.ts';
 
 const SAMPLE_RATE = 16000;
 
@@ -13,6 +13,19 @@ async function toMono16k(blob: Blob): Promise<Float32Array> {
   source.connect(offline.destination);
   source.start();
   return (await offline.startRendering()).getChannelData(0);
+}
+
+let diagnostics: AsrDiagnostics | null = null;
+const listeners = new Set<() => void>();
+
+/** The recogniser loaded in this session (null until the first transcription). */
+export function asrDiagnostics(): AsrDiagnostics | null {
+  return diagnostics;
+}
+
+export function onAsrDiagnostics(listener: () => void): () => void {
+  listeners.add(listener);
+  return () => listeners.delete(listener);
 }
 
 let worker: Worker | null = null;
@@ -32,6 +45,10 @@ export async function transcribe(blob: Blob, model: AppConfig['asrModel'], onLoa
       const message = event.data;
       if (message.id !== id) return;
       if (message.kind === 'loading') return onLoading(message.percent);
+      if (message.kind === 'loaded') {
+        diagnostics = { device: message.device, modelId: message.modelId, loadMs: message.loadMs };
+        return listeners.forEach((listener) => listener());
+      }
       activeWorker.removeEventListener('message', onMessage);
       if (message.kind === 'result') resolve(message.transcript);
       else reject(new Error(message.message));

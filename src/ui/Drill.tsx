@@ -2,11 +2,17 @@ import { useEffect, useRef, useState } from 'react';
 import { loadItems } from '../content/load.ts';
 import { isContentTypeId, type ContentItem, type ContentTypeId } from '../content/schemas.ts';
 import { itemSpec } from '../spec/index.ts';
+import type { Outcome } from '../engine/score.ts';
 import { saveAttempt, updateAttempt, type Attempt } from '../storage/db.ts';
 import { ObjectiveItem } from './items/ObjectiveItem.tsx';
 import { SpeakingItem } from './items/SpeakingItem.tsx';
 import { WritingItem } from './items/WritingItem.tsx';
 import styles from './ui.module.css';
+
+/** The per-trait scores of an outcome, keyed by trait. */
+function traitScores(outcome: Outcome): NonNullable<Attempt['traits']> {
+  return Object.fromEntries(outcome.lines.flatMap((line) => (line.trait ? [[line.trait, { score: line.score, max: line.max }]] : [])));
+}
 
 export function canDrill(type: string): type is ContentTypeId {
   return isContentTypeId(type);
@@ -42,7 +48,7 @@ function ItemView({ item, onSaved }: { item: ContentItem; onSaved(): void }) {
             });
           }}
           onScored={(outcome, transcript) =>
-            void spokenAttempt.current?.then((id) => updateAttempt(id, { score: outcome.score, max: outcome.max, transcript: transcript.text }))
+            void spokenAttempt.current?.then((id) => updateAttempt(id, { score: outcome.score, max: outcome.max, traits: traitScores(outcome), transcript: transcript.text }))
           }
         />
       );
@@ -52,14 +58,14 @@ function ItemView({ item, onSaved }: { item: ContentItem; onSaved(): void }) {
       return (
         <WritingItem
           item={item}
-          onDone={(outcome, response) => save({ ...base(), response, score: outcome.score, max: outcome.max, hasRecording: false })}
+          onDone={(outcome, response) => save({ ...base(), response, score: outcome.score, max: outcome.max, traits: traitScores(outcome), hasRecording: false })}
         />
       );
     default:
       return (
         <ObjectiveItem
           item={item}
-          onDone={(outcome, response) => save({ ...base(), response, score: outcome.score, max: outcome.max, hasRecording: false })}
+          onDone={(outcome, response) => save({ ...base(), response, score: outcome.score, max: outcome.max, traits: traitScores(outcome), hasRecording: false })}
         />
       );
   }

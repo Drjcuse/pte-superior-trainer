@@ -10,7 +10,7 @@ export function Result({ outcome }: { outcome: Outcome }) {
         Score: <strong>{outcome.score}</strong> / {outcome.max}
         {hasEstimate && <span className={styles.tag}>estimate</span>}
       </p>
-      {outcome.lines.length > 1 && (
+      {outcome.lines.length + (outcome.unavailable?.length ?? 0) > 1 && (
         <table className={styles.traits}>
           <thead>
             <tr>
@@ -27,6 +27,13 @@ export function Result({ outcome }: { outcome: Outcome }) {
                   {line.score} / {line.max}
                 </td>
                 <td>{line.confidence === 'exact' ? 'official rule' : line.confidence}</td>
+              </tr>
+            ))}
+            {outcome.unavailable?.map((line) => (
+              <tr key={line.label}>
+                <th scope="row">{line.label}</th>
+                <td>n/a</td>
+                <td>not counted: {line.reason}</td>
               </tr>
             ))}
           </tbody>

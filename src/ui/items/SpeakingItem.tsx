@@ -8,6 +8,8 @@ import { planSpeaking } from '../../engine/plan.ts';
 import { runSpeakingItem, type Recording, type RunStatus } from '../../engine/runner.ts';
 import { scoreSpeaking, type SpeakingItem as Item, type SpeakingOutcome } from '../../engine/score.ts';
 import { countWords } from '../../lib/text.ts';
+import { carriedPronunciation, type PronunciationSample } from '../../scoring/index.ts';
+import { pronunciationHistory } from '../../storage/db.ts';
 import { useConfig } from '../../settings.tsx';
 import { itemSpec } from '../../spec/index.ts';
 import { IosAudioNote } from '../IosAudioNote.tsx';
@@ -73,11 +75,23 @@ export function SpeakingItem({ item, onRecorded, onScored }: Props) {
   const [status, setStatus] = useState<RunStatus | null>(null);
   const [recognition, setRecognition] = useState<Recognition | null>(null);
   const [corrections, setCorrections] = useState<Record<string, boolean>>({});
+  const [history, setHistory] = useState<PronunciationSample[]>([]);
   const run = useRef<BrowserRun | null>(null);
   const callbacks = useRef({ onRecorded, onScored });
   useEffect(() => {
     callbacks.current = { onRecorded, onScored };
   });
+
+  useEffect(() => {
+    let current = true;
+    pronunciationHistory().then(
+      (samples) => current && setHistory(samples),
+      () => undefined,
+    );
+    return () => {
+      current = false;
+    };
+  }, [item]);
 
   useEffect(() => {
     let current = true;
@@ -118,7 +132,8 @@ export function SpeakingItem({ item, onRecorded, onScored }: Props) {
 
   const recording = status?.phase === 'completed' ? status.recording : null;
   const transcript = recognition?.kind === 'done' ? recognition.transcript : null;
-  const outcome = recording && transcript ? scoreSpeaking(item, transcript, recording.pauses, config, corrections) : null;
+  const carried = carriedPronunciation(history, config.carriedPronunciationWindow);
+  const outcome = recording && transcript ? scoreSpeaking(item, transcript, recording.pauses, config, corrections, carried) : null;
 
   // Report the score when it first exists and whenever a hand correction changes it.
   const reported = useRef<number | null>(null);

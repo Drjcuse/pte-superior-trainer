@@ -17,6 +17,7 @@ const post = (message: WorkerMessage) => self.postMessage(message);
 
 async function load(model: AppConfig['asrModel'], device: Device, id: number): Promise<Recogniser> {
   const totals = new Map<string, { loaded: number; total: number }>();
+  const started = performance.now();
   const run = await pipeline('automatic-speech-recognition', MODEL_IDS[model], {
     device,
     // WebGPU runs full-precision encoders well; WASM needs the small 8-bit files.
@@ -29,6 +30,7 @@ async function load(model: AppConfig['asrModel'], device: Device, id: number): P
       post({ id, kind: 'loading', percent: Math.round(percent) });
     },
   });
+  post({ id, kind: 'loaded', device, modelId: MODEL_IDS[model], loadMs: Math.round(performance.now() - started) });
   return run as unknown as Recogniser;
 }
 

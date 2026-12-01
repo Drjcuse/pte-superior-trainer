@@ -44,6 +44,12 @@ export interface AppConfig {
     /** A silence inside a phrase longer than this counts as a hesitation. */
     pauseSeconds: number;
   };
+  /**
+   * Describe Image, Re-tell Lecture, Summarize Group Discussion and Respond to a Situation
+   * have no fixed text to measure pronunciation by: they carry the mean of this many of the
+   * newest Read Aloud / Repeat Sentence pronunciation estimates.
+   */
+  carriedPronunciationWindow: number;
   /** Speech recogniser: base is more accurate, tiny is a smaller download and faster. */
   asrModel: 'base.en' | 'tiny.en';
   /** Write from Dictation: must words be in the original order to score? */
@@ -77,6 +83,7 @@ export const defaultConfig: AppConfig = {
   audioLeadInSeconds: 3,
   silence: { thresholdRatio: 3, minThresholdRms: 0.01, minSpeechMs: 150 },
   fluency: { wpmMin: 140, wpmMax: 170, pauseSeconds: 0.5 },
+  carriedPronunciationWindow: 10,
   asrModel: 'base.en',
   wfdOrderSensitive: false,
   typedAnswersCaseSensitive: false,

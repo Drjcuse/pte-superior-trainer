@@ -1,4 +1,5 @@
-import type { ReactNode } from 'react';
+import { useSyncExternalStore, type ReactNode } from 'react';
+import { asrDiagnostics, onAsrDiagnostics } from '../asr/client.ts';
 import type { SpellingVariant } from '../config.ts';
 import { useSettings } from '../settings.tsx';
 import styles from './ui.module.css';
@@ -36,6 +37,19 @@ function Group({ title, children }: { title: string; children: ReactNode }) {
       <legend>{title}</legend>
       {children}
     </fieldset>
+  );
+}
+
+/** What the speech recogniser actually loaded this session: backend, model and load time. */
+function AsrDiagnosticsLine() {
+  const loaded = useSyncExternalStore(onAsrDiagnostics, asrDiagnostics);
+  return (
+    <p className={styles.muted} data-testid="asr-diagnostics">
+      Diagnostics:{' '}
+      {loaded
+        ? `${loaded.device === 'webgpu' ? 'WebGPU' : 'WASM'} · ${loaded.modelId} · loaded in ${(loaded.loadMs / 1000).toFixed(1)} s`
+        : 'the recogniser has not loaded in this session yet (it loads on the first spoken answer).'}
+    </p>
   );
 }
 
@@ -90,6 +104,15 @@ export function Settings() {
             <option value="tiny.en">Whisper tiny (faster, about 40 MB)</option>
           </select>
         </label>
+        <AsrDiagnosticsLine />
+        <NumberField
+          label="Pronunciation on Describe Image, Re-tell Lecture, Summarize Group Discussion and Respond to a Situation: mean of the last N Read Aloud / Repeat Sentence estimates"
+          value={config.carriedPronunciationWindow}
+          min={1}
+          max={50}
+          step={1}
+          onChange={(v) => update({ carriedPronunciationWindow: v })}
+        />
         <NumberField label="Target pace from (words per minute)" value={config.fluency.wpmMin} min={60} max={200} step={5} onChange={(v) => update({ fluency: { ...config.fluency, wpmMin: v } })} />
         <NumberField label="Target pace to (words per minute)" value={config.fluency.wpmMax} min={100} max={260} step={5} onChange={(v) => update({ fluency: { ...config.fluency, wpmMax: v } })} />
         <NumberField label="A pause inside a phrase counts as a hesitation after (seconds)" value={config.fluency.pauseSeconds} min={0.2} max={2} step={0.1} onChange={(v) => update({ fluency: { ...config.fluency, pauseSeconds: v } })} />

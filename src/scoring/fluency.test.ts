@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { defaultConfig } from '../config.ts';
-import { estimateFluency, estimatePronunciation, findPauses, type TimedWord } from './fluency.ts';
+import { carriedPronunciation, estimateFluency, estimatePronunciation, findPauses, type TimedWord } from './fluency.ts';
 
 /** Words spoken back to back at an even pace (default 150 words per minute). */
 function timed(text: string, secondsPerWord = 0.4, startAt = 0.5): TimedWord[] {
@@ -110,5 +110,26 @@ describe('pronunciation estimate', () => {
   it('handles no expected words and never exceeds 5', () => {
     expect(estimatePronunciation(0, 0)).toMatchObject({ score: 0, share: 0 });
     expect(estimatePronunciation(12, 10).score).toBe(5);
+  });
+});
+
+describe('pronunciation carried to the open speaking tasks', () => {
+  const sample = (day: number, score: number) => ({ at: `2026-11-${String(day).padStart(2, '0')}T10:00:00.000Z`, score });
+
+  it('is null with no Read Aloud or Repeat Sentence history', () => {
+    expect(carriedPronunciation([], 10)).toBeNull();
+  });
+
+  it('averages the newest attempts in the window, by date rather than list order, rounded to a whole point', () => {
+    const history = [sample(1, 0), sample(5, 4), sample(3, 5), sample(4, 4), sample(2, 0)];
+    expect(carriedPronunciation(history, 3)).toEqual({ score: 4, max: 5, mean: 13 / 3, samples: 3 });
+  });
+
+  it('uses every attempt when there are fewer than the window, and rounds half up', () => {
+    expect(carriedPronunciation([sample(1, 3), sample(2, 4)], 10)).toEqual({ score: 4, max: 5, mean: 3.5, samples: 2 });
+  });
+
+  it('treats a window below one as one', () => {
+    expect(carriedPronunciation([sample(1, 2), sample(2, 5)], 0)).toMatchObject({ score: 5, samples: 1 });
   });
 });

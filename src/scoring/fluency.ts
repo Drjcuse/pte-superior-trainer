@@ -126,3 +126,30 @@ export function estimatePronunciation(wordsRecognised: number, wordsExpected: nu
   const share = wordsExpected > 0 ? Math.min(1, wordsRecognised / wordsExpected) : 0;
   return { score: Math.round(5 * share), max: 5, share };
 }
+
+/** One past Read Aloud or Repeat Sentence pronunciation estimate (0-5). */
+export interface PronunciationSample {
+  /** ISO timestamp of the attempt. */
+  at: string;
+  score: number;
+}
+
+export interface CarriedPronunciation extends Score {
+  /** The unrounded mean of the samples used. */
+  mean: number;
+  /** How many attempts the mean is taken over. */
+  samples: number;
+}
+
+/**
+ * Pronunciation for the open speaking tasks (Describe Image, Re-tell Lecture, Summarize
+ * Group Discussion, Respond to a Situation), which have no fixed text to measure it by:
+ * the mean of the learner's newest `window` Read Aloud / Repeat Sentence estimates,
+ * rounded to a whole point. Null when there is no history to carry.
+ */
+export function carriedPronunciation(history: readonly PronunciationSample[], window: number): CarriedPronunciation | null {
+  const recent = history.toSorted((a, b) => b.at.localeCompare(a.at)).slice(0, Math.max(1, Math.floor(window)));
+  if (recent.length === 0) return null;
+  const mean = recent.reduce((total, sample) => total + sample.score, 0) / recent.length;
+  return { score: Math.round(mean), max: 5, mean, samples: recent.length };
+}

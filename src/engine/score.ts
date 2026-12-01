@@ -30,6 +30,7 @@ import {
   templateRisk,
   totalTraits,
   type Check,
+  type CarriedPronunciation,
   type ContentPoint,
   type Fluency,
   type Pause,
@@ -38,15 +39,19 @@ import {
 import type { TraitId } from '../spec/schema.ts';
 
 /** How far to trust a number: an official rule applied exactly, or a heuristic. */
-export type Confidence = 'exact' | 'estimate' | 'estimate (weak)';
+export type Confidence = 'exact' | 'estimate' | 'estimate (weak)' | 'carried from RA/RS';
 
 export interface ScoreLine extends Score {
   label: string;
   confidence: Confidence;
+  /** The trait this line scores, when it is one of the item's traits. */
+  trait?: TraitId;
 }
 
 export interface Outcome extends Score {
   lines: ScoreLine[];
+  /** Traits shown as "n/a": not estimated, and left out of the score and the maximum. */
+  unavailable?: { label: string; reason: string }[];
   /** Why points were lost, in plain words. */
   notes: string[];
 }
@@ -204,6 +209,7 @@ export function scoreWriting(
     ...traits[id]!,
     label: TRAIT_LABELS[id],
     confidence: confidence[id] ?? ('estimate' as const),
+    trait: id,
   }));
 
   if (form.failures.length > 0) notes.push(`Form 0: ${form.failures.map((f) => FORM_FAILURES[f]).join('; ')}.`);
@@ -267,7 +273,8 @@ function fluencyNotes(fluency: Fluency, config: SpeakingConfig): string[] {
  * Scores a spoken response from its transcript. Everything here is an estimate: the
  * words come from a speech recogniser, Oral Fluency is a count of pauses, repeats and
  * restarts, and Pronunciation (the weakest) only reflects whether expected words were
- * recognised, so it exists only for Read Aloud and Repeat Sentence.
+ * recognised. That needs a fixed text, so Read Aloud and Repeat Sentence measure it and
+ * the open tasks carry the learner's recent RA/RS mean (`carried`), or show n/a without one.
  * `corrections` holds checklist items the learner has ticked or unticked by hand.
  */
 export function scoreSpeaking(
@@ -276,12 +283,13 @@ export function scoreSpeaking(
   pauses: readonly Pause[],
   config: SpeakingConfig,
   corrections: Readonly<Record<string, boolean>> = {},
+  carried: CarriedPronunciation | null = null,
 ): SpeakingOutcome {
   if (item.type === 'answer-short-question') {
     const result = scoreShortAnswer(transcript.text, item.acceptedAnswers);
     return {
       ...result,
-      lines: [{ ...result, label: TRAIT_LABELS.vocabulary, confidence: 'estimate' }],
+      lines: [{ ...result, label: TRAIT_LABELS.vocabulary, confidence: 'estimate', trait: 'vocabulary' }],
       notes: result.score === 0 ? [`Accepted: ${item.acceptedAnswers.join(', ')}.`] : [],
       checks: [],
       fluency: null,
@@ -293,6 +301,7 @@ export function scoreSpeaking(
   const traits: Partial<Record<TraitId, Score>> = { 'oral-fluency': fluency };
   let checks: Check[] = [];
   let material: string[] = [];
+  let pronunciationFrom: Confidence = 'estimate (weak)';
 
   if (item.type === 'read-aloud' || item.type === 'repeat-sentence') {
     const content =
@@ -327,6 +336,13 @@ export function scoreSpeaking(
     }
     checks = checks.map((check) => ({ ...check, met: corrections[check.id] ?? check.met }));
     traits.content = checklist(checks);
+    if (carried) {
+      traits.pronunciation = { score: carried.score, max: carried.max };
+      pronunciationFrom = 'carried from RA/RS';
+      notes.push(
+        `Pronunciation is carried from your Read Aloud and Repeat Sentence answers (mean ${carried.mean.toFixed(1)} of 5 over the last ${carried.samples}), not measured on this answer.`,
+      );
+    }
     if (templateRisk(transcript.text, material, config).risk) {
       notes.push('Template risk - this may score Content 0: most sentences carry nothing specific to this prompt.');
     }
@@ -334,13 +350,19 @@ export function scoreSpeaking(
 
   const unavailable: TraitId[] = traits.pronunciation ? [] : ['pronunciation'];
   const total = totalTraits(item.type, traits, unavailable);
-  const confidence: Partial<Record<TraitId, Confidence>> = { pronunciation: 'estimate (weak)' };
-  const lines = total.traitIds.map((id) => ({ ...traits[id]!, label: TRAIT_LABELS[id], confidence: confidence[id] ?? ('estimate' as const) }));
+  const confidence: Partial<Record<TraitId, Confidence>> = { pronunciation: pronunciationFrom };
+  const lines = total.traitIds.map((id) => ({
+    ...traits[id]!,
+    label: TRAIT_LABELS[id],
+    confidence: confidence[id] ?? ('estimate' as const),
+    trait: id,
+  }));
 
   if (total.zeroedBy) notes.unshift(`${TRAIT_LABELS[total.zeroedBy]} is 0, so the whole item scores 0.`);
   notes.push(...fluencyNotes(fluency, config));
   if (unavailable.length > 0) {
-    notes.push('Pronunciation is not estimated on this task: with no fixed text to compare against, the app has nothing to measure it by. The score is out of 11, not 16.');
+    notes.push('Pronunciation is n/a: this task has no fixed text to measure it by, and there are no scored Read Aloud or Repeat Sentence answers to carry it from yet. The score is out of 11, not 16.');
   }
-  return { score: total.score, max: total.max, lines, notes, checks, fluency };
+  const unavailableLines = unavailable.map((id) => ({ label: TRAIT_LABELS[id], reason: 'no Read Aloud or Repeat Sentence history yet' }));
+  return { score: total.score, max: total.max, lines, unavailable: unavailableLines, notes, checks, fluency };
 }

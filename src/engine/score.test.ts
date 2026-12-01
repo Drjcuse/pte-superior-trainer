@@ -176,14 +176,44 @@ describe('scoring a spoken response', () => {
     modelAnswer: 'x',
   };
 
-  it('open tasks: content from the checklist, no pronunciation estimate, total out of 11', () => {
-    const outcome = scoreSpeaking(di, said('This bar chart shows Darwin is the wettest at 1,720 mm, double Perth at 730 mm, so the north is wetter.'), [], defaultConfig);
+  const fullDescription = said('This bar chart shows Darwin is the wettest at 1,720 mm, double Perth at 730 mm, so the north is wetter.');
+
+  it('open tasks without RA/RS history: content from the checklist, pronunciation n/a, total out of 11', () => {
+    const outcome = scoreSpeaking(di, fullDescription, [], defaultConfig);
     expect(outcome.lines.map((line) => line.label)).toEqual(['Content', 'Oral Fluency']);
+    expect(outcome.unavailable).toEqual([{ label: 'Pronunciation', reason: 'no Read Aloud or Repeat Sentence history yet' }]);
     expect(outcome.checks.filter((c) => !c.met)).toEqual([]);
     expect(outcome.fluency).toMatchObject({ score: 5 });
     expect(outcome).toMatchObject({ score: 11, max: 11 });
     expect(outcome.checks.every((check) => check.met)).toBe(true);
-    expect(outcome.notes.at(-1)).toContain('Pronunciation is not estimated');
+    expect(outcome.notes.at(-1)).toContain('Pronunciation is n/a');
+  });
+
+  const carried = { score: 4, max: 5, mean: 3.8, samples: 10 };
+
+  it('open tasks with RA/RS history: pronunciation carried from RA/RS, total out of 16', () => {
+    const outcome = scoreSpeaking(di, fullDescription, [], defaultConfig, {}, carried);
+    expect(outcome.lines.map((line) => [line.label, line.score, line.max, line.confidence])).toEqual([
+      ['Content', 6, 6, 'estimate'],
+      ['Pronunciation', 4, 5, 'carried from RA/RS'],
+      ['Oral Fluency', 5, 5, 'estimate'],
+    ]);
+    expect(outcome).toMatchObject({ score: 15, max: 16, unavailable: [] });
+    expect(outcome.notes).toContain(
+      'Pronunciation is carried from your Read Aloud and Repeat Sentence answers (mean 3.8 of 5 over the last 10), not measured on this answer.',
+    );
+    expect(outcome.notes.join(' ')).not.toContain('n/a');
+  });
+
+  it('open tasks with RA/RS history: Content 0 still zeroes the item, out of 16', () => {
+    const outcome = scoreSpeaking(di, said('Something about the weather.'), [], defaultConfig, {}, carried);
+    expect(outcome).toMatchObject({ score: 0, max: 16 });
+    expect(outcome.notes[0]).toBe('Content is 0, so the whole item scores 0.');
+  });
+
+  it('Read Aloud ignores carried pronunciation and measures its own', () => {
+    const outcome = scoreSpeaking(ra, said('the museum opens at nine on every weekday in summer'), [], defaultConfig, {}, { ...carried, score: 1 });
+    expect(outcome.lines[1]).toMatchObject({ label: 'Pronunciation', score: 5, confidence: 'estimate (weak)', trait: 'pronunciation' });
   });
 
   it('open tasks: a check the learner corrects by hand changes Content', () => {

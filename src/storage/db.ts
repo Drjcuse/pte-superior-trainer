@@ -1,5 +1,6 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { ItemTypeId } from '../spec/schema.ts';
+import type { PronunciationSample, Score } from '../scoring/index.ts';
+import type { ItemTypeId, TraitId } from '../spec/schema.ts';
 
 /** One finished attempt at one item. */
 export interface Attempt {
@@ -14,6 +15,8 @@ export interface Attempt {
   /** Null until the attempt has been scored (speech is scored once transcribed). */
   score: number | null;
   max: number | null;
+  /** Per-trait scores, when the item has traits (attempts saved before this field have none). */
+  traits?: Partial<Record<TraitId, Score>>;
   hasRecording: boolean;
   /** What the speech recogniser heard. */
   transcript?: string;
@@ -70,4 +73,14 @@ export async function updateAttempt(id: number, change: Partial<Attempt>): Promi
   const current = await tx.store.get(id);
   if (current) await tx.store.put({ ...current, ...change });
   await tx.done;
+}
+
+/** Pronunciation estimates from every scored Read Aloud and Repeat Sentence attempt. */
+export async function pronunciationHistory(): Promise<PronunciationSample[]> {
+  const attempts = await (await open()).getAll('attempts');
+  return attempts.flatMap((attempt) => {
+    const pronunciation = attempt.traits?.pronunciation;
+    const measured = attempt.type === 'read-aloud' || attempt.type === 'repeat-sentence';
+    return measured && pronunciation ? [{ at: attempt.at, score: pronunciation.score }] : [];
+  });
 }

@@ -22,7 +22,16 @@ export interface TranscribeRequest {
   audio: Float32Array;
 }
 
+/** Which recogniser actually ran, for the Settings diagnostics line. */
+export interface AsrDiagnostics {
+  device: 'webgpu' | 'wasm';
+  modelId: string;
+  /** Time to load the model, including any download. */
+  loadMs: number;
+}
+
 export type WorkerMessage =
   | { id: number; kind: 'loading'; percent: number }
+  | ({ id: number; kind: 'loaded' } & AsrDiagnostics)
   | { id: number; kind: 'result'; transcript: Transcript; device: 'webgpu' | 'wasm' }
   | { id: number; kind: 'error'; message: string };
