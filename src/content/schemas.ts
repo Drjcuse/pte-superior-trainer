@@ -254,8 +254,8 @@ const summarizeGroupDiscussion = z
     if (voices.some((v) => v.size !== 1) || new Set(voices.map((v) => [...v][0])).size !== voices.length) {
       ctx.addIssue({ code: 'custom', message: 'each speaker needs one voice, different from the others' });
     }
-    const rubricSpeakers = item.rubric.speakers.map((s) => s.speaker).sort();
-    if (rubricSpeakers.join('|') !== [...voiceBySpeaker.keys()].sort().join('|')) {
+    const rubricSpeakers = item.rubric.speakers.map((s) => s.speaker).toSorted();
+    if (rubricSpeakers.join('|') !== [...voiceBySpeaker.keys()].toSorted().join('|')) {
       ctx.addIssue({ code: 'custom', message: 'the rubric must cover every speaker exactly once' });
     }
     if (item.rubric.agreements.length + item.rubric.disagreements.length === 0) {
