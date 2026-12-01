@@ -1,5 +1,5 @@
 import type { AppConfig } from '../config.ts';
-import { LOOSE, tokens } from './tokens.ts';
+import { LOOSE, spellingKey, tokens } from './tokens.ts';
 
 export type AlignmentOp =
   | { kind: 'match' | 'replace'; reference: string; spoken: string }
@@ -13,8 +13,14 @@ const INSERT = EDIT;
 const REPLACE = EDIT + 1;
 const OMIT = EDIT + 1;
 
-/** Word-level Levenshtein alignment of a transcript against the reference text. */
+/**
+ * Word-level Levenshtein alignment of a transcript against the reference text. Spelling
+ * variants count as the same word: the recogniser writes "color" for a passage's "colour".
+ */
 export function alignWords(reference: readonly string[], spoken: readonly string[]): AlignmentOp[] {
+  const referenceKeys = reference.map(spellingKey);
+  const spokenKeys = spoken.map(spellingKey);
+  const same = (i: number, j: number) => referenceKeys[i] === spokenKeys[j];
   const rows = reference.length;
   const cols = spoken.length;
   // cost[i][j] = cost of turning reference[i..] into spoken[j..]
@@ -22,7 +28,7 @@ export function alignWords(reference: readonly string[], spoken: readonly string
     Array.from({ length: cols + 1 }, (_col, j) => (i === rows ? (cols - j) * INSERT : j === cols ? (rows - i) * OMIT : 0)),
   );
   const at = (i: number, j: number) => cost[i]![j]!;
-  const pair = (i: number, j: number) => at(i + 1, j + 1) + (reference[i] === spoken[j] ? 0 : REPLACE);
+  const pair = (i: number, j: number) => at(i + 1, j + 1) + (same(i, j) ? 0 : REPLACE);
   for (let i = rows - 1; i >= 0; i--) {
     for (let j = cols - 1; j >= 0; j--) {
       cost[i]![j] = Math.min(pair(i, j), at(i + 1, j) + OMIT, at(i, j + 1) + INSERT);
@@ -35,7 +41,7 @@ export function alignWords(reference: readonly string[], spoken: readonly string
     const ref = reference[i];
     const word = spoken[j];
     if (ref !== undefined && word !== undefined && at(i, j) === pair(i, j)) {
-      ops.push({ kind: ref === word ? 'match' : 'replace', reference: ref, spoken: word });
+      ops.push({ kind: same(i, j) ? 'match' : 'replace', reference: ref, spoken: word });
       i += 1;
       j += 1;
     } else if (ref !== undefined && at(i, j) === at(i + 1, j) + OMIT) {

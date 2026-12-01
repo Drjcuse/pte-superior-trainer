@@ -33,7 +33,7 @@ export function sentences(text: string): string[] {
 
 /** A light stem so that plurals and common verb endings match their base word. */
 export function stem(word: string): string {
-  const lower = word.toLowerCase();
+  const lower = spellingKey(word);
   for (const ending of ['ing', 'ed', 'es', 's']) {
     if (lower.length - ending.length >= 3 && lower.endsWith(ending)) return lower.slice(0, -ending.length);
   }
@@ -57,4 +57,46 @@ export function contentStems(text: string): string[] {
   return tokens(text, LOOSE)
     .filter((word) => word.length > 1 && !STOPWORDS.has(word))
     .map(stem);
+}
+
+// ---------- spelling variants ----------
+
+/** Whole-word AU/GB -> US pairs that no ending rule covers. */
+const VARIANT_WORDS: Record<string, string> = {
+  programme: 'program', programmes: 'programs', grey: 'gray', ageing: 'aging', judgement: 'judgment',
+  enrolment: 'enrollment', enrolments: 'enrollments', fulfil: 'fulfill', fulfilment: 'fulfillment',
+  sceptic: 'skeptic', sceptics: 'skeptics', sceptical: 'skeptical', scepticism: 'skepticism',
+  practise: 'practice', practised: 'practiced', practising: 'practicing', tyre: 'tire', tyres: 'tires',
+  cheque: 'check', cheques: 'checks', aluminium: 'aluminum', mould: 'mold', plough: 'plow', storey: 'story',
+  storeys: 'stories', draught: 'draft', jewellery: 'jewelry', manoeuvre: 'maneuver', pyjamas: 'pajamas',
+};
+
+/** Ending rules, each applied to words of at least `minLength` letters. */
+const VARIANT_RULES: readonly [RegExp, string, number][] = [
+  [/yse(s|d)?$/, 'yze$1', 5], // analyse, paralysed
+  [/(?<=\w{3})is(e|es|ed|ing|ation|ations|er|ers)$/, 'iz$1', 6], // organise, realisation
+  [/(?<=[^aeiou])our(s|ed|ing|ite|ites|able|ful|hood|hoods|ly)?$/, 'or$1', 6], // colour, favourite, neighbourhood
+  [/(?<=[^aeiou])re(s)?$/, 'er$1', 5], // centre, theatres
+  [/(?<=[^aeiou])red$/, 'ered', 6], // centred
+  [/(el|al)l(ed|ing|er|ers|or|ors)$/, '$1$2', 7], // travelled, modelling, counsellor
+  [/ogue(s)?$/, 'og$1', 6], // catalogue, dialogues
+  [/ence(s)?$/, 'ense$1', 6], // defence, licence
+  [/ae(?=\w)/, 'e', 6], // paediatric, archaeology
+  [/oe(?=\w)/, 'e', 6], // oestrogen, manoeuvre
+];
+
+/**
+ * One key for every AU/GB/US spelling of a word ("colour" and "color" both give
+ * "color"). Applied to both sides of a comparison, so a rule that over-reaches on a
+ * word only ever merges it with a non-word, never changes which real words match.
+ */
+export function spellingKey(word: string): string {
+  const lower = word.toLowerCase();
+  const listed = VARIANT_WORDS[lower];
+  if (listed) return listed;
+  let key = lower;
+  for (const [pattern, replacement, minLength] of VARIANT_RULES) {
+    if (key.length >= minLength) key = key.replace(pattern, replacement);
+  }
+  return key;
 }

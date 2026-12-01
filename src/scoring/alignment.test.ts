@@ -81,3 +81,10 @@ describe('Repeat Sentence content', () => {
     expect(scoreRepeatSentenceContent(ten, 'the museum opens', { repeatSentenceZeroBelowShare: 0.25 }).score).toBe(1);
   });
 });
+
+describe('spelling variants in spoken content', () => {
+  it('a Read Aloud passage in British spelling matches an American-spelled transcript', () => {
+    const ops = alignWords(['the', 'colourful', 'centre', 'was', 'organised'], ['the', 'colorful', 'center', 'was', 'organized']);
+    expect(ops.every((op) => op.kind === 'match')).toBe(true);
+  });
+});

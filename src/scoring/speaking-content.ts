@@ -2,7 +2,7 @@ import type { AppConfig } from '../config.ts';
 import type { ContentItem, Visual } from '../content/schemas.ts';
 import { coversAny, coversPoint } from './coverage.ts';
 import type { Score } from './objective.ts';
-import { LOOSE, tokens } from './tokens.ts';
+import { LOOSE, spellingKey, tokens } from './tokens.ts';
 
 /**
  * Content estimates for the four open speaking tasks. Human raters score these in the
@@ -29,8 +29,9 @@ export function checklist(checks: Check[]): Checklist {
 }
 
 function saysAny(transcript: string, phrases: readonly string[]): boolean {
-  const spoken = ` ${tokens(transcript, LOOSE).join(' ')} `;
-  return phrases.some((phrase) => spoken.includes(` ${tokens(phrase, LOOSE).join(' ')} `));
+  const keys = (text: string) => tokens(text, LOOSE).map(spellingKey).join(' ');
+  const spoken = ` ${keys(transcript)} `;
+  return phrases.some((phrase) => spoken.includes(` ${keys(phrase)} `));
 }
 
 const IMAGE_TYPE_NAMES: Record<Visual['kind'], string[]> = {
