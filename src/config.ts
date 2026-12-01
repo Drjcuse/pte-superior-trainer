@@ -36,6 +36,16 @@ export interface AppConfig {
     /** Sound must stay above the threshold this long to count as speech. */
     minSpeechMs: number;
   };
+  /** Oral Fluency estimate. */
+  fluency: {
+    /** Speaking pace that earns no deduction, in words per minute. */
+    wpmMin: number;
+    wpmMax: number;
+    /** A silence inside a phrase longer than this counts as a hesitation. */
+    pauseSeconds: number;
+  };
+  /** Speech recogniser: base is more accurate, tiny is a smaller download and faster. */
+  asrModel: 'base.en' | 'tiny.en';
   /** Write from Dictation: must words be in the original order to score? */
   wfdOrderSensitive: boolean;
   /** Write from Dictation and typed blanks: case and punctuation handling. */
@@ -66,6 +76,8 @@ export const defaultConfig: AppConfig = {
   readAloudResponseSeconds: { min: 30, max: 40 },
   audioLeadInSeconds: 3,
   silence: { thresholdRatio: 3, minThresholdRms: 0.01, minSpeechMs: 150 },
+  fluency: { wpmMin: 140, wpmMax: 170, pauseSeconds: 0.5 },
+  asrModel: 'base.en',
   wfdOrderSensitive: false,
   typedAnswersCaseSensitive: false,
   typedAnswersPunctuationSensitive: false,

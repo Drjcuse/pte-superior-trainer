@@ -111,18 +111,25 @@ export interface ItemTotal extends Score {
  * Adds up an item's trait scores. If a gate trait (Content, and Form on writing
  * items) is 0, the whole item scores 0.
  */
-export function totalTraits(type: ItemTypeId, traits: Partial<Record<TraitId, Score>>): ItemTotal {
+export function totalTraits(
+  type: ItemTypeId,
+  traits: Partial<Record<TraitId, Score>>,
+  /** Traits that cannot be estimated for this response; they are left out of score and maximum. */
+  unavailable: readonly TraitId[] = [],
+): ItemTotal {
   const { scoring } = itemSpec(type);
   let score = 0;
   let max = 0;
   for (const trait of scoring.traits) {
+    if (unavailable.includes(trait.id)) continue;
     const given = traits[trait.id];
     if (!given) throw new Error(`Missing "${trait.id}" score for ${type}`);
     score += given.score;
     max += given.max;
   }
   const zeroedBy = (scoring.gateTraits ?? []).find((gate) => traits[gate]?.score === 0) ?? null;
-  return { score: zeroedBy ? 0 : score, max, zeroedBy, traitIds: scoring.traits.map((trait) => trait.id) };
+  const traitIds = scoring.traits.map((trait) => trait.id).filter((id) => !unavailable.includes(id));
+  return { score: zeroedBy ? 0 : score, max, zeroedBy, traitIds };
 }
 
 // ---------- heuristic estimates (not Pearson's scoring) ----------

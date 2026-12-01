@@ -1,4 +1,5 @@
 import type { AppConfig } from '../config.ts';
+import { findPauses, type LoudnessFrame } from '../scoring/fluency.ts';
 import { playTone } from './audio.ts';
 import type { Mic } from './mic.ts';
 import { startRecording } from './recorder.ts';
@@ -17,8 +18,9 @@ export interface BrowserRun {
 export function createBrowserRun(
   mic: Mic,
   playAudio: (signal: AbortSignal) => Promise<void>,
-  silence: AppConfig['silence'],
+  config: Pick<AppConfig, 'silence' | 'fluency'>,
 ): BrowserRun {
+  const { silence } = config;
   const roomNoise: number[] = [];
   let skip: (() => void) | null = null;
   let finish: (() => void) | null = null;
@@ -59,6 +61,7 @@ export function createBrowserRun(
         const startedAt = performance.now();
         detector.start(startedAt);
         let ended = false;
+        const frames: LoudnessFrame[] = [];
 
         const end = (stopReason: StopReason | null) => {
           if (ended) return;
@@ -68,13 +71,15 @@ export function createBrowserRun(
           finish = null;
           const durationMs = performance.now() - startedAt;
           void active.stop().then((blob) => {
-            if (stopReason) resolve({ blob, mimeType: active.mimeType, durationMs, stopReason });
+            const pauses = findPauses(frames, detector.threshold, config.fluency.pauseSeconds * 1000);
+            if (stopReason) resolve({ blob, mimeType: active.mimeType, durationMs, stopReason, pauses });
             else reject(signal.reason as Error);
           });
         };
         const onAbort = () => end(null);
         const stopListening = mic.onLoudness((rms, now) => {
           const elapsedMs = now - startedAt;
+          frames.push({ ms: elapsedMs, rms });
           onProgress(Math.min(elapsedMs, limits.maxSeconds * 1000));
           const event = detector.frame(rms, now);
           if (elapsedMs >= limits.maxSeconds * 1000) end('time-limit');

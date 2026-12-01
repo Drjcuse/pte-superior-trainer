@@ -1,0 +1,150 @@
+.figure {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  max-width: 44rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #ffffff;
+  color: #1a1f26;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.plot,
+.map {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.map {
+  max-width: 26rem;
+}
+
+.grid {
+  stroke: #e3e7ec;
+  stroke-width: 1;
+}
+
+.baseline {
+  stroke: #4a5563;
+  stroke-width: 1;
+}
+
+.mapEdge {
+  fill: none;
+  stroke: #4a5563;
+  stroke-width: 1;
+}
+
+.axisText {
+  font-size: 12px;
+  fill: #4a5563;
+}
+
+.axisTitle {
+  font-size: 12px;
+  font-weight: 600;
+  fill: #4a5563;
+}
+
+.value {
+  font-size: 12px;
+  font-weight: 600;
+  fill: #1a1f26;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.25rem;
+  font-size: 0.9rem;
+}
+
+.legend.column {
+  flex-direction: column;
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-right: 0.4rem;
+  border-radius: 2px;
+}
+
+.pieRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.pie {
+  width: 16rem;
+  height: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.table th,
+.table td {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--line);
+  text-align: left;
+}
+
+.table thead th {
+  background: var(--band);
+}
+
+.process {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.process li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  width: 10.5rem;
+  padding: 0.6rem 0.75rem;
+  border: 2px solid #257de0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.process li:not(:last-child)::after {
+  content: '→';
+  position: absolute;
+  right: -1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #4a5563;
+}
+
+.stepNumber {
+  font-size: 0.8rem;
+  color: #4a5563;
+}
+
+.cycle {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  color: #4a5563;
+}

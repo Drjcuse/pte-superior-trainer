@@ -1,24 +1,25 @@
 import { useEffect, useRef, useState } from 'react';
-import type { ContentItem } from '../../content/schemas.ts';
+import { transcribe } from '../../asr/client.ts';
+import type { Transcript } from '../../asr/protocol.ts';
 import { createBrowserRun, type BrowserRun } from '../../engine/browserRunner.ts';
 import { audioScript, playItemAudio } from '../../engine/itemAudio.ts';
 import { openMic, type Mic } from '../../engine/mic.ts';
 import { planSpeaking } from '../../engine/plan.ts';
 import { runSpeakingItem, type Recording, type RunStatus } from '../../engine/runner.ts';
+import { scoreSpeaking, type SpeakingItem as Item, type SpeakingOutcome } from '../../engine/score.ts';
 import { countWords } from '../../lib/text.ts';
 import { useConfig } from '../../settings.tsx';
 import { itemSpec } from '../../spec/index.ts';
 import { IosAudioNote } from '../IosAudioNote.tsx';
 import { PlayRecording } from '../PlayRecording.tsx';
+import { Result } from '../Result.tsx';
 import styles from '../ui.module.css';
+import { Visual } from '../Visual.tsx';
 
-export type SpeakingContent = ContentItem<
-  'read-aloud' | 'repeat-sentence' | 'retell-lecture' | 'answer-short-question' | 'summarize-group-discussion' | 'respond-to-situation'
->;
-
-const INSTRUCTIONS: Record<SpeakingContent['type'], string> = {
+const INSTRUCTIONS: Record<Item['type'], string> = {
   'read-aloud': 'Look at the text below. When the microphone opens, read it aloud as naturally and clearly as you can.',
   'repeat-sentence': 'You will hear a sentence. Repeat it exactly as you hear it. You will hear it only once.',
+  'describe-image': 'Look at the image below. When the microphone opens, describe in detail what it shows.',
   'retell-lecture': 'You will hear a lecture. After it ends, re-tell what you heard in your own words.',
   'answer-short-question': 'You will hear a question. Give a simple, short answer: often one or a few words is enough.',
   'summarize-group-discussion': 'You will hear three people in a discussion. When it ends, summarise the whole discussion.',
@@ -47,25 +48,35 @@ function statusText(status: RunStatus | null): string {
   }
 }
 
+type Recognition =
+  | { kind: 'working'; percent: number | null }
+  | { kind: 'done'; transcript: Transcript }
+  | { kind: 'failed'; message: string };
+
 interface Props {
-  item: SpeakingContent;
-  onDone(recording: Recording): void;
+  item: Item;
+  /** Called once when the recording ends. */
+  onRecorded(recording: Recording): void;
+  /** Called when the answer has been transcribed and scored, and again if the learner corrects a check. */
+  onScored(outcome: SpeakingOutcome, transcript: Transcript): void;
 }
 
 /**
  * A recorded item. The phases run on their own, in order, exactly once: there is no
  * pause, no replay and no second take within an attempt.
  */
-export function SpeakingItem({ item, onDone }: Props) {
+export function SpeakingItem({ item, onRecorded, onScored }: Props) {
   const config = useConfig();
   const [mic, setMic] = useState<Mic | null>(null);
   const [micError, setMicError] = useState<string | null>(null);
   const [micRequest, setMicRequest] = useState(0);
   const [status, setStatus] = useState<RunStatus | null>(null);
+  const [recognition, setRecognition] = useState<Recognition | null>(null);
+  const [corrections, setCorrections] = useState<Record<string, boolean>>({});
   const run = useRef<BrowserRun | null>(null);
-  const onDoneRef = useRef(onDone);
+  const callbacks = useRef({ onRecorded, onScored });
   useEffect(() => {
-    onDoneRef.current = onDone;
+    callbacks.current = { onRecorded, onScored };
   });
 
   useEffect(() => {
@@ -82,21 +93,42 @@ export function SpeakingItem({ item, onDone }: Props) {
   useEffect(() => {
     if (!mic) return;
     const controller = new AbortController();
-    const script = audioScript(item);
     const words = item.type === 'read-aloud' ? countWords(item.text) : 0;
-    const phases = planSpeaking(itemSpec(item.type), { words, hasAudio: script !== null }, config);
-    const browserRun = createBrowserRun(mic, (signal) => playItemAudio(item, signal), config.silence);
+    const phases = planSpeaking(itemSpec(item.type), { words, hasAudio: audioScript(item) !== null }, config);
+    const browserRun = createBrowserRun(mic, (signal) => playItemAudio(item, signal), config);
     run.current = browserRun;
-    runSpeakingItem(phases, browserRun.deps, setStatus, controller.signal).then(
-      (recording) => onDoneRef.current(recording),
-      (error: unknown) => {
-        if (!controller.signal.aborted) setMicError(error instanceof Error ? error.message : String(error));
-      },
-    );
+
+    (async () => {
+      const recorded = await runSpeakingItem(phases, browserRun.deps, setStatus, controller.signal);
+      callbacks.current.onRecorded(recorded);
+      setRecognition({ kind: 'working', percent: null });
+      try {
+        const transcript = await transcribe(recorded.blob, config.asrModel, (percent) => {
+          if (!controller.signal.aborted) setRecognition({ kind: 'working', percent });
+        });
+        if (!controller.signal.aborted) setRecognition({ kind: 'done', transcript });
+      } catch (error) {
+        if (!controller.signal.aborted) setRecognition({ kind: 'failed', message: error instanceof Error ? error.message : String(error) });
+      }
+    })().catch((error: unknown) => {
+      if (!controller.signal.aborted) setMicError(error instanceof Error ? error.message : String(error));
+    });
     return () => controller.abort(new DOMException('Left the item', 'AbortError'));
   }, [mic, item, config]);
 
   const recording = status?.phase === 'completed' ? status.recording : null;
+  const transcript = recognition?.kind === 'done' ? recognition.transcript : null;
+  const outcome = recording && transcript ? scoreSpeaking(item, transcript, recording.pauses, config, corrections) : null;
+
+  // Report the score when it first exists and whenever a hand correction changes it.
+  const reported = useRef<number | null>(null);
+  useEffect(() => {
+    if (outcome && transcript && reported.current !== outcome.score) {
+      reported.current = outcome.score;
+      callbacks.current.onScored(outcome, transcript);
+    }
+  });
+
   const progress = status?.phase === 'recording' ? status.elapsedMs / status.maxMs : recording ? 1 : 0;
 
   return (
@@ -105,6 +137,7 @@ export function SpeakingItem({ item, onDone }: Props) {
       {'audio' in item && <IosAudioNote itemId={item.id} />}
       {item.type === 'read-aloud' && <p className={styles.passage}>{item.text}</p>}
       {item.type === 'respond-to-situation' && <p className={styles.passage}>{item.audio.text}</p>}
+      {'image' in item && item.image && <Visual image={item.image} />}
 
       {micError ? (
         <div className={styles.statusBox} role="alert">
@@ -139,12 +172,45 @@ export function SpeakingItem({ item, onDone }: Props) {
       )}
 
       {recording && (
-        <section className={styles.result} aria-label="Result">
+        <section aria-label="Your answer">
           <p>
             {STOP_REASONS[recording.stopReason]} Length: {(recording.durationMs / 1000).toFixed(1)} s.
           </p>
           <PlayRecording load={() => Promise.resolve(recording.blob)} />
-          <p className={styles.muted}>Your recording is saved. Transcription and scoring of spoken answers are not built yet.</p>
+
+          {recognition?.kind === 'working' && (
+            <p role="status">
+              {recognition.percent === null || recognition.percent >= 100
+                ? 'Transcribing your answer…'
+                : `Downloading the speech recogniser (first use only): ${recognition.percent}%`}
+            </p>
+          )}
+          {recognition?.kind === 'failed' && (
+            <p role="alert">Your recording is saved, but it could not be transcribed, so it is not scored. ({recognition.message})</p>
+          )}
+          {transcript && outcome && (
+            <>
+              <h3>What the recogniser heard</h3>
+              <p className={styles.passage}>{transcript.text || '(nothing)'}</p>
+              <Result outcome={outcome} />
+              {outcome.fluency && outcome.fluency.wordsPerMinute > 0 && (
+                <p className={styles.muted}>Pace: {outcome.fluency.wordsPerMinute} words per minute.</p>
+              )}
+              {outcome.checks.length > 0 && (
+                <fieldset className={styles.group}>
+                  <legend>Content checklist</legend>
+                  <p className={styles.muted}>The recogniser can mishear. Tick anything you did say, or untick anything you did not.</p>
+                  {outcome.checks.map((check) => (
+                    <label key={check.id} className={styles.setting}>
+                      <input type="checkbox" checked={check.met} onChange={(event) => setCorrections((c) => ({ ...c, [check.id]: event.target.checked }))} />
+                      <span>{check.label}</span>
+                    </label>
+                  ))}
+                </fieldset>
+              )}
+            </>
+          )}
+
           <details>
             <summary>{item.type === 'answer-short-question' ? 'Question and answer' : 'Transcript and model answer'}</summary>
             {'audio' in item && 'turns' in item.audio && (

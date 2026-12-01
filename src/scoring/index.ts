@@ -1,6 +1,6 @@
 export * from './alignment.ts';
 export * from './coverage.ts';
-export * from './dictionary.ts';
+export * from './fluency.ts';
 export * from './objective.ts';
 export * from './skills.ts';
 export * from './speaking-content.ts';

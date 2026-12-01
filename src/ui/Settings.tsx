@@ -82,6 +82,19 @@ export function Settings() {
         <NumberField label="Pause before prompt audio (seconds)" value={config.audioLeadInSeconds} min={0} max={10} step={1} onChange={(v) => update({ audioLeadInSeconds: v })} />
       </Group>
 
+      <Group title="Speech recogniser and fluency">
+        <label className={styles.setting}>
+          <span>Speech recogniser</span>
+          <select value={config.asrModel} onChange={(event) => update({ asrModel: event.target.value as typeof config.asrModel })}>
+            <option value="base.en">Whisper base (more accurate, about 80 MB)</option>
+            <option value="tiny.en">Whisper tiny (faster, about 40 MB)</option>
+          </select>
+        </label>
+        <NumberField label="Target pace from (words per minute)" value={config.fluency.wpmMin} min={60} max={200} step={5} onChange={(v) => update({ fluency: { ...config.fluency, wpmMin: v } })} />
+        <NumberField label="Target pace to (words per minute)" value={config.fluency.wpmMax} min={100} max={260} step={5} onChange={(v) => update({ fluency: { ...config.fluency, wpmMax: v } })} />
+        <NumberField label="A pause inside a phrase counts as a hesitation after (seconds)" value={config.fluency.pauseSeconds} min={0.2} max={2} step={0.1} onChange={(v) => update({ fluency: { ...config.fluency, pauseSeconds: v } })} />
+      </Group>
+
       <Group title="Silence detector">
         <NumberField label="Speech is this many times louder than the room noise" value={config.silence.thresholdRatio} min={1.5} max={10} step={0.5} onChange={(v) => update({ silence: { ...config.silence, thresholdRatio: v } })} />
         <NumberField label="Lowest speech level in a very quiet room (0-1)" value={config.silence.minThresholdRms} min={0.001} max={0.2} step={0.001} onChange={(v) => update({ silence: { ...config.silence, minThresholdRms: v } })} />

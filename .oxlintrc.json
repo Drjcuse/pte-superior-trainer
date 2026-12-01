@@ -6,6 +6,7 @@
     "react/rules-of-hooks": "error",
     "react/exhaustive-deps": "error",
     "react/react-in-jsx-scope": "off",
+    "unicorn/require-post-message-target-origin": "off",
     "react/exhaustive-effect-dependencies": "off",
     "unicorn/consistent-function-scoping": "off"
   },

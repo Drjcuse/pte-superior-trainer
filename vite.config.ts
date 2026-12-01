@@ -39,6 +39,13 @@ export default defineConfig({
             handler: 'CacheFirst',
             options: { cacheName: 'dictionaries' },
           },
+          {
+            // The speech recogniser's runtime (about 27 MB): fetched on first use, then kept.
+            // The Whisper model itself is cached by transformers.js in its own cache.
+            urlPattern: /\.wasm$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'speech-runtime' },
+          },
         ],
       },
     }),

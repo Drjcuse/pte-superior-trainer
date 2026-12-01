@@ -1,16 +1,15 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { loadItems } from '../content/load.ts';
 import { isContentTypeId, type ContentItem, type ContentTypeId } from '../content/schemas.ts';
 import { itemSpec } from '../spec/index.ts';
-import { saveAttempt, type Attempt } from '../storage/db.ts';
+import { saveAttempt, updateAttempt, type Attempt } from '../storage/db.ts';
 import { ObjectiveItem } from './items/ObjectiveItem.tsx';
-import { SpeakingItem, type SpeakingContent } from './items/SpeakingItem.tsx';
+import { SpeakingItem } from './items/SpeakingItem.tsx';
 import { WritingItem } from './items/WritingItem.tsx';
 import styles from './ui.module.css';
 
-/** Describe Image needs the chart renderer, which is not built yet. */
 export function canDrill(type: string): type is ContentTypeId {
-  return isContentTypeId(type) && type !== 'describe-image';
+  return isContentTypeId(type);
 }
 
 function ItemView({ item, onSaved }: { item: ContentItem; onSaved(): void }) {
@@ -20,11 +19,12 @@ function ItemView({ item, onSaved }: { item: ContentItem; onSaved(): void }) {
     mode: 'drill',
     at: new Date().toISOString(),
   });
+  /** The saved attempt for a spoken answer, so its score can be added once it is transcribed. */
+  const spokenAttempt = useRef<Promise<number> | null>(null);
   const save = (attempt: Attempt, recording?: { blob: Blob; mimeType: string }) => void saveAttempt(attempt, recording).then(onSaved);
 
   switch (item.type) {
     case 'describe-image':
-      return null;
     case 'read-aloud':
     case 'repeat-sentence':
     case 'retell-lecture':
@@ -33,12 +33,16 @@ function ItemView({ item, onSaved }: { item: ContentItem; onSaved(): void }) {
     case 'respond-to-situation':
       return (
         <SpeakingItem
-          item={item satisfies SpeakingContent}
-          onDone={(recording) =>
-            save(
-              { ...base(), response: null, score: null, max: null, hasRecording: true, recordingMs: recording.durationMs, stopReason: recording.stopReason },
-              recording,
-            )
+          item={item}
+          onRecorded={(recording) => {
+            const attempt = { ...base(), response: null, score: null, max: null, hasRecording: true, recordingMs: recording.durationMs, stopReason: recording.stopReason };
+            spokenAttempt.current = saveAttempt(attempt, recording).then((id) => {
+              onSaved();
+              return id;
+            });
+          }}
+          onScored={(outcome, transcript) =>
+            void spokenAttempt.current?.then((id) => updateAttempt(id, { score: outcome.score, max: outcome.max, transcript: transcript.text }))
           }
         />
       );

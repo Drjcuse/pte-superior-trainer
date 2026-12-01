@@ -15,6 +15,8 @@ export interface Attempt {
   score: number | null;
   max: number | null;
   hasRecording: boolean;
+  /** What the speech recogniser heard. */
+  transcript?: string;
   recordingMs?: number;
   stopReason?: string;
 }
@@ -59,4 +61,13 @@ export async function listAttempts(): Promise<Attempt[]> {
 
 export async function getRecording(attemptId: number): Promise<StoredRecording | undefined> {
   return (await open()).get('recordings', attemptId);
+}
+
+/** Adds the score (and transcript) once a spoken answer has been transcribed. */
+export async function updateAttempt(id: number, change: Partial<Attempt>): Promise<void> {
+  const database = await open();
+  const tx = database.transaction('attempts', 'readwrite');
+  const current = await tx.store.get(id);
+  if (current) await tx.store.put({ ...current, ...change });
+  await tx.done;
 }

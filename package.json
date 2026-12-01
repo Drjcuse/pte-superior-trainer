@@ -15,9 +15,11 @@
     "validate:content": "node scripts/validate-content.ts",
     "build": "pnpm validate:content && tsc --noEmit && vite build",
     "preview": "vite preview",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "e2e:whisper": "WHISPER=1 playwright test --project=whisper"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
     "dictionary-en": "^4.0.0",
     "dictionary-en-au": "^3.0.0",
     "dictionary-en-gb": "^3.0.0",

@@ -22,7 +22,8 @@ type HeuristicConfig = Pick<AppConfig, 'heuristics'>;
 
 const CONTENT_MAX = 6;
 
-function checklist(checks: Check[]): Checklist {
+/** Content from a list of checks. Also used after the learner corrects a check by hand. */
+export function checklist(checks: Check[]): Checklist {
   const met = checks.filter((check) => check.met).length;
   return { score: Math.round((CONTENT_MAX * met) / checks.length), max: CONTENT_MAX, checks };
 }

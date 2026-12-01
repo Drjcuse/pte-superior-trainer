@@ -10,6 +10,7 @@ function load(): AppConfig {
       ...defaultConfig,
       ...saved,
       silence: { ...defaultConfig.silence, ...saved.silence },
+      fluency: { ...defaultConfig.fluency, ...saved.fluency },
       spellingVariants: { ...defaultConfig.spellingVariants, ...saved.spellingVariants },
       heuristics: { ...defaultConfig.heuristics, ...saved.heuristics },
       calibrationOffset: { ...defaultConfig.calibrationOffset, ...saved.calibrationOffset },

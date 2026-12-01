@@ -1,24 +1,38 @@
+import type { Transcript } from '../asr/protocol.ts';
 import type { AppConfig } from '../config.ts';
 import { gaps, spokenText, transcriptWords } from '../content/markup.ts';
-import type { ContentItem } from '../content/schemas.ts';
+import type { ContentItem, Visual } from '../content/schemas.ts';
 import {
+  checklist,
   EXACT,
   estimateContent,
   estimateDevelopment,
+  estimateFluency,
   estimateGrammar,
   estimateLinguisticRange,
+  estimatePronunciation,
   estimateVocabulary,
   findSpellingErrors,
   scoreAdjacentPairs,
   scoreBlanks,
+  scoreDescribeImage,
   scoreDictation,
   scoreForm,
+  scoreGroupDiscussion,
   scorePlusMinus,
+  scoreReadAloudContent,
+  scoreRepeatSentenceContent,
+  scoreRespondToSituation,
+  scoreRetellLecture,
+  scoreShortAnswer,
   scoreSingle,
   scoreSpelling,
   templateRisk,
   totalTraits,
+  type Check,
   type ContentPoint,
+  type Fluency,
+  type Pause,
   type Score,
 } from '../scoring/index.ts';
 import type { TraitId } from '../spec/schema.ts';
@@ -200,4 +214,133 @@ export function scoreWriting(
   if (risk.risk) notes.push('Template risk - this may score Content 0: most sentences carry nothing specific to this prompt.');
 
   return { score: total.score, max: total.max, lines, notes };
+}
+
+// ---------- spoken responses ----------
+
+export type SpeakingItem = ContentItem<
+  | 'read-aloud'
+  | 'repeat-sentence'
+  | 'describe-image'
+  | 'retell-lecture'
+  | 'answer-short-question'
+  | 'summarize-group-discussion'
+  | 'respond-to-situation'
+>;
+
+export interface SpeakingOutcome extends Outcome {
+  /** Open tasks: the content checklist, which the learner can correct by hand. */
+  checks: Check[];
+  fluency: Fluency | null;
+}
+
+type SpeakingConfig = Pick<AppConfig, 'readAloudContentMax' | 'repeatSentenceZeroBelowShare' | 'fluency' | 'heuristics'>;
+
+function visualText(image: Visual): string[] {
+  switch (image.kind) {
+    case 'bar':
+    case 'line':
+      return [image.title, image.yLabel, ...image.categories, ...image.series.map((s) => s.name)];
+    case 'pie':
+      return [image.title, ...image.slices.map((s) => s.label)];
+    case 'table':
+      return [image.title, ...image.columns, ...image.rows.flat().map(String)];
+    case 'process':
+      return [image.title, ...image.steps.flatMap((s) => [s.label, s.detail ?? ''])];
+    case 'map':
+      return [image.title, ...image.regions.map((r) => r.label)];
+  }
+}
+
+function fluencyNotes(fluency: Fluency, config: SpeakingConfig): string[] {
+  const notes = fluency.hesitations.map((h) => `Hesitation: a ${h.seconds.toFixed(1)} s pause after "${h.afterWord}".`);
+  if (fluency.fillers.length > 0) notes.push(`Fillers: ${fluency.fillers.join(', ')}.`);
+  if (fluency.repetitions.length > 0) notes.push(`Repeated: ${fluency.repetitions.join(', ')}.`);
+  if (fluency.falseStarts.length > 0) notes.push(`False starts: ${fluency.falseStarts.join(', ')}.`);
+  if (!fluency.paceInBand && fluency.wordsPerMinute > 0) {
+    notes.push(`Pace ${fluency.wordsPerMinute} words per minute; the target is ${config.fluency.wpmMin}-${config.fluency.wpmMax}.`);
+  }
+  return notes;
+}
+
+/**
+ * Scores a spoken response from its transcript. Everything here is an estimate: the
+ * words come from a speech recogniser, Oral Fluency is a count of pauses, repeats and
+ * restarts, and Pronunciation (the weakest) only reflects whether expected words were
+ * recognised, so it exists only for Read Aloud and Repeat Sentence.
+ * `corrections` holds checklist items the learner has ticked or unticked by hand.
+ */
+export function scoreSpeaking(
+  item: SpeakingItem,
+  transcript: Transcript,
+  pauses: readonly Pause[],
+  config: SpeakingConfig,
+  corrections: Readonly<Record<string, boolean>> = {},
+): SpeakingOutcome {
+  if (item.type === 'answer-short-question') {
+    const result = scoreShortAnswer(transcript.text, item.acceptedAnswers);
+    return {
+      ...result,
+      lines: [{ ...result, label: TRAIT_LABELS.vocabulary, confidence: 'estimate' }],
+      notes: result.score === 0 ? [`Accepted: ${item.acceptedAnswers.join(', ')}.`] : [],
+      checks: [],
+      fluency: null,
+    };
+  }
+
+  const fluency = estimateFluency(transcript.words, pauses, config);
+  const notes: string[] = [];
+  const traits: Partial<Record<TraitId, Score>> = { 'oral-fluency': fluency };
+  let checks: Check[] = [];
+  let material: string[] = [];
+
+  if (item.type === 'read-aloud' || item.type === 'repeat-sentence') {
+    const content =
+      item.type === 'read-aloud'
+        ? scoreReadAloudContent(item.text, transcript.text, config)
+        : scoreRepeatSentenceContent(item.audio.text, transcript.text, config);
+    const expected = content.ops.filter((op) => op.kind !== 'insert');
+    traits.content = content;
+    traits.pronunciation = estimatePronunciation(content.matched, expected.length);
+    const missed = expected.flatMap((op) => (op.kind === 'match' ? [] : [op.reference]));
+    if (missed.length > 0) notes.push(`Not recognised: ${missed.slice(0, 12).join(', ')}${missed.length > 12 ? '…' : ''}.`);
+    const added = content.ops.flatMap((op) => (op.kind === 'insert' ? [op.spoken] : []));
+    if (added.length > 0) notes.push(`Extra words: ${added.slice(0, 12).join(', ')}.`);
+  } else {
+    switch (item.type) {
+      case 'describe-image':
+        checks = scoreDescribeImage(item, transcript.text, config).checks;
+        material = visualText(item.image);
+        break;
+      case 'retell-lecture':
+        checks = scoreRetellLecture(item, transcript.text, config).checks;
+        material = [item.audio.text];
+        break;
+      case 'summarize-group-discussion':
+        checks = scoreGroupDiscussion(item, transcript.text, config).checks;
+        material = item.audio.turns.map((turn) => turn.text);
+        break;
+      case 'respond-to-situation':
+        checks = scoreRespondToSituation(item, transcript.text, config).checks;
+        material = [item.audio.text];
+        break;
+    }
+    checks = checks.map((check) => ({ ...check, met: corrections[check.id] ?? check.met }));
+    traits.content = checklist(checks);
+    if (templateRisk(transcript.text, material, config).risk) {
+      notes.push('Template risk - this may score Content 0: most sentences carry nothing specific to this prompt.');
+    }
+  }
+
+  const unavailable: TraitId[] = traits.pronunciation ? [] : ['pronunciation'];
+  const total = totalTraits(item.type, traits, unavailable);
+  const confidence: Partial<Record<TraitId, Confidence>> = { pronunciation: 'estimate (weak)' };
+  const lines = total.traitIds.map((id) => ({ ...traits[id]!, label: TRAIT_LABELS[id], confidence: confidence[id] ?? ('estimate' as const) }));
+
+  if (total.zeroedBy) notes.unshift(`${TRAIT_LABELS[total.zeroedBy]} is 0, so the whole item scores 0.`);
+  notes.push(...fluencyNotes(fluency, config));
+  if (unavailable.length > 0) {
+    notes.push('Pronunciation is not estimated on this task: with no fixed text to compare against, the app has nothing to measure it by. The score is out of 11, not 16.');
+  }
+  return { score: total.score, max: total.max, lines, notes, checks, fluency };
 }

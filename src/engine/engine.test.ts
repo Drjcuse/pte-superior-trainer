@@ -153,7 +153,7 @@ describe('recording format', () => {
 });
 
 describe('speaking item run', () => {
-  const recording: Recording = { blob: new Blob(['x']), mimeType: 'audio/webm', durationMs: 1200, stopReason: 'silence' };
+  const recording: Recording = { blob: new Blob(['x']), mimeType: 'audio/webm', durationMs: 1200, stopReason: 'silence', pauses: [] };
   function fakeDeps(log: string[]): RunnerDeps {
     return {
       countdown: async (seconds, onTick) => {

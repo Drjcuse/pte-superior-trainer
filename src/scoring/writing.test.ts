@@ -232,6 +232,11 @@ describe('item totals and gates', () => {
     expect(totalTraits('answer-short-question', { vocabulary: s(0, 1) })).toMatchObject({ score: 0, max: 1, zeroedBy: null });
   });
 
+  it('leaves a trait that cannot be estimated out of the score and the maximum', () => {
+    const total = totalTraits('describe-image', { content: s(4, 6), 'oral-fluency': s(4, 5) }, ['pronunciation']);
+    expect(total).toEqual({ score: 8, max: 11, zeroedBy: null, traitIds: ['content', 'oral-fluency'] });
+  });
+
   it('refuses to total an item with a trait missing', () => {
     expect(() => totalTraits('repeat-sentence', { content: s(3, 3) })).toThrow('Missing "pronunciation"');
   });

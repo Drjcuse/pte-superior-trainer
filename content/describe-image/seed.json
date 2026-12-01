@@ -1,0 +1,383 @@
+[
+  {
+    "id": "di-001",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "environment",
+    "image": {
+      "kind": "bar",
+      "title": "Average annual rainfall in four cities",
+      "xLabel": "City",
+      "yLabel": "Rainfall",
+      "unit": "mm",
+      "categories": [
+        "Darwin",
+        "Brisbane",
+        "Perth",
+        "Adelaide"
+      ],
+      "series": [
+        {
+          "name": "Rainfall",
+          "values": [
+            1728,
+            1012,
+            733,
+            536
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Darwin is by far the wettest city",
+        "keywords": [
+          "Darwin",
+          "wettest",
+          "highest"
+        ]
+      },
+      "comparison": {
+        "point": "Darwin receives more than three times Adelaide's rainfall",
+        "keywords": [
+          "three times",
+          "Adelaide"
+        ]
+      },
+      "conclusion": {
+        "point": "Rainfall falls steadily from the tropical north to the south",
+        "keywords": [
+          "north",
+          "south"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart shows the average annual rainfall in four cities. Darwin is by far the wettest, with 1,728 millimetres a year, followed by Brisbane with 1,012. Perth receives 733 millimetres and Adelaide is the driest at 536, so Darwin gets more than three times as much rain as Adelaide. Overall, rainfall decreases steadily from the tropical north to the south."
+  },
+  {
+    "id": "di-002",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "technology",
+    "image": {
+      "kind": "line",
+      "title": "Households with home internet and with a landline telephone",
+      "xLabel": "Year",
+      "yLabel": "Share of households",
+      "unit": "%",
+      "categories": [
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Home internet",
+          "values": [
+            56,
+            72,
+            85,
+            91,
+            96
+          ]
+        },
+        {
+          "name": "Landline telephone",
+          "values": [
+            89,
+            78,
+            54,
+            33,
+            18
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Internet access rose while landline use fell",
+        "keywords": [
+          "internet",
+          "rose",
+          "landline",
+          "fell"
+        ]
+      },
+      "comparison": {
+        "point": "The two lines crossed between 2010 and 2015",
+        "keywords": [
+          "crossed",
+          "2015"
+        ]
+      },
+      "conclusion": {
+        "point": "The internet has replaced the landline in most homes",
+        "keywords": [
+          "replaced"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph compares the share of households with home internet and with a landline telephone from 2005 to 2025. Internet access rose steadily from 56 percent to 96 percent, while landline use fell from 89 percent to only 18 percent. The two lines crossed between 2010 and 2015, when internet access overtook the landline. In conclusion, the internet has largely replaced the landline in most homes."
+  },
+  {
+    "id": "di-003",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "economics",
+    "image": {
+      "kind": "pie",
+      "title": "How a typical student budget is spent",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Rent",
+          "value": 42
+        },
+        {
+          "label": "Food",
+          "value": 21
+        },
+        {
+          "label": "Transport",
+          "value": 12
+        },
+        {
+          "label": "Study materials",
+          "value": 9
+        },
+        {
+          "label": "Leisure",
+          "value": 16
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Rent is the largest expense",
+        "keywords": [
+          "rent",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "Rent takes twice as much as food",
+        "keywords": [
+          "twice",
+          "food"
+        ]
+      },
+      "conclusion": {
+        "point": "Essentials leave little for study materials and leisure",
+        "keywords": [
+          "study materials",
+          "leisure"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart shows how a typical student budget is spent. Rent is clearly the largest expense at 42 percent, which is twice as much as food at 21 percent. Leisure accounts for 16 percent and transport for 12 percent, while study materials take the smallest share, only 9 percent. Overall, housing and food together use almost two thirds of the budget, leaving little for study materials and leisure."
+  },
+  {
+    "id": "di-004",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "education",
+    "image": {
+      "kind": "table",
+      "title": "University library use by year of study",
+      "columns": [
+        "Year of study",
+        "Visits per month",
+        "Books borrowed per term",
+        "Hours online per week"
+      ],
+      "rows": [
+        [
+          "First year",
+          14,
+          9,
+          3
+        ],
+        [
+          "Second year",
+          11,
+          12,
+          5
+        ],
+        [
+          "Third year",
+          8,
+          16,
+          9
+        ],
+        [
+          "Postgraduate",
+          5,
+          22,
+          14
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Visits fall while borrowing and online use rise with each year",
+        "keywords": [
+          "visits",
+          "fall",
+          "borrowed",
+          "online"
+        ]
+      },
+      "comparison": {
+        "point": "Postgraduates visit least but borrow most",
+        "keywords": [
+          "postgraduates",
+          "least",
+          "most"
+        ]
+      },
+      "conclusion": {
+        "point": "Senior students use the library more intensively but less often in person",
+        "keywords": [
+          "online",
+          "in person"
+        ]
+      }
+    },
+    "modelAnswer": "This table shows how library use changes with year of study. First-year students visit most often, 14 times a month, but borrow only 9 books a term. By contrast, postgraduates visit least, just 5 times a month, yet borrow the most books, 22 a term, and spend 14 hours a week online. In conclusion, visits fall each year while borrowing and online use rise, so senior students use the library more intensively but less often in person."
+  },
+  {
+    "id": "di-005",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "science",
+    "image": {
+      "kind": "process",
+      "title": "The water cycle",
+      "cyclic": true,
+      "steps": [
+        {
+          "label": "Evaporation",
+          "detail": "The sun heats the sea and water rises as vapour"
+        },
+        {
+          "label": "Condensation",
+          "detail": "Vapour cools and forms clouds"
+        },
+        {
+          "label": "Precipitation",
+          "detail": "Water falls as rain or snow"
+        },
+        {
+          "label": "Collection",
+          "detail": "Rivers carry the water back to the sea"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Water moves continuously between sea, air and land",
+        "keywords": [
+          "continuously",
+          "cycle"
+        ]
+      },
+      "comparison": {
+        "point": "Evaporation carries water up while precipitation returns it",
+        "keywords": [
+          "evaporation",
+          "precipitation"
+        ]
+      },
+      "conclusion": {
+        "point": "The cycle repeats because rivers return water to the sea",
+        "keywords": [
+          "rivers",
+          "sea",
+          "repeats"
+        ]
+      }
+    },
+    "modelAnswer": "This diagram shows the water cycle, which has four stages. First, in evaporation, the sun heats the sea and water rises as vapour. Next comes condensation, when the vapour cools and forms clouds. Then precipitation returns the water to the ground as rain or snow. Finally, in collection, rivers carry the water back to the sea. Overall, water moves continuously between the sea, the air and the land, and the cycle repeats."
+  },
+  {
+    "id": "di-006",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "society",
+    "image": {
+      "kind": "map",
+      "title": "Plan of a new community centre",
+      "regions": [
+        {
+          "label": "Main hall",
+          "x": 5,
+          "y": 5,
+          "width": 55,
+          "height": 40
+        },
+        {
+          "label": "Cafe",
+          "x": 65,
+          "y": 5,
+          "width": 30,
+          "height": 25
+        },
+        {
+          "label": "Kitchen",
+          "x": 65,
+          "y": 32,
+          "width": 30,
+          "height": 13
+        },
+        {
+          "label": "Library",
+          "x": 5,
+          "y": 50,
+          "width": 35,
+          "height": 45
+        },
+        {
+          "label": "Entrance",
+          "x": 44,
+          "y": 80,
+          "width": 16,
+          "height": 15
+        },
+        {
+          "label": "Meeting rooms",
+          "x": 64,
+          "y": 50,
+          "width": 31,
+          "height": 45
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The main hall is the largest space",
+        "keywords": [
+          "main hall",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "The cafe and kitchen are in the north-east, the library in the south-west",
+        "keywords": [
+          "cafe",
+          "kitchen",
+          "library"
+        ]
+      },
+      "conclusion": {
+        "point": "Quiet and social areas are kept apart",
+        "keywords": [
+          "quiet",
+          "apart"
+        ]
+      }
+    },
+    "modelAnswer": "This plan shows the layout of a new community centre. The main hall is the largest space and occupies the north-west of the building. The cafe is in the north-east corner, with the kitchen directly below it. In the south, the entrance sits between the library on the west side and the meeting rooms on the east. Overall, the quiet library is kept apart from the social areas such as the cafe and the main hall."
+  }
+]

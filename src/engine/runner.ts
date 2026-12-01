@@ -1,3 +1,4 @@
+import type { Pause } from '../scoring/fluency.ts';
 import type { Phase } from './plan.ts';
 
 export type StopReason = 'time-limit' | 'silence' | 'no-speech' | 'finished-early';
@@ -7,6 +8,8 @@ export interface Recording {
   mimeType: string;
   durationMs: number;
   stopReason: StopReason;
+  /** Silences inside the answer, measured from the microphone level. */
+  pauses: Pause[];
 }
 
 export type RunStatus =
