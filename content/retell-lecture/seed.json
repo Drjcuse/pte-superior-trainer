@@ -1,0 +1,53 @@
+[
+  {
+    "id": "rl-001",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Today I want to look at why cities are warmer than the countryside around them, an effect usually called the urban heat island. The main cause is surprisingly simple: materials. Concrete, brick and asphalt absorb sunlight during the day and release that heat slowly after dark, so a city centre can remain several degrees warmer than nearby farmland well into the night. A second cause is the loss of vegetation. Trees cool the air in two ways, by shading the ground and by releasing water through their leaves, and when they are removed that cooling disappears. Thirdly, cities generate their own heat through traffic, air conditioning and industry. Why does this matter? Warm nights are the real danger, because the human body recovers from daytime heat while we sleep, and during heatwaves it is the elderly in dense neighbourhoods who suffer most. The encouraging news is that the remedies are cheap. Planting street trees, painting roofs in pale colours and replacing some paving with grass have all lowered local temperatures in trials. So the heat island is not an inevitable feature of urban life; it is largely a consequence of design choices that we can reverse."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The urban heat island: why cities are warmer than the countryside",
+        "keywords": [
+          "urban heat island",
+          "warmer"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Building materials absorb heat by day and release it at night",
+          "keywords": [
+            "concrete",
+            "night"
+          ]
+        },
+        {
+          "point": "Removing trees removes shade and cooling",
+          "keywords": [
+            "trees",
+            "cooling"
+          ]
+        },
+        {
+          "point": "Warm nights are dangerous, especially for the elderly",
+          "keywords": [
+            "nights",
+            "elderly"
+          ]
+        },
+        {
+          "point": "Cheap remedies work: trees, pale roofs, grass",
+          "keywords": [
+            "roofs",
+            "planting"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecture explained the urban heat island, which means cities are warmer than the surrounding countryside. The main cause is that concrete and asphalt absorb heat during the day and release it at night. Removing trees makes this worse because their shade and cooling are lost, and traffic and air conditioning add more heat. Warm nights are dangerous, especially for the elderly, but cheap remedies such as planting trees and painting roofs in pale colours can lower temperatures."
+  }
+]

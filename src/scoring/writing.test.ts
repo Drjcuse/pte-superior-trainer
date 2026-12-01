@@ -165,9 +165,24 @@ describe('spelling', () => {
     expect(findSpellingErrors("Governments don't fund the city's long-term plans. A 5 km road is 2nd. 1984.", all)).toEqual([]);
   });
 
-  it('treats an unknown capitalised word inside a sentence as a name', () => {
-    expect(findSpellingErrors('The report by Zorblatt was clear.', all)).toEqual([]);
-    expect(findSpellingErrors('Zorblatt wrote the report.', all)).toEqual(['zorblatt']);
+  it('accepts an unknown capitalised word only when it appears in the item material', () => {
+    const material = ['A survey by Dr Zorblatt covered the Quenby valley.'];
+    expect(findSpellingErrors('The report by Zorblatt was clear.', all, material)).toEqual([]);
+    expect(findSpellingErrors("Zorblatt's survey covered Quenby.", all, material)).toEqual([]);
+  });
+
+  it('flags an unknown capitalised word that is not in the item material', () => {
+    expect(findSpellingErrors('The report by Zorblatt was clear.', all)).toEqual(['zorblatt']);
+    expect(findSpellingErrors('The report by Zorblat was clear.', all, ['A survey by Dr Zorblatt.'])).toEqual(['zorblat']);
+    expect(findSpellingErrors('Zorblatt wrote the report.', all, ['Nothing relevant.'])).toEqual(['zorblatt']);
+  });
+
+  it('handles text and material with no words in them', () => {
+    expect(findSpellingErrors('1984', all, ['2024'])).toEqual([]);
+  });
+
+  it('does not accept a lower-case copy of a name from the item material', () => {
+    expect(findSpellingErrors('The zorblatt survey.', all, ['Dr Zorblatt'])).toEqual(['zorblatt']);
   });
 
   it('flags a hyphenated word with a misspelled part', () => {
@@ -180,7 +195,7 @@ describe('item totals and gates', () => {
 
   it('adds the traits when nothing is zero', () => {
     const total = totalTraits('summarize-written-text', { content: s(3, 4), form: s(1, 1), grammar: s(2, 2), vocabulary: s(1, 2) });
-    expect(total).toEqual({ score: 7, max: 9, zeroedBy: null });
+    expect(total).toEqual({ score: 7, max: 9, zeroedBy: null, traitIds: ['content', 'form', 'grammar', 'vocabulary'] });
   });
 
   it('scores the item 0 when Content is 0', () => {
@@ -193,7 +208,7 @@ describe('item totals and gates', () => {
       'vocabulary-range': s(2, 2),
       spelling: s(2, 2),
     });
-    expect(total).toEqual({ score: 0, max: 26, zeroedBy: 'content' });
+    expect(total).toMatchObject({ score: 0, max: 26, zeroedBy: 'content' });
   });
 
   it('scores a writing item 0 when Form is 0', () => {
@@ -214,7 +229,7 @@ describe('item totals and gates', () => {
 
   it('uses the given maximum for Read Aloud content and has no gate on ungated items', () => {
     expect(totalTraits('read-aloud', { content: s(50, 55), pronunciation: s(4, 5), 'oral-fluency': s(4, 5) })).toMatchObject({ score: 58, max: 65 });
-    expect(totalTraits('answer-short-question', { vocabulary: s(0, 1) })).toEqual({ score: 0, max: 1, zeroedBy: null });
+    expect(totalTraits('answer-short-question', { vocabulary: s(0, 1) })).toMatchObject({ score: 0, max: 1, zeroedBy: null });
   });
 
   it('refuses to total an item with a trait missing', () => {
@@ -254,6 +269,12 @@ describe('writing estimates (heuristics)', () => {
     const poor = estimateGrammar('Then i saw a iceberg , and it melted.');
     expect(poor.issues).toEqual(['lowercase-i', 'space-before-punctuation', 'a-before-vowel']);
     expect(poor.score).toBe(0);
+  });
+
+  it('grammar deducts for a Summarize Written Text answer with no final full stop', () => {
+    const swt = 'Glaciers are retreating quickly, which raises the sea level and threatens coastal cities';
+    expect(estimateGrammar(swt)).toMatchObject({ score: 1, issues: ['missing-end-punctuation'] });
+    expect(estimateGrammar(`${swt}.`).score).toBe(2);
   });
 
   it('vocabulary rewards variety and longer words', () => {

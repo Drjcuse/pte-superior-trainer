@@ -1,0 +1,115 @@
+[
+  {
+    "id": "sgd-001",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Maya",
+          "voice": "uk-female",
+          "text": "So the student council wants our view on keeping the library open all night during term. I'm strongly in favour. Lots of us have part-time jobs, and by the time I finish a shift the building is already closing. An all-night library would give working students the same access as everyone else."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "uk-male",
+          "text": "I understand that, Maya, but somebody has to pay for it. Staffing the building overnight means security, cleaning and heating, and the library budget was cut last year. If the money comes out of the book fund, we all lose. I'd rather they extended the hours until midnight, which covers most people."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "us-female",
+          "text": "Can I suggest something in between? We don't actually know how many students would use it at three in the morning. Why not run a trial for the four weeks around the exams, count the people who come in, and then decide? That way the decision rests on evidence instead of guesses."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "uk-female",
+          "text": "I could live with a trial, as long as it's properly advertised. If nobody knows it's happening, the numbers will look low and they'll say there's no demand."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "uk-male",
+          "text": "That's fair. And a trial during exams is when the demand is highest anyway, so it would be an honest test. I'd still want the costs published afterwards, so we can see what a permanent service would take from other budgets."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "us-female",
+          "text": "Agreed. So we recommend a four-week trial at exam time, well advertised, with the usage figures and the costs reported back to students."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the library should stay open all night",
+        "keywords": [
+          "library",
+          "all night"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Maya",
+          "points": [
+            {
+              "point": "Supports all-night opening because working students need access",
+              "keywords": [
+                "part-time jobs",
+                "working students"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Daniel",
+          "points": [
+            {
+              "point": "Worried about the cost; prefers opening until midnight",
+              "keywords": [
+                "cost",
+                "midnight"
+              ]
+            },
+            {
+              "point": "Wants costs published",
+              "keywords": [
+                "budget"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Priya",
+          "points": [
+            {
+              "point": "Proposes a four-week trial at exam time",
+              "keywords": [
+                "trial",
+                "exams"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree on an advertised trial with usage and costs reported",
+          "keywords": [
+            "trial",
+            "advertised"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Maya and Daniel disagree on whether all-night opening is worth the cost",
+          "keywords": [
+            "cost",
+            "all night"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The three students discussed whether the library should stay open all night. Maya supported the idea because students with part-time jobs cannot reach the library before it closes. Daniel disagreed at first, since overnight staffing is expensive and the budget has been cut, and he preferred opening until midnight. Priya suggested a four-week trial around the exams to measure real demand. In the end they all agreed to recommend a well-advertised trial, with the usage figures and the costs reported back to students."
+  }
+]

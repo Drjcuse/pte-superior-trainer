@@ -1,0 +1,56 @@
+[
+  {
+    "id": "mcs-r-001",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "technology",
+    "passage": "Early critics of the telephone worried that it would destroy the art of letter writing and make people careless in speech. Similar fears greeted the radio, television and the internet in turn. In each case the new technology did change habits, but the predicted collapse of literacy or conversation never arrived. What these episodes suggest is that anxiety about a new medium tells us more about the generation expressing it than about the medium itself.",
+    "question": "What is the writer's main point?",
+    "options": [
+      {
+        "text": "Fears about new communication technologies reveal more about the people who hold them than about the technologies",
+        "correct": true
+      },
+      {
+        "text": "New technologies have steadily damaged people's ability to write and converse",
+        "correct": false
+      },
+      {
+        "text": "The telephone was more harmful to letter writing than the internet",
+        "correct": false
+      },
+      {
+        "text": "Each generation adopts new technology faster than the one before",
+        "correct": false
+      }
+    ],
+    "explanation": "The final sentence states the point directly. The passage says the predicted collapse never arrived, so the second option is the opposite of its claim."
+  },
+  {
+    "id": "mcs-r-002",
+    "type": "mc-single-reading",
+    "difficulty": "B2",
+    "topic": "health",
+    "passage": "A study followed two thousand office workers for five years. Those who walked or cycled to work reported fewer sick days than those who drove, even after the researchers accounted for age, income and diet. The authors caution, however, that healthier people may simply be more likely to choose an active commute in the first place.",
+    "question": "Why do the authors urge caution about their findings?",
+    "options": [
+      {
+        "text": "People who are already healthy may be the ones who choose to walk or cycle",
+        "correct": true
+      },
+      {
+        "text": "The study did not take age or income into account",
+        "correct": false
+      },
+      {
+        "text": "Too few workers took part for the results to be reliable",
+        "correct": false
+      },
+      {
+        "text": "Sick days were reported by employers and not by the workers",
+        "correct": false
+      }
+    ],
+    "explanation": "The last sentence gives the reason: the direction of cause is uncertain. Age and income were accounted for, and the passage does not criticise the sample size."
+  }
+]

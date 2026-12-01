@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sst-001",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "I'd like to talk about a puzzle in the history of science: why do good ideas so often take decades to be accepted? Take the theory of continental drift. In nineteen twelve a German meteorologist proposed that the continents had once been joined and had slowly moved apart. He had striking evidence. The coastlines of Africa and South America fit together like pieces of a jigsaw, and identical fossils turn up on both sides of the Atlantic. Yet geologists rejected the idea for nearly fifty years. Why? Partly because he was an outsider, a weather scientist telling geologists their business. But the deeper problem was that he could not explain how continents might move. He had a pattern but no mechanism. It was only in the nineteen sixties, when surveys of the ocean floor revealed that new crust was forming along underwater ridges, that a mechanism appeared and opinion changed within a few years. The lesson, I think, is that evidence alone rarely persuades scientists. They need to see how something could work before they will accept that it does."
+    },
+    "contentPoints": [
+      {
+        "point": "Continental drift was proposed in 1912 with good evidence",
+        "keywords": [
+          "continental drift",
+          "evidence",
+          "fossils"
+        ]
+      },
+      {
+        "point": "It was rejected for about fifty years",
+        "keywords": [
+          "rejected",
+          "fifty years"
+        ]
+      },
+      {
+        "point": "The reason: no mechanism to explain how continents move",
+        "keywords": [
+          "mechanism"
+        ]
+      },
+      {
+        "point": "Ocean-floor discoveries in the 1960s supplied the mechanism and it was accepted",
+        "keywords": [
+          "ocean floor",
+          "accepted"
+        ]
+      }
+    ],
+    "modelAnswer": "The speaker explains why continental drift, proposed in 1912, was rejected for nearly fifty years despite strong evidence such as matching coastlines and identical fossils. Geologists distrusted an outsider, but mainly the theory lacked a mechanism. It was accepted only in the 1960s, when studies of the ocean floor showed how continents could move, which suggests that scientists need an explanation as well as evidence."
+  }
+]

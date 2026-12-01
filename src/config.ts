@@ -23,6 +23,19 @@ export interface AppConfig {
    * sequence, counts as "almost nothing" and scores Content 0.
    */
   repeatSentenceZeroBelowShare: number;
+  /** Read Aloud recording time, which varies with passage length (no published formula). */
+  readAloudResponseSeconds: { min: number; max: number };
+  /** Pause before the audio starts on items with no stated preparation time. */
+  audioLeadInSeconds: number;
+  /** How the recorder decides the speaker has gone silent. */
+  silence: {
+    /** Speech is sound louder than the room's measured noise floor times this ratio. */
+    thresholdRatio: number;
+    /** The threshold never drops below this level (RMS, 0-1), even in a very quiet room. */
+    minThresholdRms: number;
+    /** Sound must stay above the threshold this long to count as speech. */
+    minSpeechMs: number;
+  };
   /** Write from Dictation: must words be in the original order to score? */
   wfdOrderSensitive: boolean;
   /** Write from Dictation and typed blanks: case and punctuation handling. */
@@ -50,6 +63,9 @@ export const defaultConfig: AppConfig = {
   rtsPrepStarts: 'after-audio',
   readAloudContentMax: { kind: 'words-in-passage' },
   repeatSentenceZeroBelowShare: 0.1,
+  readAloudResponseSeconds: { min: 30, max: 40 },
+  audioLeadInSeconds: 3,
+  silence: { thresholdRatio: 3, minThresholdRms: 0.01, minSpeechMs: 150 },
   wfdOrderSensitive: false,
   typedAnswersCaseSensitive: false,
   typedAnswersPunctuationSensitive: false,

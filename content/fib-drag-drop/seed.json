@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fib-r-001",
+    "type": "fib-drag-drop",
+    "difficulty": "B2",
+    "topic": "environment",
+    "text": "Deserts are not always hot. What {{defines}} a desert is a lack of rainfall, not temperature, and some of the driest places on Earth are {{frozen}}. Plants that survive there have {{adapted}} by storing water or growing extremely slowly.",
+    "distractors": [
+      "refuses",
+      "flooded",
+      "departed"
+    ]
+  },
+  {
+    "id": "fib-r-002",
+    "type": "fib-drag-drop",
+    "difficulty": "C1",
+    "topic": "arts",
+    "text": "Early photographs required long exposures, so sitters had to remain {{motionless}} for several minutes. This explains the {{solemn}} expressions in old portraits: holding a smile for that long was simply {{impractical}}. Faster film later made {{spontaneous}} images possible.",
+    "distractors": [
+      "restless",
+      "cheerful",
+      "deliberate"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "swt-001",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "economics",
+    "passage": "For most of the twentieth century, economists assumed that people respond to prices in a broadly rational way: if a product becomes more expensive, they buy less of it. Experiments in recent decades have complicated that picture. People, it turns out, care not only about what something costs but about how the cost is presented. A fee described as a penalty for late payment changes behaviour more than an identical sum described as a discount for paying early, even though the money involved is exactly the same. This sensitivity to framing has practical consequences. Governments that want citizens to save for retirement have found that automatically enrolling workers in a pension scheme, while leaving them free to withdraw, raises participation far more than tax incentives do. Nothing about the financial reward has changed; only the default has. Critics argue that designing choices in this way is manipulative, because it exploits predictable weaknesses in human reasoning. Supporters reply that there is no neutral way to present a choice, since some option must always come first or be the default, and that it is better to choose that default deliberately than to leave it to chance.",
+    "contentPoints": [
+      {
+        "point": "How a choice is framed affects behaviour, not only its price",
+        "keywords": [
+          "framing",
+          "presented",
+          "behaviour"
+        ]
+      },
+      {
+        "point": "Automatic pension enrolment raises participation more than tax incentives",
+        "keywords": [
+          "pension",
+          "automatically",
+          "default"
+        ]
+      },
+      {
+        "point": "Critics call it manipulative; supporters say no presentation is neutral",
+        "keywords": [
+          "manipulative",
+          "neutral"
+        ]
+      }
+    ],
+    "modelAnswer": "Although economists once assumed that people respond rationally to prices, experiments show that the way a choice is framed, such as automatically enrolling workers in a pension, changes behaviour more than financial incentives do, which critics consider manipulative but supporters defend on the grounds that no presentation of a choice can ever be neutral."
+  }
+]

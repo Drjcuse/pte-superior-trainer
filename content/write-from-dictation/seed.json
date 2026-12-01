@@ -1,0 +1,24 @@
+[
+  {
+    "id": "wfd-001",
+    "type": "write-from-dictation",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "All assignments must be submitted before the end of term."
+    }
+  },
+  {
+    "id": "wfd-002",
+    "type": "write-from-dictation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The experiment produced results that contradicted the original hypothesis."
+    }
+  }
+]

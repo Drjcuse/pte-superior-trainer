@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ro-001",
+    "type": "reorder-paragraphs",
+    "difficulty": "B2",
+    "topic": "history",
+    "paragraphs": [
+      "In the early nineteenth century, most letters were paid for by the person who received them.",
+      "This system was expensive and unreliable, because many recipients simply refused to pay.",
+      "A reformer therefore proposed that the sender should pay in advance, using a small adhesive stamp.",
+      "The idea was adopted in 1840 and the volume of mail more than doubled within a year."
+    ]
+  },
+  {
+    "id": "ro-002",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "science",
+    "paragraphs": [
+      "Honeybees communicate the location of food through a movement known as the waggle dance.",
+      "The angle of the dance relative to vertical indicates the direction of the food in relation to the sun.",
+      "Its duration, meanwhile, tells other bees how far they will need to fly.",
+      "Using both signals, foragers can locate flowers several kilometres from the hive.",
+      "Experiments with artificial feeders have confirmed that recruits arrive at the indicated spot."
+    ]
+  }
+]

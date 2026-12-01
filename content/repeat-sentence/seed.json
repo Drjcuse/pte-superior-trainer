@@ -1,0 +1,24 @@
+[
+  {
+    "id": "rs-001",
+    "type": "repeat-sentence",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The seminar has been moved to the larger room on the second floor."
+    }
+  },
+  {
+    "id": "rs-002",
+    "type": "repeat-sentence",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Researchers must declare any funding that could influence how they interpret their results."
+    }
+  }
+]

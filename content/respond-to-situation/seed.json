@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rts-001",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "You were ill last week and could not finish a group report that is due tomorrow. Your part is half written. Speak to your tutor, Dr Evans, explain what happened and ask for two extra days so that you can complete your section properly."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Dr Evans",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for two extra days to finish the report section",
+        "keywords": [
+          "two extra days",
+          "extension",
+          "two more days"
+        ]
+      },
+      "reason": {
+        "point": "Was ill last week so the section is only half written",
+        "keywords": [
+          "ill",
+          "half"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Dr Evans. I'm sorry to trouble you, but could I possibly have two extra days for my part of the group report? I was ill last week, so my section is only half written, and I would rather hand in something complete than rush it tonight. I have told my group, and the rest of the report is ready. If you could allow me two more days, I would be very grateful."
+  }
+]

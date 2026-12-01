@@ -1,0 +1,13 @@
+[
+  {
+    "id": "hiw-001",
+    "type": "highlight-incorrect-words",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The first public railways changed far more than the speed of {{travel|trade}}. Before they arrived, each town kept its own local time, set by the position of the sun. Once trains ran to a {{timetable|schedule}}, those small differences caused confusion and occasionally {{accidents|arguments}}, so railway companies introduced a single standard time along their lines. Many people {{resented|resisted}} the change at first, feeling that the railway had taken control of their clocks. Within a {{generation|decade}}, however, standard time had been adopted across the whole country."
+    }
+  }
+]

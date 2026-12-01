@@ -1,0 +1,31 @@
+[
+  {
+    "id": "asq-001",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call the scientific study of living things?"
+    },
+    "acceptedAnswers": [
+      "biology"
+    ]
+  },
+  {
+    "id": "asq-002",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call a period of one hundred years?"
+    },
+    "acceptedAnswers": [
+      "century",
+      "a century"
+    ]
+  }
+]

@@ -20,60 +20,21 @@
   margin: 0;
 }
 
-.target {
-  margin: 0;
-  font-size: 0.95rem;
+.nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.nav a {
+  color: var(--on-brand);
 }
 
 .main {
   flex: 1;
   width: 100%;
-  max-width: 56rem;
+  max-width: 60rem;
   margin: 0 auto;
   padding: 1.5rem;
-}
-
-.lead {
-  color: var(--muted);
-  margin-top: 0;
-}
-
-.partTitle {
-  font-size: 1.1rem;
-  margin: 1.75rem 0 0.5rem;
-}
-
-.minutes {
-  color: var(--muted);
-  font-weight: 400;
-  font-size: 0.95rem;
-  margin-left: 0.5rem;
-}
-
-.table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.table th,
-.table td {
-  text-align: left;
-  padding: 0.45rem 0.75rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.table thead th {
-  background: var(--band);
-  font-size: 0.85rem;
-}
-
-.table tbody th {
-  font-weight: 500;
-}
-
-.table td {
-  width: 7rem;
-  white-space: nowrap;
 }
 
 .footer {

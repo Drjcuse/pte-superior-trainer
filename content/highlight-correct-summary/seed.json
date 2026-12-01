@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hcs-001",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "For years, planners assumed that building wider roads would reduce traffic jams. The evidence now suggests the opposite. When a road is widened, driving becomes briefly faster, and that encourages people who previously took the train, travelled at quieter times or stayed at home to drive instead. Within a few years the new lanes are as crowded as the old ones. Economists call this induced demand. The same logic works in reverse: when a city removes a major road, a surprising share of the traffic simply disappears, because people change how and when they travel. This does not mean that roads should never be built, but it does mean that congestion cannot be solved by road building alone."
+    },
+    "options": [
+      {
+        "text": "Widening roads does not cure congestion, because faster roads attract additional drivers until they are full again, and removing roads can reduce traffic; road building alone is therefore not a solution.",
+        "correct": true
+      },
+      {
+        "text": "Planners have shown that wider roads permanently reduce traffic jams, although the benefits take several years to appear and depend on people changing when they travel.",
+        "correct": false
+      },
+      {
+        "text": "Economists argue that cities should stop building roads altogether, since every new road increases pollution and encourages people to abandon trains.",
+        "correct": false
+      },
+      {
+        "text": "Traffic congestion is mainly caused by people travelling at the same time of day, so the speaker recommends removing major roads from city centres.",
+        "correct": false
+      }
+    ],
+    "explanation": "Only the first option includes induced demand, the reverse effect of removing roads, and the conclusion that road building alone cannot solve congestion. The speaker explicitly says roads may still be built."
+  }
+]

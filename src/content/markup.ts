@@ -36,3 +36,31 @@ export function displayedText(text: string): string {
 export function hasMalformedMarkup(text: string): boolean {
   return /[{}]/.test(text.replace(GAP, ''));
 }
+
+export type Segment = { kind: 'text'; text: string } | { kind: 'gap'; gap: Gap; index: number };
+
+/** The text split into plain runs and gaps, in order, for rendering. */
+export function segments(text: string): Segment[] {
+  const out: Segment[] = [];
+  let last = 0;
+  let index = 0;
+  for (const match of text.matchAll(GAP)) {
+    if (match.index > last) out.push({ kind: 'text', text: text.slice(last, match.index) });
+    const gap: Gap = { answer: (match[1] ?? '').trim() };
+    if (match[2] !== undefined) gap.displayed = match[2].trim();
+    out.push({ kind: 'gap', gap, index });
+    index += 1;
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) out.push({ kind: 'text', text: text.slice(last) });
+  return out;
+}
+
+/** Highlight Incorrect Words: the transcript word by word, marking the changed ones. */
+export function transcriptWords(text: string): { word: string; changedFrom?: string }[] {
+  return segments(text).flatMap((segment) =>
+    segment.kind === 'gap'
+      ? [{ word: segment.gap.displayed ?? segment.gap.answer, changedFrom: segment.gap.answer }]
+      : segment.text.split(/\s+/).filter(Boolean).map((word) => ({ word })),
+  );
+}

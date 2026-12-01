@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mcm-l-001",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "This week we're looking at why some small businesses survive their first five years while most do not. You might expect the answer to be a brilliant product, but the research points elsewhere. The first factor is cash flow. Many firms that fail are actually profitable on paper; they collapse because customers pay late and the owners cannot cover wages in the meantime. Businesses that survive tend to send invoices promptly and keep a reserve of about three months of costs. The second factor is the founder's previous experience in the same industry. Someone who has worked in restaurants for ten years knows which suppliers are reliable and what customers will pay, and that knowledge matters more than a business degree. Thirdly, survivors usually start small and test demand before they spend heavily. They rent equipment before buying it, for instance. Interestingly, the studies found no clear link between survival and the amount of money a business started with. Well-funded firms often spent more freely and failed just as frequently. Nor did long working hours make a measurable difference, although almost every founder reported them. So if you are planning to start a company, the advice is unglamorous: watch the cash, stay in a field you know, and grow in small steps."
+    },
+    "question": "According to the speaker, which factors help small businesses survive their first five years?",
+    "options": [
+      {
+        "text": "Managing cash flow carefully",
+        "correct": true
+      },
+      {
+        "text": "Having worked in the same industry before",
+        "correct": true
+      },
+      {
+        "text": "Testing demand on a small scale first",
+        "correct": true
+      },
+      {
+        "text": "Starting with a large amount of money",
+        "correct": false
+      },
+      {
+        "text": "Working very long hours",
+        "correct": false
+      },
+      {
+        "text": "Holding a business degree",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker names cash flow, prior industry experience and starting small. Start-up capital and long hours made no measurable difference, and industry knowledge is said to matter more than a business degree."
+  }
+]

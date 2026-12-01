@@ -1,0 +1,44 @@
+[
+  {
+    "id": "we-001",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "society",
+    "prompt": "Some cities are considering banning private cars from their centres. Do the benefits of such a ban outweigh the disadvantages? Support your view with reasons and examples.",
+    "contentPoints": [
+      {
+        "point": "States a clear position on banning cars from city centres",
+        "keywords": [
+          "ban",
+          "city centres",
+          "private cars"
+        ]
+      },
+      {
+        "point": "Benefit: cleaner air and public health",
+        "keywords": [
+          "air",
+          "health",
+          "pollution"
+        ]
+      },
+      {
+        "point": "Benefit or cost: space, safety, business and access",
+        "keywords": [
+          "space",
+          "shops",
+          "pedestrians"
+        ]
+      },
+      {
+        "point": "Disadvantage: people who depend on cars, need for public transport",
+        "keywords": [
+          "public transport",
+          "disabled",
+          "deliveries"
+        ]
+      }
+    ],
+    "modelAnswer": "Several European cities have begun to exclude private cars from their centres, and others are watching the results closely. In my view the benefits of such a ban clearly outweigh its disadvantages, provided that alternatives are in place before it begins.\n\nThe strongest argument concerns health. Traffic is the main source of air pollution in most city centres, and the people who breathe it are often those who do not drive at all, such as children walking to school. When cars are removed, pollution falls within months. A ban also returns space to the public: streets that once held parked vehicles can be used for wider pavements, markets and trees, which makes the centre safer and more attractive to pedestrians.\n\nThere are, however, real costs. Shop owners frequently fear that customers will stay away, and some residents, particularly disabled people and those who make deliveries, depend on a vehicle. A ban introduced without reliable public transport would simply move the congestion to surrounding districts and punish people who have no other way to travel.\n\nThese objections are serious, but they are arguments about how to introduce a ban, not about whether to have one. Exemptions for disabled drivers and deliveries, together with frequent buses and trams, answer most of them, and the evidence from cities that have tried it suggests that shops gain customers when streets become pleasant places to walk.\n\nIn conclusion, a well-planned ban on private cars improves health, safety and the quality of urban life, and its disadvantages can largely be designed away."
+  }
+]

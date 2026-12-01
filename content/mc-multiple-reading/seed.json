@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mcm-r-001",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "health",
+    "passage": "Antibiotic resistance is often described as a future threat, but in many hospitals it is already a daily reality. Bacteria evolve quickly, and every course of antibiotics gives resistant strains an advantage over those the drug can kill. The problem is made worse by unnecessary prescriptions: a large share of antibiotics given for coughs and colds are useless, because those illnesses are caused by viruses, which antibiotics cannot treat. Agriculture adds further pressure, since in several countries more antibiotics are fed to healthy livestock to promote growth than are given to sick people. Meanwhile, few new antibiotics are being developed. A drug that is taken for a week and then held in reserve earns far less than a medicine taken daily for life, so pharmaceutical companies have little commercial reason to invest. Some governments are now experimenting with payments that reward companies for developing a new antibiotic regardless of how much of it is sold.",
+    "question": "According to the passage, which of the following contribute to antibiotic resistance or to the shortage of new antibiotics?",
+    "options": [
+      {
+        "text": "Prescribing antibiotics for illnesses caused by viruses",
+        "correct": true
+      },
+      {
+        "text": "Giving antibiotics to healthy farm animals",
+        "correct": true
+      },
+      {
+        "text": "Weak commercial incentives for drug companies",
+        "correct": true
+      },
+      {
+        "text": "Patients refusing to take prescribed antibiotics",
+        "correct": false
+      },
+      {
+        "text": "Governments banning research into new antibiotics",
+        "correct": false
+      },
+      {
+        "text": "Viruses becoming resistant to antibiotics",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage names unnecessary prescriptions for viral illnesses, antibiotics fed to healthy livestock and low commercial returns. It says nothing about patients refusing drugs or governments banning research, and antibiotics never worked on viruses."
+  }
+]

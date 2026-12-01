@@ -32,6 +32,14 @@ export default defineConfig({
         // App shell only. MP3s and the Whisper model are runtime-cached on first use.
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
         navigateFallback: `${base}index.html`,
+        runtimeCaching: [
+          {
+            // Spelling dictionaries: fetched when a writing item first opens, then kept.
+            urlPattern: /\.(?:dic|aff)$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'dictionaries' },
+          },
+        ],
       },
     }),
   ],

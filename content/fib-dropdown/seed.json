@@ -1,0 +1,60 @@
+[
+  {
+    "id": "fib-rw-001",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "science",
+    "text": "Sleep was long regarded as a passive state in which the brain simply switched off. Research has {{overturned}} that view. During deep sleep the brain is highly active, {{consolidating}} the day's memories and clearing waste products that accumulate while we are awake. People who are {{deprived}} of sleep for even one night perform noticeably worse on tests of attention, and the effect is {{cumulative}}: several short nights in a row impair judgement as much as staying awake for twenty-four hours.",
+    "distractors": [
+      [
+        "overlooked",
+        "overtaken",
+        "overseen"
+      ],
+      [
+        "considering",
+        "consisting",
+        "conserving"
+      ],
+      [
+        "derived",
+        "devoid",
+        "depleted"
+      ],
+      [
+        "collective",
+        "comparative",
+        "conclusive"
+      ]
+    ]
+  },
+  {
+    "id": "fib-rw-002",
+    "type": "fib-dropdown",
+    "difficulty": "C1",
+    "topic": "economics",
+    "text": "Remote work has changed where people choose to live. Employees who no longer commute every day are willing to {{trade}} proximity to the office for larger homes in smaller towns. This shift has {{pushed}} up property prices in places that were once affordable, to the {{dismay}} of long-term residents. Whether the trend will last {{depends}} largely on how many employers eventually insist on a return to the office.",
+    "distractors": [
+      [
+        "change",
+        "deal",
+        "switch"
+      ],
+      [
+        "pulled",
+        "risen",
+        "lifted"
+      ],
+      [
+        "delight",
+        "dispute",
+        "display"
+      ],
+      [
+        "relies",
+        "decides",
+        "results"
+      ]
+    ]
+  }
+]

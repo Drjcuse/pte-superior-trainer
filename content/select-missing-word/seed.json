@@ -1,0 +1,31 @@
+[
+  {
+    "id": "smw-001",
+    "type": "select-missing-word",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Many people assume that recycling is the best thing they can do for the environment, but the order of the old slogan matters: reduce, reuse, recycle. Recycling still consumes energy, because materials must be collected, sorted, melted and reshaped. Using an item again avoids most of that. And the most effective step of all comes first: if a product is never manufactured, it creates no waste whatsoever. So before you ask whether something can be recycled, it is worth asking whether you needed to"
+    },
+    "options": [
+      {
+        "text": "buy it at all",
+        "correct": true
+      },
+      {
+        "text": "recycle it twice",
+        "correct": false
+      },
+      {
+        "text": "throw it away",
+        "correct": false
+      },
+      {
+        "text": "sort it properly",
+        "correct": false
+      }
+    ]
+  }
+]

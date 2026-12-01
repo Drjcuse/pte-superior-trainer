@@ -1,0 +1,331 @@
+.muted {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.primary,
+.secondary {
+  font: inherit;
+  padding: 0.5rem 1.1rem;
+  border-radius: 4px;
+  border: 1px solid var(--brand);
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.secondary {
+  background: var(--surface);
+  color: var(--brand);
+}
+
+.primary:disabled,
+.secondary:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+/* Exam layout: bar on top, item in the middle, Next at the bottom right. */
+.exam {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.examBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.6rem 1rem;
+  background: var(--band);
+  border-bottom: 1px solid var(--line);
+}
+
+.examBar h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.examBody {
+  padding: 1rem;
+}
+
+.examFooter {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 1rem;
+  border-top: 1px solid var(--line);
+  background: var(--band);
+}
+
+.examFooter > :first-child {
+  margin-right: auto;
+}
+
+.instructions {
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.passage {
+  line-height: 1.9;
+  white-space: pre-wrap;
+}
+
+.question {
+  font-weight: 600;
+}
+
+.timer {
+  font-variant-numeric: tabular-nums;
+}
+
+.statusBox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--band);
+  max-width: 34rem;
+}
+
+.progress {
+  flex-basis: 100%;
+  width: 100%;
+  height: 0.75rem;
+}
+
+.options {
+  list-style: none;
+  padding: 0;
+}
+
+.option {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+}
+
+.chosen {
+  background: #ffe566;
+  color: var(--ink);
+}
+
+.correctMark {
+  color: #17603a;
+  font-weight: 600;
+  margin-left: 0.4rem;
+}
+
+.wrongMark {
+  color: #a3261d;
+  font-weight: 600;
+  margin-left: 0.4rem;
+}
+
+.gapWrap {
+  white-space: nowrap;
+}
+
+.gapWrap select,
+.typedGap {
+  font: inherit;
+  padding: 0.1rem 0.3rem;
+}
+
+.typedGap {
+  width: 9rem;
+}
+
+.dropGap {
+  font: inherit;
+  min-width: 7rem;
+  padding: 0.1rem 0.5rem;
+  border: 1px dashed var(--muted);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.filled {
+  border-style: solid;
+  background: var(--band);
+}
+
+.bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  min-height: 3rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--band);
+}
+
+.bankWord,
+.word {
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.bankWord {
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--muted);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.bankWord.chosen,
+.word.chosen {
+  background: #ffe566;
+}
+
+.word {
+  border: 0;
+  padding: 0 0.1rem;
+  background: none;
+}
+
+.word:disabled {
+  color: var(--ink);
+  cursor: default;
+}
+
+.reorder {
+  padding-left: 1.5rem;
+}
+
+.reorderBox {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+  cursor: grab;
+}
+
+.reorderText {
+  flex: 1;
+}
+
+.reorderButtons {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.reorderButtons button {
+  font: inherit;
+  width: 2rem;
+  height: 2rem;
+}
+
+.dictation,
+.response {
+  display: block;
+  width: 100%;
+  font: inherit;
+  padding: 0.6rem;
+  margin: 0.75rem 0;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.wordCount {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.result {
+  margin-top: 1.25rem;
+  padding: 0.25rem 1rem 0.75rem;
+  border-left: 4px solid var(--brand);
+  background: var(--band);
+}
+
+.result h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.total {
+  font-size: 1.1rem;
+}
+
+.tag {
+  margin-left: 0.6rem;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--muted);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.traits {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.traits th,
+.traits td {
+  text-align: left;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.traits tbody th {
+  font-weight: 500;
+}
+
+.playback {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.group {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  margin: 0 0 1rem;
+  padding: 0.5rem 1rem 0.75rem;
+}
+
+.setting {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  padding: 0.3rem 0;
+}
+
+.setting input[type='number'],
+.setting select {
+  font: inherit;
+  padding: 0.15rem 0.3rem;
+}
+
+.setting input[type='number'] {
+  width: 6rem;
+}

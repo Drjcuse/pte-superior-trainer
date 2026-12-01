@@ -1,0 +1,13 @@
+[
+  {
+    "id": "fib-l-001",
+    "type": "fib-listening",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Before we begin, a few {{practical}} points about the course. Lectures take place on Monday mornings, and each one is followed by a smaller discussion group later in the week. Attendance at the discussion groups is {{compulsory}}, because that is where you will receive {{feedback}} on your written work. The first essay is due at the end of week four. Please read the {{guidelines}} carefully before you start, since essays that ignore the word limit will lose marks. Finally, if you fall behind, speak to your tutor early; a short {{extension}} is far easier to arrange before a deadline than after it."
+    }
+  }
+]

@@ -1,0 +1,62 @@
+import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
+import type { ItemTypeId } from '../spec/schema.ts';
+
+/** One finished attempt at one item. */
+export interface Attempt {
+  id?: number;
+  itemId: string;
+  type: ItemTypeId;
+  mode: 'drill';
+  /** ISO timestamp. */
+  at: string;
+  /** The answer as given: text, selected indexes, and so on. */
+  response: unknown;
+  /** Null until the attempt has been scored (speech is scored once transcribed). */
+  score: number | null;
+  max: number | null;
+  hasRecording: boolean;
+  recordingMs?: number;
+  stopReason?: string;
+}
+
+export interface StoredRecording {
+  attemptId: number;
+  blob: Blob;
+  mimeType: string;
+}
+
+interface Schema extends DBSchema {
+  attempts: { key: number; value: Attempt; indexes: { type: ItemTypeId } };
+  recordings: { key: number; value: StoredRecording };
+}
+
+let db: Promise<IDBPDatabase<Schema>> | null = null;
+
+function open(): Promise<IDBPDatabase<Schema>> {
+  db ??= openDB<Schema>('pte-superior-trainer', 1, {
+    upgrade(database) {
+      database.createObjectStore('attempts', { keyPath: 'id', autoIncrement: true }).createIndex('type', 'type');
+      database.createObjectStore('recordings', { keyPath: 'attemptId' });
+    },
+  });
+  return db;
+}
+
+/** Saves an attempt and, for spoken responses, its audio. Returns the attempt id. */
+export async function saveAttempt(attempt: Attempt, recording?: { blob: Blob; mimeType: string }): Promise<number> {
+  const database = await open();
+  const tx = database.transaction(['attempts', 'recordings'], 'readwrite');
+  const id = await tx.objectStore('attempts').add(attempt);
+  if (recording) await tx.objectStore('recordings').put({ attemptId: id, ...recording });
+  await tx.done;
+  return id;
+}
+
+/** Newest first. */
+export async function listAttempts(): Promise<Attempt[]> {
+  return (await (await open()).getAll('attempts')).toReversed();
+}
+
+export async function getRecording(attemptId: number): Promise<StoredRecording | undefined> {
+  return (await open()).get('recordings', attemptId);
+}

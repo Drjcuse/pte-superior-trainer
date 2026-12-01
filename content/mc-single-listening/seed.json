@@ -1,0 +1,33 @@
+[
+  {
+    "id": "mcs-l-001",
+    "type": "mc-single-listening",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "When the museum reopened last spring, visitors noticed that the famous paintings on the first floor looked different. Nothing had been repainted. The curators had simply replaced the old yellow lighting with lamps that imitate daylight, and lowered the pictures by about twenty centimetres so that they hang at eye level. Colours that had seemed dull for decades now appear much as the artists intended. Attendance has risen by a third, and surveys suggest that people spend longer in front of each work than they did before."
+    },
+    "question": "What made the paintings look different when the museum reopened?",
+    "options": [
+      {
+        "text": "New lighting and a lower hanging height",
+        "correct": true
+      },
+      {
+        "text": "Careful cleaning and repainting of the canvases",
+        "correct": false
+      },
+      {
+        "text": "Moving the paintings to the first floor",
+        "correct": false
+      },
+      {
+        "text": "Limiting the number of visitors in each room",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says nothing was repainted: the curators changed the lighting and lowered the pictures."
+  }
+]

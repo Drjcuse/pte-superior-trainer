@@ -71,19 +71,24 @@ export function scoreForm(
 const WORD = /(?<![\p{L}\p{N}])\p{L}[\p{L}'’-]*/gu;
 
 /**
- * Distinct misspelled words. A capitalised word in the middle of a sentence that the
- * dictionary does not know is treated as a name, not an error.
+ * Distinct misspelled words. A capitalised word the dictionary does not know is
+ * accepted only when it appears, spelled the same way, in the item's own material
+ * (prompt, passage or transcript): that is a name the writer copied correctly.
  */
-export function findSpellingErrors(text: string, isKnownWord: (word: string) => boolean): string[] {
+export function findSpellingErrors(
+  text: string,
+  isKnownWord: (word: string) => boolean,
+  itemMaterial: readonly string[] = [],
+): string[] {
+  const clean = (raw: string) => raw.replace(/’/g, "'").replace(/'s$|[-']+$/, '');
   const known = (word: string) => isKnownWord(word) || isKnownWord(word.toLowerCase());
+  const namesInItem = new Set(itemMaterial.flatMap((source) => (source.match(WORD) ?? []).map(clean)));
   const errors = new Set<string>();
-  for (const sentence of sentences(text)) {
-    (sentence.match(WORD) ?? []).forEach((raw, index) => {
-      const word = raw.replace(/’/g, "'").replace(/'s$|[-']+$/, '');
-      const looksLikeName = index > 0 && /^\p{Lu}/u.test(word);
-      if (word.length < 2 || known(word) || word.split('-').every((part) => part !== '' && known(part)) || looksLikeName) return;
-      errors.add(word.toLowerCase());
-    });
+  for (const raw of text.match(WORD) ?? []) {
+    const word = clean(raw);
+    const copiedName = /^\p{Lu}/u.test(word) && namesInItem.has(word);
+    if (word.length < 2 || known(word) || word.split('-').every((part) => part !== '' && known(part)) || copiedName) continue;
+    errors.add(word.toLowerCase());
   }
   return [...errors];
 }
@@ -98,6 +103,8 @@ export function scoreSpelling(errorCount: number): Score {
 export interface ItemTotal extends Score {
   /** The gate trait that scored 0 and so zeroed the item, if any. */
   zeroedBy: TraitId | null;
+  /** The traits this item type is scored on, in spec order. */
+  traitIds: TraitId[];
 }
 
 /**
@@ -115,7 +122,7 @@ export function totalTraits(type: ItemTypeId, traits: Partial<Record<TraitId, Sc
     max += given.max;
   }
   const zeroedBy = (scoring.gateTraits ?? []).find((gate) => traits[gate]?.score === 0) ?? null;
-  return { score: zeroedBy ? 0 : score, max, zeroedBy };
+  return { score: zeroedBy ? 0 : score, max, zeroedBy, traitIds: scoring.traits.map((trait) => trait.id) };
 }
 
 // ---------- heuristic estimates (not Pearson's scoring) ----------

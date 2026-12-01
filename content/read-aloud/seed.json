@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ra-001",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "environment",
+    "text": "Coastal wetlands store carbon far more efficiently than most forests, yet they are disappearing at an alarming rate. When these marshes are drained for farming or housing, the carbon held in their waterlogged soils escapes into the atmosphere, which turns a natural safeguard into a significant source of emissions."
+  },
+  {
+    "id": "ra-002",
+    "type": "read-aloud",
+    "difficulty": "C1",
+    "topic": "history",
+    "text": "The printing press did not simply make books cheaper; it altered who was permitted to argue in public. Pamphlets could be produced within days, so merchants, clergy and craftsmen began to dispute questions that had previously belonged to scholars, and authorities struggled to contain the resulting debate."
+  }
+]
