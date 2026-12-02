@@ -4,6 +4,7 @@ import { SettingsProvider } from './settings.tsx';
 import { allAttempts } from './storage/db.ts';
 import { backupDue, lastBackup } from './storage/local.ts';
 import { Analytics } from './ui/Analytics.tsx';
+import { Coach, isCoachable } from './ui/Coach.tsx';
 import { canDrill, Drill } from './ui/Drill.tsx';
 import { History } from './ui/History.tsx';
 import { Home } from './ui/Home.tsx';
@@ -26,6 +27,7 @@ function Page({ route }: { route: string[] }) {
   if (section === 'mock' && id === 'run' && runIdOf(sub)) return <MockRunner key={sub} runId={runIdOf(sub)!} />;
   if (section === 'mock' && id === 'result' && runIdOf(sub)) return <MockResults key={sub} runId={runIdOf(sub)!} />;
   if (section === 'mock') return <MockList />;
+  if (section === 'coach') return <Coach key={id ?? ''} {...(id && isCoachable(id) ? { type: id } : {})} />;
   if (section === 'analytics') return <Analytics />;
   if (section === 'notebook') return <Notebook />;
   if (section === 'plan') return <Plan />;
@@ -66,6 +68,7 @@ export function App() {
             <nav aria-label="Main" className={styles.nav}>
               <a href="#/">Practice</a>
               <a href="#/mock">Mock exams</a>
+              <a href="#/coach">Coach</a>
               <a href="#/analytics">Analytics</a>
               <a href="#/plan">Plan</a>
               <a href="#/history">History</a>

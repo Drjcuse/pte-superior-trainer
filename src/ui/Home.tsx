@@ -28,6 +28,7 @@ export function Home() {
                 <th scope="col">Item type</th>
                 <th scope="col">Skills</th>
                 <th scope="col">Practice</th>
+                <th scope="col">Strategy</th>
               </tr>
             </thead>
             <tbody>
@@ -43,6 +44,11 @@ export function Home() {
                     ) : (
                       <span className={styles.muted}>Not yet</span>
                     )}
+                  </td>
+                  <td>
+                    <a href={`#/coach/${item.id}`} aria-label={`Strategy for ${item.name}`}>
+                      Strategy
+                    </a>
                   </td>
                 </tr>
               ))}

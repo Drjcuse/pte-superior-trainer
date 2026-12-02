@@ -112,6 +112,7 @@ export function Drill({ type }: { type: ContentTypeId }) {
     <div className={styles.exam}>
       <header className={styles.examBar}>
         <h2>{spec.name}</h2>
+        <a href={`#/coach/${type}`}>Strategy</a>
         <span>
           Drill · item {index + 1} of {items.length}
         </span>

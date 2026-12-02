@@ -143,7 +143,7 @@ export function scoreObjective(item: ObjectiveItem, response: ObjectiveResponse,
   }
 }
 
-const TRAIT_LABELS: Record<TraitId, string> = {
+export const TRAIT_LABELS: Record<TraitId, string> = {
   content: 'Content',
   pronunciation: 'Pronunciation',
   'oral-fluency': 'Oral Fluency',
