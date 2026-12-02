@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "mcs-r-003",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "science",
+    "passage": "Tardigrades, microscopic animals that live in moss and leaf litter, are famous for surviving conditions that would kill almost any other creature. When their surroundings dry out, they draw in their legs, lose most of their body water and enter a state in which metabolism becomes almost undetectable. In this form they can endure severe cold and long periods without water, then revive within hours once moisture returns. Biologists stress, however, that this toughness is a strategy for coping with unpredictable habitats rather than a sign that the animals thrive in extremes; while dormant, they neither feed nor reproduce.",
+    "question": "What does the passage suggest about the tardigrade's resilience?",
+    "options": [
+      {
+        "text": "It lets the animal wait out hostile periods rather than flourish in them",
+        "correct": true
+      },
+      {
+        "text": "It allows the animal to grow and breed quite normally in freezing conditions",
+        "correct": false
+      },
+      {
+        "text": "It depends on the animal storing extra water before a drought begins",
+        "correct": false
+      },
+      {
+        "text": "It has made tardigrades the most common animals found in moss",
+        "correct": false
+      }
+    ],
+    "explanation": "The last sentence says the toughness is a way of coping, not thriving, since dormant tardigrades neither feed nor reproduce. This rules out normal growth and breeding in the cold, and the passage says they lose water rather than store it."
+  },
+  {
+    "id": "mcs-r-004",
+    "type": "mc-single-reading",
+    "difficulty": "B2",
+    "topic": "health",
+    "passage": "Many students believe that staying up late to study is the most efficient way to prepare for an exam. Sleep research points in a different direction. During deep sleep, the brain appears to replay and strengthen information learned during the day, helping to move it into long-term memory. A student who sacrifices sleep may therefore study for more hours but remember less of what was covered. For this reason, some teachers now advise learners to spread their revision over several days and to protect their sleep, especially on the night before a test.",
+    "question": "In the passage, the word \"sacrifices\" is closest in meaning to",
+    "options": [
+      {
+        "text": "measures carefully",
+        "correct": false
+      },
+      {
+        "text": "gives up",
+        "correct": true
+      },
+      {
+        "text": "delays slightly",
+        "correct": false
+      },
+      {
+        "text": "improves",
+        "correct": false
+      }
+    ],
+    "explanation": "A student who sacrifices sleep goes without it in order to study for more hours. Nothing suggests the sleep is merely postponed, so \"delays slightly\" does not fit."
+  },
+  {
+    "id": "mcs-r-005",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "environment",
+    "passage": "Cities are often several degrees warmer than the surrounding countryside, particularly at night. Dark roofs and roads absorb sunlight during the day and release the stored heat after sunset, while the scarcity of vegetation means there is little evaporation to cool the air. Some local authorities have responded by painting roofs in pale colours and planting trees along streets. Such measures cost little compared with large engineering projects, yet they rarely receive the attention given to more dramatic solutions, perhaps because modest interventions make for less impressive announcements.",
+    "question": "What is the main purpose of the passage?",
+    "options": [
+      {
+        "text": "To argue that only large engineering projects can cool cities",
+        "correct": false
+      },
+      {
+        "text": "To compare night-time temperatures in cities across several countries",
+        "correct": false
+      },
+      {
+        "text": "To account for urban warmth and highlight cheap, neglected remedies",
+        "correct": true
+      },
+      {
+        "text": "To warn that planting trees raises temperatures after sunset",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage explains why cities are warmer and then notes that pale roofs and trees are inexpensive but overlooked. It presents these measures as an alternative to large projects, so it does not claim engineering is the only answer."
+  },
+  {
+    "id": "mcs-r-006",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "economics",
+    "passage": "When a figure is chosen as a target, those judged by it tend to find ways of improving the figure without improving what it was meant to capture. A hospital rewarded for short waiting times may reclassify patients rather than treat them sooner; a school ranked on pass rates may discourage weaker pupils from sitting the examination. None of this requires dishonesty in any crude sense. It is enough that people respond rationally to the incentives placed before them. The lesson commonly drawn is that indicators serve best as instruments of observation and degrade once they become instruments of reward.",
+    "question": "What is the function of the sentence \"None of this requires dishonesty in any crude sense\"?",
+    "options": [
+      {
+        "text": "It accuses hospitals and schools of deliberately falsifying their official records",
+        "correct": false
+      },
+      {
+        "text": "It introduces a further example of a misleading measurement",
+        "correct": false
+      },
+      {
+        "text": "It suggests that targets in public services are seldom achieved",
+        "correct": false
+      },
+      {
+        "text": "It shows that distorted figures can result from normal responses to incentives",
+        "correct": true
+      }
+    ],
+    "explanation": "The sentence, together with the next one, explains that the gaming of figures follows from rational responses to rewards rather than fraud. It therefore denies, rather than makes, an accusation of deliberate falsification."
+  },
+  {
+    "id": "mcs-r-007",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "history",
+    "passage": "Before standard time zones existed, each town usually set its clocks by the local position of the sun, so noon in one city might fall several minutes before noon in a neighbouring one. For most of history this caused little trouble, because few people travelled quickly enough to notice. The spread of railways in the nineteenth century changed that. Timetables listing dozens of local times confused passengers and endangered trains sharing a single track. Railway companies therefore adopted one common time across their networks, and governments later made the arrangement official, turning a commercial convenience into a national standard.",
+    "question": "In the passage, \"the arrangement\" refers to",
+    "options": [
+      {
+        "text": "using one shared clock time in place of many local solar times",
+        "correct": true
+      },
+      {
+        "text": "setting clocks according to the position of the sun in each town",
+        "correct": false
+      },
+      {
+        "text": "printing timetables that listed the times of many different towns",
+        "correct": false
+      },
+      {
+        "text": "allowing several trains to run along the same stretch of track",
+        "correct": false
+      }
+    ],
+    "explanation": "Governments made official what the railway companies had adopted: a single common time across the network. Setting clocks by the local sun is the older practice that this arrangement replaced."
+  },
+  {
+    "id": "mcs-r-008",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "education",
+    "passage": "Teachers have long treated tests as a way of measuring what students already know. A growing body of classroom research suggests that tests also change what students know. When learners struggle to recall information without consulting their notes, the act of retrieval itself seems to make the memory more durable than rereading would. Curiously, students themselves often rate rereading as the more effective method, perhaps because familiar material feels easy, and that ease is readily mistaken for mastery.",
+    "question": "What can be inferred about students' judgements of their own study methods?",
+    "options": [
+      {
+        "text": "They generally prefer frequent self-testing to rereading",
+        "correct": false
+      },
+      {
+        "text": "They may confuse a sense of familiarity with real learning",
+        "correct": true
+      },
+      {
+        "text": "They are usually accurate when the material is hard to learn",
+        "correct": false
+      },
+      {
+        "text": "They rely mainly on advice given by their teachers",
+        "correct": false
+      },
+      {
+        "text": "They tend to underestimate how useful rereading is",
+        "correct": false
+      }
+    ],
+    "explanation": "The final sentence says students rate rereading highly because familiar material feels easy and this ease is mistaken for mastery. The passage says they favour rereading, so they neither prefer self-testing nor underestimate rereading."
+  },
+  {
+    "id": "mcs-r-009",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "technology",
+    "passage": "Software that works is rarely left alone. Each new requirement tends to be accommodated by the quickest available modification, and each such shortcut, while individually defensible, makes the next change slightly harder. Engineers describe the accumulated cost as a kind of debt: the system continues to function, but every future alteration carries interest in the form of extra time and risk. Because this burden is invisible to anyone who checks only whether the program currently runs, organisations frequently neglect the unglamorous work of restructuring code until a trivial modification unexpectedly takes months.",
+    "question": "What is the main idea of the passage?",
+    "options": [
+      {
+        "text": "Software that currently functions correctly should never be modified",
+        "correct": false
+      },
+      {
+        "text": "Engineers deliberately write careless code in order to finish projects sooner",
+        "correct": false
+      },
+      {
+        "text": "Repeated quick fixes build up hidden costs that firms tend to overlook",
+        "correct": true
+      },
+      {
+        "text": "Restructuring code is usually riskier than adding new features",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage describes how individually reasonable shortcuts accumulate into a costly burden that organisations overlook until changes become very slow. It calls each shortcut defensible, so it does not say engineers are deliberately careless."
+  },
+  {
+    "id": "mcs-r-010",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "arts",
+    "passage": "Restoring an old painting is rarely a matter of simply cleaning it. Over centuries varnish yellows, earlier restorers add touches of their own, and pigments fade at different rates, so the picture on the gallery wall may differ considerably from what the artist intended. Modern conservators therefore work cautiously, preferring treatments that can be reversed if later research reveals a mistake. This restraint is sometimes criticised by visitors who expect bright, fresh colours, but many specialists regard it as a mark of respect for both the artist and future generations of experts.",
+    "question": "In the passage, the word \"restraint\" is closest in meaning to",
+    "options": [
+      {
+        "text": "protective physical covering",
+        "correct": false
+      },
+      {
+        "text": "lack of training",
+        "correct": false
+      },
+      {
+        "text": "public criticism",
+        "correct": false
+      },
+      {
+        "text": "deliberate moderation",
+        "correct": true
+      }
+    ],
+    "explanation": "\"Restraint\" refers to the cautious, limited approach of preferring reversible treatments. Public criticism is how some visitors react to that restraint, not its meaning."
+  },
+  {
+    "id": "mcs-r-011",
+    "type": "mc-single-reading",
+    "difficulty": "B2",
+    "topic": "society",
+    "passage": "In many cities, empty plots of land have been turned into community gardens. Residents rent small beds for a modest fee and grow vegetables, herbs and flowers. The gardens obviously provide fresh food, but organisers often say that this is not their most important benefit. Neighbours who used to pass each other without speaking now meet regularly, share tools and exchange advice. In areas where people move house often, these regular contacts can help newcomers feel that they belong to the place.",
+    "question": "According to the passage, what do organisers see as the most important benefit of community gardens?",
+    "options": [
+      {
+        "text": "Bringing neighbours into regular contact with each other",
+        "correct": true
+      },
+      {
+        "text": "Producing cheap vegetables that can be sold in local shops",
+        "correct": false
+      },
+      {
+        "text": "Raising money for the city through rental fees",
+        "correct": false
+      },
+      {
+        "text": "Persuading residents to stay in the same house",
+        "correct": false
+      }
+    ],
+    "explanation": "Organisers say fresh food is not the main benefit; the passage then describes neighbours meeting, sharing and helping newcomers belong. Food is mentioned, but not for sale and not as the chief benefit."
+  },
+  {
+    "id": "mcs-r-012",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "science",
+    "passage": "Journals have traditionally favoured studies reporting a striking effect over those that find nothing. The consequence is subtle but corrosive. If twenty laboratories test the same false hypothesis, chance alone may lead one of them to observe an apparently significant result, and that solitary study is the one most likely to be published. Readers of the literature then encounter a finding that seems robust, unaware of the nineteen unpublished failures behind it. Some scientists have responded by advocating the registration of studies before data are collected, so that negative outcomes cannot quietly disappear.",
+    "question": "Why does the writer mention twenty laboratories?",
+    "options": [
+      {
+        "text": "To show that most laboratories produce fraudulent results",
+        "correct": false
+      },
+      {
+        "text": "To illustrate how selective publishing can make chance look reliable",
+        "correct": true
+      },
+      {
+        "text": "To argue that every experiment should be repeated by twenty laboratories",
+        "correct": false
+      },
+      {
+        "text": "To explain why registering studies in advance has failed",
+        "correct": false
+      }
+    ],
+    "explanation": "The example shows a single chance result being published while nineteen failures stay hidden, so a false finding looks robust. Nothing suggests fraud; the misleading result arises from chance and publication habits."
+  },
+  {
+    "id": "mcs-r-013",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "health",
+    "passage": "Doctors often assume that once a diagnosis and treatment plan have been explained, the patient has understood them. Studies of consultations suggest otherwise. Many patients leave unable to repeat the key instructions they were given, yet they rarely admit this at the time, whether from embarrassment or from reluctance to take up more of a busy clinician's time. One widely recommended technique is to ask patients to describe the plan back in their own words. This shifts the burden of the test from the patient's memory to the clarity of the doctor's explanation.",
+    "question": "Which statement best expresses the main idea of the passage?",
+    "options": [
+      {
+        "text": "Patients deliberately ignore medical advice they disagree with",
+        "correct": false
+      },
+      {
+        "text": "Doctors should give fewer instructions during each consultation",
+        "correct": false
+      },
+      {
+        "text": "Many patients misunderstand instructions, which direct checks can reveal",
+        "correct": true
+      },
+      {
+        "text": "Clinicians are usually too busy to explain a diagnosis to patients at all",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage reports that patients often cannot repeat instructions and recommends asking them to explain the plan back. It mentions busy clinicians only as a reason patients stay silent, not as a claim that doctors fail to explain."
+  },
+  {
+    "id": "mcs-r-014",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "environment",
+    "passage": "Conservation has traditionally aimed to preserve particular landscapes in a fixed condition, often by intervening repeatedly to hold back natural change. A newer approach, sometimes called rewilding, inverts this logic. Rather than prescribing an outcome, its advocates seek to restore missing processes, such as grazing by large herbivores or the seasonal flooding of rivers, and then allow the ecosystem to develop as it will. Critics object that this relinquishes control over what is ultimately produced, and that the result may disappoint those who valued the original habitat. Supporters reply that such unpredictability is precisely the point.",
+    "question": "In the passage, \"this logic\" refers to",
+    "options": [
+      {
+        "text": "restoring natural processes that have gone missing",
+        "correct": false
+      },
+      {
+        "text": "letting an ecosystem develop in whatever way it will",
+        "correct": false
+      },
+      {
+        "text": "reintroducing large grazing animals to land where they had vanished",
+        "correct": false
+      },
+      {
+        "text": "keeping a landscape unchanged through constant human management",
+        "correct": true
+      }
+    ],
+    "explanation": "\"This logic\" points back to the traditional aim of preserving landscapes in a fixed condition by repeated intervention, which rewilding inverts. Restoring missing processes is the rewilding approach itself."
+  },
+  {
+    "id": "mcs-r-015",
+    "type": "mc-single-reading",
+    "difficulty": "B2",
+    "topic": "economics",
+    "passage": "Many supermarkets place sweets and snacks next to the checkout. Shoppers waiting in the queue have time to look at these items, and many buy something they had not planned to purchase. Because the products are cheap, each decision feels unimportant. However, a few small purchases every week can add up to a large amount over a year. Some shops have recently moved sweets away from the checkout area after complaints from parents, who found it hard to say no to their children while waiting to pay.",
+    "question": "According to the passage, why are snacks placed near the checkout?",
+    "options": [
+      {
+        "text": "Shoppers waiting there often make purchases they had not intended",
+        "correct": true
+      },
+      {
+        "text": "The products are too expensive to be sold in other parts of the shop",
+        "correct": false
+      },
+      {
+        "text": "Parents asked shops to put sweets where children could see them",
+        "correct": false
+      },
+      {
+        "text": "Customers need a quick source of energy at the end of shopping",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage says waiting shoppers look at these items and many buy something unplanned. Parents complained about the sweets, so they did not ask for them to be there, and the products are described as cheap."
+  },
+  {
+    "id": "mcs-r-016",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "history",
+    "passage": "Much of what is known about ordinary life in the distant past has been reconstructed from documents produced by a small literate minority: officials, clergy and wealthy landowners. Such records inevitably reflect their authors' preoccupations, noting taxes owed, crimes punished and property transferred, while passing over the routines that occupied most people's days. Historians have consequently turned to unwritten evidence, such as household refuse, skeletal remains and the layout of dwellings, which, though silent on beliefs and intentions, is at least not filtered through the priorities of an elite.",
+    "question": "What is the writer's purpose in this passage?",
+    "options": [
+      {
+        "text": "To argue that most documents from the past were forged by officials",
+        "correct": false
+      },
+      {
+        "text": "To explain why historians supplement written sources with material remains",
+        "correct": true
+      },
+      {
+        "text": "To show that physical evidence reveals people's beliefs more clearly than texts",
+        "correct": false
+      },
+      {
+        "text": "To describe the daily routines of wealthy medieval landowners",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage explains that written records reflect elite concerns, which is why historians use refuse, bones and buildings as well. It states that such evidence is silent on beliefs, so it cannot reveal them more clearly."
+  },
+  {
+    "id": "mcs-r-017",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "education",
+    "passage": "Proponents of standardised assessment contend that common examinations permit fair comparison between schools that would otherwise be judged by incompatible criteria. Detractors counter that the comparison is only as fair as the examination is comprehensive, and that no single paper can capture the full range of what a curriculum aims to cultivate. Where results carry heavy consequences, they warn, teaching tends to contract around whatever is examinable, so that subjects and skills absent from the test are quietly marginalised. The dispute, then, concerns less the value of measurement than the weight its outcomes should be made to bear.",
+    "question": "In the passage, the word \"contract\" is closest in meaning to",
+    "options": [
+      {
+        "text": "enter into a formal agreement",
+        "correct": false
+      },
+      {
+        "text": "grow more varied",
+        "correct": false
+      },
+      {
+        "text": "become narrower in scope",
+        "correct": true
+      },
+      {
+        "text": "become more costly",
+        "correct": false
+      },
+      {
+        "text": "catch an illness",
+        "correct": false
+      }
+    ],
+    "explanation": "Teaching that contracts around what is examinable shrinks to fit the test, leaving other subjects marginalised. \"Grow more varied\" is the opposite of the process described."
+  },
+  {
+    "id": "mcs-r-018",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "technology",
+    "passage": "Many people now keep their photographs only on phones or in online accounts. This is convenient, but it creates a difficulty that earlier generations seldom faced. A printed photograph left in a drawer can survive for decades without any special care. A digital file, by contrast, depends on devices, software and accounts that may change, become obsolete or disappear altogether. Archivists therefore recommend copying important images to more than one location and checking them periodically, since a file that can no longer be opened is as thoroughly lost as a print destroyed in a fire.",
+    "question": "What does the writer suggest about digital photographs?",
+    "options": [
+      {
+        "text": "They generally last longer than printed photographs that are kept in a drawer",
+        "correct": false
+      },
+      {
+        "text": "They should be printed out and the original files then deleted",
+        "correct": false
+      },
+      {
+        "text": "They are at greatest risk of being destroyed in a house fire",
+        "correct": false
+      },
+      {
+        "text": "They may become unreadable unless their owners actively look after them",
+        "correct": true
+      }
+    ],
+    "explanation": "The passage says digital files depend on technology that may change, so archivists advise backing them up and checking them. The fire is only a comparison for a lost file, not the main risk to digital images."
+  },
+  {
+    "id": "mcs-r-019",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "arts",
+    "passage": "It is often said that poetry is what gets lost in translation, and the claim has an obvious basis: rhyme, metre and wordplay rarely survive the passage between languages intact. Yet the formula presupposes that a poem's worth resides wholly in features peculiar to its original tongue. Translators who reject this premise argue that a poem also contains images, arguments and shifts of tone that can be carried across, and that a translation should be judged not as a diminished copy but as a new poem answerable to the old one. On this view, something is inevitably lost, but something may equally be gained.",
+    "question": "Which statement best summarises the main point of the passage?",
+    "options": [
+      {
+        "text": "A translated poem can be valued as a new creative work, not merely a loss",
+        "correct": true
+      },
+      {
+        "text": "Skilled translators usually manage to preserve rhyme and metre",
+        "correct": false
+      },
+      {
+        "text": "Poems should only ever be read in the language in which they were first written",
+        "correct": false
+      },
+      {
+        "text": "Images in poems are harder to translate than rhyme or wordplay",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage challenges the idea that translation only loses value, presenting a translation as a new poem in which something may be gained. It states that rhyme and metre rarely survive, which contradicts the second option."
+  },
+  {
+    "id": "mcs-r-020",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "society",
+    "passage": "When artists and young professionals move into a low-rent neighbourhood, the area typically acquires new cafes, galleries and renovated housing. To some observers this constitutes straightforward improvement. Yet the same changes tend to inflate rents, and long-standing residents who cannot absorb the increases may be compelled to leave. The paradox is that the neighbourhood's distinctive character, which first attracted the newcomers, is sustained in large part by the very people being priced out. Several cities have experimented with rent regulation or community ownership of land in an attempt to moderate this process.",
+    "question": "What is the function of the sentence beginning \"The paradox is that\"?",
+    "options": [
+      {
+        "text": "It explains why artists are attracted to neighbourhoods with low rents",
+        "correct": false
+      },
+      {
+        "text": "It notes that the newcomers' arrival erodes what attracted them to the area",
+        "correct": true
+      },
+      {
+        "text": "It proposes a policy for protecting residents from rising rents",
+        "correct": false
+      },
+      {
+        "text": "It argues that renovation ultimately benefits the neighbourhood's long-standing residents",
+        "correct": false
+      }
+    ],
+    "explanation": "The sentence points out a contradiction: the residents being pushed out help create the character the newcomers came for. Policy responses appear only in the final sentence."
+  },
+  {
+    "id": "mcs-r-021",
+    "type": "mc-single-reading",
+    "difficulty": "B2",
+    "topic": "science",
+    "passage": "Honeybees that discover a good source of food return to the hive and perform a movement known as the waggle dance. The bee runs forward in a straight line while shaking its body, then circles back and repeats the pattern many times. The direction of the straight run shows the direction of the food in relation to the sun, and the length of the run shows how far away it is. Other bees follow the dancer closely and then fly out to find the flowers for themselves.",
+    "question": "According to the passage, what does the length of the straight run tell other bees?",
+    "options": [
+      {
+        "text": "The direction in which they should fly",
+        "correct": false
+      },
+      {
+        "text": "The amount of food that is available",
+        "correct": false
+      },
+      {
+        "text": "The distance between the hive and the food",
+        "correct": true
+      },
+      {
+        "text": "The type of flower that they should go and visit",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage says the length of the run shows how far away the food is. Direction is shown by the angle of the run, not its length."
+  },
+  {
+    "id": "mcs-r-022",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "health",
+    "passage": "The placebo effect is widely known: patients given an inert pill frequently report improvement. Less familiar is its counterpart, sometimes termed the nocebo effect, in which the expectation of harm produces genuine symptoms. In clinical trials, participants receiving sugar pills often report the very side effects listed on the consent form for the active drug. This poses an awkward dilemma for clinicians, who are obliged to inform patients of possible adverse reactions yet may, by doing so, make those reactions more likely to occur.",
+    "question": "What does the passage imply about warning patients of possible side effects?",
+    "options": [
+      {
+        "text": "Doctors ought to stop mentioning possible side effects to their patients",
+        "correct": false
+      },
+      {
+        "text": "It only affects people who are taking the active drug",
+        "correct": false
+      },
+      {
+        "text": "It reliably protects patients against the nocebo effect",
+        "correct": false
+      },
+      {
+        "text": "The warning itself may help to bring about the symptoms it describes",
+        "correct": true
+      }
+    ],
+    "explanation": "Trial participants on sugar pills report the side effects listed on the consent form, so informing patients may make those reactions more likely. The passage presents this as a dilemma, not a recommendation to stop warning patients."
+  },
+  {
+    "id": "mcs-r-023",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "environment",
+    "passage": "A substantial share of the food produced in wealthy countries is never eaten. Some is lost on farms and in shops, but a surprising amount is discarded in people's own kitchens. Households frequently buy more than they need, store food poorly or misread date labels, throwing out items that remain perfectly safe to eat. Straightforward habits, such as planning meals, checking the fridge before shopping and making use of leftovers, can considerably reduce this waste, saving money as well as the land, water and energy used to grow and transport the food.",
+    "question": "Which statement best expresses the main idea of the passage?",
+    "options": [
+      {
+        "text": "Much food is thrown away at home, but simple routines can cut this loss",
+        "correct": true
+      },
+      {
+        "text": "Farms and shops are responsible for nearly all of the food that is wasted",
+        "correct": false
+      },
+      {
+        "text": "Date labels should be removed from packaged food altogether",
+        "correct": false
+      },
+      {
+        "text": "Wealthy countries do not produce enough food for their needs",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage focuses on household waste and the everyday habits that reduce it. It says a surprising amount is wasted at home, so it does not place nearly all waste on farms and shops."
+  },
+  {
+    "id": "mcs-r-024",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "economics",
+    "passage": "Even when one country can produce every good more efficiently than another, both may still benefit from trade. The explanation lies in opportunity cost. If the more productive country concentrates its labour on the goods in which its lead is greatest, and buys the rest from its partner, total output across the two economies can rise. This insight, formulated by classical economists two centuries ago, remains counterintuitive to many people, who assume that a nation gains from trade only when it makes something better than its rivals do.",
+    "question": "In the passage, \"This insight\" refers to the idea that",
+    "options": [
+      {
+        "text": "a nation profits from trade only when it can outperform its rivals in making something",
+        "correct": false
+      },
+      {
+        "text": "both sides can gain from trade even when one is more efficient at everything",
+        "correct": true
+      },
+      {
+        "text": "labour is the most important factor in the cost of production",
+        "correct": false
+      },
+      {
+        "text": "total output tends to fall when countries choose to specialise",
+        "correct": false
+      }
+    ],
+    "explanation": "\"This insight\" sums up the passage's argument that both partners can benefit even when one is more productive in every good. The idea that a nation gains only when it is better is the popular assumption the insight contradicts."
+  },
+  {
+    "id": "mcs-r-025",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "history",
+    "passage": "The plague that swept through Europe in the fourteenth century killed a large proportion of the population, perhaps a third or more in many regions. Its economic consequences were in some respects unexpected. With far fewer workers available to farm the land, surviving labourers could demand higher wages, and many landlords found the old obligations tying peasants to their estates increasingly difficult to enforce. Authorities in several countries passed laws attempting to hold wages at their earlier levels, but these measures proved hard to apply in practice.",
+    "question": "Why did authorities pass laws about wages after the plague?",
+    "options": [
+      {
+        "text": "To encourage peasants to leave the estates they worked on",
+        "correct": false
+      },
+      {
+        "text": "To reward survivors who had continued farming during the plague",
+        "correct": false
+      },
+      {
+        "text": "To prevent the shortage of workers from pushing pay upwards",
+        "correct": true
+      },
+      {
+        "text": "To raise the taxes paid by wealthy landowners",
+        "correct": false
+      },
+      {
+        "text": "To help landlords stop enforcing old obligations on peasants",
+        "correct": false
+      }
+    ],
+    "explanation": "Labourers could demand higher wages because workers were scarce, and the laws tried to hold wages at their earlier levels. Landlords wanted to keep enforcing old obligations, not abandon them."
+  },
+  {
+    "id": "mcs-r-026",
+    "type": "mc-single-reading",
+    "difficulty": "B2",
+    "topic": "education",
+    "passage": "Some universities now offer short courses that teach first-year students how to manage their time, take notes and use the library. Staff introduced them after noticing that many new students, especially those who were the first in their family to attend university, were struggling. The problem was usually not that the subject was too difficult, but that nobody had explained what was expected of them. Early results are encouraging: students who complete these courses are more likely to continue into their second year.",
+    "question": "What is the main purpose of the passage?",
+    "options": [
+      {
+        "text": "To argue that first-year subjects are too difficult for most students",
+        "correct": false
+      },
+      {
+        "text": "To criticise families for failing to prepare their children for university study",
+        "correct": false
+      },
+      {
+        "text": "To compare the libraries available at different universities",
+        "correct": false
+      },
+      {
+        "text": "To describe courses that help new students learn what university expects",
+        "correct": true
+      }
+    ],
+    "explanation": "The passage describes study-skills courses created because new students did not know what was expected, and reports good early results. It says the subject was usually not too difficult, which contradicts the second option."
+  },
+  {
+    "id": "mcs-r-027",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "technology",
+    "passage": "For years, computer users were told to create passwords full of numbers, symbols and capital letters, and to change them every few months. Security specialists have since reconsidered much of this advice. Forced to remember complex strings that kept changing, people tended to write them down or make small, predictable adjustments, such as adding a single digit to the end. A long phrase made of several unrelated words, by contrast, can be both easier to recall and harder for an attacker to guess. The lesson is that security rules which ignore human behaviour may weaken the very protection they are meant to provide.",
+    "question": "What is the function of the final sentence?",
+    "options": [
+      {
+        "text": "It draws a general principle from the example of password rules",
+        "correct": true
+      },
+      {
+        "text": "It introduces a new method that attackers use to guess passwords",
+        "correct": false
+      },
+      {
+        "text": "It questions whether long phrases are really easier to remember",
+        "correct": false
+      },
+      {
+        "text": "It restates the advice that users were originally given",
+        "correct": false
+      }
+    ],
+    "explanation": "The last sentence moves from the specific case of password rules to a general point about security measures and human behaviour. It does not repeat the original advice; it explains why that advice backfired."
+  },
+  {
+    "id": "mcs-r-028",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "arts",
+    "passage": "Before sound recording existed, the only way to hear music was to be in the same place as the people performing it. A song heard at a festival might not be heard again for a year, and many people knew only the music of their own village or town. Recording transformed this situation. Today a listener can play the same piece hundreds of times and choose from styles produced all over the world. Some musicians argue, however, that live performance has actually gained value as a result, since every concert is a unique event that can never be repeated in exactly the same way.",
+    "question": "Why do some musicians think live performance has become more valuable?",
+    "options": [
+      {
+        "text": "Recordings cannot match the sound quality that a live performance is able to offer",
+        "correct": false
+      },
+      {
+        "text": "A concert is a one-off event at a time when recordings can be replayed endlessly",
+        "correct": true
+      },
+      {
+        "text": "Music festivals are now held far more often than they once were",
+        "correct": false
+      },
+      {
+        "text": "Listeners today are familiar only with the music of their own town",
+        "correct": false
+      }
+    ],
+    "explanation": "The musicians' view is that each concert is unique and unrepeatable, which stands out now that recordings can be played again and again. Knowing only local music describes the period before recording, not today."
+  },
+  {
+    "id": "mcs-r-029",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "society",
+    "passage": "Public trust in institutions is often discussed as though it were a fixed reserve that scandals gradually deplete. Some sociologists propose a more dynamic picture. Trust, they argue, is continually reproduced through countless mundane interactions, such as a form processed promptly or a complaint taken seriously, and it erodes less through dramatic revelations than through the accumulation of small indignities. If this account is correct, efforts to restore confidence through high-profile reforms may prove futile unless the everyday experience of dealing with an institution also changes.",
+    "question": "In the passage, the word \"mundane\" is closest in meaning to",
+    "options": [
+      {
+        "text": "widely publicised",
+        "correct": false
+      },
+      {
+        "text": "unpleasant and painful",
+        "correct": false
+      },
+      {
+        "text": "ordinary and routine",
+        "correct": true
+      },
+      {
+        "text": "international",
+        "correct": false
+      }
+    ],
+    "explanation": "The examples given, a form processed promptly or a complaint taken seriously, are everyday dealings. These are contrasted with dramatic revelations, so \"widely publicised\" is close to the opposite."
+  },
+  {
+    "id": "mcs-r-030",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "science",
+    "passage": "When the idea that continents slowly drift across the globe was proposed in the early twentieth century, most geologists rejected it. The evidence offered, including the matching outlines of some coastlines and similar fossils on widely separated continents, was suggestive, but nobody could explain what force might move such enormous masses of rock. Only decades later, when studies of the ocean floor revealed that new crust forms along underwater ridges and spreads outwards, did a convincing mechanism emerge. The theory was then accepted with remarkable speed.",
+    "question": "According to the passage, why was the theory at first rejected?",
+    "options": [
+      {
+        "text": "The fossil evidence appeared to contradict the theory",
+        "correct": false
+      },
+      {
+        "text": "Its supporters had no formal training in geology",
+        "correct": false
+      },
+      {
+        "text": "Early studies suggested that the ocean floor never changes its shape",
+        "correct": false
+      },
+      {
+        "text": "Nobody could identify a plausible mechanism for the movement",
+        "correct": true
+      }
+    ],
+    "explanation": "The passage says the evidence was suggestive but no one could explain what force moved the continents. The fossils were part of the supporting evidence, not a contradiction of it."
+  },
+  {
+    "id": "mcs-r-031",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "health",
+    "passage": "Noise is usually treated as a nuisance rather than a health problem, yet persistent exposure appears to do more than irritate. Traffic sounds at night can fragment sleep without fully waking the sleeper, and the body may respond to such disturbances by releasing stress hormones. Over years, researchers suspect, this repeated activation could contribute to raised blood pressure. Because the effects build slowly and are hard to attribute to any single cause, they tend to be overlooked by residents and urban planners alike.",
+    "question": "In the passage, \"such disturbances\" refers to",
+    "options": [
+      {
+        "text": "breaks in sleep caused by noise at night",
+        "correct": true
+      },
+      {
+        "text": "disagreements between residents and planners",
+        "correct": false
+      },
+      {
+        "text": "gradual increases in blood pressure",
+        "correct": false
+      },
+      {
+        "text": "the release of stress hormones",
+        "correct": false
+      }
+    ],
+    "explanation": "The phrase points back to traffic sounds fragmenting sleep in the previous clause. The release of stress hormones is the body's response to these disturbances, not the disturbances themselves."
+  },
+  {
+    "id": "mcs-r-032",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "environment",
+    "passage": "When a new predator reaches an isolated island, the consequences can be severe. Native birds that evolved without ground-dwelling hunters often nest on the ground and show little fear when approached. Introduced rats or cats can therefore devastate their populations within a few generations. Removing these predators is expensive and difficult, although on smaller islands eradication programmes have allowed several threatened species to recover. Conservationists regard prevention, such as inspecting boats and cargo before they land, as far cheaper than any later attempt at removal.",
+    "question": "Why are native island birds particularly vulnerable to introduced rats and cats?",
+    "options": [
+      {
+        "text": "Most of them have become too heavy to fly away when danger approaches them",
+        "correct": false
+      },
+      {
+        "text": "They evolved without ground hunters and so have few defences against them",
+        "correct": true
+      },
+      {
+        "text": "Their islands are frequently visited by boats carrying cargo",
+        "correct": false
+      },
+      {
+        "text": "Rats and cats compete with them for the same sources of food",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage says the birds evolved without ground-dwelling hunters, so they nest on the ground and show little fear. Boats and cargo are mentioned in connection with prevention, not as the reason the birds are vulnerable."
+  },
+  {
+    "id": "mcs-r-033",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "economics",
+    "passage": "Classical models of saving assume that individuals weigh present consumption against future security and choose accordingly. Yet when employers switch pension schemes from opt-in to opt-out, so that workers are enrolled unless they actively decline, participation tends to rise sharply, even though nobody's options have changed. For the classical account this is an anomaly, since a rational agent should be indifferent to which choice is preselected. Behavioural economists interpret the pattern as evidence that inertia, together with the implicit endorsement a default conveys, exerts considerable influence over decisions people would otherwise postpone indefinitely.",
+    "question": "What is the main point of the passage?",
+    "options": [
+      {
+        "text": "Employers should be legally required to offer opt-out pension schemes",
+        "correct": false
+      },
+      {
+        "text": "Workers tend to save less once they are enrolled automatically",
+        "correct": false
+      },
+      {
+        "text": "Automatic enrolment shows savers do not decide in purely rational ways",
+        "correct": true
+      },
+      {
+        "text": "Classical models correctly predict how participation responds to a change of default",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage presents rising participation under opt-out schemes as an anomaly for classical models and as evidence of inertia and the influence of defaults. It says participation rises, so automatic enrolment does not reduce saving."
+  },
+  {
+    "id": "mcs-r-034",
+    "type": "mc-single-reading",
+    "difficulty": "B2",
+    "topic": "history",
+    "passage": "The Silk Road was not a single road but a network of routes linking China with Central Asia, the Middle East and the Mediterranean. Very few traders travelled its whole length. Instead, goods passed from one merchant to another, often changing hands many times before they reached their final buyers. Silk, spices and paper moved westwards, while horses, glassware and silver travelled east. Along with these goods came ideas, religions and technologies, which often had a longer-lasting effect than the trade itself.",
+    "question": "What does the passage say about most of the traders on the Silk Road?",
+    "options": [
+      {
+        "text": "They travelled the entire route from China to the Mediterranean",
+        "correct": false
+      },
+      {
+        "text": "They dealt mainly in religious objects and books",
+        "correct": false
+      },
+      {
+        "text": "They used one paved road that connected the regions",
+        "correct": false
+      },
+      {
+        "text": "They covered only part of the distance between east and west",
+        "correct": true
+      }
+    ],
+    "explanation": "The passage says very few traders travelled the whole length and that goods changed hands many times. It also states the Silk Road was a network, not a single road."
+  },
+  {
+    "id": "mcs-r-035",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "education",
+    "passage": "In many multilingual countries, children begin school in a language they rarely hear at home. Researchers have found that such pupils often fall behind, not through lack of ability but because they must master unfamiliar content and an unfamiliar language simultaneously. Programmes that teach in the home language during the early years, and introduce the national language gradually, tend to produce stronger reading skills in both. Parents sometimes resist these programmes, fearing that time spent on the home language will hold back their children's progress in the language of wider opportunity.",
+    "question": "What does the passage suggest about parents who resist home-language programmes?",
+    "options": [
+      {
+        "text": "Their worry may be misplaced, given the reading results in both languages",
+        "correct": true
+      },
+      {
+        "text": "They are right, because such pupils read less well in the national language",
+        "correct": false
+      },
+      {
+        "text": "They object chiefly to the cost of running the programmes",
+        "correct": false
+      },
+      {
+        "text": "Their opposition has led most countries to close such programmes",
+        "correct": false
+      },
+      {
+        "text": "They are mostly teachers working in national-language schools",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage reports that these programmes produce stronger reading in both languages, which undercuts the parents' fear of delayed progress. Nothing supports the claim that such pupils read less well in the national language."
+  },
+  {
+    "id": "mcs-r-036",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "technology",
+    "passage": "Recommendation systems learn from what users click and then present more of whatever has previously attracted attention. The arrangement appears neutral, merely reflecting existing preferences, but it contains a self-reinforcing loop. Items recommended more often are clicked more often, and therefore recommended more often still, regardless of whether their initial popularity reflected quality or mere chance. Over time a small early advantage may be amplified into dominance, while equally worthy alternatives remain obscure. The apparent verdict of the audience may thus be, in part, an artefact of the system that claims only to measure it.",
+    "question": "What is the writer's main purpose?",
+    "options": [
+      {
+        "text": "To argue that these systems deliberately promote items of poor quality to users",
+        "correct": false
+      },
+      {
+        "text": "To show how a seemingly neutral process can shape the popularity it records",
+        "correct": true
+      },
+      {
+        "text": "To explain how users can prevent their clicks from being tracked",
+        "correct": false
+      },
+      {
+        "text": "To demonstrate that the most popular items are usually the best",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage argues that the feedback loop can turn chance advantages into dominance, so popularity partly reflects the system itself. It says this happens regardless of quality, not through deliberate promotion of poor items."
+  },
+  {
+    "id": "mcs-r-037",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "arts",
+    "passage": "Buildings constructed in raw concrete during the decades after the Second World War are frequently dismissed as ugly, and many have already been demolished. Yet attitudes toward architectural styles tend to move in cycles. Victorian buildings, now carefully protected, were widely regarded as tasteless in the early twentieth century, and some fine examples were destroyed before opinion changed. Preservation groups argue that the same mistake should not be repeated with postwar concrete buildings, whose reputation may yet recover.",
+    "question": "What is the function of the sentence about Victorian buildings?",
+    "options": [
+      {
+        "text": "It argues that Victorian design is superior to postwar concrete",
+        "correct": false
+      },
+      {
+        "text": "It explains why concrete was widely used after the war",
+        "correct": false
+      },
+      {
+        "text": "It gives a historical parallel suggesting present opinions may shift",
+        "correct": true
+      },
+      {
+        "text": "It shows that demolition is the best response to unpopular architectural styles",
+        "correct": false
+      }
+    ],
+    "explanation": "The Victorian example illustrates that despised styles can later be valued, supporting the claim that tastes move in cycles. The passage calls their destruction a mistake, so it does not endorse demolition."
+  },
+  {
+    "id": "mcs-r-038",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "society",
+    "passage": "In several European cities, housing schemes pair older people who have spare rooms with students in need of inexpensive accommodation. In exchange for a reduced rent, the student undertakes to spend a certain amount of time each week with the host, sharing meals or helping with minor household tasks. The arrangement tackles two problems simultaneously: the scarcity of affordable student housing and the isolation experienced by many older people living alone. Organisers emphasise that careful matching is essential, since the scheme depends on both parties feeling at ease under one roof.",
+    "question": "According to the passage, what does the student offer in return for a reduced rent?",
+    "options": [
+      {
+        "text": "Payment for the food that the host buys each week",
+        "correct": false
+      },
+      {
+        "text": "A promise to remain in the home for several years",
+        "correct": false
+      },
+      {
+        "text": "Assistance in finding other students who want to rent rooms",
+        "correct": false
+      },
+      {
+        "text": "Regular company and some practical help for the host",
+        "correct": true
+      }
+    ],
+    "explanation": "The passage says the student spends time each week with the host, sharing meals or helping with household tasks. Meals are shared, but the student does not pay for the host's food."
+  },
+  {
+    "id": "mcs-r-039",
+    "type": "mc-single-reading",
+    "difficulty": "C2",
+    "topic": "science",
+    "passage": "Scientific models are often criticised for being unrealistic, as though their value depended on how faithfully they mirrored the world. Yet simplification is frequently the source of a model's usefulness rather than a regrettable concession. A map reproducing every feature of a landscape at full scale would be perfectly accurate and entirely useless. Likewise, a model of population growth that ignores individual differences between organisms may nonetheless reveal patterns that a more exhaustive description would obscure. The pertinent question is therefore not whether a model is true, but whether its omissions are judicious.",
+    "question": "In the passage, the word \"judicious\" is closest in meaning to",
+    "options": [
+      {
+        "text": "sensibly chosen",
+        "correct": true
+      },
+      {
+        "text": "legally required",
+        "correct": false
+      },
+      {
+        "text": "purely accidental",
+        "correct": false
+      },
+      {
+        "text": "extremely numerous",
+        "correct": false
+      }
+    ],
+    "explanation": "The writer asks whether a model leaves out the right things, so judicious omissions are ones made with good judgement. Nothing in the passage concerns legal requirements, and the point is that omissions should be deliberate rather than accidental."
+  },
+  {
+    "id": "mcs-r-040",
+    "type": "mc-single-reading",
+    "difficulty": "C1",
+    "topic": "history",
+    "passage": "Many structures built by the ancient Romans are still standing, including harbour walls that have been exposed to seawater for roughly two thousand years. Modern concrete, by comparison, can begin to crack and crumble within decades in similar conditions. Researchers examining Roman samples have found that the mixture, which included volcanic ash, appears to react slowly with seawater to form new minerals that strengthen the material over time. Engineers hope that understanding this process could help them design more durable building materials for coastal environments.",
+    "question": "According to the passage, what helps to explain the durability of Roman harbour concrete?",
+    "options": [
+      {
+        "text": "A protective layer of hard stone that kept the seawater from reaching it",
+        "correct": false
+      },
+      {
+        "text": "A slow reaction with seawater that produces reinforcing minerals",
+        "correct": true
+      },
+      {
+        "text": "A recipe that avoided the use of volcanic material",
+        "correct": false
+      },
+      {
+        "text": "Regular repairs carried out over many centuries",
+        "correct": false
+      }
+    ],
+    "explanation": "Researchers found that the mixture reacts with seawater to form minerals that strengthen it. The passage states that the mixture included volcanic ash, so it did not avoid volcanic material."
+  }
+]
