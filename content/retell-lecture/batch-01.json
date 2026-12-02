@@ -1,0 +1,1092 @@
+[
+  {
+    "id": "rl-002",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "This morning we're going to look at radiocarbon dating, one of the most useful tools archaeologists have. The first thing to understand is where the carbon comes from. High in the atmosphere, cosmic rays turn ordinary nitrogen into a radioactive form of carbon, and living plants take it in along with normal carbon when they photosynthesise. Animals then absorb it by eating those plants. So while an organism is alive, its ratio of radioactive to stable carbon stays roughly the same as the atmosphere's. The second key point is what happens at death. Intake stops, and the radioactive carbon decays at a steady rate, with half of it disappearing roughly every five thousand seven hundred years. By measuring how much remains in a bone or a piece of charcoal, scientists can estimate when it died. But here's the problem: atmospheric levels haven't always been constant, so raw dates must be calibrated against records such as tree rings. And finally, the method has a limit. After about fifty thousand years so little radioactive carbon is left that it can't be measured reliably, which is why older material needs completely different techniques."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Radiocarbon dating as a method for estimating the age of organic remains",
+        "keywords": [
+          "radiocarbon",
+          "dating"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Cosmic rays create radioactive carbon, which plants absorb and animals obtain by eating them",
+          "keywords": [
+            "cosmic rays",
+            "plants"
+          ]
+        },
+        {
+          "point": "After death, intake stops and the radioactive carbon decays at a steady rate",
+          "keywords": [
+            "death",
+            "decays"
+          ]
+        },
+        {
+          "point": "Raw dates must be calibrated, for example against tree rings",
+          "keywords": [
+            "calibrated",
+            "tree rings"
+          ]
+        },
+        {
+          "point": "The method has a limit of about fifty thousand years",
+          "keywords": [
+            "fifty thousand",
+            "limit"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "According to the lecturer, radiocarbon dating lets archaeologists work out the age of organic remains. Cosmic rays convert nitrogen in the upper atmosphere into radioactive carbon, which plants absorb and animals obtain by eating them. After death, this intake stops and the radioactive carbon decays at a steady, predictable rate, so measuring what remains reveals when the organism died. However, because atmospheric levels have varied, results must be calibrated against tree rings. There is also a limit: beyond roughly fifty thousand years, too little is left to measure."
+  },
+  {
+    "id": "rl-003",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let's turn to a question students ask me every exam season: does sleep really help you learn? The short answer is yes, and the reason lies in a process called memory consolidation. During the day, new information is stored only temporarily in a region of the brain called the hippocampus. The first thing to understand is that this storage is fragile; it's easily overwritten by whatever you learn next. Then, during deep sleep, the brain appears to replay the day's experiences, gradually transferring them to the cortex, where they become more stable and better connected to what you already know. Now, the second stage, dreaming sleep, seems to matter for something slightly different: linking ideas together and handling emotional memories. But here's the problem. If you stay up all night revising, you're cutting short exactly the stages that lock material in. Studies comparing groups who slept after learning with groups who stayed awake consistently find better recall in the sleepers. So the practical message is simple. Spread your revision over several days, and protect a full night's sleep before the exam, rather than sacrificing it for a few extra hours of cramming."
+    },
+    "rubric": {
+      "topic": {
+        "point": "How sleep supports learning through memory consolidation",
+        "keywords": [
+          "sleep",
+          "consolidation"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "New memories are held temporarily and fragilely in the hippocampus",
+          "keywords": [
+            "hippocampus",
+            "temporarily"
+          ]
+        },
+        {
+          "point": "Deep sleep replays experiences and transfers them to the cortex",
+          "keywords": [
+            "deep sleep",
+            "cortex"
+          ]
+        },
+        {
+          "point": "Dreaming sleep links ideas and processes emotional memories",
+          "keywords": [
+            "dreaming",
+            "emotional"
+          ]
+        },
+        {
+          "point": "Staying awake all night removes these stages; sleepers show better recall",
+          "keywords": [
+            "recall",
+            "awake"
+          ]
+        },
+        {
+          "point": "Advice: spread revision over days and sleep well before the exam",
+          "keywords": [
+            "revision",
+            "exam"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The talk explored why sleep improves learning, focusing on memory consolidation. New information is first held temporarily in the hippocampus, where it is fragile and easily overwritten. During deep sleep, the brain replays these experiences and moves them to the cortex, making them more stable. Dreaming sleep, by contrast, helps link ideas and process emotional memories. Students who stay awake all night therefore lose these stages, and research shows that people who sleep after studying achieve better recall. The lecturer advised spreading revision over several days and sleeping properly before an exam."
+  },
+  {
+    "id": "rl-004",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today's topic is mangrove forests, the salt-tolerant trees that grow along tropical coastlines. I want to explain why they matter so much. First, they protect the coast. Their tangled roots slow down waves and hold mud in place, so villages behind a healthy mangrove belt usually suffer much less damage during storms. Second, they're nurseries for sea life. Young fish and shellfish shelter among the roots until they're big enough to survive in open water, which means local fishing communities depend on these forests too. Third, and this is often overlooked, mangroves are excellent at storing carbon. Because their muddy soils are waterlogged and low in oxygen, dead leaves and roots break down very slowly, so carbon can stay buried for centuries. Unfortunately, large areas have been cleared over recent decades, mainly for shrimp farms, tourism and coastal building. The good news is that restoration can work, but only when it's done properly. Simply planting seedlings in the wrong place often fails. Projects succeed when they restore the natural flow of tides first and let local people share in the benefits."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The value of mangrove forests on tropical coasts",
+        "keywords": [
+          "mangrove",
+          "coasts"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Mangrove roots slow waves and protect coastal villages from storms",
+          "keywords": [
+            "roots",
+            "storms"
+          ]
+        },
+        {
+          "point": "They are nurseries for young fish and shellfish",
+          "keywords": [
+            "nurseries",
+            "fish"
+          ]
+        },
+        {
+          "point": "Their waterlogged soils store carbon for centuries",
+          "keywords": [
+            "carbon",
+            "soils"
+          ]
+        },
+        {
+          "point": "Large areas have been cleared, mainly for shrimp farms",
+          "keywords": [
+            "cleared",
+            "shrimp"
+          ]
+        },
+        {
+          "point": "Restoration works when tides are restored and locals benefit",
+          "keywords": [
+            "restoration",
+            "tides"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecture dealt with mangrove forests along tropical coasts and their value. Their roots reduce the force of waves, so communities behind them suffer less damage in storms. They also act as nurseries where young fish and shellfish shelter, supporting local fishing. In addition, their waterlogged soils store carbon for centuries because plant material decays slowly. Sadly, many mangroves have been cleared for shrimp farms, tourism and construction. Restoration can succeed, the speaker argued, but only if natural tides are restored first and local people benefit."
+  },
+  {
+    "id": "rl-005",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "I'd like to unpack something most of us take entirely for granted: how a phone works out where it is from satellites orbiting thousands of kilometres overhead. The underlying principle is trilateration rather than triangulation. Each satellite continuously broadcasts its position and the precise moment its signal departed. A receiver compares that timestamp with its own clock, infers how far away each satellite must be, and, given signals from at least four of them, solves for its location. Now, the crux is timing. Radio signals travel at the speed of light, so an error of a single millionth of a second translates into roughly three hundred metres on the ground. That's why every satellite carries an atomic clock. But here's where it becomes genuinely remarkable. Einstein's relativity has to be built into the system. Because the satellites move quickly, their clocks tick slightly slower, yet because they sit in weaker gravity, they also tick faster, and the second effect dominates. Left uncorrected, the discrepancy would accumulate into positional errors of several kilometres a day. Finally, bear in mind the system's fragility: the signals arriving at Earth are extraordinarily faint, so they're easily jammed or spoofed."
+    },
+    "rubric": {
+      "topic": {
+        "point": "How satellite navigation determines a receiver's position",
+        "keywords": [
+          "satellite",
+          "position"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Trilateration: timestamps give distances to at least four satellites",
+          "keywords": [
+            "trilateration",
+            "four"
+          ]
+        },
+        {
+          "point": "Timing is critical, so satellites carry atomic clocks",
+          "keywords": [
+            "atomic clocks",
+            "timing"
+          ]
+        },
+        {
+          "point": "Relativity must be corrected for; the weaker gravity effect dominates",
+          "keywords": [
+            "relativity",
+            "gravity"
+          ]
+        },
+        {
+          "point": "The signals are faint and easily jammed or spoofed",
+          "keywords": [
+            "faint",
+            "jammed"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "In this lecture on satellite positioning, the speaker clarified that receivers rely on trilateration: each satellite broadcasts its location and a timestamp, and by calculating distances to at least four satellites, a device fixes its position. Timing is therefore critical, since a millionth of a second equates to about three hundred metres, which is why satellites carry atomic clocks. Remarkably, relativity must also be corrected for: orbital speed slows the clocks, while weaker gravity speeds them up, and uncorrected drift would reach kilometres daily. Lastly, the signals are faint and can easily be jammed."
+  },
+  {
+    "id": "rl-006",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "In this session we're looking at fresco, the technique behind many of the great wall paintings of Renaissance Italy. The word itself means 'fresh', and that's the key to the whole method. The painter applies pigment, mixed only with water, onto a layer of wet lime plaster. As the plaster dries, a chemical reaction locks the colour into the wall itself, which is why true frescoes can survive for centuries. But here's the challenge. Plaster only stays workable for a matter of hours, so artists had to divide a composition into daily sections, called giornate, and finish each one before it set. Conservators can still see the joins between these patches today, and they reveal the order in which a painting was made. Mistakes were extremely hard to fix; the only real remedy was to chip the plaster away and start again. Because of this, large projects depended on careful preparation. Full-size drawings, known as cartoons, were transferred to the wall by pricking holes along the outlines and dusting charcoal through them. So a fresco was never a spontaneous act; it was a carefully planned collaboration between a master and a workshop of assistants."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Fresco, the technique of Renaissance wall painting",
+        "keywords": [
+          "fresco",
+          "Renaissance"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Pigment in water is applied to wet lime plaster and becomes chemically fixed",
+          "keywords": [
+            "pigment",
+            "wet"
+          ]
+        },
+        {
+          "point": "Plaster sets within hours, so work was divided into daily sections whose joins remain visible",
+          "keywords": [
+            "daily",
+            "joins"
+          ]
+        },
+        {
+          "point": "Mistakes were hard to correct; plaster had to be chipped away",
+          "keywords": [
+            "mistakes",
+            "chipped"
+          ]
+        },
+        {
+          "point": "Careful planning: cartoons transferred to the wall, work shared with assistants",
+          "keywords": [
+            "cartoons",
+            "assistants"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The speaker described fresco, the method used for many Renaissance wall paintings. Artists brushed pigment mixed with water onto wet lime plaster, and as it dried the colour became chemically fixed, giving remarkable durability. Since plaster hardens within hours, painters divided work into daily sections, and the joins between them still show the sequence of painting. Mistakes were difficult to correct, requiring the plaster to be chipped off. Consequently, projects were carefully planned, with full-size cartoons transferred to the wall using pricked holes and charcoal dust, and completed by a master working alongside assistants."
+  },
+  {
+    "id": "rl-007",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let's descend into the deep ocean, below the depth where sunlight penetrates, and consider a phenomenon that's astonishingly widespread there: bioluminescence, the production of light by living organisms. Chemically, it's straightforward. A light-emitting molecule, broadly termed a luciferin, is oxidised with the help of an enzyme, and the energy released emerges as light rather than heat. What's intriguing is the diversity of purposes it serves. The first is predation. Certain anglerfish dangle a glowing lure, frequently powered by symbiotic bacteria, to entice prey within striking range. The second is defence, and this is where it gets ingenious. Some shrimp, when threatened, eject a luminous cloud that dazzles an attacker, while many midwater animals practise counter-illumination, emitting faint light from their undersides so that their silhouette vanishes against the dim glow from above. Third, there's communication: species-specific patterns of flashes enable individuals to locate mates in a vast, featureless environment. Now, here's the striking evolutionary point. Bioluminescence appears to have arisen independently dozens of times, which strongly implies that, in perpetual darkness, the capacity to manipulate light confers an overwhelming advantage."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Bioluminescence among deep-sea organisms",
+        "keywords": [
+          "bioluminescence",
+          "deep"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "An enzyme oxidises a luciferin, releasing energy as light",
+          "keywords": [
+            "enzyme",
+            "luciferin"
+          ]
+        },
+        {
+          "point": "Predation: anglerfish use a glowing lure",
+          "keywords": [
+            "anglerfish",
+            "lure"
+          ]
+        },
+        {
+          "point": "Defence: luminous clouds and counter-illumination that hides the silhouette",
+          "keywords": [
+            "defence",
+            "silhouette"
+          ]
+        },
+        {
+          "point": "Communication: flash patterns help individuals find mates",
+          "keywords": [
+            "mates",
+            "flashes"
+          ]
+        },
+        {
+          "point": "It evolved independently many times, implying a major advantage",
+          "keywords": [
+            "independently",
+            "advantage"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Deep-sea bioluminescence was the focus of this lecture. Light is produced when an enzyme oxidises a luciferin molecule, releasing energy as light. It serves several functions: anglerfish use a glowing lure, often lit by bacteria, to attract prey; for defence, some shrimp release a dazzling cloud, while counter-illumination hides an animal's silhouette from predators below; and species-specific flashes help individuals find mates. Crucially, because bioluminescence has evolved independently dozens of times, the lecturer inferred that controlling light offers a decisive advantage in permanent darkness."
+  },
+  {
+    "id": "rl-008",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today I want to talk about antibiotic resistance, which many health experts now regard as one of the most serious threats to modern medicine. First, how does it happen? Whenever we use an antibiotic, most of the bacteria die, but a few may carry genetic changes that let them survive. Those survivors multiply, and over time the resistant strain takes over. Bacteria can even pass resistance genes directly to one another, which speeds the process up dramatically. Second, why is it getting worse? A major reason is misuse. Antibiotics are often prescribed for viral infections like colds, where they do nothing at all, and in some places they're sold without a prescription. In many countries, they're also given routinely to farm animals to promote growth. Third, consider what's at stake. Routine operations, cancer treatment and even childbirth rely on antibiotics to prevent infection. Without effective drugs, these become far riskier. And here's the difficulty: very few new antibiotics are being developed, because they earn drug companies relatively little profit. So the solution has to involve both more careful prescribing and new ways of funding research."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Antibiotic resistance as a threat to modern medicine",
+        "keywords": [
+          "antibiotic",
+          "resistance"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Bacteria with genetic changes survive and multiply, and can share resistance genes",
+          "keywords": [
+            "survive",
+            "genes"
+          ]
+        },
+        {
+          "point": "Misuse: prescriptions for viral infections and routine use in farm animals",
+          "keywords": [
+            "viral",
+            "farm animals"
+          ]
+        },
+        {
+          "point": "Operations, cancer treatment and childbirth depend on effective antibiotics",
+          "keywords": [
+            "operations",
+            "cancer"
+          ]
+        },
+        {
+          "point": "Few new antibiotics are developed because they earn little profit",
+          "keywords": [
+            "new antibiotics",
+            "profit"
+          ]
+        },
+        {
+          "point": "Solutions: careful prescribing and new research funding",
+          "keywords": [
+            "prescribing",
+            "funding"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "This talk addressed antibiotic resistance as a growing danger to medicine. When antibiotics are used, a few bacteria with genetic changes survive and multiply, and they can even share resistance genes with other bacteria. The problem is worsened by misuse, such as giving antibiotics for viral infections and to farm animals to boost growth. This matters because operations, cancer treatment and childbirth all depend on preventing infection. Meanwhile, few new antibiotics are being developed since they generate little profit, so the speaker called for more careful prescribing and new research funding."
+  },
+  {
+    "id": "rl-009",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "I want to draw your attention to an ecosystem that's chronically undervalued: peatlands. Peat accumulates where the ground is permanently saturated, so dead mosses and plants decompose only partially, building up, layer by layer, at perhaps a millimetre a year. The first point to grasp is the sheer magnitude of the carbon involved. Although peatlands cover only a small fraction of the land surface, they're estimated to hold more carbon than all the world's forests combined. Secondly, that storage is precarious. Once peat is drained, whether for agriculture, forestry or fuel extraction, oxygen penetrates the soil and microbes begin oxidising material that has been locked away for millennia, so a carbon sink becomes a persistent source. Dried peat is also highly flammable, and fires can smoulder underground for months. But there's a hydrological dimension too, which is frequently overlooked. Intact peat functions like a sponge, attenuating floods downstream and filtering drinking water. So what's the remedy? Rewetting, essentially blocking drainage ditches to raise the water table, is comparatively inexpensive and can halt emissions remarkably quickly, although restoring a fully functioning, peat-forming bog may take decades."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Peatlands and why they are undervalued",
+        "keywords": [
+          "peatlands",
+          "saturated"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Peatlands store more carbon than all forests despite their small area",
+          "keywords": [
+            "forests",
+            "carbon"
+          ]
+        },
+        {
+          "point": "Draining peat lets microbes break it down, turning a sink into a source, and dry peat burns",
+          "keywords": [
+            "drained",
+            "source"
+          ]
+        },
+        {
+          "point": "Intact peat acts as a sponge, reducing floods and filtering water",
+          "keywords": [
+            "sponge",
+            "floods"
+          ]
+        },
+        {
+          "point": "Rewetting by blocking ditches is cheap and halts emissions quickly",
+          "keywords": [
+            "rewetting",
+            "ditches"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecturer focused on peatlands, which form where saturated ground prevents dead plants from fully decomposing. Despite occupying a tiny share of land, they reportedly store more carbon than all forests together. That store is fragile, however: when peat is drained for farming or fuel, oxygen allows microbes to break it down, turning a sink into a source, and dry peat can burn for months. Intact peat also acts as a sponge, reducing floods and filtering water. Rewetting by blocking ditches was presented as a cheap way to stop emissions quickly, although full recovery takes decades."
+  },
+  {
+    "id": "rl-010",
+    "type": "retell-lecture",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Most of us have noticed that a laptop or phone battery holds less charge after a couple of years. Today I'll explain why that happens and what you can do about it. These rechargeable batteries work by moving lithium between two electrodes. Every time you charge and discharge, a little damage builds up. The first cause is a thin layer that forms on one electrode and slowly traps some of the lithium, so there's less of it available to carry charge. The second cause is heat. High temperatures speed up these unwanted chemical reactions, which is why leaving a device in a hot car or using it heavily while it's charging shortens its life. Third, the extremes are harmful. Keeping a battery at one hundred per cent for long periods, or letting it run completely flat, puts extra stress on the materials. So what's the practical advice? Try to keep the charge somewhere between about twenty and eighty per cent, avoid heat, and don't worry about small top-ups, because partial charging is actually gentler than full cycles. Many modern devices now manage this automatically."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Why rechargeable batteries lose capacity over time",
+        "keywords": [
+          "battery",
+          "charge"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "A thin layer forms on an electrode and traps lithium",
+          "keywords": [
+            "layer",
+            "lithium"
+          ]
+        },
+        {
+          "point": "Heat speeds up harmful chemical reactions",
+          "keywords": [
+            "heat",
+            "temperatures"
+          ]
+        },
+        {
+          "point": "Staying at one hundred per cent or running flat stresses the battery",
+          "keywords": [
+            "one hundred",
+            "flat"
+          ]
+        },
+        {
+          "point": "Advice: keep the charge between twenty and eighty per cent and use partial top-ups",
+          "keywords": [
+            "twenty",
+            "eighty"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Why do rechargeable batteries hold less charge over time? The lecturer blamed damage that builds up as lithium moves between two electrodes with every charge cycle. One cause is a thin layer that forms on an electrode and traps lithium. Another is heat, as high temperatures accelerate harmful reactions, for example in a hot car. Keeping a battery at one hundred per cent or letting it go flat also stresses it. The speaker therefore recommended staying between twenty and eighty per cent, avoiding heat, and using short top-ups rather than full cycles."
+  },
+  {
+    "id": "rl-011",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let's consider one of the most influential inventions in the history of Western art: linear perspective. Before the fifteenth century, European painters certainly suggested depth, but they did so inconsistently; buildings might tilt at odd angles and figures were often sized by importance rather than distance. Then, in early Renaissance Florence, artists and architects worked out a mathematical system. The key idea is that parallel lines receding from the viewer appear to converge at a single vanishing point on the horizon. Once painters understood that, they could construct convincing spaces on a flat surface. Now, the second thing to appreciate is the effect on the viewer. Perspective fixes the spectator in one particular position, as if looking through a window, so the painting becomes an extension of the real room. But here's the irony. This system, which seems so natural, is actually a convention. Our eyes move constantly, and we see with two of them, not one. And later artists exploited exactly that. In the late nineteenth and early twentieth centuries, painters deliberately broke perspective, showing objects from several viewpoints at once to question whether a single fixed view could ever capture reality."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The invention of linear perspective in Renaissance painting",
+        "keywords": [
+          "perspective",
+          "Florence"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Earlier painters showed depth inconsistently and sized figures by importance",
+          "keywords": [
+            "inconsistently",
+            "importance"
+          ]
+        },
+        {
+          "point": "A mathematical system: parallel lines converge at a vanishing point",
+          "keywords": [
+            "vanishing point",
+            "converge"
+          ]
+        },
+        {
+          "point": "Perspective fixes the viewer in one position, like looking through a window",
+          "keywords": [
+            "window",
+            "viewer"
+          ]
+        },
+        {
+          "point": "Perspective is a convention, and later painters broke it with multiple viewpoints",
+          "keywords": [
+            "convention",
+            "viewpoints"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The talk traced the development of linear perspective in Renaissance Florence. Earlier European painters depicted depth inconsistently and often sized figures by their importance. Artists then devised a mathematical system in which parallel lines converge at a single vanishing point on the horizon, producing convincing space. This places the viewer in one fixed position, as though looking through a window. Ironically, the speaker noted, perspective is only a convention, since human vision is mobile and uses two eyes, so later painters abandoned it, depicting objects from multiple viewpoints simultaneously."
+  },
+  {
+    "id": "rl-012",
+    "type": "retell-lecture",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Here's a question children often ask, and many adults can't answer: why is the sky blue? To understand it, we first need to remember that sunlight looks white but is really a mix of all the colours of the rainbow. Each colour has a different wavelength, with red the longest and blue and violet among the shortest. Now, the second point. As sunlight passes through the atmosphere, it hits tiny gas molecules, mainly nitrogen and oxygen. These molecules scatter short wavelengths much more strongly than long ones. So blue light is bounced around the whole sky, and wherever you look, some of it reaches your eyes. You might ask, if violet is even shorter, why isn't the sky violet? Partly because the sun produces less violet, and partly because our eyes are more sensitive to blue. Finally, think about sunsets. When the sun is low, its light travels through much more air before reaching us. By then most of the blue has been scattered away, and the reds and oranges that remain give the evening sky its warm colours."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Why the sky appears blue",
+        "keywords": [
+          "sky",
+          "blue"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Sunlight contains all colours, each with a different wavelength",
+          "keywords": [
+            "wavelength",
+            "colours"
+          ]
+        },
+        {
+          "point": "Gas molecules scatter short wavelengths much more strongly",
+          "keywords": [
+            "molecules",
+            "scatter"
+          ]
+        },
+        {
+          "point": "The sky is not violet: the sun emits less violet and eyes are more sensitive to blue",
+          "keywords": [
+            "violet",
+            "sensitive"
+          ]
+        },
+        {
+          "point": "At sunset, light crosses more air, so red and orange remain",
+          "keywords": [
+            "sunset",
+            "red"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "In this explanation of why the sky looks blue, the speaker first pointed out that sunlight contains all colours, each with a different wavelength. Gas molecules in the atmosphere scatter shorter wavelengths, like blue, far more strongly, spreading blue light across the whole sky. The sky is not violet because the sun emits less violet and our eyes are more sensitive to blue. Finally, at sunset, light crosses much more air, so most blue is scattered away and the remaining red and orange colours dominate."
+  },
+  {
+    "id": "rl-013",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Let me introduce a field that has transformed how we think about human biology: the gut microbiome, the vast community of bacteria and other microbes inhabiting our intestines. The first point is simply one of scale and function. These organisms collectively carry far more genes than our own cells, and they perform tasks we can't, most notably fermenting dietary fibre into short-chain fatty acids that nourish the cells lining the colon and help regulate inflammation. Secondly, the microbiome is shaped remarkably early. Whether an infant is born vaginally or by caesarean section, and whether it's breastfed, measurably influences which species become established. Third, and here the research becomes more speculative, there's growing evidence of a so-called gut-brain axis, with microbial products apparently influencing mood and stress responses, largely through the nervous and immune systems. But a word of caution is warranted. Much of this evidence derives from experiments on mice, and in humans it's often unclear whether an altered microbiome causes disease or merely reflects it. So what can we confidently recommend? Diversity seems to matter, and the most consistent way to foster it is unglamorous: eating a wide variety of plant foods rich in fibre."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The gut microbiome and its role in human health",
+        "keywords": [
+          "microbiome",
+          "gut"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Microbes ferment fibre into fatty acids that feed the colon and regulate inflammation",
+          "keywords": [
+            "fibre",
+            "fatty acids"
+          ]
+        },
+        {
+          "point": "The microbiome is shaped early by birth method and breastfeeding",
+          "keywords": [
+            "birth",
+            "breastfed"
+          ]
+        },
+        {
+          "point": "A gut-brain axis may let microbes influence mood and stress",
+          "keywords": [
+            "mood",
+            "brain"
+          ]
+        },
+        {
+          "point": "Caution: much evidence comes from mice and causation is unclear",
+          "keywords": [
+            "mice",
+            "cause"
+          ]
+        },
+        {
+          "point": "Diversity is best fostered by eating varied plant foods",
+          "keywords": [
+            "diversity",
+            "plant"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Our intestines host a vast microbial community, the gut microbiome, which was the subject of this talk. These microbes possess more genes than our cells and ferment fibre into fatty acids that feed the colon and limit inflammation. Their composition is established early, depending on birth method and whether a baby is breastfed. More tentatively, a gut-brain axis may let microbes affect mood and stress. Yet the speaker urged caution, as much evidence comes from mice and it remains unclear whether microbial changes cause disease. The safest advice is promoting diversity by eating varied plant foods."
+  },
+  {
+    "id": "rl-014",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "When we talk about pollution, we usually think of smoke or plastic, but today I'd like to focus on something less obvious: artificial light at night. Over the past century, outdoor lighting has spread so widely that in many regions the night sky never becomes truly dark. Why does that matter? The first problem concerns migrating birds. Many species travel at night and navigate partly by the stars, and brightly lit buildings can disorient them, sometimes causing fatal collisions. Second, think about insects. Moths and other night-flying insects are drawn to lamps and circle them until they're exhausted or eaten, which may be contributing to wider insect declines and, in turn, reducing pollination. Third, there are effects on newly hatched sea turtles. They find the ocean by heading towards the brightest horizon, and coastal lighting can lead them inland instead. And humans aren't immune either: light at night suppresses melatonin, a hormone that regulates our sleep. Fortunately, unlike most pollution, this kind disappears the moment you switch it off. Shielding lamps so they point downward, using warmer colours and dimming lights late at night can all make a real difference."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Light pollution: the effects of artificial light at night",
+        "keywords": [
+          "artificial light",
+          "pollution"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Bright buildings disorient migrating birds and cause collisions",
+          "keywords": [
+            "birds",
+            "collisions"
+          ]
+        },
+        {
+          "point": "Insects are drawn to lamps, contributing to declines and less pollination",
+          "keywords": [
+            "insects",
+            "pollination"
+          ]
+        },
+        {
+          "point": "Coastal lighting leads hatchling turtles inland",
+          "keywords": [
+            "turtles",
+            "inland"
+          ]
+        },
+        {
+          "point": "Light at night suppresses melatonin and disturbs human sleep",
+          "keywords": [
+            "melatonin",
+            "sleep"
+          ]
+        },
+        {
+          "point": "Simple fixes: shielding lamps, warmer colours, dimming",
+          "keywords": [
+            "shielding",
+            "dimming"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The speaker discussed light pollution, meaning artificial light at night, which now prevents real darkness in many regions. Bright buildings disorient migrating birds and can cause deadly collisions. Insects are attracted to lamps until exhausted, possibly worsening insect declines and reducing pollination. Hatchling sea turtles, which head for the brightest horizon, may crawl inland instead. Even humans are affected, because light suppresses melatonin and disturbs sleep. Encouragingly, this pollution vanishes once lights are off, and shielding lamps downward, choosing warmer colours and dimming them late at night all help."
+  },
+  {
+    "id": "rl-015",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Today we're going to examine the recommendation systems that decide much of what we watch, read and buy online. Let's start with how they work. There are two broad approaches. One looks at the content itself, so if you watched a documentary about volcanoes, it suggests other documentaries about geology. The other, called collaborative filtering, ignores the content entirely and simply finds users whose past behaviour resembles yours, then recommends what they enjoyed. Most platforms combine the two. Now, the second point is what these systems are optimising for. Usually it's engagement, the time you spend or the number of clicks, rather than whether you're actually satisfied or better informed. And here's where the concern arises. Because the system learns from your clicks and then shows you more of the same, it can create a feedback loop that gradually narrows what you encounter, sometimes called a filter bubble. To be fair, researchers disagree about how strong this effect really is, and some studies find people still see a fairly wide range of views. Finally, there's a popularity bias: items that are already popular get recommended more, making it harder for new or niche creators to be discovered."
+    },
+    "rubric": {
+      "topic": {
+        "point": "How online recommendation systems work and their drawbacks",
+        "keywords": [
+          "recommendation",
+          "online"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Two approaches: content similarity and collaborative filtering",
+          "keywords": [
+            "collaborative filtering",
+            "similar"
+          ]
+        },
+        {
+          "point": "Systems optimise for engagement rather than satisfaction",
+          "keywords": [
+            "engagement",
+            "satisfaction"
+          ]
+        },
+        {
+          "point": "A feedback loop can narrow exposure into a filter bubble, though its strength is disputed",
+          "keywords": [
+            "feedback loop",
+            "filter bubble"
+          ]
+        },
+        {
+          "point": "Popularity bias makes it hard for new creators to be discovered",
+          "keywords": [
+            "popularity",
+            "creators"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecturer examined online recommendation systems. They operate in two ways: one approach suggests items similar to what you have already chosen, while collaborative filtering recommends what users with similar behaviour liked, and most platforms combine them. Crucially, these systems typically maximise engagement, such as clicks and viewing time, rather than genuine satisfaction. This can create a feedback loop that narrows what people see, known as a filter bubble, although researchers dispute its strength. Finally, a popularity bias favours already successful items, making it difficult for new creators to gain attention."
+  },
+  {
+    "id": "rl-016",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "I'd like to explore a fascinating episode of cross-cultural exchange: the impact of Japanese woodblock prints on European painting in the second half of the nineteenth century. After Japan reopened to international trade in the eighteen fifties, these prints began circulating in Paris, occasionally, it's said, arriving as wrapping paper around exported ceramics. Whatever the precise route, they quickly became fashionable among avant-garde artists. So what exactly did painters absorb? The first lesson was compositional. Japanese printmakers routinely cropped figures abruptly at the edge of the frame and adopted elevated or oblique viewpoints, which conveyed spontaneity and contradicted the balanced, centred arrangements taught in European academies. Second, there was the treatment of colour: broad, flat areas bounded by strong outlines, with little attempt at modelling or shadow. Third, and this is easily overlooked, the subject matter itself was liberating. The prints celebrated ordinary urban pleasures, actors, teahouses, travellers, fleeting weather, legitimising everyday modern life as a serious subject. Now, I'd caution against a simplistic narrative of influence. European artists frequently misunderstood the prints' original context, treating a popular commercial medium as exotic high art, so this was appropriation as much as appreciation."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The influence of Japanese woodblock prints on nineteenth-century European painting",
+        "keywords": [
+          "Japanese",
+          "woodblock prints"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "After trade reopened, prints circulated in Paris among avant-garde artists",
+          "keywords": [
+            "trade",
+            "Paris"
+          ]
+        },
+        {
+          "point": "Composition: figures cropped at the frame's edge and unusual elevated viewpoints",
+          "keywords": [
+            "cropped",
+            "elevated"
+          ]
+        },
+        {
+          "point": "Flat areas of colour bounded by strong outlines",
+          "keywords": [
+            "flat",
+            "outlines"
+          ]
+        },
+        {
+          "point": "Everyday urban subject matter legitimised modern life as art",
+          "keywords": [
+            "everyday",
+            "urban"
+          ]
+        },
+        {
+          "point": "Caution: Europeans misunderstood the prints' context; appropriation as much as appreciation",
+          "keywords": [
+            "appropriation",
+            "misunderstood"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Japanese woodblock prints, the speaker argued, profoundly shaped late nineteenth-century European painting. Once Japan resumed international trade, the prints circulated in Paris and attracted avant-garde artists. Painters borrowed their compositions, with figures cropped at the frame's edge and unusual elevated angles, defying academic balance. They also adopted flat areas of colour enclosed by bold outlines. Equally significant was the subject matter, as scenes of everyday urban pleasures validated modern life as worthy art. Nevertheless, the lecturer warned that Europeans often misunderstood the prints' commercial origins, so the process involved appropriation as well as admiration."
+  },
+  {
+    "id": "rl-017",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Today we'll look at how scientists came to accept that the continents move, an idea that was ridiculed for decades. When continental drift was first proposed in the early twentieth century, the evidence was intriguing but circumstantial. The first clue was the shape of the continents themselves. The coastlines of South America and Africa fit together remarkably well, like pieces of a jigsaw. Second, identical fossils of land animals and plants were found on continents now separated by thousands of kilometres of ocean, which is hard to explain unless the landmasses were once joined. Matching rock formations and ancient glacial deposits told the same story. But here's the problem: nobody could explain what force could possibly push entire continents around, so most geologists rejected the idea. The breakthrough came after the Second World War, when mapping of the ocean floor revealed long underwater mountain ridges. Rocks on either side of these ridges showed symmetrical stripes of magnetic orientation, proving that new sea floor was being created and spreading outwards. Combined with an understanding of slow currents in the hot mantle beneath, this gave the theory a mechanism, and plate tectonics became the foundation of modern geology."
+    },
+    "rubric": {
+      "topic": {
+        "point": "How the theory of moving continents came to be accepted",
+        "keywords": [
+          "continents",
+          "plate tectonics"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "The coastlines of South America and Africa fit together",
+          "keywords": [
+            "coastlines",
+            "fit"
+          ]
+        },
+        {
+          "point": "Identical fossils and rock formations on separated continents",
+          "keywords": [
+            "fossils",
+            "rock"
+          ]
+        },
+        {
+          "point": "Most geologists rejected the idea because there was no mechanism",
+          "keywords": [
+            "mechanism",
+            "rejected"
+          ]
+        },
+        {
+          "point": "Magnetic stripes beside ocean ridges showed sea floor spreading",
+          "keywords": [
+            "magnetic",
+            "spreading"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The speaker recounted how the theory of moving continents eventually gained acceptance. Initially, the evidence was indirect: the coastlines of South America and Africa fit together like a jigsaw, and identical fossils and rock formations appeared on widely separated continents. Nevertheless, most geologists rejected continental drift because no mechanism could explain it. After the Second World War, ocean floor surveys revealed underwater ridges flanked by symmetrical magnetic stripes, showing that new sea floor was spreading outwards. Together with mantle currents, this supplied the missing mechanism, establishing plate tectonics as the basis of geology."
+  },
+  {
+    "id": "rl-018",
+    "type": "retell-lecture",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Today's lecture is about a health risk that's easy to ignore because it feels so harmless: sitting for long periods. Many of us spend most of our waking hours in a chair, at a desk, in the car, or on the sofa. The first point I want to make is that long periods of sitting are linked to a higher risk of heart disease, type two diabetes and early death. Second, and this surprises many people, exercise doesn't completely cancel this out. Someone who goes to the gym for an hour but then sits for ten hours may still face increased risk, although regular exercise certainly helps. So what's happening in the body? When muscles in the legs are inactive for a long time, the body becomes worse at processing sugar and fat in the blood. The good news is that the solution is simple. Studies suggest that breaking up sitting time with short, light activity, standing up, walking to talk to a colleague, or taking the stairs, every thirty minutes or so can improve blood sugar levels. Small changes, repeated throughout the day, really do add up."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The health risks of sitting for long periods",
+        "keywords": [
+          "sitting",
+          "long periods"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Long sitting is linked to heart disease, diabetes and early death",
+          "keywords": [
+            "heart disease",
+            "diabetes"
+          ]
+        },
+        {
+          "point": "Exercise does not completely cancel out the risk",
+          "keywords": [
+            "exercise",
+            "gym"
+          ]
+        },
+        {
+          "point": "Inactive leg muscles make the body worse at processing sugar and fat",
+          "keywords": [
+            "muscles",
+            "sugar"
+          ]
+        },
+        {
+          "point": "Break up sitting with light activity about every thirty minutes",
+          "keywords": [
+            "breaking",
+            "thirty minutes"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The talk warned about the dangers of sitting for long periods, something most people do for much of the day. Prolonged sitting is associated with heart disease, type two diabetes and early death. Surprisingly, exercise alone cannot fully offset this, so an hour at the gym followed by ten hours in a chair still carries risk. The reason is that inactive leg muscles reduce the body's ability to process sugar and fat. The lecturer's solution was breaking up sitting with light activity, such as standing or walking, roughly every thirty minutes."
+  },
+  {
+    "id": "rl-019",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let's examine why islands are disproportionately vulnerable to invasive species, and why they're also where we've had our most conspicuous conservation successes. The first point concerns evolutionary isolation. Island species frequently evolved without mammalian predators, so many birds became ground-nesting, and some even lost the capacity to fly. When sailors inadvertently introduced rats, or deliberately released cats and goats, these naive populations had no behavioural defences whatsoever. Consequently, a substantial proportion of recorded bird extinctions over recent centuries has occurred on islands. Second, the damage cascades. Goats strip vegetation, which precipitates soil erosion, while rats devour seeds and eggs, transforming entire ecosystems rather than merely eliminating individual species. But here's the encouraging counterpoint. Precisely because islands are bounded, eradication is feasible in a way it seldom is on continents. Using carefully timed baiting, sometimes distributed from helicopters, conservationists have cleared rodents from hundreds of islands, and seabird colonies have often rebounded dramatically within a decade. That said, eradication is merely the first stage. Without rigorous biosecurity, checking boats and cargo, a single pregnant rat can undo years of work, so prevention ultimately remains the more economical strategy."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Why islands are especially vulnerable to invasive species",
+        "keywords": [
+          "islands",
+          "invasive"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Island birds evolved without predators, becoming ground-nesting or flightless",
+          "keywords": [
+            "predators",
+            "flightless"
+          ]
+        },
+        {
+          "point": "Introduced rats, cats and goats caused many bird extinctions",
+          "keywords": [
+            "rats",
+            "extinctions"
+          ]
+        },
+        {
+          "point": "Damage cascades through erosion and the loss of seeds and eggs",
+          "keywords": [
+            "erosion",
+            "ecosystems"
+          ]
+        },
+        {
+          "point": "Eradication by baiting is feasible on islands and seabirds recover",
+          "keywords": [
+            "eradication",
+            "seabird"
+          ]
+        },
+        {
+          "point": "Strict biosecurity and prevention are essential and cheaper",
+          "keywords": [
+            "biosecurity",
+            "prevention"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Islands, the lecturer explained, suffer disproportionately from invasive species. Having evolved without predators, many island birds nest on the ground or are flightless, so introduced rats, cats and goats devastated them, and islands account for many recorded bird extinctions. The damage also cascades, as goats cause erosion and rats consume seeds and eggs, reshaping whole ecosystems. However, since islands are bounded, eradication through targeted baiting is achievable, and seabird colonies often recover quickly. Still, the speaker stressed that strict biosecurity is essential, because prevention is ultimately cheaper than removal."
+  },
+  {
+    "id": "rl-020",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In today's session we'll look at desalination, the process of turning seawater into drinking water, which a growing number of dry coastal regions now depend on. The older method was simply to boil seawater and collect the steam, but that uses enormous amounts of heat. Today most new plants use reverse osmosis instead. The idea is to push seawater at very high pressure through a membrane with pores so tiny that water molecules pass through while salt is left behind. The first challenge is energy. Even with modern pumps that recover pressure from the outgoing water, desalinated water still costs considerably more than water from rivers or underground sources. Second, there's the waste. Alongside the fresh water, plants discharge a concentrated salty liquid called brine, which can harm marine life near the outlet if it isn't diluted properly. Third, membranes become clogged by algae and minerals, so the seawater must be carefully treated first, and the membranes eventually need replacing. So desalination isn't a magic solution. Most experts argue it works best alongside cheaper measures, like fixing leaking pipes and recycling wastewater."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Desalination: turning seawater into drinking water",
+        "keywords": [
+          "desalination",
+          "seawater"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Reverse osmosis pushes seawater through a membrane at high pressure",
+          "keywords": [
+            "reverse osmosis",
+            "membrane"
+          ]
+        },
+        {
+          "point": "High energy use makes it more expensive than other sources",
+          "keywords": [
+            "energy",
+            "costs"
+          ]
+        },
+        {
+          "point": "Brine discharge can harm marine life",
+          "keywords": [
+            "brine",
+            "marine"
+          ]
+        },
+        {
+          "point": "Membranes clog with algae and minerals and need replacing",
+          "keywords": [
+            "clogged",
+            "algae"
+          ]
+        },
+        {
+          "point": "It works best alongside fixing leaks and recycling wastewater",
+          "keywords": [
+            "leaking",
+            "recycling"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Desalination, the conversion of seawater into drinking water for dry coastal areas, was the lecture's focus. Whereas older plants boiled seawater, most now use reverse osmosis, forcing water at high pressure through a membrane that blocks salt. However, the process demands a lot of energy, so it costs more than river or groundwater supplies. It also produces brine, which can damage marine life if poorly diluted. Moreover, membranes become clogged by algae and minerals, requiring treatment and replacement. The speaker concluded that desalination should complement cheaper options such as repairing leaking pipes and recycling wastewater."
+  },
+  {
+    "id": "rl-021",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "There's a pervasive misconception I want to dismantle today: that silent cinema was, in fact, silent. From the earliest public screenings in the eighteen nineties, films were almost invariably accompanied by live sound. Initially the rationale was partly practical; music masked the clatter of the projector and the murmuring of the audience. But its function rapidly became expressive. The first point to appreciate is the sheer heterogeneity of practice. A modest neighbourhood venue might employ a solitary pianist improvising from moment to moment, whereas lavish city theatres maintained full orchestras. Secondly, to impose some consistency, publishers issued anthologies of short pieces catalogued by mood, agitation, suspense, pastoral calm, so accompanists could assemble a score almost instantaneously. Some prestigious productions even commissioned complete original scores. Third, and this is frequently overlooked, sound effects and narration also featured; in some countries, a live narrator interpreting the film became a celebrity in his own right. Now, the arrival of synchronised sound in the late nineteen twenties was devastating for these musicians, thousands of whom lost their livelihoods within a few years. Paradoxically, though, the conventions they established, using musical cues to signal emotion, survive in virtually every film score today."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Live sound in the era of silent cinema",
+        "keywords": [
+          "silent",
+          "cinema"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Music first masked projector noise but soon became expressive",
+          "keywords": [
+            "projector",
+            "expressive"
+          ]
+        },
+        {
+          "point": "Practice varied from a lone pianist to full orchestras",
+          "keywords": [
+            "pianist",
+            "orchestras"
+          ]
+        },
+        {
+          "point": "Publishers issued anthologies of pieces organised by mood",
+          "keywords": [
+            "mood",
+            "anthologies"
+          ]
+        },
+        {
+          "point": "Sound effects and live narrators also featured",
+          "keywords": [
+            "narrators",
+            "sound effects"
+          ]
+        },
+        {
+          "point": "Synchronised sound cost musicians their livelihoods, but their conventions survive",
+          "keywords": [
+            "synchronised",
+            "livelihoods"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Challenging a common misconception, the lecturer argued that silent cinema was rarely silent, as live music accompanied films from the start. Originally it masked projector noise, but it soon became expressive. Practice varied enormously, from a lone improvising pianist in small venues to full orchestras in grand theatres. Publishers produced anthologies of pieces organised by mood, enabling quick compilation of scores, and some films received original music. Sound effects and live narrators were also common. When synchronised sound arrived, musicians lost their livelihoods, yet their emotional cueing conventions persist in modern film scores."
+  }
+]

@@ -1,0 +1,968 @@
+[
+  {
+    "id": "rl-022",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Let's begin with a concept that economists consider fundamental, yet most of us ignore in daily life: opportunity cost. Put simply, the true cost of any choice is the value of the best alternative you give up. If you spend a Saturday working an extra shift, the cost isn't just your tiredness; it's the hike, the rest or the study time you sacrificed. Now, the first point I'd stress is that opportunity cost is rarely visible. A price tag shows money, but it never shows forgone time or forgone options, so people systematically underweight them. Second, the idea applies to governments as much as to individuals. Public money spent on one motorway is money that can't fund hospitals or schools, and a sensible budget debate should state those trade-offs openly. Third, opportunity cost explains why free things often aren't free. A free concert ticket still costs you an evening, and a so-called free app costs you attention. Finally, and this is where it becomes practical, thinking explicitly about alternatives tends to improve decisions. Studies of consumer behaviour suggest that when shoppers are simply reminded what else they could buy with the money, they become noticeably more careful. So whenever you make a choice, ask not only what it costs, but what it costs you."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Opportunity cost: the value of the best alternative given up",
+        "keywords": [
+          "opportunity cost",
+          "alternative"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Opportunity cost is rarely visible because a price tag shows only money",
+          "keywords": [
+            "visible",
+            "price tag"
+          ]
+        },
+        {
+          "point": "Governments face the same trade-offs, e.g. a motorway versus hospitals",
+          "keywords": [
+            "governments",
+            "hospitals"
+          ]
+        },
+        {
+          "point": "Free things still cost time or attention",
+          "keywords": [
+            "free",
+            "attention"
+          ]
+        },
+        {
+          "point": "Thinking explicitly about alternatives improves decisions, as with reminded shoppers",
+          "keywords": [
+            "decisions",
+            "shoppers"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "According to the lecturer, opportunity cost is the value of the best alternative we give up whenever we choose something, and it matters far more than people assume. Because a price tag records only money, forgone time and options are rarely visible, so we tend to underweight them. Governments face the same trade-off, since funding one motorway leaves less for hospitals or schools. Even free things carry a cost, such as an evening or our attention. Finally, the speaker argued that consciously weighing alternatives leads to better decisions, as reminded shoppers become more careful."
+  },
+  {
+    "id": "rl-023",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "This afternoon we're turning to one of the great turning points in European history: the arrival of movable-type printing in the middle of the fifteenth century. Before it, every book had to be copied by hand, which made texts rare, expensive and full of copying errors. So what changed? The first and most obvious effect was cost. Within a few decades, books became cheap enough for merchants and town officials, not just monasteries and wealthy nobles, to own them. Secondly, printing helped to standardise languages. Printers wanted to sell across whole regions, so they settled on common spellings and forms, and these gradually became the national standards we recognise today. A third consequence was the rapid spread of religious and political argument. Pamphlets could be produced in thousands of copies within weeks, which is one reason the religious reform movements of the sixteenth century spread so quickly. And lastly, consider science. Because identical copies of a text circulated widely, scholars in different countries could check the same diagrams and tables, correct each other's mistakes and build on earlier work. In other words, printing didn't merely make books; it changed how knowledge itself accumulated."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The impact of movable-type printing in fifteenth-century Europe",
+        "keywords": [
+          "printing",
+          "fifteenth century"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Books became cheap enough for merchants and officials, not only elites",
+          "keywords": [
+            "cheap",
+            "merchants"
+          ]
+        },
+        {
+          "point": "Printing standardised languages through common spelling",
+          "keywords": [
+            "standardise",
+            "spelling"
+          ]
+        },
+        {
+          "point": "Pamphlets spread religious and political argument, helping reform movements",
+          "keywords": [
+            "pamphlets",
+            "reform"
+          ]
+        },
+        {
+          "point": "Identical copies let scholars check and build on each other's work",
+          "keywords": [
+            "identical copies",
+            "scholars"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "This lecture examined how movable-type printing transformed Europe from the mid-fifteenth century, when books had previously been copied by hand. Firstly, books became cheap enough for merchants and officials rather than only monasteries and nobles. Printers also helped standardise languages, because selling across regions required common spelling. In addition, pamphlets could be printed in thousands within weeks, which accelerated the religious reform movements of the following century. Finally, since identical copies circulated, scholars across countries could check one another's diagrams and build on earlier work, so printing reshaped how knowledge accumulated."
+  },
+  {
+    "id": "rl-024",
+    "type": "retell-lecture",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Okay, let's talk about something every student can use tomorrow: the spacing effect. Most of us study by cramming, reading the same notes again and again the night before an exam. It feels productive, but research on memory has shown for over a century that it's one of the least efficient ways to learn. The alternative is to spread your study sessions out over days or weeks. Why does that work? The main reason is that a little forgetting is actually useful. When you return to material after a break, your brain has to work harder to recall it, and that effort makes the memory stronger. The second point is that spacing works best when it's combined with testing yourself. Instead of rereading, try to write down what you remember, and then check. Third, the gaps should get longer over time: review after one day, then after a few days, then after a couple of weeks. Now, there's a catch. Spaced study feels harder and slower, so students often believe it isn't working and go back to cramming. My advice is to trust the method, because the results show up weeks later, when crammed information has already faded."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The spacing effect: spreading study over time instead of cramming",
+        "keywords": [
+          "spacing",
+          "cramming"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "A little forgetting helps because effortful recall strengthens memory",
+          "keywords": [
+            "forgetting",
+            "recall"
+          ]
+        },
+        {
+          "point": "Spacing works best combined with self-testing",
+          "keywords": [
+            "testing"
+          ]
+        },
+        {
+          "point": "The gaps between reviews should get longer",
+          "keywords": [
+            "gaps",
+            "longer"
+          ]
+        },
+        {
+          "point": "Spacing feels harder, so students give up; they should trust the method",
+          "keywords": [
+            "harder",
+            "trust"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The talk described the spacing effect, which means spreading study sessions over days or weeks rather than cramming the night before an exam. A little forgetting is actually helpful, because the effort of recall after a break makes memories stronger. Spacing works even better when students combine it with testing themselves instead of rereading notes. In addition, the gaps between reviews should get longer each time. Although spaced study feels harder and slower, the lecturer advised learners to trust the method, since its benefits appear weeks later when crammed facts have faded."
+  },
+  {
+    "id": "rl-025",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "I'd like to unpack a term that sociologists have used with increasing frequency over the past few decades: social capital. By this we mean the resources that flow through our relationships, such as trust, information and reciprocal favours. Crucially, scholars distinguish between two forms. Bonding capital refers to dense ties within a homogeneous group, whether family, close friends or a religious community, and these ties provide emotional support and a safety net in hard times. Bridging capital, by contrast, consists of looser connections across different groups, and paradoxically these are often more valuable for finding employment, because acquaintances circulate information that your close circle already shares. Now, the third point is that bonding capital has a darker side. Tightly knit groups can be exclusionary, enforcing conformity and shutting out outsiders, so an abundance of it doesn't guarantee a cohesive society. Finally, social capital appears to be unevenly distributed and, in many industrialised countries, has arguably been eroding as membership of clubs, unions and congregations declines. The policy implication, then, is that institutions which bring heterogeneous people into routine contact, such as libraries, sports leagues and public parks, may be far more consequential than their modest budgets suggest."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Social capital: trust, information and favours flowing through relationships",
+        "keywords": [
+          "social capital",
+          "relationships"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Bonding capital: dense ties in homogeneous groups that give support",
+          "keywords": [
+            "bonding",
+            "support"
+          ]
+        },
+        {
+          "point": "Bridging capital: looser cross-group ties, often better for finding employment",
+          "keywords": [
+            "bridging",
+            "employment"
+          ]
+        },
+        {
+          "point": "Bonding capital can be exclusionary and enforce conformity",
+          "keywords": [
+            "exclusionary",
+            "conformity"
+          ]
+        },
+        {
+          "point": "Social capital is uneven and declining, so libraries, parks and leagues matter",
+          "keywords": [
+            "declining",
+            "libraries"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "In this lecture, social capital was defined as the trust, information and favours that circulate through our relationships. The speaker distinguished bonding capital, meaning dense ties within homogeneous groups that offer emotional support, from bridging capital, the looser cross-group connections that are often more useful for finding employment. However, bonding ties can become exclusionary and enforce conformity, so they do not guarantee cohesion. Finally, social capital seems unevenly distributed and is arguably declining as civic membership falls, which suggests that libraries, parks and sports leagues deserve greater policy attention."
+  },
+  {
+    "id": "rl-026",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Let's turn now to a technique that transformed painting in early Renaissance Italy: linear perspective. The basic idea is that parallel lines, such as the edges of a floor or a road, appear to converge at a single vanishing point on the horizon, and objects shrink in a regular, measurable way as they recede. Why was this so revolutionary? First, it gave artists a mathematical system rather than a set of rules of thumb. Earlier painters had suggested depth, but inconsistently, so buildings often looked tilted or impossible. Second, perspective changed the viewer's role. A picture constructed around one vanishing point assumes a single, fixed spectator standing in a particular spot, almost as if the painting were a window. Third, the technique linked art with science. Painters studied geometry and optics, and this helped raise their status from craftsmen to intellectuals. However, and this is my final point, perspective is a convention, not simply the truth of vision. We see with two moving eyes, and many artistic traditions, from medieval icons to East Asian scroll painting, deliberately chose other ways of representing space. So perspective is best understood as one powerful choice among several."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Linear perspective in Renaissance painting",
+        "keywords": [
+          "perspective",
+          "Renaissance"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Lines converge at a vanishing point, giving a mathematical system",
+          "keywords": [
+            "vanishing point",
+            "mathematical"
+          ]
+        },
+        {
+          "point": "It assumes a single fixed viewer, like looking through a window",
+          "keywords": [
+            "viewer",
+            "window"
+          ]
+        },
+        {
+          "point": "It linked art with geometry and science, raising painters' status",
+          "keywords": [
+            "geometry",
+            "status"
+          ]
+        },
+        {
+          "point": "Perspective is a convention; other traditions represented space differently",
+          "keywords": [
+            "convention",
+            "traditions"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecture focused on linear perspective, a technique developed in Renaissance Italy in which parallel lines converge at a vanishing point. Its significance was that it offered painters a mathematical system, replacing the inconsistent depth of earlier work. It also assumed a single, fixed viewer, so the painting functioned almost like a window. Because artists studied geometry and optics, the method connected art with science and raised their status. Nevertheless, the speaker stressed that perspective remains a convention, since traditions such as medieval icons and East Asian scrolls represented space differently."
+  },
+  {
+    "id": "rl-027",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Today's topic is moral hazard, a concept that originated in the insurance industry but now pervades economic analysis. Moral hazard arises when one party is shielded from the consequences of a risk and therefore behaves less cautiously than it otherwise would, while someone else bears the cost. The classic illustration is insurance itself: a fully insured driver may, at the margin, take fewer precautions. The root cause, and this is my first substantive point, is asymmetric information. The insurer cannot continuously observe the policyholder's behaviour, so it cannot price that behaviour accurately. Secondly, insurers have developed contractual remedies. Deductibles and co-payments ensure that the insured party retains some exposure, which restores at least part of the incentive to be careful. Thirdly, the concept scales up dramatically in finance. If large banks anticipate being rescued by the state when they fail, they may pursue riskier strategies, privatising gains while socialising losses, and regulators respond with capital requirements designed to make failure survivable. Finally, I'd caution against overusing the term. Empirical studies often find that the behavioural effect is modest, and dismissing all protection as moral hazard can become an excuse for leaving people dangerously exposed."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Moral hazard: parties shielded from risk behave less cautiously",
+        "keywords": [
+          "moral hazard",
+          "cautious"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "The root cause is asymmetric information: insurers cannot observe behaviour",
+          "keywords": [
+            "asymmetric information",
+            "observe"
+          ]
+        },
+        {
+          "point": "Deductibles and co-payments keep exposure and restore the incentive to be careful",
+          "keywords": [
+            "deductibles",
+            "incentive"
+          ]
+        },
+        {
+          "point": "Banks expecting to be rescued take bigger risks; regulators respond",
+          "keywords": [
+            "banks",
+            "rescued"
+          ]
+        },
+        {
+          "point": "The term is overused; measured effects are often modest",
+          "keywords": [
+            "modest",
+            "overusing"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The speaker explained moral hazard, which occurs when a party protected from a risk acts less cautiously because someone else bears the cost, as with a fully insured driver. Its underlying cause is asymmetric information, since insurers cannot observe policyholders' behaviour. Contractual devices such as deductibles and co-payments keep some exposure and therefore preserve the incentive to take care. On a larger scale, banks expecting to be rescued by the state may adopt riskier strategies, prompting capital requirements. Nonetheless, the speaker warned against overusing the concept, because measured effects are frequently modest."
+  },
+  {
+    "id": "rl-028",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What I want to do in this session is complicate the familiar image of the Silk Road. The phrase itself is a nineteenth-century coinage, and it's misleading in at least two respects. To begin with, there was never a single road but a shifting web of overland and maritime routes linking China, Central Asia, Persia, India and the Mediterranean. Moreover, very few merchants travelled the entire distance; goods passed through a relay of intermediaries, each of whom added a margin, which is why silk arriving in the Roman world was so extraordinarily expensive. The second theme concerns what else travelled. Religions moved along these corridors, most notably Buddhism, which spread from India into Central and East Asia, alongside technologies such as papermaking, which reached the Islamic world and later Europe. Thirdly, and less benignly, pathogens travelled too. Historians widely associate the fourteenth-century plague pandemic with the trade networks that connected Eurasia. Finally, I'd emphasise that the routes' prosperity was contingent on political stability. Periods in which large empires secured the corridors, notably under Mongol rule, saw traffic flourish, whereas fragmentation left caravans vulnerable and trade contracted. So the network was less a road than a barometer of Eurasian politics."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Rethinking the Silk Road as a shifting web of Eurasian routes",
+        "keywords": [
+          "Silk Road",
+          "routes"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Goods passed through many intermediaries, making silk very expensive",
+          "keywords": [
+            "intermediaries",
+            "expensive"
+          ]
+        },
+        {
+          "point": "Religions and technologies travelled, such as Buddhism and papermaking",
+          "keywords": [
+            "Buddhism",
+            "papermaking"
+          ]
+        },
+        {
+          "point": "Disease travelled too, including the fourteenth-century plague",
+          "keywords": [
+            "plague"
+          ]
+        },
+        {
+          "point": "Trade depended on political stability, flourishing under Mongol rule",
+          "keywords": [
+            "stability",
+            "Mongol"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecturer challenged the conventional picture of the Silk Road, arguing that it was actually a shifting web of overland and maritime routes rather than one road. Few merchants covered the whole distance, so goods passed through many intermediaries, making silk extremely expensive in Rome. Beyond commodities, religions such as Buddhism and technologies like papermaking spread along these corridors. Less positively, the network also carried disease, including the fourteenth-century plague. Finally, trade flourished only under political stability, for example during Mongol rule, and contracted when empires fragmented."
+  },
+  {
+    "id": "rl-029",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "So far we've talked about tests mainly as a way of measuring what students have learned at the end of a course. Today I want to shift focus to formative assessment, meaning assessment used during learning to guide what happens next. The first key idea is that its purpose is diagnosis, not judgment. A quick quiz at the start of a lesson tells the teacher which misconceptions are still around, so the lesson can be adjusted on the spot. Second, the quality of feedback matters enormously. Research on classroom practice suggests that comments explaining how to improve tend to help more than a bare grade, and interestingly, when a grade and comments are given together, many students look only at the grade. Third, students themselves can take part. When learners assess their own work or a classmate's against clear criteria, they begin to understand what good work actually looks like. And finally, formative assessment only works if there's time to act on it. Feedback that arrives after the unit has ended is really just a verdict. So if schools want the benefits, they have to build revision time into the timetable rather than racing through the syllabus."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Formative assessment: assessment during learning to guide next steps",
+        "keywords": [
+          "formative assessment",
+          "learning"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Its purpose is diagnosis, revealing misconceptions so teaching can adjust",
+          "keywords": [
+            "diagnosis",
+            "misconceptions"
+          ]
+        },
+        {
+          "point": "Comments on how to improve help more than a grade; students ignore comments beside grades",
+          "keywords": [
+            "comments",
+            "grade"
+          ]
+        },
+        {
+          "point": "Students can assess their own or a classmate's work against criteria",
+          "keywords": [
+            "criteria",
+            "classmate"
+          ]
+        },
+        {
+          "point": "There must be time to act on feedback, or it is just a verdict",
+          "keywords": [
+            "time",
+            "verdict"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "This talk introduced formative assessment, which is assessment carried out during learning to shape what comes next. Its purpose is diagnosis rather than judgment, since a short quiz can reveal lingering misconceptions and allow the teacher to adjust immediately. The lecturer emphasised that feedback quality matters: comments explaining how to improve are more useful than a grade alone, and students tend to ignore comments when a grade is attached. Learners can also evaluate their own or a classmate's work against clear criteria. Finally, schools must provide time to act on feedback; otherwise it becomes merely a verdict."
+  },
+  {
+    "id": "rl-030",
+    "type": "retell-lecture",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Today's session is about an idea that's becoming more popular in several countries: intergenerational housing, where older and younger people live together or side by side. One common model pairs students with older residents who have a spare room. The student pays little or no rent and, in return, offers company and some practical help, perhaps shopping or fixing a computer. So why are planners interested? The first reason is loneliness. Many older people live alone, and regular conversation can make a real difference to their mood and health. The second reason is cost. Young people in big cities often struggle to afford rent, while older homeowners may have more space than they need, so sharing makes use of rooms that would otherwise sit empty. Third, both sides tend to learn from each other. Students often say they gain patience and a sense of perspective, and older residents pick up new skills and stay connected to the wider world. That said, these arrangements don't always succeed. Clear agreements about house rules and privacy are essential, and good schemes match people carefully rather than simply putting any two strangers together."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Intergenerational housing: older and younger people living together",
+        "keywords": [
+          "intergenerational",
+          "housing"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "It reduces loneliness among older people",
+          "keywords": [
+            "loneliness",
+            "older"
+          ]
+        },
+        {
+          "point": "It lowers rent for young people and uses empty rooms",
+          "keywords": [
+            "rent",
+            "rooms"
+          ]
+        },
+        {
+          "point": "Both generations learn, gaining patience and new skills",
+          "keywords": [
+            "learn",
+            "skills"
+          ]
+        },
+        {
+          "point": "Success needs clear agreements and careful matching",
+          "keywords": [
+            "agreements",
+            "match"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecture discussed intergenerational housing, in which students and older residents share a home, with the student paying little rent in exchange for company and practical help. One benefit is reduced loneliness, because regular conversation improves older people's mood and health. Another is cost: young people struggling with city rent can use spare rooms that would otherwise stay empty. Moreover, both generations learn from each other, with students gaining patience and older people picking up new skills. However, success depends on clear agreements about privacy and on matching participants carefully."
+  },
+  {
+    "id": "rl-031",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "I'd like to consider what happened to painting once photography arrived in the late eighteen thirties. Contemporaries were alarmed; one well-known remark from the period declared that painting was dead. That prophecy, of course, proved spectacularly wrong, but the anxiety it expressed was not unfounded. Firstly, photography rapidly captured the commercial market for portraiture. Miniature portrait painters, whose livelihoods depended on affordable likenesses, were largely displaced within a generation. Secondly, and paradoxically, this displacement was liberating. Relieved of the obligation to record appearances faithfully, painters increasingly explored what the camera could not convey: fleeting effects of light, subjective sensation and, eventually, pure colour and form. The trajectory from Impressionism towards abstraction is at least partly intelligible in these terms. Thirdly, the relationship was not merely adversarial. Many painters quietly used photographs as studies, and the cropped, asymmetrical compositions of snapshots influenced how canvases were framed. Finally, photography had to fight for its own legitimacy. For decades critics dismissed it as a mechanical process devoid of imagination, and photographers responded by imitating painterly effects, softening focus and manipulating prints. The irony, then, is that each medium spent the century redefining itself in relation to the other."
+    },
+    "rubric": {
+      "topic": {
+        "point": "How photography affected painting in the nineteenth century",
+        "keywords": [
+          "photography",
+          "painting"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Photography took over the portrait market and displaced miniature painters",
+          "keywords": [
+            "portrait",
+            "displaced"
+          ]
+        },
+        {
+          "point": "This was liberating, pushing painters towards light, sensation and abstraction",
+          "keywords": [
+            "liberating",
+            "abstraction"
+          ]
+        },
+        {
+          "point": "Painters used photographs, and cropped snapshot compositions influenced canvases",
+          "keywords": [
+            "cropped",
+            "compositions"
+          ]
+        },
+        {
+          "point": "Photography fought for legitimacy by imitating painterly effects",
+          "keywords": [
+            "legitimacy",
+            "imitating"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecturer examined how photography affected painting after its invention in the late eighteen thirties. Initially it seized the portrait market, so miniature painters were displaced within a generation. Paradoxically, however, this proved liberating, because artists no longer needed to record appearances and could pursue light, sensation and ultimately abstraction. The two media also cooperated, as painters used photographs as studies and borrowed the cropped, asymmetrical compositions of snapshots. Meanwhile, photography struggled for legitimacy, with photographers imitating painterly effects. Each medium, therefore, redefined itself through the other."
+  },
+  {
+    "id": "rl-032",
+    "type": "retell-lecture",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let's start with a word you hear on the news all the time: inflation. Inflation simply means that the general level of prices is rising, so each unit of money buys a little less than before. What causes it? There are two classic explanations. Sometimes demand grows faster than the economy can produce goods, so sellers raise prices. Other times, costs go up, for example when energy becomes more expensive, and businesses pass those costs on to customers. Next, who loses? People who keep their savings in cash lose value, and so do workers whose wages don't rise as fast as prices. Pensioners on fixed incomes can be hit especially hard. Interestingly, though, there are some winners. Borrowers can benefit, because the money they pay back is worth less than the money they borrowed. Finally, how do governments respond? In most countries, the central bank raises interest rates. That makes borrowing more expensive, which slows spending and, over time, brings price growth down. The difficulty is that raising rates too far can also slow the whole economy and cost jobs, so central banks are always trying to find a careful balance."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Inflation: a general rise in prices",
+        "keywords": [
+          "inflation",
+          "prices"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Causes: demand outgrowing production, or rising costs such as energy",
+          "keywords": [
+            "demand",
+            "costs"
+          ]
+        },
+        {
+          "point": "Losers: people with cash savings, workers and pensioners on fixed incomes",
+          "keywords": [
+            "savings",
+            "fixed incomes"
+          ]
+        },
+        {
+          "point": "Borrowers can benefit because they repay money worth less",
+          "keywords": [
+            "borrowers"
+          ]
+        },
+        {
+          "point": "Central banks raise interest rates, but too far can cost jobs",
+          "keywords": [
+            "interest rates",
+            "central bank"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The talk explained inflation, which is a general rise in prices that reduces what money can buy. It has two main causes: demand growing faster than production, and rising costs such as energy being passed on to customers. People with savings in cash lose value, as do workers whose wages lag behind, and pensioners on fixed incomes suffer most. Borrowers, by contrast, gain because they repay money worth less. To control inflation, a central bank usually raises interest rates, although going too far can slow the economy and cost jobs."
+  },
+  {
+    "id": "rl-033",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In this lecture we'll look at the economic aftermath of the Black Death, the plague that swept across Europe in the late thirteen forties and killed perhaps a third or more of the population. Beyond the human tragedy, the epidemic transformed the relationship between landowners and those who worked the land. The central point is labour scarcity. With so many workers dead, the survivors suddenly had bargaining power, and wages for agricultural and craft work rose noticeably in many regions. Second, landowners and governments tried to resist. In England, for instance, laws were passed attempting to fix wages at pre-plague levels and to restrict peasants from moving in search of better pay. These measures were widely evaded and bitterly resented. That resentment brings us to the third point: unrest. Peasant uprisings in the following decades, including the English revolt of thirteen eighty-one, were fuelled partly by these attempts to hold back change. Finally, over the longer term, the old system of serfdom, under which peasants owed labour services to their lord, steadily declined in Western Europe. So a demographic disaster ended up reshaping the social order."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The economic aftermath of the Black Death",
+        "keywords": [
+          "Black Death",
+          "plague"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Labour scarcity gave survivors bargaining power and raised wages",
+          "keywords": [
+            "scarcity",
+            "wages"
+          ]
+        },
+        {
+          "point": "Laws tried to fix wages and restrict peasants' movement but were evaded",
+          "keywords": [
+            "laws",
+            "restrict"
+          ]
+        },
+        {
+          "point": "Resentment fuelled peasant uprisings such as the revolt of thirteen eighty-one",
+          "keywords": [
+            "uprisings",
+            "revolt"
+          ]
+        },
+        {
+          "point": "Serfdom declined in Western Europe over the longer term",
+          "keywords": [
+            "serfdom",
+            "declined"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecture explored the economic consequences of the Black Death, the plague that killed perhaps a third of Europe's population in the late thirteen forties. Its key outcome was labour scarcity, which gave survivors bargaining power and pushed wages up. Landowners and governments responded with laws that tried to freeze pay and restrict peasants' movement, but these were widely evaded and resented. This resentment contributed to uprisings such as the English revolt of thirteen eighty-one. In the long run, serfdom declined across Western Europe, showing how a demographic catastrophe reshaped society."
+  },
+  {
+    "id": "rl-034",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Let me introduce a concept that sociologists of education have found remarkably productive: the hidden curriculum. The official curriculum consists of what a school explicitly sets out to teach, namely its syllabuses, textbooks and examinations. The hidden curriculum, by contrast, comprises the norms, values and dispositions that pupils absorb implicitly through the very organisation of schooling. Consider, first, punctuality and obedience. Bells, timetables and the requirement to seek permission before speaking habituate children to externally imposed schedules and hierarchical authority, dispositions that critics argue mirror the demands of industrial employment. Secondly, the hidden curriculum transmits messages about worth. Practices such as ability grouping can quietly communicate to some children that academic success is not meant for them, and such expectations may become self-fulfilling. Third, and here the analysis becomes more contentious, these lessons are not distributed equally. Pupils whose home culture already resembles the school's codes of speech and behaviour navigate it effortlessly, whereas others must decode rules that nobody articulates. Finally, I'd stress that the hidden curriculum is not inherently malign. Cooperation, patience and tolerance of difference can also be learned implicitly. The point is that educators should render these lessons visible, so that they can be scrutinised deliberately rather than transmitted by default."
+    },
+    "rubric": {
+      "topic": {
+        "point": "The hidden curriculum: values pupils absorb implicitly from how schooling is organised",
+        "keywords": [
+          "hidden curriculum",
+          "implicitly"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Bells and timetables teach punctuality and obedience",
+          "keywords": [
+            "punctuality",
+            "obedience"
+          ]
+        },
+        {
+          "point": "Ability grouping sends messages about worth that become self-fulfilling",
+          "keywords": [
+            "ability grouping",
+            "self-fulfilling"
+          ]
+        },
+        {
+          "point": "The lessons are unequal: pupils whose home culture matches the school benefit",
+          "keywords": [
+            "home culture",
+            "unequal"
+          ]
+        },
+        {
+          "point": "It can teach cooperation too; educators should make it visible",
+          "keywords": [
+            "visible",
+            "cooperation"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The speaker introduced the hidden curriculum, meaning the norms and values pupils absorb implicitly from how schooling is organised, as opposed to the official syllabus. Bells and timetables, for example, instil punctuality and obedience, arguably preparing children for industrial employment. Practices like ability grouping can also signal that success is not intended for certain pupils, creating self-fulfilling expectations. Moreover, these lessons are distributed unequally, since children whose home culture matches the school's codes navigate it easily. Nonetheless, the hidden curriculum can foster cooperation and tolerance, so educators should make it visible and examine it deliberately."
+  },
+  {
+    "id": "rl-035",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "This morning's topic is gentrification, the process by which a run-down, usually working-class neighbourhood attracts wealthier residents and investment. It typically begins with artists and students drawn by low rents, followed by cafes, renovated homes and, eventually, developers. Let me take you through four aspects. First, the visible improvements are real. Derelict buildings are restored, crime often falls and local councils collect more tax. Second, however, those gains aren't shared evenly. As property values climb, long-standing tenants can be priced out by rising rents, and the very people who endured the neighbourhood's decline may not stay to enjoy its revival. Third, there's a cultural dimension that's easy to overlook. Even residents who remain can feel like strangers when familiar shops and meeting places are replaced by businesses aimed at newcomers. And finally, what can cities do? Some have experimented with rent stabilisation, requirements for affordable units in new developments, or community land trusts that keep housing permanently below market price. None of these is a perfect solution, but they show that the outcome of gentrification is shaped by policy rather than being entirely inevitable."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Gentrification of working-class neighbourhoods",
+        "keywords": [
+          "gentrification",
+          "neighbourhood"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Real improvements: restored buildings, less crime, more tax",
+          "keywords": [
+            "restored",
+            "crime"
+          ]
+        },
+        {
+          "point": "Long-standing tenants can be priced out by rising rents",
+          "keywords": [
+            "priced out",
+            "rents"
+          ]
+        },
+        {
+          "point": "Remaining residents may feel like strangers as familiar shops disappear",
+          "keywords": [
+            "strangers",
+            "shops"
+          ]
+        },
+        {
+          "point": "Policy responses: rent stabilisation, affordable units, community land trusts",
+          "keywords": [
+            "affordable",
+            "land trusts"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecturer described gentrification, in which a declining working-class neighbourhood attracts wealthier residents, starting with artists and students and ending with developers. On the positive side, buildings are restored, crime often drops and councils gain tax revenue. Yet long-standing tenants may be priced out by rising rents, losing the revival they waited for. Culturally, remaining residents can feel like strangers once familiar shops disappear. To manage this, some cities use rent stabilisation, affordable units in new developments and community land trusts, demonstrating that policy shapes the outcome."
+  },
+  {
+    "id": "rl-036",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Long before anything was written down, communities preserved their history and values through oral poetry and storytelling. Today I want to explain how performers managed to remember works that could run to many thousands of lines. The first technique was the use of formulas. These were ready-made phrases, like a fixed epithet for a hero or a standard line for dawn, that fit the rhythm and could be slotted in whenever needed. Second, rhythm and sound themselves acted as memory aids. A regular metre, rhyme or alliteration makes language far easier to recall than ordinary prose. Third, and this surprises many students, performances weren't fixed. Researchers who recorded traditional singers in the twentieth century found that the same singer would tell a story differently each time, expanding or shortening episodes depending on the audience. So the poem was recreated in performance rather than memorised word for word. Finally, the arrival of writing changed things. Once a version was written down, it tended to become the authoritative text, and the flexible, living tradition gradually gave way to a fixed one. In a sense, writing preserved these stories but also froze them."
+    },
+    "rubric": {
+      "topic": {
+        "point": "How oral storytelling traditions remembered long works",
+        "keywords": [
+          "oral",
+          "storytelling"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Performers used formulas: ready-made phrases that fit the metre",
+          "keywords": [
+            "formulas",
+            "phrases"
+          ]
+        },
+        {
+          "point": "Rhythm, rhyme and alliteration acted as memory aids",
+          "keywords": [
+            "rhythm",
+            "rhyme"
+          ]
+        },
+        {
+          "point": "Performances varied with the audience; poems were recreated, not memorised",
+          "keywords": [
+            "recreated",
+            "audience"
+          ]
+        },
+        {
+          "point": "Writing fixed one authoritative version and froze the tradition",
+          "keywords": [
+            "writing",
+            "froze"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "This lecture explained how oral storytelling traditions preserved very long poems before writing existed. Performers relied on formulas, which were ready-made phrases such as fixed epithets for heroes that fitted the metre. Rhythm, rhyme and alliteration also served as memory aids, making verse easier to recall than prose. Interestingly, twentieth-century researchers found that singers changed each performance to suit the audience, so poems were recreated rather than memorised exactly. Once writing arrived, however, one version became authoritative, which preserved the stories but also froze a once flexible tradition."
+  },
+  {
+    "id": "rl-037",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today we're tackling one of the most counterintuitive ideas in economics: comparative advantage. The puzzle is this. Suppose one country can produce both cloth and wine more efficiently than its neighbor. Why should it trade at all? The answer, developed in the early nineteenth century, is that what matters isn't absolute efficiency but relative cost. If the stronger country is vastly better at cloth but only slightly better at wine, both countries gain by specializing in what they give up least to produce, and then trading. Point two: the same logic applies to people. A lawyer who types faster than her assistant still benefits from delegating the typing, because her time is worth more spent on legal work. Third, and this is crucial, gains for a country as a whole don't mean gains for everyone in it. When an economy opens to trade, workers in industries that shrink can lose their jobs, and the evidence suggests that many of them struggle to find comparable work. Finally, that's why economists who support trade usually also support policies to help those who lose out, such as retraining and income support. Without them, public backing for open trade tends to erode."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Comparative advantage as the basis for trade",
+        "keywords": [
+          "comparative advantage",
+          "trade"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Relative cost, not absolute efficiency, decides what to specialize in",
+          "keywords": [
+            "relative cost",
+            "specializing"
+          ]
+        },
+        {
+          "point": "The logic applies to individuals, e.g. a lawyer delegating typing",
+          "keywords": [
+            "lawyer",
+            "delegating"
+          ]
+        },
+        {
+          "point": "Not everyone gains: workers in shrinking industries lose jobs",
+          "keywords": [
+            "workers",
+            "jobs"
+          ]
+        },
+        {
+          "point": "Policies such as retraining and income support help the losers",
+          "keywords": [
+            "retraining",
+            "income support"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecture introduced comparative advantage, the idea that countries gain from trade even when one is more efficient at producing everything. What counts is relative cost rather than absolute efficiency, so each country should focus on specializing in goods it sacrifices least to make. The same reasoning applies to individuals, such as a lawyer delegating typing to an assistant. However, national gains do not reach everyone, because workers in shrinking industries may lose their jobs and struggle to find similar work. Consequently, supporters of trade generally favor retraining and income support to maintain public backing."
+  },
+  {
+    "id": "rl-038",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "In today's session I want to examine the Roman road network not as an engineering curiosity but as an instrument of imperial power. At its height, the empire maintained tens of thousands of miles of paved highways, and their primary rationale was military. Legions could be redeployed rapidly to suppress rebellions or repel incursions, which meant that a relatively modest army could police an enormous territory. Secondly, the roads underpinned administrative cohesion. A state-run courier service, with relay stations at regular intervals, allowed officials to transmit orders and intelligence with a speed unrivalled in Europe for many centuries afterwards. Thirdly, there were commercial spillovers, although I'd urge some caution here. Roads certainly facilitated the movement of people and lighter goods, but bulk commodities such as grain were transported far more cheaply by sea and river, so overland trade had definite limits. Finally, consider the network's longevity. Many routes persisted as thoroughfares long after the empire's collapse, and some economic research has even suggested that regions with denser Roman roads tend to show greater economic activity today, an intriguing, if contested, illustration of how infrastructure can shape development across millennia."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Roman roads as an instrument of imperial power",
+        "keywords": [
+          "Roman roads",
+          "empire"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Their main purpose was military: legions could be moved rapidly",
+          "keywords": [
+            "military",
+            "legions"
+          ]
+        },
+        {
+          "point": "They supported administrative cohesion through a courier service",
+          "keywords": [
+            "courier",
+            "administrative"
+          ]
+        },
+        {
+          "point": "Commercial benefits were limited because bulk goods went by sea and river",
+          "keywords": [
+            "bulk",
+            "sea"
+          ]
+        },
+        {
+          "point": "Routes persisted and may still be linked to economic activity today",
+          "keywords": [
+            "persisted",
+            "economic activity"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The speaker analysed Roman roads as a tool of imperial power rather than mere engineering. Their main purpose was military, since legions could be moved quickly to crush rebellions, allowing a modest army to control a vast empire. They also supported administrative cohesion through a state courier service with relay stations that carried orders remarkably fast. Commercial benefits existed but were limited, because bulk goods like grain travelled more cheaply by sea and river. Finally, many routes persisted after Rome fell, and some research links denser ancient roads with greater economic activity today."
+  },
+  {
+    "id": "rl-039",
+    "type": "retell-lecture",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Let's consider a question that affects millions of children worldwide: in which language should early schooling take place? In many countries, children start school in a language they barely speak at home, often a former colonial or national language. The argument I'll present is that beginning in the mother tongue usually produces better outcomes. First, comprehension. A child who understands the teacher can concentrate on concepts such as number and reading, rather than struggling to decode every instruction. Second, literacy skills transfer. Once a child has learnt to read in a familiar language, the underlying skills, like linking sounds to symbols and drawing meaning from text, carry over to a second language, so that language is acquired more efficiently later. Third, there are effects on identity and participation. Parents who don't speak the official language can engage with homework and talk to teachers, and children see their own culture valued. Of course, there are practical obstacles. Some languages lack textbooks or even a standard written form, and training teachers for many languages is expensive. Still, many education specialists now recommend a gradual transition, using the home language for the first few years before introducing the national one."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Using the mother tongue as the language of early schooling",
+        "keywords": [
+          "mother tongue",
+          "language"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Comprehension lets children focus on concepts rather than decoding instructions",
+          "keywords": [
+            "comprehension",
+            "concepts"
+          ]
+        },
+        {
+          "point": "Literacy skills transfer to a second language",
+          "keywords": [
+            "literacy",
+            "transfer"
+          ]
+        },
+        {
+          "point": "It supports identity and lets parents take part",
+          "keywords": [
+            "parents",
+            "identity"
+          ]
+        },
+        {
+          "point": "Obstacles such as missing textbooks; a gradual transition is recommended",
+          "keywords": [
+            "textbooks",
+            "transition"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The lecturer argued that early schooling should usually begin in a child's mother tongue rather than an unfamiliar national language. The first reason was comprehension, since children who understand instructions can focus on concepts like number and reading. Second, literacy skills transfer, so pupils who first read in a familiar language later acquire a second language more efficiently. Third, using the home language strengthens identity and lets parents help with homework. Despite obstacles such as missing textbooks and costly teacher training, specialists increasingly recommend a gradual transition to the national language."
+  },
+  {
+    "id": "rl-040",
+    "type": "retell-lecture",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "I want to revisit a famous argument about shared resources, the so-called tragedy of the commons. The original claim, popularized in the late nineteen sixties, ran roughly as follows: when a pasture, fishery or forest is open to all, each user has an incentive to take as much as possible, because the benefits are private while the damage is shared, so the resource is inevitably depleted. The conventional remedies were therefore either privatization or centralized state control. However, extensive fieldwork on irrigation systems, alpine meadows and coastal fisheries has complicated this picture considerably. Firstly, many communities have sustained common resources for centuries without either remedy, through local rules they devised themselves. Secondly, the successful cases share recognizable design features: clearly defined boundaries, monitoring by the users themselves, and graduated sanctions, meaning modest penalties for first offenses that escalate for repeat violations. Thirdly, external authorities matter, but mainly by recognizing communities' right to organize rather than by imposing uniform regulations. Finally, the tragedy is real under specific conditions, typically when users are anonymous, transient or unable to communicate. The lesson, then, is not that cooperation is naturally assured, but that institutions can be deliberately crafted to make it rational."
+    },
+    "rubric": {
+      "topic": {
+        "point": "Rethinking the tragedy of the commons and shared resources",
+        "keywords": [
+          "tragedy of the commons",
+          "shared resources"
+        ]
+      },
+      "keyPoints": [
+        {
+          "point": "Many communities have sustained commons for centuries with local rules",
+          "keywords": [
+            "communities",
+            "local rules"
+          ]
+        },
+        {
+          "point": "Successful cases share features: boundaries, user monitoring, graduated sanctions",
+          "keywords": [
+            "monitoring",
+            "sanctions"
+          ]
+        },
+        {
+          "point": "Outside authorities help by recognizing the right to organize",
+          "keywords": [
+            "authorities",
+            "right to organize"
+          ]
+        },
+        {
+          "point": "The tragedy is real when users are anonymous, transient or cannot communicate",
+          "keywords": [
+            "anonymous",
+            "communicate"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The speaker reassessed the tragedy of the commons, the claim that shared resources open to everyone will inevitably be depleted unless privatized or controlled by the state. Fieldwork shows, however, that many communities have managed pastures and fisheries for centuries using local rules. Successful arrangements typically feature clear boundaries, monitoring by users and graduated sanctions that escalate for repeat violations. Outside authorities help chiefly by respecting the right to organize instead of imposing uniform regulations. Nevertheless, depletion remains likely when users are anonymous, transient or unable to communicate, so cooperation must be institutionally designed."
+  }
+]
