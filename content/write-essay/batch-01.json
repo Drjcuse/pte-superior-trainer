@@ -1,0 +1,618 @@
+[
+  {
+    "id": "we-002",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "science",
+    "prompt": "Governments should continue to fund basic scientific research even when it has no obvious practical use. Do you agree or disagree with this statement? Give reasons and examples from your own knowledge or experience.",
+    "contentPoints": [
+      {
+        "point": "States a clear position on public funding for basic research",
+        "keywords": [
+          "governments",
+          "fund",
+          "basic research"
+        ]
+      },
+      {
+        "point": "Curiosity-driven research leads to unexpected applications",
+        "keywords": [
+          "unexpected",
+          "applications",
+          "discoveries"
+        ]
+      },
+      {
+        "point": "Private companies underinvest in long-term, uncertain research",
+        "keywords": [
+          "private companies",
+          "profit",
+          "long-term"
+        ]
+      },
+      {
+        "point": "Counterargument: limited budgets and urgent competing needs",
+        "keywords": [
+          "budgets",
+          "urgent",
+          "priorities"
+        ]
+      }
+    ],
+    "modelAnswer": "Whenever public budgets tighten, research that promises no immediate benefit is among the first targets for cuts. I disagree with that instinct: governments should keep funding basic research precisely because its value cannot be predicted in advance.\n\nHistory offers a striking pattern of unexpected applications. Physicists investigating the strange behaviour of atoms in the early twentieth century were doing basic research with no practical use in mind, yet quantum theory later made transistors, lasers and modern computing possible. Similarly, the study of how certain bacteria defend themselves against viruses looked like an obscure corner of microbiology until these discoveries produced powerful gene-editing tools. Had funding depended on a clear practical use, neither line of discovery would have been pursued.\n\nEqually important, private companies are poorly placed to fill this gap. A firm answerable to shareholders must show a profit within a few years, so it naturally favours applied projects with a visible market. Long-term, uncertain inquiry rarely survives that calculation, which means that if the state withdraws its research funding, almost nobody else will step in.\n\nAdmittedly, budgets are finite, and critics reasonably ask why money should go to distant galaxies while hospitals face urgent shortages. Yet basic science absorbs only a modest share of public spending, and the two priorities are not truly rivals, since tomorrow's treatments depend on today's fundamental knowledge. Governments should therefore treat basic research as a long-term investment rather than a luxury, protecting it even when its practical rewards are invisible."
+  },
+  {
+    "id": "we-003",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "science",
+    "prompt": "Scientific journals should refuse to publish any experimental result until it has been independently replicated by a second laboratory. To what extent do you agree or disagree with this proposal?",
+    "contentPoints": [
+      {
+        "point": "States the extent of agreement with compulsory replication before publication",
+        "keywords": [
+          "replication",
+          "journals",
+          "publish"
+        ]
+      },
+      {
+        "point": "Benefit: fewer false positives and a more reliable literature",
+        "keywords": [
+          "false",
+          "reproducibility",
+          "reliable"
+        ]
+      },
+      {
+        "point": "Cost: delay, expense and findings that cannot be repeated",
+        "keywords": [
+          "delay",
+          "expensive",
+          "rare event"
+        ]
+      },
+      {
+        "point": "Alternative: reform incentives through preregistration and data sharing",
+        "keywords": [
+          "preregistration",
+          "data",
+          "incentives"
+        ]
+      }
+    ],
+    "modelAnswer": "Growing concern about reproducibility, the worry that many published findings cannot be confirmed, has prompted calls for journals to demand independent replication before anything appears in print. Although I sympathise with the diagnosis, I agree with this remedy only to a limited extent, because a blanket requirement would impose costs that outweigh its benefits.\n\nThe case for mandatory replication is not trivial. Journals tend to reward novel, striking results, and small studies analysed flexibly can generate false positives that then circulate for years, misleading other researchers and occasionally clinicians. In fields such as social psychology, attempts to repeat celebrated experiments have often produced weaker or null effects, which suggests that a second laboratory's confirmation would make the published literature considerably more reliable.\n\nNevertheless, an absolute replication requirement would be unworkable. Repeating a study can be expensive and slow, and a delay of several years would hold back an experimental result that others urgently need to build upon, for instance during an emerging epidemic. Moreover, some observations cannot be replicated at all: a rare astronomical event or an ecological survey spanning several decades is effectively unique, yet obviously worth publishing.\n\nA more proportionate approach would target the incentives that produce unreliable work. Preregistration of hypotheses, mandatory sharing of raw data and code, and dedicated funding for replication studies would expose weak claims without silencing genuine ones. Scientific journals, in short, should champion replication rather than make it a precondition of publication."
+  },
+  {
+    "id": "we-004",
+    "type": "write-essay",
+    "difficulty": "B2",
+    "topic": "science",
+    "prompt": "In citizen science projects, members of the public help researchers by collecting data, such as counting birds or recording rainfall. What are the advantages and disadvantages of relying on volunteers in scientific research?",
+    "contentPoints": [
+      {
+        "point": "Gives an overall judgement on citizen science and volunteers",
+        "keywords": [
+          "citizen science",
+          "volunteers"
+        ]
+      },
+      {
+        "point": "Advantage: large amounts of data over a wide area at low cost",
+        "keywords": [
+          "data",
+          "wide area",
+          "cost"
+        ]
+      },
+      {
+        "point": "Advantage: public engagement and understanding of science",
+        "keywords": [
+          "public",
+          "understanding",
+          "engagement"
+        ]
+      },
+      {
+        "point": "Disadvantage: uneven data quality and observer errors",
+        "keywords": [
+          "errors",
+          "quality",
+          "training"
+        ]
+      }
+    ],
+    "modelAnswer": "Citizen science asks ordinary members of the public to collect data for professional researchers, and projects of this kind have grown rapidly in recent years. In my opinion, relying on volunteers brings clear advantages, although the disadvantages mean that their work must be checked carefully.\n\nThe main advantage is scale. A single research team can only visit a handful of sites, but thousands of volunteers counting birds in their gardens can record data across a wide area at almost no cost. This allows scientists to track how bird populations change from year to year across a whole country. Another advantage is public engagement. People who measure rainfall or photograph insects tend to develop a deeper understanding of how science works, and they may become more supportive of research funding and environmental protection.\n\nOn the other hand, the quality of volunteer data is often uneven. Untrained observers can easily confuse two similar birds or record rainfall incorrectly, and such errors may distort the results. In addition, volunteers usually live in towns and cities, so remote regions are poorly covered, which can give researchers a misleading picture of wildlife in the countryside.\n\nWeighing these points, I believe the advantages of citizen science outweigh the disadvantages, provided that projects offer simple training, give clear instructions and compare volunteer records with professional measurements. With these safeguards, volunteers counting birds or measuring rainfall can make a valuable contribution to scientific research."
+  },
+  {
+    "id": "we-005",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "health",
+    "prompt": "Many office workers now spend most of their waking hours sitting down: at their desks, in their cars and in front of screens at home. What health problems does this cause, and what can employers and governments do to address them?",
+    "contentPoints": [
+      {
+        "point": "Physical problems: back pain, weight gain, diabetes and heart disease",
+        "keywords": [
+          "back pain",
+          "heart disease",
+          "diabetes"
+        ]
+      },
+      {
+        "point": "Mental effects: tiredness, low mood and poor concentration",
+        "keywords": [
+          "fatigue",
+          "mood",
+          "concentration"
+        ]
+      },
+      {
+        "point": "Employer solutions that interrupt long periods of sitting",
+        "keywords": [
+          "standing desks",
+          "breaks",
+          "walking meetings"
+        ]
+      },
+      {
+        "point": "Government solutions that make movement part of daily life",
+        "keywords": [
+          "cycling",
+          "commuting",
+          "urban design"
+        ]
+      }
+    ],
+    "modelAnswer": "For a large share of office workers, the day now moves from a car seat to a desk chair and finally to a sofa, with remarkably little walking in between. This sedentary pattern causes serious physical and psychological harm, but employers and governments both have practical tools to reverse it.\n\nProlonged sitting affects the body in several ways. Muscles in the back and hips weaken and tighten, so chronic back pain has become one of the most frequent reasons for absence from work. Over years, low energy expenditure contributes to weight gain, which in turn raises the risk of type 2 diabetes and heart disease. The damage is not only physical: office staff who remain motionless for hours often report afternoon fatigue, low mood and declining concentration, which reduce both wellbeing and productivity.\n\nEmployers can tackle much of this at little cost. Offering standing desks, encouraging short breaks every hour and replacing some seated discussions with walking meetings all interrupt long periods of inactivity. Governments, meanwhile, can shape the environment beyond the office. Safe cycling lanes, tax incentives for active commuting and urban design that places shops and services within walking distance make movement part of ordinary routine rather than a separate chore.\n\nNeither employers nor governments can solve the problem alone, because a worker who walks to an active office still returns home to a sedentary evening in front of a screen. When workplace policies and public infrastructure reinforce each other, however, sitting becomes an occasional choice rather than the default, and the related health problems should decline accordingly."
+  },
+  {
+    "id": "we-006",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "health",
+    "prompt": "Some people believe that taxing sugary drinks and unhealthy snacks is the most effective way to reduce obesity. Others argue that education about nutrition would achieve more without restricting personal choice. Discuss both views and give your own opinion.",
+    "contentPoints": [
+      {
+        "point": "Taxes raise prices and push manufacturers to reformulate products",
+        "keywords": [
+          "tax",
+          "price",
+          "reformulate"
+        ]
+      },
+      {
+        "point": "Criticism of taxes: regressive and an intrusion on freedom",
+        "keywords": [
+          "regressive",
+          "low-income",
+          "freedom"
+        ]
+      },
+      {
+        "point": "Education about nutrition: respectful, but knowledge alone rarely changes diets",
+        "keywords": [
+          "education",
+          "nutrition",
+          "knowledge"
+        ]
+      },
+      {
+        "point": "Own opinion: combine both, using tax revenue to fund education",
+        "keywords": [
+          "subsidise",
+          "revenue"
+        ]
+      }
+    ],
+    "modelAnswer": "Obesity has proved remarkably resistant to public health campaigns, and policymakers are divided over whether to raise the price of sugary products or to invest in nutrition education. Although each approach has merit, I am persuaded that taxation achieves more, particularly when its revenue funds education.\n\nSupporters of a sugar tax point to its effect on both consumers and producers. A noticeably higher price at the till discourages impulse purchases, especially of sugary drinks, which supply large quantities of sugar without any feeling of fullness. Perhaps more significantly, manufacturers facing such a levy have often chosen to reformulate their products, quietly cutting sugar content so that even customers who never change their habits consume less. Critics, however, regard these taxes as regressive, since low-income households spend a larger share of their budgets on food and therefore bear a heavier burden, and some see an unwarranted intrusion on personal freedom.\n\nAdvocates of nutrition education present it as the respectful alternative, equipping people to make informed choices rather than penalising them. Yet the evidence that knowledge alone transforms diets is weak. Most adults already know that sugary drinks and snacks are unhealthy; what shapes their choices is price, convenience and aggressive marketing, none of which a nutrition lesson can counteract.\n\nMy own view, therefore, is that the two strategies work best when combined. Revenue from taxing sugary drinks could subsidise fresh produce and finance cooking classes in schools, softening the regressive effect of the tax while ensuring that education is supported by an environment that makes the healthier option the easier one."
+  },
+  {
+    "id": "we-007",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "health",
+    "prompt": "Doctors should prescribe activities such as group exercise, gardening or volunteering, rather than medication, as the first treatment for patients with mild depression. To what extent do you agree or disagree?",
+    "contentPoints": [
+      {
+        "point": "States the extent of agreement with prescribing activities before medication",
+        "keywords": [
+          "prescribe",
+          "mild depression",
+          "medication"
+        ]
+      },
+      {
+        "point": "Activities tackle inactivity and isolation through exercise and social contact",
+        "keywords": [
+          "exercise",
+          "isolation",
+          "social"
+        ]
+      },
+      {
+        "point": "Fewer side effects and lower long-term costs than drug treatment",
+        "keywords": [
+          "side effects",
+          "costs"
+        ]
+      },
+      {
+        "point": "Limits: not a compulsory rule; monitoring and access matter",
+        "keywords": [
+          "monitoring",
+          "access",
+          "compulsory"
+        ]
+      }
+    ],
+    "modelAnswer": "Prescribing a walking group or an allotment plot instead of tablets might once have seemed eccentric, but this approach, often called social prescribing, is gaining ground. I largely agree that such activities should be the first treatment for mild depression, though not as a rigid rule applied to every patient.\n\nThe strongest argument is that many cases of mild depression are closely linked to inactivity and isolation. Regular exercise has well-documented benefits for mood, and activities like gardening or volunteering add something that medication cannot provide: a reason to leave the house, a routine and a network of social contacts. A retired widower who joins a community gardening project, for example, may find that the companionship eases his depression more effectively than a pill could.\n\nAvoiding medication also has practical advantages. Antidepressants can cause side effects such as nausea or disturbed sleep, and some patients are reluctant to take them for months. Group activities carry few such risks, and in the long run they may lower costs for health services by reducing repeat appointments with doctors.\n\nNevertheless, I would stop short of making this approach compulsory. Some patients who appear to have mild symptoms are in fact more seriously ill, so careful monitoring is essential, and medication should remain available if no improvement follows. Access is another concern, because rural patients may find few organised groups nearby. Doctors should therefore prescribe activities first in most mild cases, while retaining the judgement to recommend medication whenever a patient's condition demands it."
+  },
+  {
+    "id": "we-008",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "environment",
+    "prompt": "Instead of a flat tax on air travel, governments should impose a levy that rises steeply with each additional flight a person takes in a year. Do you agree or disagree?",
+    "contentPoints": [
+      {
+        "point": "States a clear position on a levy for frequent flyers",
+        "keywords": [
+          "levy",
+          "frequent flyers",
+          "flight"
+        ]
+      },
+      {
+        "point": "Fairness: a wealthy minority takes a large share of flights",
+        "keywords": [
+          "minority",
+          "fair",
+          "wealthy"
+        ]
+      },
+      {
+        "point": "Effect on emissions and travel behaviour",
+        "keywords": [
+          "emissions",
+          "behaviour",
+          "alternatives"
+        ]
+      },
+      {
+        "point": "Problems: privacy, families abroad and enforcement",
+        "keywords": [
+          "privacy",
+          "families",
+          "enforcement"
+        ]
+      }
+    ],
+    "modelAnswer": "Most aviation taxes charge the same amount whether a passenger flies once a decade or every other week. I agree that a levy rising with each additional flight would be a fair and effective way to curb the climate impact of air travel.\n\nConsider first who actually takes most flights. In many wealthy countries, surveys suggest that a small minority of frequent flyers accounts for a large proportion of all trips, while many citizens do not fly at all in a typical year. A flat tax therefore penalises the family taking its single annual holiday as heavily, per flight, as the consultant commuting by plane between cities. A progressive levy would leave the occasional traveller almost untouched and concentrate the cost on those whose habits generate the most emissions.\n\nSuch a design would also change behaviour where change is easiest. A person facing a steep charge on a sixth or seventh flight in a year has every reason to choose a train for shorter journeys or to replace some business trips with video meetings, alternatives that are rarely practical for a once-a-year beach holiday.\n\nAdmittedly, a rising levy raises genuine difficulties. Tracking every passenger's flights would require a database that some people regard as a threat to privacy, and families living on different continents might be penalised simply for visiting relatives. These are problems of enforcement and design, however, which allowances for family visits and strong data protection could largely solve. With such safeguards in place, a levy that grows with each flight would cut emissions while protecting ordinary air travellers."
+  },
+  {
+    "id": "we-009",
+    "type": "write-essay",
+    "difficulty": "B2",
+    "topic": "environment",
+    "prompt": "Some local councils are encouraging homeowners to replace their neatly mown lawns with wild meadows of native plants. What are the advantages and disadvantages of this trend?",
+    "contentPoints": [
+      {
+        "point": "Gives an overall view on replacing lawns with meadows",
+        "keywords": [
+          "lawns",
+          "meadows",
+          "native plants"
+        ]
+      },
+      {
+        "point": "Advantage: food and habitat for wildlife such as bees",
+        "keywords": [
+          "bees",
+          "insects",
+          "wildlife"
+        ]
+      },
+      {
+        "point": "Advantage: less watering, mowing and fertiliser",
+        "keywords": [
+          "water",
+          "mowing",
+          "fertiliser"
+        ]
+      },
+      {
+        "point": "Disadvantage: untidy look, neighbours and loss of play space",
+        "keywords": [
+          "untidy",
+          "neighbours",
+          "play"
+        ]
+      }
+    ],
+    "modelAnswer": "In many suburbs, the perfectly mown lawn has long been a symbol of a well-kept home. Swapping that neat lawn for a meadow of native plants is a small change in one garden, yet repeated across a suburb it could transform local wildlife, at the price of some untidiness and lost play space.\n\nThe greatest advantage is for wildlife. A short lawn of a single grass species provides almost no food for insects, whereas a meadow full of native wildflowers feeds bees, butterflies and beetles from spring to autumn. These insects in turn attract birds, so even a small front garden can become part of a wider network of habitats across a town. Wild meadows also save resources. Unlike traditional lawns, they need little or no watering in summer, no chemical fertiliser and only one or two cuts a year, so homeowners spend less time mowing and use less fuel.\n\nHowever, the trend has some drawbacks. To many people, long grass simply looks untidy, and neighbours may complain that a wild garden spoils the appearance of the street. Families with young children may also miss a smooth, open lawn where they can play football or have a picnic, and tall plants can hide ticks, which carry disease in some regions.\n\nSince bees, butterflies and birds gain far more from a meadow than neighbours lose from a slightly untidy street, I think the trend deserves support, particularly as lawns and meadows can coexist. A homeowner could keep a small mown lawn for children to play on while turning the borders into a meadow, gaining most of the benefits for wildlife without upsetting the neighbours."
+  },
+  {
+    "id": "we-010",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "environment",
+    "prompt": "The rapid growth of cheap, disposable fashion has led to enormous quantities of textile waste. What are the main causes of this problem, and what measures could reduce it?",
+    "contentPoints": [
+      {
+        "point": "Cause: low prices and ever faster trend cycles",
+        "keywords": [
+          "cheap",
+          "trends",
+          "collections"
+        ]
+      },
+      {
+        "point": "Cause: blended synthetic fabrics that are hard to recycle",
+        "keywords": [
+          "synthetic",
+          "blended",
+          "recycle"
+        ]
+      },
+      {
+        "point": "Measure: producer responsibility and durability regulation",
+        "keywords": [
+          "producer responsibility",
+          "durability",
+          "regulation"
+        ]
+      },
+      {
+        "point": "Measure: consumer habits such as repair, second-hand buying and rental",
+        "keywords": [
+          "repair",
+          "second-hand",
+          "rental"
+        ]
+      }
+    ],
+    "modelAnswer": "Cheap garments that are discarded after a handful of wears have become emblematic of a wasteful economy. The resulting mountain of textile waste stems from both commercial strategy and material design, and reducing it will require obligations on producers as well as changes in consumer habits.\n\nThe most fundamental cause is a fashion business model built on speed. Rather than releasing two collections a year, some retailers now introduce new lines almost weekly, deliberately accelerating trends so that last month's purchases feel obsolete. Because these clothes are so cheap, buyers have little incentive to mend or treasure them. Compounding the problem, many garments are made from synthetic fibres blended with cotton, and such mixtures are notoriously difficult to separate and recycle, so even well-intentioned donations frequently end up in landfill or are shipped abroad and burned.\n\nTackling textile waste requires shifting the cost of disposal back onto those who create it. Extended producer responsibility schemes, under which brands pay for the collection and processing of what they sell, would make disposable clothing less profitable, while regulation setting minimum standards of durability and favouring single-fibre fabrics would make recycling technically feasible. Consumers, too, have a part to play: a flourishing market in repair services, second-hand clothing and rental for special occasions allows people to enjoy variety without perpetually buying new garments.\n\nUltimately, voluntary restraint by consumers is unlikely to outpace a fashion system engineered for constant buying. Only when regulation alters the economics of cheap clothing will repair and reuse become the norm rather than the exception."
+  },
+  {
+    "id": "we-011",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "technology",
+    "prompt": "Some people think that children under fourteen should not be allowed to own a smartphone. Others believe that smartphones are essential tools for young people today. Discuss both views and give your own opinion.",
+    "contentPoints": [
+      {
+        "point": "Arguments for waiting: harm to sleep, attention and wellbeing from social media",
+        "keywords": [
+          "sleep",
+          "social media",
+          "attention"
+        ]
+      },
+      {
+        "point": "Arguments against a ban: safety, contact with parents and social inclusion",
+        "keywords": [
+          "safety",
+          "contact",
+          "excluded"
+        ]
+      },
+      {
+        "point": "Own opinion: a gradual introduction starting with a basic phone",
+        "keywords": [
+          "basic phone",
+          "gradual",
+          "parents"
+        ]
+      }
+    ],
+    "modelAnswer": "Handing a child a smartphone has become an almost automatic rite of passage, yet a growing number of parents question whether eleven- or twelve-year-olds are ready for one. Both sides of this debate make valid points, but I believe a gradual approach serves children better than either an outright ban or unrestricted access.\n\nThose who favour waiting until fourteen highlight the device's effects on developing minds. Phones kept in bedrooms frequently disrupt sleep, while endless notifications fragment attention during homework. More worryingly, social media exposes young users to cyberbullying and to relentless comparison with idealised images at an age when self-esteem is fragile. From this perspective, delaying smartphone ownership simply protects children until they have the maturity to manage these pressures.\n\nOpponents counter that a smartphone is now woven into ordinary childhood. Parents value the safety of being able to locate a child travelling home alone and to stay in contact in an emergency. Moreover, class groups and after-school activities are often organised through messaging apps, so a child without a phone can feel excluded from the friendships that matter most at that age.\n\nIn my view, the protective and practical arguments about smartphones can be reconciled. A basic phone that makes calls and sends texts meets the need for safety and contact without offering endless feeds, and parents can then introduce a smartphone gradually, perhaps with time limits and no devices in bedrooms overnight. Such a staged transition lets children build self-control rather than receiving unlimited access all at once or being cut off from their peers."
+  },
+  {
+    "id": "we-012",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "technology",
+    "prompt": "Computer algorithms should never be allowed to make final decisions about who receives a loan, a job interview or welfare benefits. To what extent do you agree or disagree with this view?",
+    "contentPoints": [
+      {
+        "point": "States the extent of agreement about algorithms making final decisions",
+        "keywords": [
+          "algorithms",
+          "final decisions"
+        ]
+      },
+      {
+        "point": "Risk: bias learned from historical data and lack of transparency",
+        "keywords": [
+          "bias",
+          "historical",
+          "transparency"
+        ]
+      },
+      {
+        "point": "Counterpoint: algorithms offer consistency and speed; human judgement is also flawed",
+        "keywords": [
+          "consistency",
+          "speed",
+          "human judgement"
+        ]
+      },
+      {
+        "point": "Solution: human oversight, accountability and a right of appeal",
+        "keywords": [
+          "appeal",
+          "accountable",
+          "oversight"
+        ]
+      }
+    ],
+    "modelAnswer": "Automated systems already screen loan applications, rank job candidates and flag welfare claims for investigation, often without the people affected realising it. I agree with this view to a considerable extent: algorithms can usefully inform such choices, but final decisions that shape a person's livelihood should rest with an accountable human being.\n\nThe central danger lies in the data from which these algorithms learn. A model trained on historical lending or hiring records inevitably absorbs the prejudices embedded in them; if a company once favoured graduates of particular universities or applicants from certain neighbourhoods, the algorithm will reproduce that bias while lending it a veneer of mathematical objectivity. Compounding this, many models are opaque even to their designers, so a rejected loan applicant may receive no intelligible explanation. Without transparency, there is nothing meaningful to contest.\n\nIt would be naive, however, to romanticise human decisions as the alternative. Human judgement is itself notoriously inconsistent, swayed by fatigue, first impressions and unconscious stereotypes, and a well-audited algorithm can apply the same criteria to every case with a consistency and speed that a stretched welfare office cannot match. Banning algorithms outright would therefore discard genuine gains in fairness and efficiency.\n\nThe sensible course for loan, hiring and welfare decisions lies between prohibition and full automation. Algorithms should be permitted to sort, score and recommend, but every decision to refuse a loan, an interview or a benefit should be reviewed by a person who can be held to account, and applicants should have a clear right of appeal. Such oversight preserves the advantages of algorithms while ensuring that responsibility for final decisions never disappears into code."
+  },
+  {
+    "id": "we-013",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "technology",
+    "prompt": "Many people find it increasingly difficult to concentrate for long periods because of constant notifications from their phones and computers. What are the causes of this problem, and what solutions can you suggest?",
+    "contentPoints": [
+      {
+        "point": "Cause: apps designed to capture attention and maximise engagement",
+        "keywords": [
+          "notifications",
+          "engagement",
+          "design"
+        ]
+      },
+      {
+        "point": "Cause: workplace expectations of an instant reply",
+        "keywords": [
+          "instant",
+          "reply",
+          "workplace"
+        ]
+      },
+      {
+        "point": "Individual solutions: silencing alerts, batching email, protected focus time",
+        "keywords": [
+          "silencing",
+          "batches",
+          "focus"
+        ]
+      },
+      {
+        "point": "Organisational and design solutions",
+        "keywords": [
+          "policies",
+          "default settings"
+        ]
+      }
+    ],
+    "modelAnswer": "Few office workers today can read a single report without a notification lighting up their screen. This erosion of concentration has two main causes, the deliberate design of digital products and the expectations of the modern workplace, and it calls for changes from both individuals and organisations.\n\nMany applications are built to maximise engagement, because their revenue depends on how often users open them. Notifications are therefore frequent, brightly coloured and timed to provoke curiosity, and each one pulls attention away from the task in hand. Even after a brief glance at their phones, people commonly need several minutes to regain the depth of thought they had before the interruption. The workplace compounds this habit: when colleagues expect an instant reply to every chat message, employees feel obliged to keep checking, and long periods of uninterrupted work become almost impossible.\n\nIndividuals can reclaim some control relatively easily. Silencing all but essential notifications, checking email in two or three fixed batches a day and keeping the phone in another room during demanding tasks all create protected periods of focus. However, personal discipline is fragile if workplace culture rewards constant availability, so organisations need policies as well. A firm might agree that workplace messages need not be answered within the hour, or keep mornings free of meetings for concentrated work. Designers, for their part, could make quieter default settings the norm rather than an option buried in a menu.\n\nUltimately, attention is not lost because people lack willpower but because it has become a commercial target. Restoring it requires individual habits, workplace norms and product design to pull in the same direction."
+  },
+  {
+    "id": "we-014",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "arts",
+    "prompt": "Museums in wealthy countries should return cultural artefacts that were taken from other nations during periods of war or colonial rule. Do you agree or disagree? Support your opinion with reasons and examples.",
+    "contentPoints": [
+      {
+        "point": "States a clear position on museums returning artefacts",
+        "keywords": [
+          "museums",
+          "return",
+          "artefacts"
+        ]
+      },
+      {
+        "point": "Moral argument: unjust ownership and cultural identity",
+        "keywords": [
+          "colonial",
+          "identity",
+          "ownership"
+        ]
+      },
+      {
+        "point": "Counterargument: preservation and access for visitors",
+        "keywords": [
+          "preservation",
+          "access",
+          "visitors"
+        ]
+      },
+      {
+        "point": "Compromise: restitution case by case, with loans and partnerships",
+        "keywords": [
+          "loans",
+          "partnerships",
+          "restitution"
+        ]
+      }
+    ],
+    "modelAnswer": "Many of the most celebrated objects in great museums arrived there not through purchase or gift but through conquest. I agree that artefacts taken during war or colonial rule should generally be returned, although the process needs to be handled case by case rather than through a single sweeping rule.\n\nThe moral case for return is difficult to resist. When soldiers looted a palace or a colonial administrator removed sacred carvings from a temple, the original owners had no opportunity to refuse, so the museum's ownership rests on an act that would be regarded today as theft. Moreover, such artefacts are rarely mere decorations; a royal sculpture or a ceremonial mask may embody the history and religious identity of a people, and its absence can feel like a lasting wound to the community from which it was taken.\n\nOpponents of returning artefacts raise two reasonable objections. First, they argue that wealthy institutions can guarantee preservation, with climate-controlled galleries and expert conservators. Second, they claim that a major museum gives millions of visitors access to world cultures in one place. Yet neither point justifies keeping taken objects permanently. Many countries of origin now have modern museums of their own, and the right to tell a culture's story should belong primarily to its descendants.\n\nA sensible way forward combines restitution with partnerships between museums. Returned artefacts could be lent back through long-term loans for international exhibitions, and joint conservation projects could share expertise. Where an object's history is genuinely uncertain, careful research should decide whether it was taken by force. In this way, justice for the source nations need not mean that global audiences lose access to their cultural heritage."
+  },
+  {
+    "id": "we-015",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "arts",
+    "prompt": "Some argue that public arts funding should be concentrated on major national institutions such as opera houses, orchestras and galleries. Others believe it should be spread among small community arts projects. Discuss both views and give your opinion.",
+    "contentPoints": [
+      {
+        "point": "Case for national institutions: excellence, heritage and tourism",
+        "keywords": [
+          "excellence",
+          "tourism",
+          "heritage"
+        ]
+      },
+      {
+        "point": "Case for community projects: participation and reach into the regions",
+        "keywords": [
+          "participation",
+          "community",
+          "regions"
+        ]
+      },
+      {
+        "point": "Critique: national institutions serve an affluent, city-based audience",
+        "keywords": [
+          "elitist",
+          "affluent",
+          "capital"
+        ]
+      },
+      {
+        "point": "Own opinion: core funding for institutions made conditional on outreach",
+        "keywords": [
+          "outreach",
+          "conditional"
+        ]
+      }
+    ],
+    "modelAnswer": "Every arts budget forces an uncomfortable choice between sustaining a few prestigious institutions and nurturing a multitude of local initiatives. While concentrating funding on national companies has a respectable rationale, I believe a substantially larger share should flow to community arts projects, with the major institutions required to justify their subsidy through outreach.\n\nAdvocates of the national institutions argue that artistic excellence is inherently expensive. A full symphony orchestra or a repertory opera company requires hundreds of highly trained performers and technicians, and no ticket price could cover those costs without public support. Such institutions also safeguard a shared cultural heritage and draw international tourism, so their prestige arguably benefits even citizens who never attend a performance.\n\nThe argument from community advocates, however, exposes an awkward imbalance. Audiences for opera and orchestral concerts tend to be disproportionately affluent and concentrated in the capital, which means that taxpayers in poorer and more remote regions effectively subsidise the leisure of a privileged minority, an arrangement critics condemn as elitist. Community projects, by contrast, invite active participation rather than passive spectatorship: a mural designed by teenagers on a housing estate or a choir for recently arrived refugees can strengthen local identity at a fraction of the cost of a single opera production.\n\nOn balance, the case for spreading arts funding more widely is stronger, but abandoning the great institutions would be self-defeating, since they train many of the artists who later lead community work. The most defensible balance would preserve core funding for national companies while making it conditional on touring, education and outreach beyond the capital."
+  },
+  {
+    "id": "we-016",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "arts",
+    "prompt": "Some education authorities are making instrumental music lessons compulsory for all secondary school students. What are the advantages and disadvantages of this policy?",
+    "contentPoints": [
+      {
+        "point": "Gives an overall view on compulsory instrumental lessons",
+        "keywords": [
+          "compulsory",
+          "instrument",
+          "music lessons"
+        ]
+      },
+      {
+        "point": "Advantage: equal opportunity regardless of family income",
+        "keywords": [
+          "equal",
+          "income",
+          "talent"
+        ]
+      },
+      {
+        "point": "Advantage: discipline and teamwork through ensemble playing",
+        "keywords": [
+          "discipline",
+          "ensemble",
+          "teamwork"
+        ]
+      },
+      {
+        "point": "Disadvantage: cost, timetable pressure, teacher shortages and reluctant students",
+        "keywords": [
+          "timetable",
+          "teachers",
+          "reluctant"
+        ]
+      }
+    ],
+    "modelAnswer": "Learning a musical instrument has traditionally depended on whether a family could pay for private lessons. Making instrumental lessons compulsory in secondary schools would remove that barrier and bring other benefits, although the policy also carries real costs that must be planned for.\n\nThe most persuasive argument for the policy concerns equal opportunity. At present, a talented child from a low-income home may never discover an aptitude for the trumpet or the cello simply because private lessons and instruments are beyond the family budget. Compulsory music lessons would give every student the same starting point, so talent rather than income would determine who progresses. Students also gain personal benefits. Mastering an instrument requires regular practice and the discipline to persevere through frustration, while playing in an ensemble teaches students to listen to one another and to coordinate their efforts, a form of teamwork that carries over into other school subjects.\n\nOn the other hand, the policy faces considerable practical obstacles. Schools would need to buy and maintain instruments and recruit specialist music teachers, who are already in short supply in many areas. Adding weekly lessons to a crowded timetable may also reduce time for subjects such as mathematics or languages. Furthermore, compulsion can be counterproductive: a reluctant teenager forced to practise scales may come to resent music altogether.\n\nBecause the chance for a low-income student to pick up a trumpet or cello matters more than a few lost timetable hours, I support compulsory lessons, provided they are introduced flexibly. Offering a free choice among instruments, including guitars and keyboards, and limiting the compulsory period to the first two years of secondary school would keep costs manageable while giving every student a genuine chance to discover music."
+  }
+]

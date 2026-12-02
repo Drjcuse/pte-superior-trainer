@@ -1,0 +1,579 @@
+[
+  {
+    "id": "we-017",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "economics",
+    "prompt": "Some economists argue that a four-day working week, with no reduction in pay, would benefit both employees and the wider economy. To what extent do you agree with this view?",
+    "contentPoints": [
+      {
+        "point": "States a clear position on a four-day week without a pay cut",
+        "keywords": [
+          "four-day week",
+          "pay"
+        ]
+      },
+      {
+        "point": "Benefit: higher productivity and less burnout among rested employees",
+        "keywords": [
+          "productivity",
+          "burnout",
+          "rested"
+        ]
+      },
+      {
+        "point": "Benefit for employers: easier to recruit and retain skilled workers",
+        "keywords": [
+          "recruit",
+          "retain"
+        ]
+      },
+      {
+        "point": "Limit: sectors needing continuous cover and small firms face higher costs",
+        "keywords": [
+          "hospitals",
+          "small firms",
+          "cover"
+        ]
+      },
+      {
+        "point": "Wider economy: leisure spending versus inflation and job losses",
+        "keywords": [
+          "spending",
+          "inflation"
+        ]
+      }
+    ],
+    "modelAnswer": "Proposals to compress the working week into four days without cutting pay have moved from the fringe of economic debate into serious workplace trials. I largely agree that such a change would benefit employees and the economy, although its gains are uneven across sectors and it cannot simply be imposed on every employer at once.\n\nThe most persuasive case for a four-day week rests on productivity. Few employees sustain real concentration across a full five-day working week, and much of the fifth day is absorbed by meetings and low-value tasks that expand to fill the time available. Where firms have trialled the shorter week, managers have frequently reported that output held steady while sick leave and burnout fell, because rested employees make fewer costly mistakes. Employers also gain a powerful way to recruit and retain skilled workers without raising pay, which matters greatly in a tight labour market.\n\nThe benefits for the wider economy are less clear-cut. Hospitals, care homes and retailers need continuous cover, so for them four working days at the same pay simply means hiring extra staff or paying overtime. Small firms with thin margins might absorb these costs only by raising prices, which could feed inflation and harm the wider economy. A longer weekend may stimulate spending on leisure and travel, but that gain to the economy would be modest if it came at the expense of jobs in labour-intensive industries.\n\nOn balance, the four-day week is a sound reform for office-based work, where productivity is judged by results rather than hours. Extending it to every sector of the economy by law, however, would be premature; a gradual, voluntary transition, guided by evidence from each industry, would protect both employees and the employers who pay them."
+  },
+  {
+    "id": "we-018",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "economics",
+    "prompt": "In many large cities, rents have risen far faster than wages, leaving young workers unable to save or buy a home. What are the main causes of this problem, and what measures could governments take to address it?",
+    "contentPoints": [
+      {
+        "point": "Cause: shortage of housing supply caused by restrictive planning",
+        "keywords": [
+          "supply",
+          "planning",
+          "shortage"
+        ]
+      },
+      {
+        "point": "Cause: homes treated as assets by investors and lost to short-term lets",
+        "keywords": [
+          "investors",
+          "asset",
+          "short-term"
+        ]
+      },
+      {
+        "point": "Solution: build more homes, reform zoning, invest in social housing",
+        "keywords": [
+          "social housing",
+          "build",
+          "zoning"
+        ]
+      },
+      {
+        "point": "Solution: protect tenants and regulate rents and lettings",
+        "keywords": [
+          "tenants",
+          "regulate",
+          "rent increases"
+        ]
+      }
+    ],
+    "modelAnswer": "Across many major cities, young workers now hand over such a large share of their wages in rent that saving for a home has become an unrealistic goal. This problem stems chiefly from a shortage of housing supply and from the treatment of homes as financial assets, and governments can address both causes if they are willing to act decisively.\n\nThe deepest cause is that construction in large cities has failed to keep pace with demand. Jobs and universities draw young people into urban centres, yet restrictive planning rules, lengthy approval processes and local opposition to new development keep supply artificially low. The resulting shortage hands landlords enormous bargaining power over tenants, and rents climb far faster than wages. Compounding this, property in desirable cities has become an attractive asset for investors, who may buy flats to hold rather than to live in, while the spread of short-term holiday lets removes still more homes from the rental market.\n\nGovernments therefore need to act on several fronts. Reforming zoning laws to permit denser housing near transport links would allow cities to build upwards rather than sprawl, and public investment in social housing could provide secure homes at rents tied to local wages rather than to speculation. Alongside these long-term measures, authorities can regulate short-term lets more strictly and give tenants longer contracts with predictable rent increases, which would stabilise the finances of young workers while new homes are completed.\n\nUltimately, rents outpace wages because scarce housing is traded as a commodity. Only a combination of ambitious construction and firmer protection for tenants will restore the realistic prospect that young people in large cities can save and, eventually, buy a home of their own."
+  },
+  {
+    "id": "we-019",
+    "type": "write-essay",
+    "difficulty": "B2",
+    "topic": "economics",
+    "prompt": "Some countries are moving quickly towards a cashless economy, in which almost all payments are made by card or mobile phone. Do the advantages of this development outweigh the disadvantages?",
+    "contentPoints": [
+      {
+        "point": "States a clear position on a cashless economy",
+        "keywords": [
+          "cashless",
+          "payments"
+        ]
+      },
+      {
+        "point": "Advantage: digital payments are faster, more convenient and cut costs for businesses",
+        "keywords": [
+          "convenient",
+          "faster",
+          "costs"
+        ]
+      },
+      {
+        "point": "Advantage: traceable transactions reduce tax evasion and crime",
+        "keywords": [
+          "tax evasion",
+          "crime",
+          "traceable"
+        ]
+      },
+      {
+        "point": "Disadvantage: excludes elderly and poor people, threatens privacy, vulnerable to outages",
+        "keywords": [
+          "elderly",
+          "privacy",
+          "outages"
+        ]
+      }
+    ],
+    "modelAnswer": "In some countries, notes and coins are disappearing from everyday life as shoppers pay for almost everything by card or mobile phone. Although a cashless economy offers real convenience and security, I believe its disadvantages are serious enough that cash should not be allowed to vanish entirely.\n\nThe advantages of digital payments are easy to see. Paying by card or phone is faster and more convenient than counting change, and businesses save the costs of handling, storing and transporting cash. Because every electronic transaction is traceable, a cashless economy also makes tax evasion and crime more difficult: a shop that accepts no cash is a far less attractive target for robbers, and illegal earnings are harder to hide from the authorities.\n\nHowever, these advantages come at a price. Many elderly people, as well as those on low incomes without a bank account, find digital payments confusing or simply inaccessible, so a fully cashless system risks excluding them from basic needs such as buying food or paying bus fares. Privacy is another concern, because each card payment creates a record of where a person went and what they bought. Finally, an economy that relies entirely on electronic systems is vulnerable to power cuts, cyberattacks and technical outages, during which nobody can make payments at all.\n\nIn my view, therefore, the advantages of a cashless economy are significant, but they do not outweigh the disadvantages of abolishing cash altogether. Governments should welcome card and mobile phone payments while requiring shops and public services to keep accepting notes and coins, so that no one is left behind by this development."
+  },
+  {
+    "id": "we-020",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "history",
+    "prompt": "Statues of historical figures whose actions are now widely condemned, such as slave traders, should be removed from public squares and placed in museums. Do you agree or disagree?",
+    "contentPoints": [
+      {
+        "point": "States a clear position on moving condemned statues into museums",
+        "keywords": [
+          "statues",
+          "museums",
+          "public squares"
+        ]
+      },
+      {
+        "point": "A public statue is an act of honour that hurts descendants of victims",
+        "keywords": [
+          "honour",
+          "descendants",
+          "celebrate"
+        ]
+      },
+      {
+        "point": "Specific example of a relocated statue",
+        "keywords": [
+          "Colston",
+          "Bristol"
+        ]
+      },
+      {
+        "point": "Museums add context; answers the claim that removal erases history",
+        "keywords": [
+          "context",
+          "erase",
+          "plaques"
+        ]
+      }
+    ],
+    "modelAnswer": "Across many countries, campaigners have challenged statues that honour slave traders, colonial administrators and other historical figures whose conduct is now widely condemned. I agree that most such monuments should be moved from public squares into museums, because relocation preserves the historical record while ending the implicit celebration that a prominent pedestal conveys.\n\nA statue in a public square is not a neutral piece of historical information; it is a deliberate act of honour, usually commissioned by admirers who wished to celebrate its subject. When a city keeps a slave trader on a pedestal in its busiest square, it continues to endorse him, however unintentionally, and the descendants of the people he enslaved must pass that tribute on their way to work or school. In Bristol, for instance, the statue of the slave trader Edward Colston stood for over a century before protesters toppled it, after which it was recovered and displayed, graffiti and all, in a city museum.\n\nCritics argue that removing statues is an attempt to erase history, but this objection confuses commemoration with memory. Inside museums, the same figures can be displayed alongside an account of the slave trade, the wealth it brought the city and the suffering it caused, so visitors gain far more context than a weathered inscription could provide. Adding explanatory plaques to statues that remain outdoors is a reasonable compromise for figures whose actions were genuinely mixed, yet for those remembered chiefly for cruelty, no plaque can undo the message of the pedestal.\n\nUltimately, moving condemned figures from public squares into museums allows societies to study their history honestly without continuing to celebrate it in their most visible civic spaces."
+  },
+  {
+    "id": "we-021",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "history",
+    "prompt": "Some people argue that history in schools should focus mainly on the lives of ordinary people, while others believe that the decisions of rulers and governments deserve the greatest attention. Discuss both perspectives and explain which approach you would support.",
+    "contentPoints": [
+      {
+        "point": "View one: ordinary people, social history and daily life",
+        "keywords": [
+          "ordinary people",
+          "social history",
+          "daily life"
+        ]
+      },
+      {
+        "point": "Specific example of ordinary people driving change",
+        "keywords": [
+          "Black Death",
+          "peasants"
+        ]
+      },
+      {
+        "point": "View two: decisions of rulers on wars, treaties and taxes shaped the past",
+        "keywords": [
+          "rulers",
+          "decisions",
+          "wars"
+        ]
+      },
+      {
+        "point": "Own opinion: integrate both by studying their interplay",
+        "keywords": [
+          "interplay",
+          "integrates"
+        ]
+      }
+    ],
+    "modelAnswer": "Debates over the school history curriculum often turn on a deceptively simple question: should pupils study the powerful or the powerless? While each perspective illuminates something the other obscures, I contend that the most rigorous history teaching integrates them, showing how the decisions of rulers and the lives of ordinary people continually reshape one another.\n\nAdvocates of social history maintain that a narrative dominated by monarchs and ministers implies that most people were mere spectators of their own past. Studying the daily life of labourers, women and migrants not only makes history more relatable to pupils from varied backgrounds but also reveals forces that official chronicles overlook. The aftermath of the Black Death in fourteenth-century Europe illustrates this: the acute shortage of labour emboldened surviving peasants to demand higher wages, and their collective resistance eroded feudal obligations more profoundly than the laws through which rulers tried to hold wages down.\n\nThose who prioritise rulers and governments counter that certain decisions have consequences no grassroots account can explain. The choice to declare wars, sign treaties or impose taxes determined the fate of millions, and pupils who cannot trace how such decisions were reached will struggle to understand either the past or the governments they will one day elect. A chronology built around states also gives schools a coherent scaffold on which to hang fragmented knowledge.\n\nIn my view, the choice between rulers and ordinary people is false. History in schools becomes most intellectually demanding when pupils examine the interplay between rulers and ordinary people, asking, for instance, why governments met peasant unrest with concessions in one century and repression in another. A school curriculum built on that interplay would cultivate citizens who understand power from below as well as from above."
+  },
+  {
+    "id": "we-022",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "history",
+    "prompt": "Many ancient monuments now survive only as ruins. Some argue that these sites should be physically reconstructed to show visitors how they originally appeared. To what extent do you agree?",
+    "contentPoints": [
+      {
+        "point": "States the extent of agreement on reconstructing ruins",
+        "keywords": [
+          "reconstruct",
+          "ruins"
+        ]
+      },
+      {
+        "point": "For: rebuilding helps visitors understand the past and restores identity",
+        "keywords": [
+          "visitors",
+          "identity",
+          "Warsaw"
+        ]
+      },
+      {
+        "point": "Against: reconstruction relies on conjecture and destroys authentic remains",
+        "keywords": [
+          "conjecture",
+          "authentic",
+          "Knossos"
+        ]
+      },
+      {
+        "point": "Alternative: digital or virtual reconstruction",
+        "keywords": [
+          "digital",
+          "virtual"
+        ]
+      }
+    ],
+    "modelAnswer": "Many ancient monuments now survive only as ruins: a few columns, a broken wall, the outline of a vanished room. I agree only to a limited extent that such sites should be reconstructed to show visitors how they originally appeared, because physical rebuilding usually sacrifices authenticity for a spectacle that may rest largely on conjecture.\n\nAdmittedly, the case for rebuilding ruins carries real weight. Visitors confronted with scattered stones often struggle to imagine the original buildings, and a reconstructed hall or temple can make the ancient world vividly comprehensible to schoolchildren and tourists alike. Where a monument embodies national identity, reconstruction can also be an act of recovery. After the Second World War, the historic centre of Warsaw, which had been largely reduced to ruins, was meticulously rebuilt using paintings, photographs and pre-war surveys, restoring to residents a sense of continuity that rubble could never have offered.\n\nFor most ancient ruins, however, such detailed evidence simply does not survive, so rebuilding forces archaeologists to fill the gaps with conjecture. At Knossos in Crete, the excavator Arthur Evans reconstructed parts of the Minoan palace in reinforced concrete in the early twentieth century, and visitors today struggle to distinguish the ancient remains from restorations that many scholars regard as speculative. Reconstruction also tends to conceal or damage the authentic fabric of monuments, destroying evidence that future researchers, armed with better techniques, might have interpreted differently.\n\nConsequently, ruins should be physically reconstructed only in rare cases like Warsaw, where documentation is abundant and a community's identity is at stake. Elsewhere, digital models and virtual reality can show visitors how ruins originally appeared without altering a single ancient stone."
+  },
+  {
+    "id": "we-023",
+    "type": "write-essay",
+    "difficulty": "B2",
+    "topic": "education",
+    "prompt": "Many universities now allow students to complete an entire degree online without ever attending a campus. What are the advantages and disadvantages of this trend for students and for society?",
+    "contentPoints": [
+      {
+        "point": "Advantage: flexibility for working adults, parents and people in remote areas",
+        "keywords": [
+          "flexibility",
+          "working",
+          "remote"
+        ]
+      },
+      {
+        "point": "Advantage: lower cost and wider access to higher education",
+        "keywords": [
+          "cost",
+          "access",
+          "accommodation"
+        ]
+      },
+      {
+        "point": "Disadvantage: isolation and loss of motivation",
+        "keywords": [
+          "isolation",
+          "motivation"
+        ]
+      },
+      {
+        "point": "Disadvantage: practical subjects, employer attitudes and lost networking",
+        "keywords": [
+          "practical",
+          "employers",
+          "networking"
+        ]
+      }
+    ],
+    "modelAnswer": "In the past, earning a degree usually meant moving to a university town for several years. Today, many universities allow students to complete an entire degree online, and while this trend opens higher education to far more people, it also brings drawbacks that students and society should not ignore.\n\nThe greatest advantage of an online degree is flexibility. A nurse working night shifts, a parent caring for young children or a student living in a remote village can all study at times that suit them, without giving up their jobs or leaving their families. Online study also tends to cost less, since students avoid paying for accommodation and travel, so access to higher education widens. For society, this means that more adults can retrain in new fields, which helps the economy adapt as industries change.\n\nOn the other hand, studying online, alone in front of a screen, can lead to isolation. Without classmates on campus to discuss ideas with or lecturers to meet in person, many online students lose motivation and fail to finish their degree. Some subjects are also difficult to teach without a campus: a chemistry or engineering degree needs practical work in laboratories, which no video can fully replace. In addition, some employers still question the value of online qualifications, and students miss the networking opportunities that university life offers.\n\nOverall, I believe online degrees bring more benefits than problems, especially for adults who could never otherwise attend university. However, universities should support online students with regular live seminars and short periods on campus for practical training, so that the convenience of online study does not come at the cost of quality."
+  },
+  {
+    "id": "we-024",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "education",
+    "prompt": "Secondary schools should abolish final written examinations and assess students entirely through coursework and projects completed during the year. Do you agree or disagree?",
+    "contentPoints": [
+      {
+        "point": "States a clear position on replacing examinations with coursework",
+        "keywords": [
+          "examinations",
+          "coursework"
+        ]
+      },
+      {
+        "point": "Problems with exams: memorisation, pressure and anxiety",
+        "keywords": [
+          "anxiety",
+          "memorisation",
+          "pressure"
+        ]
+      },
+      {
+        "point": "Benefits of coursework: sustained effort, research and skills",
+        "keywords": [
+          "research",
+          "skills",
+          "sustained"
+        ]
+      },
+      {
+        "point": "Risks of coursework only: plagiarism, cheating and help from parents",
+        "keywords": [
+          "plagiarism",
+          "parents",
+          "cheating"
+        ]
+      }
+    ],
+    "modelAnswer": "Final written examinations have long been criticised for reducing years of learning to a few tense hours in a school hall. While I accept that coursework and projects measure valuable abilities that examinations miss, I disagree that secondary schools should abolish final exams altogether, since doing so would create new and arguably more serious problems of fairness.\n\nCritics of examinations make some compelling points. A single written paper rewards memorisation and the ability to perform under pressure, so a capable student who suffers from anxiety or falls ill on the day may receive a grade that badly misrepresents her knowledge. Coursework, by contrast, rewards sustained effort across the year and develops skills that universities and employers prize, such as conducting independent research, managing deadlines and revising work in response to feedback. A history project on a local factory's role in wartime production, for example, teaches students to interpret archives in a way no timed essay can.\n\nYet to assess students entirely through coursework raises acute difficulties. Projects completed at home are vulnerable to plagiarism and, increasingly, to cheating with text-generating software, and teachers cannot always tell where a student's own effort ends. Furthermore, students whose parents are highly educated or can afford tutors receive far more help with projects than their classmates, so coursework may quietly widen the very inequalities it claims to reduce. Supervised examinations, whatever their flaws, at least guarantee that every candidate answers the same questions under identical conditions.\n\nThe fairest system for secondary schools therefore combines the two. Shorter final examinations should be retained to verify individual understanding, while coursework carries substantial weight in the final grade, so that both sustained effort and independent knowledge are rewarded."
+  },
+  {
+    "id": "we-025",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "education",
+    "prompt": "A significant number of students who enter university leave during their first year without completing their course. What are the causes of this problem, and what can schools and universities do to reduce it?",
+    "contentPoints": [
+      {
+        "point": "Cause: poorly informed course choice and weak guidance",
+        "keywords": [
+          "course choice",
+          "guidance"
+        ]
+      },
+      {
+        "point": "Cause: financial pressure and long hours in part-time jobs",
+        "keywords": [
+          "financial",
+          "part-time"
+        ]
+      },
+      {
+        "point": "Cause: difficult transition to independent study and loneliness",
+        "keywords": [
+          "independent study",
+          "loneliness",
+          "transition"
+        ]
+      },
+      {
+        "point": "Solutions: bridging programmes, mentoring and easier course transfers",
+        "keywords": [
+          "mentoring",
+          "transfer",
+          "bridging"
+        ]
+      }
+    ],
+    "modelAnswer": "Every autumn, universities welcome a new cohort of students, yet a notable proportion leave before their first year is over. This early withdrawal usually results from poorly informed course choice, financial strain and a difficult academic transition, and schools and universities share responsibility for addressing each of these causes.\n\nMany students simply enter the wrong course. Under pressure to apply at seventeen, they often select a subject because it sounds prestigious or because friends chose it, having received little guidance about what the course actually involves. Once at university, financial pressure compounds the problem: students who must work long hours in part-time jobs to cover rent fall behind with reading, and a single failed assignment can persuade them to leave. Equally significant is the transition from school, where teachers monitor progress closely, to university, where independent study is expected from the first week. A student who has never organised her own revision may feel lost, and loneliness in an unfamiliar city deepens her sense of failure.\n\nThese causes suggest clear remedies. Schools should strengthen their guidance, arranging taster lectures and conversations with current undergraduates, so that applicants understand the realities of their chosen course. Universities, for their part, could run short bridging programmes in study skills before the first term begins and offer every new student mentoring from someone in a later year who can spot early signs of difficulty. Allowing students to transfer between courses without losing credits would also let those who discover they have chosen badly change direction rather than leave university altogether.\n\nIf schools and universities treat the first year as a shared responsibility rather than a test of survival, far fewer students will abandon their course before it has truly begun."
+  },
+  {
+    "id": "we-026",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "society",
+    "prompt": "Some people believe social media platforms should be legally required to verify the real identity of every user, while others argue that online anonymity must be protected. Consider both arguments and state where you stand on this issue.",
+    "contentPoints": [
+      {
+        "point": "View one: verification restores accountability and curbs harassment and bots",
+        "keywords": [
+          "harassment",
+          "accountability",
+          "bots"
+        ]
+      },
+      {
+        "point": "View two: anonymity protects whistleblowers, dissidents and vulnerable users",
+        "keywords": [
+          "whistleblowers",
+          "dissidents",
+          "vulnerable"
+        ]
+      },
+      {
+        "point": "Risk of verification: data breaches and state surveillance",
+        "keywords": [
+          "data breaches",
+          "surveillance"
+        ]
+      },
+      {
+        "point": "Own opinion: a compromise of private verification with public pseudonyms",
+        "keywords": [
+          "pseudonym",
+          "compromise"
+        ]
+      }
+    ],
+    "modelAnswer": "The anonymity that social media affords has become a lightning rod for public anxiety about online abuse. Proponents of compulsory identity verification see it as the remedy, whereas defenders of anonymity regard it as a threat to free expression; having weighed both views, I favour a compromise in which platforms verify identity privately while users may continue to post under a pseudonym.\n\nThose who advocate mandatory verification argue that online anonymity strips away the accountability that restrains behaviour offline. Users who believe they cannot be traced are more inclined towards harassment, and networks of fake accounts, or bots, can be deployed to amplify misinformation during elections at negligible cost. If every account on a platform were linked to a verified individual, persistent abusers could be identified and banned permanently rather than simply opening another profile within minutes.\n\nOpponents, however, point out that anonymity is not merely a shield for trolls. Whistleblowers exposing corporate wrongdoing, political dissidents living under authoritarian regimes and vulnerable users, such as survivors of domestic violence, may depend on concealing their real identity. Requiring them to surrender identity documents to private platforms would also create vast repositories of personal data, exposing every user to data breaches and inviting state surveillance in countries with weak legal safeguards.\n\nA sensible compromise therefore lies between protecting anonymity and requiring verification. Platforms could confirm through an independent verification service that each account belongs to a real person, without displaying that identity publicly, and disclose it only to a court investigating serious harassment. Such a system would restore accountability for online abuse while preserving the pseudonym that protects whistleblowers and dissidents."
+  },
+  {
+    "id": "we-027",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "society",
+    "prompt": "In many ageing societies, a growing number of older people live alone and feel socially isolated. What are the causes of this problem, and what solutions can families, communities and governments offer?",
+    "contentPoints": [
+      {
+        "point": "Cause: smaller, dispersed families as adult children move away",
+        "keywords": [
+          "families",
+          "move away"
+        ]
+      },
+      {
+        "point": "Cause: bereavement, declining mobility and loss of local transport and services",
+        "keywords": [
+          "bereavement",
+          "mobility",
+          "transport"
+        ]
+      },
+      {
+        "point": "Community solution: intergenerational schemes and volunteers",
+        "keywords": [
+          "intergenerational",
+          "volunteers"
+        ]
+      },
+      {
+        "point": "Family and government solutions: digital skills and shared housing",
+        "keywords": [
+          "digital",
+          "housing"
+        ]
+      }
+    ],
+    "modelAnswer": "In many ageing societies, it is no longer unusual for a widow in her eighties to go several days without a meaningful conversation. Such isolation among older people arises largely from changes in family structure and from the physical barriers of later life, and it can be eased only if families, communities and governments each play a part.\n\nOne major cause is that families have become smaller and more dispersed. Adult children frequently move away to cities or abroad in search of work, so the extended households that once surrounded older people have largely disappeared. Isolation then deepens as older people age. Bereavement removes a spouse who was often the main companion, while declining mobility makes it harder to reach friends, especially in rural communities where bus routes have been cut and local shops have closed. An older man who no longer drives may find that his entire social world shrinks to the walls of the home he now lives in alone.\n\nSolutions must therefore address both the emotional and the practical dimensions of isolation. Families who live far apart can keep in touch through regular video calls, but only if older relatives receive patient help to develop basic digital skills. Communities can organise intergenerational schemes, such as pairing students with older residents for weekly visits, and recruit volunteers to run lunch clubs that give isolated people a reason to leave the house. Governments, meanwhile, should subsidise accessible transport and encourage housing built around shared gardens and communal rooms, so that living alone need not mean feeling alone.\n\nThe loneliness of older people is not an inevitable feature of ageing societies; it reflects choices about how families, communities and public services are organised, and those choices can be changed."
+  },
+  {
+    "id": "we-028",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "society",
+    "prompt": "Making voting compulsory, with fines for citizens who fail to vote, is the most effective way to strengthen democracy. To what extent do you agree?",
+    "contentPoints": [
+      {
+        "point": "States the extent of agreement with compulsory voting backed by fines",
+        "keywords": [
+          "compulsory voting",
+          "fines"
+        ]
+      },
+      {
+        "point": "For: higher turnout and a more representative electorate, with an example",
+        "keywords": [
+          "turnout",
+          "Australia",
+          "representative"
+        ]
+      },
+      {
+        "point": "Against: the freedom not to vote and the risk of uninformed votes",
+        "keywords": [
+          "freedom",
+          "uninformed"
+        ]
+      },
+      {
+        "point": "Alternative: civic education and easier registration address the causes",
+        "keywords": [
+          "civic education",
+          "registration"
+        ]
+      }
+    ],
+    "modelAnswer": "Falling turnout has led many observers to propose that citizens be compelled to vote under threat of fines. I agree that compulsory voting can strengthen democracy by making electorates more representative, but I reject the claim that it is the most effective remedy, since it treats the symptom of disengagement rather than its causes.\n\nThe case for compulsory voting is not merely theoretical. Australia has required citizens to vote since the 1920s, and turnout there has consistently exceeded ninety per cent, whereas many voluntary systems struggle to mobilise much more than half of their voters. Because citizens who abstain in voluntary systems tend to be younger and poorer, high turnout yields a parliament more representative of the population as a whole. Moreover, when nearly every citizen votes, parties gain less from mobilising their own loyal base and must instead appeal to moderate voters, which may temper polarisation in a democracy.\n\nNevertheless, compelling citizens to vote has troubling implications. Many liberal thinkers argue that the freedom not to vote, whether as a protest against every candidate or as an act of conscience, is itself a legitimate democratic choice. Compulsory voting may also swell the ballot with uninformed votes cast arbitrarily merely to avoid fines, diluting rather than enriching democratic deliberation. More fundamentally, a citizen coerced into voting is not thereby rendered engaged.\n\nAccordingly, democracy is strengthened more durably by addressing why citizens fail to vote. Robust civic education in schools, automatic voter registration and polling on weekends would remove the practical and intellectual barriers that keep citizens from voting. Compulsory voting might complement such measures, yet without them, fines would merely manufacture a hollow form of democratic engagement."
+  },
+  {
+    "id": "we-029",
+    "type": "write-essay",
+    "difficulty": "C1",
+    "topic": "arts",
+    "prompt": "Governments should not spend public money on the arts while hospitals and schools remain underfunded. Do you agree or disagree?",
+    "contentPoints": [
+      {
+        "point": "States a clear position on public money for the arts",
+        "keywords": [
+          "public money",
+          "arts"
+        ]
+      },
+      {
+        "point": "Opposing view: hospitals and schools are urgent priorities",
+        "keywords": [
+          "priorities",
+          "essential services"
+        ]
+      },
+      {
+        "point": "Arts funding is a small fraction of spending, so cuts barely help",
+        "keywords": [
+          "small fraction",
+          "spending"
+        ]
+      },
+      {
+        "point": "Economic and social returns: tourism, jobs, access and wellbeing",
+        "keywords": [
+          "tourism",
+          "jobs",
+          "access",
+          "wellbeing"
+        ]
+      }
+    ],
+    "modelAnswer": "Whenever budgets are tight, public funding for orchestras, galleries and theatres becomes an easy target for politicians. Although I understand the instinct to protect hospitals and schools first, I disagree that governments should withhold public money from the arts until those services are adequately funded, because that condition would never be met and the arts repay their modest costs many times over.\n\nThose who would defund the arts raise a fair point about priorities. A patient waiting months for surgery or a school without enough textbooks represents an urgent need, whereas a new opera production can seem like a luxury. Yet subsidies for the arts typically account for only a small fraction of public spending, so cutting them would barely improve essential services while devastating the cultural sector. Moreover, hospitals and schools could always absorb more money, so making arts funding conditional on their being fully resourced amounts to abolishing it altogether.\n\nThe economic case for public support of the arts is also strong. Museums, festivals and theatres funded with public money attract tourism, sustain jobs in hospitality and transport, and help struggling towns regenerate. A post-industrial city that converts a disused warehouse into a public gallery, for example, can draw visitors who spend money in nearby restaurants and hotels, generating tax revenue that in turn helps fund schools and hospitals. Public money also guarantees access to the arts for families who could never afford commercial ticket prices, and taking part in music or drama supports the wellbeing of children and adults alike.\n\nCutting public money for the arts would therefore be a false economy. Governments should invest properly in hospitals and schools, but they should treat funding for culture as a complement to those services, not a rival."
+  },
+  {
+    "id": "we-030",
+    "type": "write-essay",
+    "difficulty": "C2",
+    "topic": "arts",
+    "prompt": "Artificial intelligence can now generate paintings, music and poetry within seconds of receiving a simple instruction. Do the advantages of this technology for the arts outweigh its disadvantages?",
+    "contentPoints": [
+      {
+        "point": "Advantage: democratises creation for amateurs",
+        "keywords": [
+          "democratises",
+          "amateurs"
+        ]
+      },
+      {
+        "point": "Advantage: a collaborator for rapid experimentation by artists",
+        "keywords": [
+          "collaborator",
+          "experimentation"
+        ]
+      },
+      {
+        "point": "Disadvantage: threatens the livelihoods of illustrators and other artists",
+        "keywords": [
+          "livelihoods",
+          "illustrators"
+        ]
+      },
+      {
+        "point": "Disadvantage: training on artists' work without consent raises copyright questions",
+        "keywords": [
+          "copyright",
+          "consent",
+          "training"
+        ]
+      },
+      {
+        "point": "Disadvantage: derivative output may lead to aesthetic uniformity",
+        "keywords": [
+          "derivative",
+          "uniformity"
+        ]
+      }
+    ],
+    "modelAnswer": "Software that produces a passable landscape painting, a film score or a sonnet within seconds has unsettled long-held assumptions about artistic creativity. Although this technology offers genuine advantages, I believe that, in its current form, its disadvantages for the arts outweigh them, chiefly because it threatens the livelihoods on which human artistic culture depends.\n\nThe case in favour of this technology is not trivial. Artificial intelligence arguably democratises artistic production, allowing amateurs without years of technical training to visualise an idea for a painting or sketch a melody. Established artists, too, can treat the technology as a collaborator for rapid experimentation: a composer might generate dozens of harmonic variations on a musical theme before discarding all but one, much as painters once used preparatory sketches to explore a composition before committing to canvas.\n\nThe disadvantages, however, are more profound. Commercial clients who once commissioned illustrators to design book covers or advertisements may now obtain serviceable images at negligible cost, eroding the paid work through which many artists subsidise more ambitious projects. Equally troubling is the question of consent: these systems acquire their capabilities through training on millions of existing paintings, recordings and poems, frequently without permission from or payment to their creators, which raises unresolved questions of copyright. There is also an aesthetic risk, because software that recombines patterns from existing art may saturate the arts with derivative output and push culture towards a bland uniformity.\n\nOn balance, then, the drawbacks of this technology currently prevail. Should legislators require that artists give consent and receive payment when their work is used for training, artificial intelligence could become a genuine collaborator rather than a substitute for human imagination in painting, music and poetry."
+  }
+]
