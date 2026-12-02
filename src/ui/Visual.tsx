@@ -194,8 +194,10 @@ function Process({ chart }: { chart: Extract<VisualData, { kind: 'process' }> })
 
 function MapPlan({ chart }: { chart: Extract<VisualData, { kind: 'map' }> }) {
   const scale = 4;
+  // The compass sits in its own margin to the right of the plan, clear of every region.
+  const margin = 36;
   return (
-    <svg viewBox={`0 0 ${100 * scale + 2} ${100 * scale + 2}`} className={styles.map} aria-hidden="true">
+    <svg viewBox={`0 0 ${100 * scale + 2 + margin} ${100 * scale + 2}`} className={styles.map} aria-hidden="true">
       <rect x={1} y={1} width={100 * scale} height={100 * scale} className={styles.mapEdge} />
       {chart.regions.map((region, i) => (
         <g key={region.label}>
@@ -205,7 +207,7 @@ function MapPlan({ chart }: { chart: Extract<VisualData, { kind: 'map' }> }) {
           </text>
         </g>
       ))}
-      <text x={100 * scale - 14} y={22} textAnchor="middle" className={styles.axisTitle}>
+      <text x={100 * scale + 2 + margin / 2} y={22} textAnchor="middle" className={styles.axisTitle}>
         N ↑
       </text>
     </svg>
