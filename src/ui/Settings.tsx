@@ -124,6 +124,16 @@ export function Settings() {
         <NumberField label="Shortest sound that counts as speech (ms)" value={config.silence.minSpeechMs} min={50} max={1000} step={50} onChange={(v) => update({ silence: { ...config.silence, minSpeechMs: v } })} />
       </Group>
 
+      <Group title="Skill estimates">
+        <label className={styles.setting}>
+          <span>Combine items into a skill estimate by</span>
+          <select value={config.skillPooling} onChange={(event) => update({ skillPooling: event.target.value as typeof config.skillPooling })}>
+            <option value="item-mean">averaging every item equally (each as a share of its own maximum)</option>
+            <option value="raw-points">pooling raw points (long items such as Read Aloud dominate; for comparison)</option>
+          </select>
+        </label>
+      </Group>
+
       <Group title="Typed answers">
         <Check label="Write from Dictation: words must be in the original order" checked={config.wfdOrderSensitive} onChange={(v) => update({ wfdOrderSensitive: v })} />
         <Check label="Capital letters must match" checked={config.typedAnswersCaseSensitive} onChange={(v) => update({ typedAnswersCaseSensitive: v })} />

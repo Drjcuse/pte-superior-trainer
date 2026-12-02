@@ -59,8 +59,13 @@ export interface AppConfig {
   typedAnswersPunctuationSensitive: boolean;
   /** Spelling variants accepted as correct. */
   spellingVariants: Record<SpellingVariant, boolean>;
-  /** Pooled raw percentage -> reported scale (linear), plus a per-skill offset from calibration. */
+  /** Pooled share -> reported scale (linear), plus a per-skill offset from calibration. */
   scale: { min: number; max: number };
+  /**
+   * How items combine into a skill estimate: each item as a fraction of its own maximum,
+   * averaged equally (default), or raw points pooled (long items dominate; for comparison).
+   */
+  skillPooling: 'item-mean' | 'raw-points';
   /** Offset added per skill. Not edited directly: worked out from official results in the Plan view. */
   calibrationOffset: { listening: number; reading: number; writing: number; speaking: number };
   /** Add the calibration offsets (from her official Scored Practice Test results) to every estimate. */
@@ -95,6 +100,7 @@ export const defaultConfig: AppConfig = {
   typedAnswersPunctuationSensitive: false,
   spellingVariants: { 'en-AU': true, 'en-GB': true, 'en-US': true },
   scale: { min: 10, max: 90 },
+  skillPooling: 'item-mean',
   calibrationOffset: { listening: 0, reading: 0, writing: 0, speaking: 0 },
   applyCalibration: false,
   targetTable: 'superior',

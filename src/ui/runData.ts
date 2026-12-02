@@ -5,7 +5,7 @@ import { loadPlan } from '../storage/local.ts';
 import { attemptsOfRun, listMockRuns } from '../storage/db.ts';
 
 /** Uncalibrated estimates of every finished mock, oldest first. */
-export async function finishedRunEstimates(config: Pick<AppConfig, 'scale'>): Promise<RunEstimate[]> {
+export async function finishedRunEstimates(config: Pick<AppConfig, 'scale' | 'skillPooling'>): Promise<RunEstimate[]> {
   const runs = (await listMockRuns()).filter((run) => run.status === 'finished' && run.id !== undefined);
   const estimates = await Promise.all(
     runs.map(async (run) => ({
@@ -26,7 +26,7 @@ export interface CalibrationState {
   applied: Offsets;
 }
 
-export async function loadCalibration(config: Pick<AppConfig, 'scale' | 'applyCalibration'>): Promise<CalibrationState> {
+export async function loadCalibration(config: Pick<AppConfig, 'scale' | 'skillPooling' | 'applyCalibration'>): Promise<CalibrationState> {
   const { offsets, pairs } = calibration(officialResults(loadPlan()), await finishedRunEstimates(config));
   return { computed: offsets, pairs, applied: config.applyCalibration ? offsets : NO_OFFSET };
 }

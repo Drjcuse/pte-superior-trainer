@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { breakdown, costliest, skillEstimates } from '../../analytics/stats.ts';
+import { skillContributions } from '../../scoring/skills.ts';
 import { targetTables, type TargetTableId } from '../../config.ts';
 import type { MockRun } from '../../engine/mock.ts';
 import { pendingSpeech, scorePendingSpeech } from '../../engine/speechQueue.ts';
 import { useSettings } from '../../settings.tsx';
-import { itemSpec } from '../../spec/index.ts';
+import { itemSpec, testSpec } from '../../spec/index.ts';
 import { SKILLS, type ItemTypeId, type Skill } from '../../spec/schema.ts';
 import { attemptsOfRun, clearUnscoredReasons, getMockRun, type Attempt } from '../../storage/db.ts';
 import { loadCalibration, type CalibrationState } from '../runData.ts';
@@ -58,7 +59,8 @@ export function SkillTable({ attempts, calibration }: { attempts: readonly Attem
   const offsets = calibration?.applied;
   const estimates = skillEstimates(attempts, config, offsets);
   const target = targetTables[config.targetTable];
-  const label = offsets && SKILLS.some((skill) => offsets[skill] !== 0) ? 'heuristic estimate, calibrated' : 'heuristic estimate, uncalibrated';
+  const method = config.skillPooling === 'item-mean' ? 'items averaged' : 'raw points pooled';
+  const label = `heuristic estimate (${method}), ${offsets && SKILLS.some((skill) => offsets[skill] !== 0) ? 'calibrated' : 'uncalibrated'}`;
   return (
     <table className={styles.traits} aria-label="Skill estimates">
       <thead>
@@ -67,6 +69,7 @@ export function SkillTable({ attempts, calibration }: { attempts: readonly Attem
           <th scope="col">Estimate</th>
           <th scope="col">Target</th>
           <th scope="col">Gap</th>
+          <th scope="col">Items</th>
           <th scope="col">Raw points</th>
           <th scope="col">What this is</th>
         </tr>
@@ -81,6 +84,7 @@ export function SkillTable({ attempts, calibration }: { attempts: readonly Attem
               <td>{estimate ? estimate.scaled : 'n/a'}</td>
               <td>{target[skill]}</td>
               <td className={gap === null ? undefined : gap < 0 ? styles.below : styles.above}>{gap === null ? '–' : signed(gap)}</td>
+              <td>{estimate ? estimate.items : '–'}</td>
               <td>{estimate ? `${estimate.score} / ${estimate.max}` : '–'}</td>
               <td>
                 {label}
@@ -91,6 +95,62 @@ export function SkillTable({ attempts, calibration }: { attempts: readonly Attem
         })}
       </tbody>
     </table>
+  );
+}
+
+/**
+ * How much each item type contributed to each skill. Every skill is split into 100 points by
+ * the chosen pooling; a cell shows the points the type earned of the points it carries.
+ */
+export function ContributionTable({ attempts }: { attempts: readonly Attempt[] }) {
+  const { config } = useSettings();
+  const results = attempts.flatMap((a) => (a.score !== null && a.max !== null && a.max > 0 ? [{ type: a.type, score: a.score, max: a.max }] : []));
+  const bySkill = skillContributions(results, config.skillPooling);
+  const types = [...new Set(SKILLS.flatMap((skill) => bySkill[skill].map((c) => c.type)))].toSorted(
+    (a, b) => testSpec.items.findIndex((i) => i.id === a) - testSpec.items.findIndex((i) => i.id === b),
+  );
+  const points = (n: number) => (Math.round(n * 1000) / 10).toFixed(1);
+  return (
+    <>
+      <p className={styles.muted}>
+        Each skill is shared out as 100 points
+        {config.skillPooling === 'item-mean'
+          ? ', in equal parts per question (a question in two skills counts in both)'
+          : ' in proportion to each question’s raw maximum'}
+        . A cell reads: points earned / points the item type carries in that skill. The bottom row is the skill’s total before scaling to 10–90.
+      </p>
+      <table className={styles.traits} aria-label="Contribution to each skill">
+        <thead>
+          <tr>
+            <th scope="col">Item type</th>
+            {SKILLS.map((skill) => (
+              <th scope="col" key={skill}>
+                {SKILL_NAMES[skill]}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {types.map((type) => (
+            <tr key={type}>
+              <th scope="row">{itemSpec(type).name}</th>
+              {SKILLS.map((skill) => {
+                const c = bySkill[skill].find((row) => row.type === type);
+                return <td key={skill}>{c ? `${points(c.earned)} / ${points(c.weight)}` : ''}</td>;
+              })}
+            </tr>
+          ))}
+          <tr>
+            <th scope="row">Total</th>
+            {SKILLS.map((skill) => (
+              <td key={skill}>
+                <strong>{bySkill[skill].length ? `${points(bySkill[skill].reduce((sum, c) => sum + c.earned, 0))} / 100` : '–'}</strong>
+              </td>
+            ))}
+          </tr>
+        </tbody>
+      </table>
+    </>
   );
 }
 
@@ -153,8 +213,11 @@ export function MockResults({ runId }: { runId: number }) {
       </h2>
       <p className={styles.muted}>
         {run.finishedAt ? `Finished ${new Date(run.finishedAt).toLocaleString()}.` : `Started ${new Date(run.startedAt).toLocaleString()}.`} These are
-        heuristic estimates, not PTE scores: each answer's raw points count towards every skill it maps to, and the pooled share is mapped onto 10–90.
-        Pearson's own scaling is not published.
+        heuristic estimates, not PTE scores:{' '}
+        {config.skillPooling === 'item-mean'
+          ? 'each answer counts as its share of its own maximum, every answer weighs the same within a skill (an answer in two skills counts in both), and the average is mapped onto 10–90.'
+          : 'raw points are pooled per skill (long items such as Read Aloud weigh most), and the pooled share is mapped onto 10–90.'}{' '}
+        Pearson's own scaling is not published. Change the method in Settings.
       </p>
       {left !== null && left > 0 && (
         <p role="status">Transcribing your spoken answers: {left} left. Speaking scores fill in as they finish.</p>
@@ -163,6 +226,9 @@ export function MockResults({ runId }: { runId: number }) {
 
       <EstimateToggles calibration={calibration} />
       <SkillTable attempts={attempts} calibration={calibration} />
+
+      <h3>What each item type contributed to each skill</h3>
+      <ContributionTable attempts={attempts} />
 
       <h3>By item type</h3>
       <table className={styles.traits} aria-label="Item types">

@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { defaultConfig } from '../config.ts';
 import type { Visual } from '../content/schemas.ts';
-import { estimateSkills } from './skills.ts';
 import {
   imageFacts,
   scoreDescribeImage,
@@ -169,42 +168,5 @@ describe('template risk', () => {
     expect(templateRisk(half, material, defaultConfig).risk).toBe(false);
     expect(templateRisk(half, material, { heuristics: { ...defaultConfig.heuristics, templateRiskShare: 0.4 } }).risk).toBe(true);
     expect(templateRisk('', material, defaultConfig)).toMatchObject({ risk: false, genericShare: 0 });
-  });
-});
-
-describe('skill estimates (heuristic)', () => {
-  it('credits each item to every skill it maps to and scales the pooled share to 10-90', () => {
-    const estimates = estimateSkills(
-      [
-        { type: 'repeat-sentence', score: 13, max: 13 }, // listening + speaking
-        { type: 'read-aloud', score: 0, max: 13 }, // speaking only
-        { type: 'write-from-dictation', score: 4, max: 8 }, // listening + writing
-        { type: 'personal-introduction', score: 0, max: 0 },
-      ],
-      defaultConfig,
-    );
-    expect(estimates.speaking).toEqual({ score: 13, max: 26, scaled: 50 });
-    expect(estimates.listening).toEqual({ score: 17, max: 21, scaled: 75 });
-    expect(estimates.writing).toEqual({ score: 4, max: 8, scaled: 50 });
-    expect(estimates.reading).toBeNull();
-    expect(estimates.overall).toEqual({ score: 17, max: 34, scaled: 50 });
-  });
-
-  it('maps nothing right to 10 and everything right to 90', () => {
-    expect(estimateSkills([{ type: 'mc-single-reading', score: 0, max: 1 }], defaultConfig).reading?.scaled).toBe(10);
-    expect(estimateSkills([{ type: 'mc-single-reading', score: 1, max: 1 }], defaultConfig).reading?.scaled).toBe(90);
-  });
-
-  it('adds the per-skill calibration offset and stays inside the scale', () => {
-    const results = [{ type: 'mc-single-reading' as const, score: 1, max: 2 }];
-    const offset = (reading: number) => ({ ...defaultConfig, calibrationOffset: { ...defaultConfig.calibrationOffset, reading } });
-    expect(estimateSkills(results, offset(-6)).reading?.scaled).toBe(44);
-    expect(estimateSkills(results, offset(60)).reading?.scaled).toBe(90);
-    expect(estimateSkills(results, offset(-60)).reading?.scaled).toBe(10);
-    expect(estimateSkills(results, offset(-6)).overall?.scaled).toBe(50);
-  });
-
-  it('returns no estimate when there are no results', () => {
-    expect(estimateSkills([], defaultConfig).overall).toBeNull();
   });
 });

@@ -124,12 +124,16 @@ test('a full mock runs start to finish under exam rules, survives reloads, and r
     const row = skills.getByRole('row', { name: new RegExp(`^${skill}`) });
     await expect(row.getByRole('cell').nth(0)).toHaveText(/^\d{2}$/);
     await expect(row.getByRole('cell').nth(1)).toHaveText(String(target));
-    await expect(row).toContainText('heuristic estimate, uncalibrated');
+    await expect(row).toContainText('heuristic estimate (items averaged), uncalibrated');
   }
   await page.getByLabel('Compare with').selectOption('proficient');
   await expect(skills.getByRole('row', { name: /^Speaking/ }).getByRole('cell').nth(1)).toHaveText('76');
   await page.getByLabel('Compare with').selectOption('superior');
 
+  // Every skill's contributions add up to its pre-scaling total out of 100.
+  const contributions = page.getByRole('table', { name: 'Contribution to each skill' });
+  await expect(contributions.getByRole('row', { name: /^Read Aloud/ })).toBeVisible();
+  await expect(contributions.getByRole('row', { name: /^Total/ })).toContainText('/ 100');
   await expect(page.getByRole('table', { name: 'Item types' })).toContainText('official rule');
   await expect(page.getByRole('table', { name: 'Item types' })).toContainText('estimate (from speech recognition)');
   await expect(page.getByRole('table', { name: 'Points lost' })).toBeVisible();

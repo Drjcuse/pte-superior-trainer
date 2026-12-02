@@ -140,7 +140,10 @@ function SkillTrend({ runs, calibration }: { runs: RunEstimate[]; calibration: C
           </tbody>
         </table>
       </details>
-      <p className={styles.muted}>Heuristic estimates, {offsets && SKILLS.some((s) => offsets[s] !== 0) ? 'calibrated' : 'uncalibrated'}. Not PTE scores.</p>
+      <p className={styles.muted}>
+        Heuristic estimates ({config.skillPooling === 'item-mean' ? 'items averaged' : 'raw points pooled'}),{' '}
+        {offsets && SKILLS.some((s) => offsets[s] !== 0) ? 'calibrated' : 'uncalibrated'}. Not PTE scores.
+      </p>
     </>
   );
 }

@@ -126,12 +126,12 @@ export function breakdown(attempts: readonly ScoredAttempt[]): TypeBreakdown[] {
 export type Offsets = Record<Skill, number>;
 export const NO_OFFSET: Offsets = { listening: 0, reading: 0, writing: 0, speaking: 0 };
 
-type ScaleConfig = Pick<AppConfig, 'scale'>;
+type ScaleConfig = Pick<AppConfig, 'scale' | 'skillPooling'>;
 
 /** Skill estimates for a set of attempts, with the given calibration offsets (none by default). */
 export function skillEstimates(attempts: readonly ScoredAttempt[], config: ScaleConfig, offsets: Offsets = NO_OFFSET): SkillEstimates {
   const results: ItemResult[] = attempts.filter(scored).map(({ type, score, max }) => ({ type, score, max }));
-  return estimateSkills(results, { scale: config.scale, calibrationOffset: offsets });
+  return estimateSkills(results, { scale: config.scale, skillPooling: config.skillPooling, calibrationOffset: offsets });
 }
 
 export interface RunEstimate {

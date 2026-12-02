@@ -68,12 +68,13 @@ describe('a mock’s breakdown', () => {
   it('turns attempts into skill estimates, offsets included', () => {
     const plain = skillEstimates([a({ type: 'mc-single-reading', score: 1, max: 2 })], defaultConfig);
     expect(plain.reading?.scaled).toBe(50);
+    expect(skillEstimates([a({ score: null })], defaultConfig).reading).toBeNull();
     expect(skillEstimates([a({ type: 'mc-single-reading', score: 1, max: 2 })], defaultConfig, { ...NO_OFFSET, reading: 7 }).reading?.scaled).toBe(57);
   });
 });
 
 describe('calibration', () => {
-  const est = (scaled: number | null) => (scaled === null ? null : { score: 0, max: 1, scaled });
+  const est = (scaled: number | null) => (scaled === null ? null : { score: 0, max: 1, items: 1, share: 0, scaled });
   const run = (runId: number, at: string, l: number | null, s: number): RunEstimate => ({
     runId,
     mockId: `mock-${runId}`,
