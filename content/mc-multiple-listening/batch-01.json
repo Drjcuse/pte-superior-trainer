@@ -1,0 +1,778 @@
+[
+  {
+    "id": "mcm-l-002",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Today I want to turn to a question that puzzled naturalists for centuries: how do migrating birds find their way across thousands of kilometres, often to the very same nesting site they left the year before? The short answer is that they don't rely on a single system. Instead, they combine several. First, there's the sun. Many daytime migrants use its position as a compass, and because the sun moves across the sky, they have to correct for the time of day using an internal body clock. Second, birds that travel at night appear to read the stars. In a classic set of experiments, young songbirds were raised under an artificial planetarium sky, and they learned to orient themselves around the point that the sky seemed to rotate about. Third, and this is still being actively researched, many species can detect the Earth's magnetic field. Exactly how they sense it remains unclear, though proteins in the eye are one leading candidate. Now, what about landmarks? Coastlines, mountain ranges and rivers do seem to help, but mostly in the final stages, when a bird is close to home. And here's a point that surprises students: there's little evidence that young birds simply copy older ones on these long routes. In several species, juveniles migrate alone on their first journey and still reach the right wintering region. So the ability seems to be largely inherited rather than taught. What experience does add is precision, since older birds correct for wind drift far better than first-year travellers."
+    },
+    "question": "According to the speaker, which cues do migrating birds use to find their way?",
+    "options": [
+      {
+        "text": "Changes in air pressure before storms",
+        "correct": false
+      },
+      {
+        "text": "The sun, adjusted for the time of day",
+        "correct": true
+      },
+      {
+        "text": "Distinctive smells carried on the wind",
+        "correct": false
+      },
+      {
+        "text": "Following experienced adults along the route",
+        "correct": false
+      },
+      {
+        "text": "Patterns of stars in the night sky",
+        "correct": true
+      },
+      {
+        "text": "Sensing the planet's magnetism",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker lists the sun (corrected using a body clock), the stars and the Earth's magnetic field. Copying older birds is contradicted, since juveniles often migrate alone, and air pressure and smell are never mentioned."
+  },
+  {
+    "id": "mcm-l-003",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let's move on to the placebo effect, which is often misunderstood. Most people think of it as patients being fooled: you take a sugar pill, believe it's medicine, and feel better because you've been tricked. That's partly right, but the picture is more interesting. To begin with, placebo responses are not equally strong for every kind of problem. They tend to be largest for symptoms that patients experience and report themselves, such as pain, nausea or fatigue. By contrast, when researchers measure things objectively, like the size of a tumour or the level of a substance in the blood, placebos usually make little or no difference. So a placebo might help someone feel less pain without changing the underlying disease. Secondly, the way a treatment is delivered matters. In various trials, two dummy pills worked better than one, and an injection of salt water tended to outperform a pill. Even a warm, attentive consultation seems to strengthen the response. Thirdly, and this is the part that surprises people, deception may not always be necessary. In a number of small studies, patients were told openly that they were receiving inactive pills, and some still reported improvement. Researchers think expectation and learned associations both play a part: if your body has repeatedly felt relief after taking a tablet, the ritual itself can trigger a response. Now, none of this means doctors should hand out sugar pills instead of treatment. The ethical problems are obvious, and a placebo cannot cure a serious infection. But it does suggest that the context of care is part of the care."
+    },
+    "question": "Which points about placebos does the speaker make?",
+    "options": [
+      {
+        "text": "They frequently shrink tumours in trial patients",
+        "correct": false
+      },
+      {
+        "text": "A single dummy pill outperforms a pair of them",
+        "correct": false
+      },
+      {
+        "text": "Some patients improve despite knowing the pills are fake",
+        "correct": true
+      },
+      {
+        "text": "Their strength depends mainly on the patient's age",
+        "correct": false
+      },
+      {
+        "text": "They are a reasonable substitute for standard medical treatment",
+        "correct": false
+      },
+      {
+        "text": "They work best on symptoms that patients report",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker says placebo responses are largest for self-reported symptoms such as pain, and that some patients improved in open-label studies. Objective measures like tumour size barely change, two pills beat one, and the speaker rejects using placebos instead of treatment."
+  },
+  {
+    "id": "mcm-l-004",
+    "type": "mc-multiple-listening",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Good morning, everyone. Today's topic is the urban heat island, which simply means that cities are often warmer than the countryside around them, especially at night. Why does this happen? There are a few main reasons. First, cities are covered in materials like concrete, asphalt and brick. These surfaces soak up heat from the sun during the day and then release it slowly after dark, so the city doesn't cool down properly. Second, there's less vegetation. Plants cool the air around them by releasing water through their leaves, a bit like sweating, so when you replace parks with car parks, you lose that natural cooling. Third, human activity itself produces heat. Cars, factories and air conditioning units all pump warm air into the streets. Now, why should we care? Higher night-time temperatures make it harder for people to sleep and recover, and during heatwaves this can be dangerous, particularly for older people. Hotter cities also use more electricity for cooling, which can raise emissions. So what can be done? Planting street trees is one of the most effective steps, because they provide shade as well as cooling the air. Another option is painting roofs in light colours, so they reflect sunlight instead of absorbing it. Some cities are also building green roofs, which are covered with plants. Interestingly, wind is not the cause of the problem. In fact, tall buildings can block breezes that would otherwise carry heat away. The good news is that many of these solutions are fairly cheap and can be introduced gradually, street by street."
+    },
+    "question": "According to the speaker, what causes cities to be warmer than the countryside?",
+    "options": [
+      {
+        "text": "Strong winds trapped between tall buildings",
+        "correct": false
+      },
+      {
+        "text": "Heat produced by vehicles and machines",
+        "correct": true
+      },
+      {
+        "text": "Hard surfaces giving off stored heat after dark",
+        "correct": true
+      },
+      {
+        "text": "A lack of plants to cool the air",
+        "correct": true
+      },
+      {
+        "text": "Pale roofs reflecting sunlight onto the streets",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker names heat-storing surfaces, reduced vegetation and heat from cars, factories and air conditioning. Wind is said not to be the cause, and light-coloured roofs are offered as a solution, not a cause."
+  },
+  {
+    "id": "mcm-l-005",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "In today's session I'd like to address what archivists sometimes call the digital dark age: the paradoxical fragility of information we assume to be permanent. It's tempting to believe that once something has been digitised it's preserved indefinitely, yet the evidence suggests otherwise. The threats fall, broadly, into three categories. The first is physical degradation of the storage medium itself. Magnetic tapes demagnetise, optical discs can delaminate, and even solid-state drives gradually lose their charge if left unpowered for long periods. The second, and arguably more insidious, is format obsolescence. A file may survive perfectly intact at the level of its bits, but if no contemporary software can interpret it, it's effectively illegible. Proprietary formats whose specifications were never published are especially vulnerable. The third threat is institutional rather than technical: archives depend on sustained funding and on someone continuing to take responsibility. When an organisation dissolves, its servers are frequently just switched off. So what strategies do preservationists adopt? One is periodic migration, converting files into current formats before the old ones become unreadable, though each conversion risks a subtle loss of formatting or descriptive information. Another is emulation, which recreates the original computing environment so that the file can be opened exactly as it was intended. A third principle is redundancy: keeping multiple copies in geographically separate locations, on the assumption that no single copy will endure. Notice that none of these is a once-and-for-all solution. Paper, if kept dry, can last for centuries with essentially no intervention, whereas digital records demand continuous, deliberate maintenance. Preservation, in other words, is not an event but a process."
+    },
+    "question": "Which strategies for preserving digital records does the speaker mention?",
+    "options": [
+      {
+        "text": "Holding duplicates in widely separated places",
+        "correct": true
+      },
+      {
+        "text": "Moving archived material from tape onto solid-state drives",
+        "correct": false
+      },
+      {
+        "text": "Keeping all data on one highly secure server",
+        "correct": false
+      },
+      {
+        "text": "Recreating the system a file was designed to run on",
+        "correct": true
+      },
+      {
+        "text": "Converting files to up-to-date formats at intervals",
+        "correct": true
+      },
+      {
+        "text": "Limiting access to reduce wear on the media",
+        "correct": false
+      },
+      {
+        "text": "Printing key records on long-lasting paper",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker describes migration to current formats, emulation of the original environment, and redundancy across separate locations. Paper is only a point of comparison, and a single server contradicts the redundancy principle."
+  },
+  {
+    "id": "mcm-l-006",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Today we're looking at fresco, the technique behind many of the great wall paintings of Renaissance Italy. The word itself means fresh in Italian, and that's a clue to how it works. In true fresco, the artist applies pigments mixed only with water onto a layer of lime plaster while it's still wet. As the plaster dries, a chemical reaction with the air binds the colour into the wall itself, so the paint becomes part of the surface rather than sitting on top of it. This has a couple of important consequences. First, the painter has to work fast. Only as much plaster is laid as can be painted in one day, and restorers can sometimes still see these daily patches as faint seams in the finished work. Second, corrections are difficult. If you make a mistake, you can't simply paint over it; you have to chip away the plaster and start that section again. Third, not every colour works. Some pigments react badly with lime, so the fresco painter's palette was more restricted than an oil painter's. For certain colours, particularly some expensive blues, artists would wait until the wall was dry and add them afterwards with a binder. That's called painting on dry plaster. The problem is that these dry layers don't bond with the wall, so over the centuries they tend to flake away. That's why, in some old chapels, you'll see figures whose robes have faded to a dull grey while their faces remain vivid. So the very method that made fresco so durable also made it unforgiving."
+    },
+    "question": "According to the speaker, what are features of true fresco?",
+    "options": [
+      {
+        "text": "Work is done in patches finished within a day",
+        "correct": true
+      },
+      {
+        "text": "Errors can easily be hidden under a fresh layer of paint",
+        "correct": false
+      },
+      {
+        "text": "Any pigment can be used with equal success",
+        "correct": false
+      },
+      {
+        "text": "Pigments are mixed with oil to slow the drying",
+        "correct": false
+      },
+      {
+        "text": "The colour becomes chemically bound to the plaster",
+        "correct": true
+      }
+    ],
+    "explanation": "Pigment is bound into the wall as the wet plaster dries, and only a day's worth of plaster is laid at a time. Mistakes must be chipped out rather than painted over, some pigments react with lime, and the pigments are mixed only with water."
+  },
+  {
+    "id": "mcm-l-007",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "I'd like to complicate a picture that most of you will have absorbed at school: the idea that genetic information flows strictly downward, from parent to offspring, producing the neatly branching tree of life. Among bacteria, at least, that model is seriously incomplete, because genes also travel sideways between organisms that are not ancestor and descendant, sometimes between quite distantly related species. This phenomenon, termed horizontal gene transfer, proceeds through three principal mechanisms. In the first, transformation, a bacterium simply absorbs fragments of naked genetic material released into its surroundings, typically by cells that have died and ruptured. In the second, transduction, the vehicle is a virus that infects bacteria: during its assembly, it occasionally packages a portion of its host's genome by mistake and then delivers that material to the next cell it infects. The third, conjugation, involves direct physical contact, with one cell passing a small circular piece of genetic material to a neighbour through a narrow connecting bridge. The practical ramifications are considerable. Most notably, genes conferring resistance to antibiotics can spread through a microbial population, and even across species, far more rapidly than mutation and inheritance alone would permit. A harmless gut bacterium may thus serve as a reservoir from which a dangerous pathogen acquires resistance. The theoretical ramifications are no less significant. If lineages repeatedly exchange genes, reconstructing their evolutionary history becomes extraordinarily difficult, and some biologists now argue that, at the microbial level, a tangled web is a more faithful metaphor than a tree. I should stress, though, that vertical inheritance remains fundamental; horizontal transfer supplements it rather than replacing it."
+    },
+    "question": "Which statements about horizontal gene transfer are supported by the lecture?",
+    "options": [
+      {
+        "text": "Viruses may accidentally carry genes between bacteria",
+        "correct": true
+      },
+      {
+        "text": "It speeds the spread of drug resistance",
+        "correct": true
+      },
+      {
+        "text": "It was first identified in plants and later in bacteria",
+        "correct": false
+      },
+      {
+        "text": "It can link bacteria from quite different species",
+        "correct": true
+      },
+      {
+        "text": "It has largely replaced inheritance from parent cells",
+        "correct": false
+      },
+      {
+        "text": "It makes bacterial ancestry simpler to reconstruct",
+        "correct": false
+      },
+      {
+        "text": "It can only happen when the donor cell is alive",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says transfer occurs between distantly related species, that viruses sometimes package host genes by mistake, and that resistance spreads faster than through mutation and inheritance. Transformation uses material from dead cells, and the speaker says horizontal transfer supplements rather than replaces vertical inheritance."
+  },
+  {
+    "id": "mcm-l-008",
+    "type": "mc-multiple-listening",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today I want to talk about something many of you do every day without thinking: listening to music through headphones. Hearing experts are increasingly concerned about noise-induced hearing loss in young people, so let's look at how it happens and what you can do about it. Inside your inner ear there are thousands of tiny hair cells. They respond to sound vibrations and send signals to the brain. Very loud sounds can damage or destroy these cells, and here's the important part: once they're gone, they don't grow back. That's why this kind of hearing loss is permanent. Now, the risk depends on two things: how loud the sound is and how long you listen to it. A short burst of loud music is less harmful than hours of fairly loud music every day. So it's not only rock concerts that cause problems; your daily journey to work can too. What are the warning signs? After loud listening, some people notice a ringing in their ears, or voices sound muffled for a while. These effects may fade, but they're a signal that your ears have been under stress. So what can you do? First, keep the volume at a moderate level. A simple test is whether you could still hear someone speaking to you at arm's length. Second, take regular breaks to give your ears time to rest. Third, consider headphones that block outside noise. On a noisy train, people often turn their music up to cover the background sound, and blocking that noise means you don't need to. Small habits like these can protect your hearing for life."
+    },
+    "question": "Which pieces of advice does the speaker give to protect your hearing?",
+    "options": [
+      {
+        "text": "Keep the music quiet enough to hear nearby speech",
+        "correct": true
+      },
+      {
+        "text": "Avoid concerts but listen freely while travelling",
+        "correct": false
+      },
+      {
+        "text": "Have your hearing checked by a doctor every year",
+        "correct": false
+      },
+      {
+        "text": "Choose headphones that shut out surrounding noise",
+        "correct": true
+      },
+      {
+        "text": "Use small earbuds rather than larger headphones",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker advises a moderate volume, tested by whether you can hear someone at arm's length, and noise-blocking headphones. Daily commuting is named as a risk too, and hearing checks and earbuds are never mentioned."
+  },
+  {
+    "id": "mcm-l-009",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "This afternoon I'm going to focus on an ecosystem that rarely features in nature documentaries but matters enormously for the climate: peatlands. These are wetlands, such as bogs and fens, where the ground is made up of partly decomposed plant material built up over thousands of years. The key to understanding peat is water. Because these landscapes are permanently waterlogged, there's very little oxygen in the soil, and the microbes that would normally break down dead plants can barely function. So instead of rotting away, the plant matter accumulates, extraordinarily slowly, often at around a millimetre a year. Over millennia, that adds up to a vast store of carbon. Although peatlands occupy only a small fraction of the world's land surface, they're estimated to hold more carbon than all the world's forests combined. Now here's the problem. For centuries, people have drained peatlands to grow crops, to plant commercial forestry, or to cut the peat itself for fuel and garden compost. Once the water table drops, oxygen reaches the peat, decomposition speeds up, and the stored carbon escapes as carbon dioxide. Dried peat is also highly flammable, and peat fires can smoulder underground for months, which makes them notoriously hard to put out. The encouraging news is that restoration is often fairly straightforward in principle. The main step is rewetting: blocking the drainage ditches so that the water table rises again. Bog mosses can then recolonise the surface. That said, a restored bog will take a very long time to rebuild the peat that was lost, so protecting intact sites remains far more valuable than repairing damaged ones."
+    },
+    "question": "According to the speaker, what happens when peatlands are drained?",
+    "options": [
+      {
+        "text": "Bog mosses spread more quickly across the exposed surface",
+        "correct": false
+      },
+      {
+        "text": "Carbon-storing microbes multiply in the soil",
+        "correct": false
+      },
+      {
+        "text": "The ground becomes more likely to catch fire",
+        "correct": true
+      },
+      {
+        "text": "Oxygen enters and plant remains break down faster",
+        "correct": true
+      },
+      {
+        "text": "New peat starts to build up at a faster rate",
+        "correct": false
+      },
+      {
+        "text": "Carbon held in the peat escapes into the air",
+        "correct": true
+      }
+    ],
+    "explanation": "Draining lets oxygen in, which speeds decomposition, releases carbon dioxide and leaves flammable dry peat. Bog mosses return only after rewetting, and drainage destroys peat rather than building it."
+  },
+  {
+    "id": "mcm-l-010",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Most of you will have used satellite navigation on your phone this week, but how many of you know how it actually works? Let's unpack it. Orbiting the Earth there's a network of satellites, each carrying extremely precise atomic clocks. Each satellite continuously broadcasts a signal that says, in effect, this is where I am, and this is the exact time I sent this message. Your receiver picks up these signals and notes when they arrive. Since radio waves travel at the speed of light, the tiny delay tells the receiver how far away each satellite is. With distances to several satellites, it can work out its position, rather like finding where circles overlap on a map. You might expect three satellites to be enough, and geometrically they nearly are. In practice, though, the receiver needs a fourth, because the cheap clock inside your phone is nowhere near as accurate as the satellites' clocks, and the extra signal lets it correct its own timing error. A common misconception is that your phone sends information up to the satellites. It doesn't. The communication is entirely one-way, which is why the system can serve an unlimited number of users at once. So why is your location sometimes wrong? One reason is the atmosphere, which slows the signals slightly as they pass through it. Another, especially in city centres, is that signals bounce off tall buildings before reaching you, so they appear to have travelled further than they really have. Engineers apply various corrections to reduce these errors, and remarkably, the clocks even have to be adjusted for effects predicted by Einstein's theory of relativity."
+    },
+    "question": "Which reasons does the speaker give for errors in satellite positioning?",
+    "options": [
+      {
+        "text": "Interference from nearby mobile phone masts",
+        "correct": false
+      },
+      {
+        "text": "Phones failing to transmit their location upward",
+        "correct": false
+      },
+      {
+        "text": "Too many users connected at the same time",
+        "correct": false
+      },
+      {
+        "text": "Delays as signals cross the atmosphere",
+        "correct": true
+      },
+      {
+        "text": "Signals reflecting off buildings on the way",
+        "correct": true
+      },
+      {
+        "text": "Satellite clocks drifting by several minutes",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker blames the atmosphere slowing signals and signals bouncing off tall buildings. The system is one-way and serves unlimited users, so neither overload nor phones transmitting is a cause."
+  },
+  {
+    "id": "mcm-l-011",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Today's lecture concerns a problem that occupied musicians and theorists for several centuries and that, I'd argue, remains audible in virtually every piano you'll encounter: the problem of temperament. It arises from an awkward mathematical fact. The intervals that sound most consonant to our ears correspond to simple ratios between frequencies; an octave is two to one, a perfect fifth three to two. Yet if you stack twelve pure fifths, you overshoot seven octaves by a small but perceptible amount. In other words, it's arithmetically impossible to tune a keyboard so that every interval in every key is perfectly pure. Something has to give. Earlier tuning systems resolved this by privileging certain keys. In so-called meantone tuning, the commonly used keys sounded exceptionally sweet, but remote keys contained intervals so harshly out of tune that musicians nicknamed one of them the wolf, and composers largely avoided them. Later, various well temperaments distributed the discrepancy unevenly, so that every key became usable while each retained a slightly distinctive colour. Many musicians of the period believed that keys possessed individual emotional characters, and these subtle tuning differences may partly explain why. Equal temperament, which eventually prevailed, takes the most democratic route: it divides the octave into twelve identical semitones, spreading the error uniformly. The gain is complete freedom to modulate between keys. The cost, which many listeners never consciously notice, is that no interval apart from the octave is perfectly pure. Some performers of early music therefore deliberately revert to historical tunings, contending that the older systems reveal harmonic tensions the composers actually intended."
+    },
+    "question": "Which statements about equal temperament are made by the speaker?",
+    "options": [
+      {
+        "text": "It makes every interval except the octave slightly impure",
+        "correct": true
+      },
+      {
+        "text": "It makes remote keys sweeter than common ones",
+        "correct": false
+      },
+      {
+        "text": "It confines the whole tuning error to a single harsh interval",
+        "correct": false
+      },
+      {
+        "text": "Most listeners find its impurities obvious at once",
+        "correct": false
+      },
+      {
+        "text": "It leaves composers free to move between any keys",
+        "correct": true
+      },
+      {
+        "text": "It gives each key its own emotional colouring",
+        "correct": false
+      }
+    ],
+    "explanation": "Equal temperament spreads the error evenly, allowing free modulation at the cost of every interval but the octave being impure. Distinctive key colours belong to the well temperaments, and concentrating the error in one wolf interval describes meantone."
+  },
+  {
+    "id": "mcm-l-012",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today we'll tackle a question that children ask and adults often can't answer: why is the sky blue? One popular explanation is that the sky reflects the colour of the oceans. That's simply not true; the sky is just as blue over deserts. The real answer involves the way sunlight interacts with the air. Sunlight looks white, but it's actually a mixture of all the colours of the rainbow, each with a different wavelength. Red light has the longest wavelength and violet the shortest. When sunlight enters the atmosphere, it meets the gas molecules that make up the air, mainly nitrogen and oxygen. These molecules are much smaller than the wavelength of visible light, and they scatter shorter wavelengths far more strongly than longer ones. So blue light gets bounced around the sky in every direction, and wherever you look, some of it reaches your eyes. Now, a sharp student usually asks: if shorter wavelengths scatter most, why isn't the sky violet? There are a few reasons. To start with, the sun gives out less violet light than blue in the first place. In addition, some violet light is absorbed high up in the atmosphere. And finally, our eyes are simply more sensitive to blue than to violet, so the mixture we perceive looks blue. The same principle explains red sunsets. When the sun is low, its light passes through much more air before reaching us, so most of the blue has been scattered away, leaving the reds and oranges. Clouds, by contrast, look white because water droplets are large enough to scatter all colours roughly equally."
+    },
+    "question": "According to the speaker, why does the sky not look violet?",
+    "options": [
+      {
+        "text": "Sunlight contains less violet than blue",
+        "correct": true
+      },
+      {
+        "text": "Oceans reflect mainly blue light upward",
+        "correct": false
+      },
+      {
+        "text": "Human eyes respond more weakly to violet",
+        "correct": true
+      },
+      {
+        "text": "Violet has a longer wavelength than blue",
+        "correct": false
+      },
+      {
+        "text": "Some violet is absorbed high in the atmosphere",
+        "correct": true
+      },
+      {
+        "text": "Water droplets in clouds filter out most of the violet",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker gives three reasons: the sun emits less violet, some is absorbed high up, and our eyes are more sensitive to blue. Violet actually has the shortest wavelength, and the ocean explanation is dismissed as a myth."
+  },
+  {
+    "id": "mcm-l-013",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "In this part of the lecture I want to examine the so-called hygiene hypothesis, and in particular how it has been revised, because the popular version circulating in the media is, frankly, rather misleading. The original proposal, put forward in the late twentieth century, sought to account for a puzzling epidemiological pattern: the marked rise in allergic conditions such as hay fever and asthma across industrialised societies. Its central claim was that children in smaller families, experiencing fewer infections from siblings, were more susceptible to allergy, presumably because their immune systems had received insufficient stimulation. Subsequent research, however, has shifted the emphasis considerably. The current consensus, sometimes labelled the old friends hypothesis, holds that what matters is not exposure to disease-causing infections as such, but sustained contact with a diverse range of largely harmless microorganisms with which humans co-evolved: those found in soil, on livestock and in the human gut. Consistent with this, several studies have reported that children raised on traditional farms, in close proximity to animals, exhibit notably lower rates of allergy than their urban counterparts. Crucially, this reframing carries a practical implication that is frequently overlooked. It does not imply that we should abandon handwashing or tolerate dirty kitchens. Targeted hygiene, such as washing hands before preparing food, protects against genuinely dangerous pathogens and appears to have little bearing on the microbial diversity that seems protective. The more plausible culprits are broader changes in modern life: urbanisation, reduced time outdoors, dietary shifts and, potentially, the overuse of antibiotics in early childhood. The term hygiene hypothesis itself is therefore increasingly regarded as a misnomer."
+    },
+    "question": "According to the speaker, what does the revised version of the hypothesis suggest?",
+    "options": [
+      {
+        "text": "Contact with many harmless microbes may prevent allergy",
+        "correct": true
+      },
+      {
+        "text": "Allergies are mainly inherited rather than environmental",
+        "correct": false
+      },
+      {
+        "text": "Handwashing barely affects the helpful microbial exposure",
+        "correct": true
+      },
+      {
+        "text": "Large urban families show the lowest allergy rates",
+        "correct": false
+      },
+      {
+        "text": "Clean kitchens are a major cause of rising allergy rates",
+        "correct": false
+      },
+      {
+        "text": "Children should be deliberately exposed to common infections",
+        "correct": false
+      }
+    ],
+    "explanation": "The revised view stresses diverse contact with harmless co-evolved microbes and says targeted hygiene has little bearing on that protective diversity. It explicitly rejects infection itself as the key factor and says it does not justify tolerating dirty kitchens."
+  },
+  {
+    "id": "mcm-l-014",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Let's turn now to coral reefs, and specifically to the phenomenon of bleaching, which you've probably seen in photographs of ghostly white reefs. To understand bleaching, you first need to know that a coral isn't a single organism in the usual sense. The coral animal is a tiny creature related to jellyfish, and inside its tissues live microscopic algae. This is a partnership that benefits both sides. The algae get shelter and access to sunlight, and in return they photosynthesise and pass most of the sugars they produce to the coral, supplying the bulk of its energy. They also give corals much of their colour. When the water becomes unusually warm for an extended period, this relationship breaks down. The stressed coral expels the algae, and without them its tissue becomes almost transparent, so we see the white limestone skeleton underneath. That's bleaching. Now, a common misunderstanding is that a bleached coral is dead. It isn't, at least not immediately. It's more accurate to say it's starving. If temperatures fall back to normal within a few weeks, the coral can take up algae again and gradually recover. If the heat persists, though, it may die, and the reef can then be overgrown by seaweed. The real concern for scientists is frequency. Reefs need years to recover fully from a severe bleaching event, and as ocean heatwaves become more common, the gaps between events are getting shorter. A reef that is hit again before it has recovered becomes weaker each time. Other pressures, such as pollution from farmland and overfishing, make recovery harder still."
+    },
+    "question": "What does the speaker say about bleached corals?",
+    "options": [
+      {
+        "text": "Their white colour comes from sediment settling on them",
+        "correct": false
+      },
+      {
+        "text": "They are killed immediately by the rise in temperature",
+        "correct": false
+      },
+      {
+        "text": "They have lost the algae that normally live inside them",
+        "correct": true
+      },
+      {
+        "text": "They grow faster to make up for the lost energy",
+        "correct": false
+      },
+      {
+        "text": "They bounce back more quickly after repeated events",
+        "correct": false
+      },
+      {
+        "text": "They can recover if the water cools again quickly",
+        "correct": true
+      }
+    ],
+    "explanation": "Bleaching happens when stressed corals expel their algae, and corals can take algae back if temperatures return to normal within weeks. The speaker stresses that bleached corals are not immediately dead, and repeated events weaken reefs rather than speeding recovery."
+  },
+  {
+    "id": "mcm-l-015",
+    "type": "mc-multiple-listening",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Today I'd like to give you some practical advice on keeping your online accounts secure, starting with passwords. For years, people were told to create short passwords full of strange symbols and numbers, and to change them every month. Security experts now think this advice was not very helpful. Passwords like that are hard to remember, so people write them down or make only tiny changes each time. What matters most is length. A long passphrase made of four or five random, unrelated words is much harder for a computer to guess than a short, complicated password, and it's easier for you to remember. The second rule is never to reuse the same password on different websites. Here's why. When a website is hacked, criminals often steal lists of email addresses and passwords. They then try those same details on banks, shopping sites and email services. If you've used one password everywhere, one leak can open all your accounts. Of course, remembering dozens of different passphrases is difficult, which is why many people use a password manager. This is a program that stores your passwords safely, so you only need to remember one strong master password. Finally, switch on two-step verification wherever you can. This means that, as well as your password, you need a second proof of identity, such as a code sent to your phone. Even if someone steals your password, they still can't get in without that code. None of these steps take long, and together they make you a much harder target."
+    },
+    "question": "Which pieces of advice does the speaker give?",
+    "options": [
+      {
+        "text": "Avoid storing passwords in any program",
+        "correct": false
+      },
+      {
+        "text": "Use a long phrase of unrelated words",
+        "correct": true
+      },
+      {
+        "text": "Have a different password for every site",
+        "correct": true
+      },
+      {
+        "text": "Keep a written list of your passwords",
+        "correct": false
+      },
+      {
+        "text": "Turn on a second check when logging in",
+        "correct": true
+      },
+      {
+        "text": "Change all your passwords every month",
+        "correct": false
+      },
+      {
+        "text": "Fill short passwords with unusual symbols",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker recommends long passphrases, never reusing passwords and two-step verification. Monthly changes and short symbol-filled passwords are described as outdated advice, and password managers are recommended, not discouraged."
+  },
+  {
+    "id": "mcm-l-016",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today we're looking at film editing, which many people consider the one art form unique to cinema. Painting, acting and storytelling all existed before film, but the cut did not. About a century ago, a group of Russian filmmakers carried out a famous experiment. They took a single shot of an actor's face with a completely neutral expression and joined it to different images: a bowl of soup, a child lying in a coffin, and a woman resting on a sofa. Audiences who watched these sequences praised the actor's performance. They said he looked hungry when he gazed at the soup, grief-stricken at the coffin, and full of desire when he looked at the woman. Yet it was exactly the same piece of film each time. The lesson was that meaning in cinema doesn't come only from what's inside each shot; it comes from how shots are placed side by side. The viewer actively builds the connections. Hollywood took this insight in a particular direction, which we call continuity editing. The aim here is for cuts to be almost invisible, so that the audience follows the story without noticing the editing at all. Editors achieve this with conventions such as cutting in the middle of a movement, so the action seems to flow smoothly, and keeping the camera on one side of the characters during a conversation, so that their positions on screen don't suddenly swap. Other filmmakers, by contrast, wanted cuts to be noticed, using sudden jumps to shock the audience or make it think. So editing can either hide itself or announce itself, depending on the film's purpose."
+    },
+    "question": "According to the speaker, how do editors make cuts unnoticeable in continuity editing?",
+    "options": [
+      {
+        "text": "Inserting abrupt jumps between scenes",
+        "correct": false
+      },
+      {
+        "text": "Keeping characters' screen positions stable",
+        "correct": true
+      },
+      {
+        "text": "Holding every shot for as long as possible",
+        "correct": false
+      },
+      {
+        "text": "Pairing a blank face with contrasting images",
+        "correct": false
+      },
+      {
+        "text": "Cutting while a character is mid-action",
+        "correct": true
+      }
+    ],
+    "explanation": "Continuity editors cut in the middle of a movement and keep the camera on one side of a conversation so screen positions do not swap. Sudden jumps belong to filmmakers who want cuts noticed, and the neutral face comes from the earlier experiment."
+  },
+  {
+    "id": "mcm-l-017",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "I want to devote the remainder of today's session to what has come to be called the replication crisis: the discovery, across several disciplines, that a disconcertingly large proportion of published findings could not be reproduced when independent teams repeated the original studies. It's worth emphasising at the outset that this doesn't imply widespread fraud. Deliberate fabrication does occur, but it accounts for only a small fraction of the problem. The more pervasive causes are structural. Consider, first, publication bias. Journals have historically favoured striking, positive results, while studies finding no effect languished unpublished. Consequently, the literature systematically overrepresents chance findings that happened to cross the threshold of statistical significance. Second, many studies relied on samples far too small to detect the effects they claimed, which paradoxically makes any significant result more likely to be a fluke and more likely to exaggerate the true effect. Third, researchers often enjoyed considerable latitude in how they analysed their data: which participants to exclude, which variables to control for, when to stop collecting. Exploiting that flexibility, frequently without any conscious intent to deceive, can manufacture apparently significant results from noise. What remedies have been proposed? Perhaps the most influential is preregistration, whereby researchers publicly specify their hypotheses and analysis plan before collecting any data, thereby constraining that interpretive latitude. Some journals have gone further, agreeing to publish a study on the strength of its design, irrespective of the eventual outcome. Others now require authors to deposit their raw data and code so that analyses can be independently scrutinised. And replication itself, once regarded as unglamorous and unoriginal, is gradually gaining professional recognition. Whether these reforms suffice remains, appropriately enough, an empirical question."
+    },
+    "question": "Which of the following does the speaker identify as causes of the replication crisis?",
+    "options": [
+      {
+        "text": "Strict rules on sharing raw data and code",
+        "correct": false
+      },
+      {
+        "text": "Freedom in deciding how to analyse data",
+        "correct": true
+      },
+      {
+        "text": "Journals' preference for positive results",
+        "correct": true
+      },
+      {
+        "text": "Too much effort spent repeating old work",
+        "correct": false
+      },
+      {
+        "text": "Widespread deliberate invention of data",
+        "correct": false
+      },
+      {
+        "text": "Studies with too few participants",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker names publication bias, small samples and analytical flexibility as the structural causes. Fraud is said to explain only a small fraction, and data sharing is presented as a remedy, not a cause."
+  },
+  {
+    "id": "mcm-l-018",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Today's topic is herd immunity, sometimes called community protection. The idea is fairly simple. An infectious disease spreads because each infected person passes it on to others. If enough people in a population are immune, either through vaccination or previous infection, the virus or bacterium keeps running into people it can't infect, and chains of transmission break down. The disease then struggles to spread, even among people who aren't immune themselves. Why does this matter? Because some people can't be protected directly. Newborn babies are too young for certain vaccines, and people whose immune systems are weakened by illness or medical treatment may not respond well to them. These groups depend on the immunity of those around them. Now, an important point is that there's no single magic number. The proportion of people who need to be immune depends largely on how contagious the disease is. For an extremely infectious illness like measles, where one case can infect many others, the threshold is very high, well above nine in ten people. For less contagious diseases, it's considerably lower. Another complication is that immunity doesn't always last. Protection from some vaccines fades over time, which is one reason booster doses are recommended. And not all vaccines are equally good at stopping transmission; some mainly prevent severe illness rather than infection itself. Finally, averages can be misleading. A country may have high vaccination rates overall, yet individual schools or neighbourhoods with low coverage can still experience outbreaks. So herd immunity has to be maintained locally, not just nationally."
+    },
+    "question": "Which statements about herd immunity are made by the speaker?",
+    "options": [
+      {
+        "text": "The required level varies with how contagious a disease is",
+        "correct": true
+      },
+      {
+        "text": "It can only be achieved through vaccines, not past infection",
+        "correct": false
+      },
+      {
+        "text": "Local outbreaks remain possible despite high national rates",
+        "correct": true
+      },
+      {
+        "text": "It is reached once half of a population is immune",
+        "correct": false
+      },
+      {
+        "text": "Vaccine protection is lifelong once it is gained",
+        "correct": false
+      },
+      {
+        "text": "Newborn babies are its main source of protection",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says the threshold depends on contagiousness and that local pockets of low coverage can still see outbreaks. Immunity can come from infection as well as vaccines, and some vaccine protection fades, hence boosters."
+  },
+  {
+    "id": "mcm-l-019",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let me now introduce a concept that underpins much of the contemporary debate about rewilding: the trophic cascade. The term describes a chain of indirect effects that propagates downward through a food web when a top predator is removed or restored. The canonical illustration runs roughly as follows. Eliminate large predators from an ecosystem, and populations of grazing animals, such as deer, expand largely unchecked. Intensified browsing then suppresses the regeneration of young trees and shrubs along riverbanks, which in turn destabilises the banks themselves, alters stream channels and diminishes habitat for birds and other species. Reintroduce the predator, the argument goes, and the sequence reverses. Proponents contend that the predator's influence operates not merely through killing prey but through altering its behaviour: grazers that perceive a risk of attack avoid lingering in exposed areas, a phenomenon evocatively termed the landscape of fear. I should caution you, however, that the more dramatic versions of this narrative have attracted considerable scepticism. Ecosystems are rarely governed by a single species, and critics point out that vegetation recovery attributed to predators frequently coincided with other changes: shifts in climate, increased hunting by humans, or the return of competing herbivores. Disentangling these factors without controlled experiments is notoriously difficult. Moreover, some studies have found that once a landscape has been sufficiently degraded, reintroducing predators alone does not restore it, because the physical conditions themselves have changed. None of this invalidates the concept of trophic cascades, which is well supported in many systems. It does suggest, though, that predator reintroduction should be regarded as one contributing factor rather than a panacea."
+    },
+    "question": "What reasons does the speaker give for doubting the more dramatic accounts of trophic cascades?",
+    "options": [
+      {
+        "text": "Causes are hard to untangle without controlled trials",
+        "correct": true
+      },
+      {
+        "text": "Very degraded land may not respond to predators alone",
+        "correct": true
+      },
+      {
+        "text": "Plant recovery often coincided with other changes",
+        "correct": true
+      },
+      {
+        "text": "Reintroducing predators has been banned in most regions",
+        "correct": false
+      },
+      {
+        "text": "Predators were shown to have no effect on grazing behaviour",
+        "correct": false
+      },
+      {
+        "text": "Deer numbers tend to fall naturally without any predators",
+        "correct": false
+      }
+    ],
+    "explanation": "Critics note that recovery coincided with climate, hunting and herbivore changes, that these factors are hard to disentangle without controlled experiments, and that degraded landscapes may not respond to predators alone. The speaker never claims predators fail to affect behaviour or that deer decline without them."
+  },
+  {
+    "id": "mcm-l-020",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today's session is about something that frustrates almost everyone who owns a smartphone or laptop: why do rechargeable batteries gradually hold less charge? Most portable devices use lithium-ion batteries. When you charge one, lithium ions move from one side of the battery to the other, and when you use the device, they move back. Ideally that could go on indefinitely, but each cycle causes small, irreversible chemical changes. Some of the lithium gets trapped in unwanted side reactions and can no longer carry charge, so capacity slowly fades. Now, there are several factors that speed this process up. The first and probably most important is heat. High temperatures accelerate those side reactions, so leaving your phone on a sunny car dashboard is genuinely harmful. The second factor is spending a long time at the extremes, either completely full or completely empty. Batteries are under the most stress at those points, which is why some devices now offer a setting that stops charging slightly before it's full. Third, very fast charging can contribute, mainly because it generates extra heat. What about cold? This is a common source of confusion. In cold weather, a battery may drain quickly or the phone may shut down unexpectedly, but that effect is largely temporary; once the battery warms up, performance returns. You may also have heard that you should let a battery run completely flat before recharging it. That advice applied to some older battery types, but for lithium-ion batteries it's counterproductive. Frequent partial top-ups are actually gentler. So if you want your battery to last, keep it cool and avoid the extremes."
+    },
+    "question": "According to the speaker, which factors speed up the permanent wear of a battery?",
+    "options": [
+      {
+        "text": "Leaving the device switched off for weeks",
+        "correct": false
+      },
+      {
+        "text": "Long periods at full or zero charge",
+        "correct": true
+      },
+      {
+        "text": "Using the device in freezing weather",
+        "correct": false
+      },
+      {
+        "text": "Exposure to high temperatures",
+        "correct": true
+      },
+      {
+        "text": "Topping up before the battery is empty",
+        "correct": false
+      },
+      {
+        "text": "Charging at a very rapid rate",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker names heat, long periods at the full or empty extremes, and fast charging, which adds heat. Cold causes only temporary loss of performance, and frequent partial top-ups are described as gentler."
+  },
+  {
+    "id": "mcm-l-021",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "In this lecture I want to consider how the Gothic cathedral, which emerged in northern France in the twelfth century, represents not merely a stylistic departure from its Romanesque predecessors but a genuine structural revolution. Romanesque churches relied predominantly on massive walls and rounded arches to support heavy stone vaults. The difficulty with a rounded arch is that it exerts considerable outward thrust, which must be counteracted by sheer mass; consequently, walls were thick, windows were necessarily small, and interiors tended to be rather dim. Gothic builders combined three innovations that, taken together, transformed these constraints. The pointed arch channels the load more steeply downward, reducing lateral thrust, and, because its height isn't dictated by its width, it afforded far greater flexibility in design. The ribbed vault concentrated the weight of the ceiling onto a handful of specific points rather than distributing it along the entire length of the wall. And the flying buttress, an external arm of masonry, transmitted the remaining outward pressure away from the building to supports standing outside it. The cumulative consequence was that the wall ceased to be primarily load-bearing. It could be pierced, thinned and, in the most ambitious examples, largely replaced by expanses of stained glass. It would be a mistake, though, to interpret all this in purely engineering terms. Theological writing of the period frequently associated light with the divine, and the luminous, coloured interior was intended to evoke a heavenly realm. Ambition occasionally outstripped technical understanding, moreover: several cathedrals suffered partial collapses when builders pushed vault heights beyond what their structures could sustain."
+    },
+    "question": "According to the speaker, which statements about Gothic cathedrals are accurate?",
+    "options": [
+      {
+        "text": "Their pointed arches push less weight sideways",
+        "correct": true
+      },
+      {
+        "text": "Their design was driven by engineering concerns alone",
+        "correct": false
+      },
+      {
+        "text": "Their walls no longer had to carry most of the load",
+        "correct": true
+      },
+      {
+        "text": "Their thick walls kept the interiors rather dim",
+        "correct": false
+      },
+      {
+        "text": "Their flying buttresses stood inside the nave",
+        "correct": false
+      },
+      {
+        "text": "The style first appeared in southern Italy",
+        "correct": false
+      }
+    ],
+    "explanation": "Pointed arches reduce lateral thrust, and with ribbed vaults and flying buttresses the wall ceased to be mainly load-bearing. Thick walls and dim interiors describe Romanesque churches, and the speaker stresses theological as well as engineering motives."
+  }
+]

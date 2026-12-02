@@ -1,0 +1,743 @@
+[
+  {
+    "id": "mcm-l-022",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Good morning. Today I want to look at a policy that economists have recommended for decades but that politicians have often been reluctant to adopt: charging drivers to enter a crowded city centre at busy times. The underlying idea is simple. When a road is free to use, each driver considers only their own time and fuel. What they ignore is the delay they impose on everyone else by adding one more car to the queue. Economists call this an external cost, and a charge is a way of making drivers take it into account. So what happens when cities actually introduce such a scheme? Well, the first and most visible effect is usually a drop in traffic, and journeys become faster and more predictable, which matters a great deal to delivery firms and bus operators. Second, the revenue can be ploughed back into public transport, so people who give up driving have a better alternative. Third, and this is often overlooked, air quality in the charging zone tends to improve. Now, I don't want to give you a one-sided picture. Critics point out that a flat charge weighs more heavily on low-income drivers than on wealthy ones, and shopkeepers frequently fear that customers will stay away. Interestingly, though, in several cities that predicted collapse in retail trade simply didn't materialise. What also surprises students is that public opinion often shifts after introduction. Schemes that were deeply unpopular beforehand frequently become accepted once residents experience the quieter streets. So the lesson may be that the hardest part is political, not economic."
+    },
+    "question": "According to the lecturer, which of the following are benefits of congestion charging?",
+    "options": [
+      {
+        "text": "Quicker and more dependable journeys",
+        "correct": true
+      },
+      {
+        "text": "Lower fuel prices for remaining motorists",
+        "correct": false
+      },
+      {
+        "text": "Income to improve buses and trains",
+        "correct": true
+      },
+      {
+        "text": "An equal cost burden on rich and poor",
+        "correct": false
+      },
+      {
+        "text": "Cleaner air within the charged area",
+        "correct": true
+      },
+      {
+        "text": "A clear rise in city-centre shop sales",
+        "correct": false
+      },
+      {
+        "text": "Reduced spending on road maintenance",
+        "correct": false
+      }
+    ],
+    "explanation": "The lecturer lists faster, more predictable journeys, revenue ploughed back into public transport, and better air quality in the zone. The charge is said to weigh more heavily on low-income drivers, and the retail point is only that a predicted collapse did not happen, not that sales rose."
+  },
+  {
+    "id": "mcm-l-023",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Let's turn now to a question that comes up whenever prices start rising quickly: who actually loses from inflation, and who, perhaps surprisingly, gains? The textbook answer begins with the distinction between expected and unexpected inflation. If everyone anticipates that prices will rise by a certain amount, lenders build that into their interest rates, wage contracts adjust, and the damage is fairly limited. It's the unexpected inflation that redistributes wealth. So, first, consider borrowers with fixed-rate loans. If you took out a mortgage at a fixed rate and inflation then jumps, the real value of what you owe shrinks. You're repaying with money that buys less than it did. In that sense, borrowers tend to benefit, and, by the same logic, so do governments with large debts. On the other side, savers holding cash lose out, because the purchasing power of their deposits erodes, particularly if the interest they receive fails to keep pace with prices. People on fixed incomes are also vulnerable. Think of a pension that isn't linked to prices: every year it buys a little less. Now, what about workers? This is more ambiguous than many people assume. Wages often do rise during inflationary periods, but they typically lag behind prices, so in the short run real pay usually falls. Over a longer period, it depends very much on bargaining power. Finally, there are less obvious costs. Firms have to update price lists more often, and uncertainty makes long-term planning harder, which can discourage investment."
+    },
+    "question": "According to the speaker, which groups tend to gain from unexpected inflation?",
+    "options": [
+      {
+        "text": "People keeping their savings in cash",
+        "correct": false
+      },
+      {
+        "text": "Households with fixed-rate home loans",
+        "correct": true
+      },
+      {
+        "text": "Retirees on pensions not tied to prices",
+        "correct": false
+      },
+      {
+        "text": "Employees, as wages rise ahead of prices",
+        "correct": false
+      },
+      {
+        "text": "States carrying a heavy burden of debt",
+        "correct": true
+      },
+      {
+        "text": "Businesses that revise their price lists",
+        "correct": false
+      }
+    ],
+    "explanation": "Borrowers on fixed-rate mortgages and heavily indebted governments benefit because the real value of their debts shrinks. Wages are said to lag behind prices, so workers usually lose in the short run, and savers and fixed-income pensioners lose out."
+  },
+  {
+    "id": "mcm-l-024",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "I'd like to unpack a principle that is arguably the most counterintuitive idea in the whole of introductory economics, namely comparative advantage. It was formulated in the early nineteenth century by the political economist David Ricardo, and its central claim is this: two parties can both gain from trade even when one of them is better at producing everything. Now, that sounds paradoxical, so let me illustrate it with a deliberately stylised example. Imagine a skilled lawyer who also happens to type faster than any assistant she could hire. Should she do her own typing? Intuition says yes; she's more proficient. But every hour she spends typing is an hour not spent on legal work, which is far more lucrative. What matters, then, is not absolute proficiency but opportunity cost, that is, what you forgo by choosing one activity over another. The assistant is relatively less disadvantaged at typing, so specialisation lets both of them end up better off. Scaled up to nations, the argument suggests that countries should concentrate on goods they produce at the lowest opportunity cost and exchange the rest. I should stress, however, that the model rests on simplifying assumptions. It presupposes, for instance, that workers can move costlessly between industries, which, as any community that has lost a factory will tell you, is rarely the case. Gains at the national level can therefore coexist with concentrated, painful losses for particular regions. Nor does the theory say anything about how the gains are distributed. Those caveats don't invalidate the principle, but they explain why free trade remains politically contested."
+    },
+    "question": "Which points does the speaker make about the theory of comparative advantage?",
+    "options": [
+      {
+        "text": "It shows that trade benefits all regions equally",
+        "correct": false
+      },
+      {
+        "text": "It turns on what is given up, not on raw skill",
+        "correct": true
+      },
+      {
+        "text": "It was first set out in the late twentieth century",
+        "correct": false
+      },
+      {
+        "text": "It takes for granted that labour moves freely",
+        "correct": true
+      },
+      {
+        "text": "It explains how the gains are divided among citizens",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says what matters is opportunity cost rather than absolute proficiency, and that the model presupposes workers can move costlessly between industries. National gains can coexist with painful regional losses, and the theory is said to say nothing about distribution."
+  },
+  {
+    "id": "mcm-l-025",
+    "type": "mc-multiple-listening",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Have you ever wondered why so many prices end in ninety-nine? Today we'll look at what researchers call charm pricing, and when it seems to work. The basic idea is that we read numbers from left to right, and we pay most attention to the first digit. So a price of four dollars ninety-nine feels closer to four dollars than to five, even though the difference is just one cent. Some studies in shops have found that items priced this way sell more than the same items with round prices. But it's not only about the first digit. Prices ending in nine also send a message. Many shoppers have learned to link them with discounts and good value, so a price like this can make a product seem cheaper than it really is. That's why you see them so often in supermarkets and sales. However, there's an interesting exception. For luxury goods, round numbers are often more effective. A watch that costs exactly three thousand dollars sounds confident and high quality, while one at two thousand nine hundred and ninety-nine might suggest a bargain, which is not the image a luxury brand wants. Round prices also seem to be easier for our brains to process, and some research suggests that people prefer them when they are buying something for emotional reasons rather than practical ones. So the lesson for businesses is that there's no single best price ending. It depends on the product and on how the seller wants customers to feel."
+    },
+    "question": "What does the speaker say about round prices?",
+    "options": [
+      {
+        "text": "They suit expensive, high-status products",
+        "correct": true
+      },
+      {
+        "text": "They usually signal a discount or sale",
+        "correct": false
+      },
+      {
+        "text": "They are easier for people to process",
+        "correct": true
+      },
+      {
+        "text": "They are most common in supermarkets",
+        "correct": false
+      },
+      {
+        "text": "They fit purchases made for emotional reasons",
+        "correct": true
+      },
+      {
+        "text": "They are mostly used by small independent shops",
+        "correct": false
+      }
+    ],
+    "explanation": "Round prices are said to work better for luxury goods, to be easier to process, and to be preferred for emotional purchases. It is prices ending in nine, not round prices, that shoppers link with discounts and that appear so often in supermarkets."
+  },
+  {
+    "id": "mcm-l-026",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "In today's session we're going to consider the consequences of movable-type printing, which spread across Europe after it was developed in the German city of Mainz in the mid fifteenth century. It's tempting to think of the printing press as an instant revolution, but historians increasingly stress that its effects unfolded gradually and sometimes in unexpected directions. Let's begin with cost. Before printing, books were copied by hand, often in monasteries, and a single volume could take months to produce. Printing didn't make books cheap overnight, but it reduced the price considerably and, crucially, it made identical copies possible. That point about identical copies is underappreciated. When scholars in different cities could refer to exactly the same page of exactly the same text, they could compare observations, correct errors in later editions and build on one another's work more reliably. Some historians argue this standardisation was at least as important as the increase in volume. The second major consequence was linguistic. Printers wanted to sell to as many readers as possible, so they increasingly published in local languages rather than Latin, and in doing so they helped to fix spelling and grammar in forms that became national standards. What I'd caution against is the assumption that literacy rose immediately. In most regions it climbed slowly over the following centuries, and for a long time many people encountered printed material by hearing it read aloud. Similarly, hand-copied manuscripts did not disappear; they continued to be produced for decades alongside printed books."
+    },
+    "question": "According to the lecturer, which of the following were consequences of printing?",
+    "options": [
+      {
+        "text": "A rapid rise in literacy across Europe",
+        "correct": false
+      },
+      {
+        "text": "The swift end of hand-copied manuscripts",
+        "correct": false
+      },
+      {
+        "text": "Scholars sharing uniform versions of texts",
+        "correct": true
+      },
+      {
+        "text": "Wider use of Latin in published works",
+        "correct": false
+      },
+      {
+        "text": "Books becoming cheap almost immediately",
+        "correct": false
+      },
+      {
+        "text": "More settled spelling in local languages",
+        "correct": true
+      },
+      {
+        "text": "Monasteries gaining control of the book trade",
+        "correct": false
+      }
+    ],
+    "explanation": "The lecturer stresses that identical copies let scholars work from exactly the same text, and that printing in local languages helped fix spelling and grammar. Literacy is said to have risen slowly, manuscripts continued for decades, and printers moved away from Latin."
+  },
+  {
+    "id": "mcm-l-027",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Right, let's move on to the network of overland and maritime routes that historians, rather misleadingly, call the Silk Road. I say misleadingly for two reasons. First, it was never a single road but a shifting web of paths linking China, Central Asia, Persia, India and the Mediterranean. And second, silk was only one of a huge range of goods that moved along it. Spices, horses, glassware, paper and precious metals all travelled these routes. Another misconception is that merchants carried goods from one end to the other. In reality, very few individuals made the entire journey. Goods typically passed through many hands, being traded at oasis towns and market cities along the way, with each intermediary adding a margin to the price. That's one reason why luxury items were so expensive by the time they reached their final destination. But I want to emphasise that the most lasting exchanges were not material at all. Religions travelled with merchants and pilgrims; Buddhism, for instance, spread from India into China partly along these routes. Technologies moved too. Papermaking, which originated in China, gradually spread westward into the Islamic world and eventually to Europe. Ideas in mathematics, astronomy and medicine were translated and debated in cities along the network. And, less happily, diseases also travelled. Many historians believe the plague that devastated Europe in the fourteenth century reached the Mediterranean via trade routes from Central Asia. So when we talk about the Silk Road, we're really talking about a channel for cultural and biological exchange as much as commerce."
+    },
+    "question": "According to the lecturer, which of the following spread along the Silk Road?",
+    "options": [
+      {
+        "text": "The technique of manufacturing paper",
+        "correct": true
+      },
+      {
+        "text": "Silk on its own, with few other goods",
+        "correct": false
+      },
+      {
+        "text": "The teachings of the Buddhist faith",
+        "correct": true
+      },
+      {
+        "text": "A deadly disease epidemic",
+        "correct": true
+      },
+      {
+        "text": "Maize and potatoes brought from the Americas",
+        "correct": false
+      },
+      {
+        "text": "Cattle driven westward for slaughter",
+        "correct": false
+      }
+    ],
+    "explanation": "The lecturer says papermaking spread westward from China, Buddhism spread from India into China, and the fourteenth-century plague probably reached the Mediterranean along these routes. Silk is described as only one of many goods traded, and cattle and American crops are never mentioned."
+  },
+  {
+    "id": "mcm-l-028",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "This afternoon I want to examine the craft guilds of medieval European towns, institutions that historians have evaluated in strikingly divergent ways. At their most basic, guilds were associations of masters practising the same trade, whether weaving, baking or metalworking, and they wielded considerable authority over urban economic life. Let me first outline what they did. Guilds regulated entry into a trade through a structured progression: a young person would serve as an apprentice for several years, then work for wages as a journeyman, and only later, often after producing a so-called masterpiece judged by existing members, be admitted as a master. Guilds also set standards for the quality of goods and, in many towns, fixed prices or limited the number of workshops. Beyond economics, they performed social functions, supporting members' widows, funding funerals and sponsoring religious festivals. Now, the interpretive controversy. An older, rather benign view held that guilds safeguarded quality and transmitted skills efficiently in an era without formal schooling. More sceptical scholars counter that their primary function was to restrict competition and protect incumbents' incomes, that admission frequently favoured masters' sons, and that guilds were often hostile to innovations threatening established methods. The weight of recent research, I'd suggest, leans towards a nuanced position: the training role was genuine, but so was the rent-seeking, and the balance varied enormously from town to town. What we should resist is the anachronistic temptation to see guilds as forerunners of modern trade unions. Their members were proprietors and employers, not wage-earners organising against employers."
+    },
+    "question": "Which criticisms of the guilds does the speaker attribute to sceptical scholars?",
+    "options": [
+      {
+        "text": "They gave preference to the sons of masters",
+        "correct": true
+      },
+      {
+        "text": "Their apprenticeships taught no real skills",
+        "correct": false
+      },
+      {
+        "text": "They neglected the families of dead members",
+        "correct": false
+      },
+      {
+        "text": "They opposed changes to established methods",
+        "correct": true
+      },
+      {
+        "text": "They organised workers against their employers",
+        "correct": false
+      },
+      {
+        "text": "They lowered the quality of goods on sale",
+        "correct": false
+      }
+    ],
+    "explanation": "Sceptical scholars are said to argue that admission favoured masters' sons and that guilds were hostile to innovations threatening established methods. The speaker treats the training role as genuine, says guilds supported widows, and rejects the trade-union comparison."
+  },
+  {
+    "id": "mcm-l-029",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today's topic is one of the great practical problems of the age of sail: how to determine a ship's longitude at sea. Latitude, your position north or south, was relatively easy; sailors could work it out from the height of the sun at midday or of certain stars. Longitude, your position east or west, was far harder, and errors had serious consequences. Ships ran aground, voyages took longer than planned, and crews suffered from disease as supplies ran low. The underlying principle was actually well understood. The Earth turns through fifteen degrees every hour, so if you know the time at your home port and the local time where you are, the difference tells you how far east or west you've travelled. Local time could be found from the sun. The difficulty was keeping accurate home-port time on a rolling, damp ship where temperature varied enormously, conditions that ruined the pendulum clocks of the period. In the early eighteenth century, the British government offered a substantial prize for a practical solution. Two approaches competed. Astronomers favoured the lunar distance method, which used precise tables of the moon's position against the stars, but it required lengthy calculations. Meanwhile, a self-taught English clockmaker spent decades building a series of marine timekeepers that kept accurate time despite the motion of the ship. His smaller, watch-sized design eventually proved its accuracy on long voyages. Even so, these timekeepers remained expensive for many years, and navigators often continued to use lunar methods as a check."
+    },
+    "question": "What does the speaker say about the methods used to find longitude?",
+    "options": [
+      {
+        "text": "Marine timekeepers soon became cheap and common",
+        "correct": false
+      },
+      {
+        "text": "Clocks had to work on a rolling, damp ship",
+        "correct": true
+      },
+      {
+        "text": "Astronomers preferred the clockmaker's approach",
+        "correct": false
+      },
+      {
+        "text": "The theory behind the clock method was unclear",
+        "correct": false
+      },
+      {
+        "text": "The lunar approach demanded long calculations",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker explains that home-port time had to be kept on a rolling, damp ship, which defeated pendulum clocks, and that the lunar distance method required lengthy calculations. Marine timekeepers stayed expensive for years, astronomers favoured the lunar method, and the principle was well understood."
+  },
+  {
+    "id": "mcm-l-030",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "OK, today's lecture is about one of the most robust findings in the psychology of learning, often called the testing effect, or retrieval practice. The core observation is that actively recalling information from memory strengthens long-term retention far more than simply reviewing it. So, in a typical experiment, one group of students reads a passage several times, while another reads it once and then tries to write down everything they remember. A few minutes later, the rereading group often performs slightly better. But a week later the pattern reverses, and the group that practised recall remembers considerably more. Why should this be? One explanation is that the effort of retrieval itself reinforces the pathways to the memory, making it easier to find next time. Another is that attempting to recall shows learners exactly what they don't know, which helps them direct their study. Now, there are some important practical points. First, the benefit appears even when the tests are low stakes or not graded at all, so we're not talking about adding pressure. Second, it works best when combined with feedback, so learners can correct mistakes rather than reinforce them. And third, it's more effective when practice sessions are spread out over time rather than crammed into a single evening. What's frustrating for teachers is that students, when surveyed, overwhelmingly prefer rereading and highlighting, because those methods feel productive. Retrieval feels harder and, ironically, that sense of difficulty leads students to underestimate how much they are actually learning."
+    },
+    "question": "According to the lecturer, which of the following are true of retrieval practice?",
+    "options": [
+      {
+        "text": "It gives an advantage on tests taken minutes later",
+        "correct": false
+      },
+      {
+        "text": "It leads to better memory after about a week",
+        "correct": true
+      },
+      {
+        "text": "Students say they prefer it to rereading notes",
+        "correct": false
+      },
+      {
+        "text": "It helps even when tests carry no marks",
+        "correct": true
+      },
+      {
+        "text": "It works best when no feedback is given",
+        "correct": false
+      },
+      {
+        "text": "It is stronger when sessions are spread out",
+        "correct": true
+      },
+      {
+        "text": "It noticeably reduces anxiety about exams",
+        "correct": false
+      }
+    ],
+    "explanation": "The lecturer says the recall group remembers more a week later, that the benefit appears even with ungraded tests, and that spacing sessions makes it more effective. Rereaders do slightly better after a few minutes, students prefer rereading, and feedback improves the effect."
+  },
+  {
+    "id": "mcm-l-031",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "I want to turn now to a somewhat contentious question in assessment research: what happens when teachers return work with a grade, with written comments, or with both? Intuitively, one might suppose that combining the two would be optimal, since students receive both a summary judgement and guidance for improvement. However, a number of classroom studies have yielded a rather counterintuitive result. Students who received comments alone tended to improve more on subsequent tasks than those who received a grade accompanied by the same comments. The group given grades only showed little improvement. The explanation most frequently advanced concerns attention. Once a mark is visible, it appears to monopolise the student's response. High achievers may feel complacent, lower achievers may feel discouraged, and in both cases the comments are skimmed or disregarded altogether. Students also tend to compare marks with their peers, shifting the focus from the task to their relative standing. There are, I should stress, important qualifications. Not all comments are equally useful. Vague praise, or remarks that evaluate the student rather than the work, such as telling someone they are clever, seem to confer little benefit and may even be counterproductive. The most effective comments are specific, oriented towards the next attempt, and require the learner to act on them. Moreover, abolishing grades entirely is rarely feasible, since institutions need them for certification. Some schools therefore adopt a compromise in which comments are returned first, and the mark is released only after students have responded to the feedback."
+    },
+    "question": "According to the speaker, why might a grade reduce the value of written comments?",
+    "options": [
+      {
+        "text": "Learners focus on the mark and skim the advice",
+        "correct": true
+      },
+      {
+        "text": "Teachers write shorter comments when grading",
+        "correct": false
+      },
+      {
+        "text": "Every student becomes more anxious about failure",
+        "correct": false
+      },
+      {
+        "text": "Marks and comments often send mixed messages",
+        "correct": false
+      },
+      {
+        "text": "Students begin comparing marks with peers",
+        "correct": true
+      },
+      {
+        "text": "Institutions refuse to accept ungraded work",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says a visible mark monopolises attention so comments are skimmed or ignored, and that students compare marks with peers. Grades are said to make high achievers complacent rather than anxious, so the reaction is not universal fear of failure."
+  },
+  {
+    "id": "mcm-l-032",
+    "type": "mc-multiple-listening",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Today I'd like to talk about outdoor learning, and in particular the idea of taking young children out of the classroom and into woods, parks or school gardens on a regular basis. This approach has become popular in many countries over the last few decades, so it's worth asking what it actually offers. Supporters point to several benefits. The first is physical. Children who spend time outdoors move more, climbing, running and carrying things, and this helps to develop balance and coordination. The second benefit is about confidence. In many outdoor programmes, children are allowed to take small, managed risks, such as using simple tools or climbing low trees, and teachers report that this makes them more willing to try new things. Third, working outside often requires cooperation. Building a shelter, for example, is almost impossible alone, so children have to share ideas and listen to each other. Now, it's important to be careful here. Much of the evidence comes from teachers' observations and small studies, rather than large controlled trials, so we can't be sure how big the effects really are. There are also practical challenges. Outdoor sessions need more adults to supervise safely, which can be expensive, and schools in city centres may not have easy access to green space. Some parents also worry about children getting cold or dirty, although most programmes simply ask families to provide suitable clothing. So outdoor learning looks promising, but schools need to plan it carefully."
+    },
+    "question": "According to the speaker, which benefits of outdoor learning do supporters mention?",
+    "options": [
+      {
+        "text": "Better balance and coordination",
+        "correct": true
+      },
+      {
+        "text": "Higher scores in reading and maths tests",
+        "correct": false
+      },
+      {
+        "text": "More readiness to try new things",
+        "correct": true
+      },
+      {
+        "text": "Practice in working as a team",
+        "correct": true
+      },
+      {
+        "text": "Lower costs than indoor lessons",
+        "correct": false
+      }
+    ],
+    "explanation": "Supporters mention physical development of balance and coordination, more willingness to try new things, and cooperation, as in building a shelter. Outdoor sessions are said to need more adults, which can be expensive, and reading scores are never mentioned."
+  },
+  {
+    "id": "mcm-l-033",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In this part of the lecture I want to look at peer tutoring, where students teach other students, usually with an older or more advanced learner helping a younger one. Most discussions focus on the student being tutored, and there is reasonable evidence that they benefit, particularly when sessions are structured and regular. But what's striking is that the tutors themselves often gain as much, and sometimes more. Researchers sometimes describe this as learning by teaching. So why would explaining something help the person doing the explaining? Well, there seem to be a couple of mechanisms. Firstly, preparing to teach forces you to organise the material, to work out what is essential and in what order it should be presented. That process of structuring deepens your own understanding. Secondly, when the person you're helping asks a question you can't answer, you discover gaps in your knowledge that you'd never noticed. Interestingly, one line of research suggests that even expecting to teach, without actually doing it, improves how carefully people study. There's a social dimension too. Tutors frequently report feeling more responsible and more connected to their school. That said, I should mention the conditions that matter. Tutors need some training; without it, they tend simply to give answers rather than guide the other student's thinking. And the pairing matters. If the gap in ability between tutor and tutee is too wide, the tutor is mainly repeating things they already know well, and the benefit for them shrinks. Moderate differences seem to work best."
+    },
+    "question": "According to the speaker, how does tutoring help the tutors themselves?",
+    "options": [
+      {
+        "text": "It sharpens their technique in timed exams",
+        "correct": false
+      },
+      {
+        "text": "It makes them organise what they know",
+        "correct": true
+      },
+      {
+        "text": "It lets them spend less time on revision",
+        "correct": false
+      },
+      {
+        "text": "It trains them to supply answers quickly",
+        "correct": false
+      },
+      {
+        "text": "It exposes holes in their own knowledge",
+        "correct": true
+      },
+      {
+        "text": "It works best with much weaker partners",
+        "correct": false
+      }
+    ],
+    "explanation": "Preparing to teach forces tutors to organise the material, and tutees' questions reveal gaps in tutors' knowledge. Giving answers is described as what untrained tutors wrongly do, and a very wide ability gap reduces the tutor's benefit."
+  },
+  {
+    "id": "mcm-l-034",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Good afternoon. Today we're going to discuss what some sociologists call social infrastructure: the physical places that shape whether people interact with one another. When we talk about loneliness, discussion usually centres on individuals, their personalities, their families, their use of technology. But a growing body of research argues that the built environment matters just as much. The places in question are often ordinary. Public libraries are a classic example. They're among the few indoor spaces where you can stay for hours without being expected to buy anything, and they bring together people of very different ages and incomes. Parks, community gardens, swimming pools and even well-designed pavements with benches can play a similar role. The key mechanism is repeated, low-pressure contact. If you see the same faces week after week, casual nods gradually turn into conversations, and conversations occasionally turn into the kind of relationships that people rely on in a crisis. Several studies of extreme heatwaves, for instance, have found that neighbourhoods with lively public spaces had better outcomes for elderly residents, partly because neighbours were more likely to check on one another. Now, the policy implication is that cutting library hours or closing a local pool is not merely a minor saving; it can erode connections that are hard to rebuild. Critics respond that correlation isn't causation, and that sociable people may simply choose to live in such areas. That's a fair point, and researchers are trying to address it by studying what happens when new spaces open or old ones close."
+    },
+    "question": "Which points does the speaker make about social infrastructure?",
+    "options": [
+      {
+        "text": "Libraries let visitors stay without spending",
+        "correct": true
+      },
+      {
+        "text": "Online networks are replacing physical meeting places",
+        "correct": false
+      },
+      {
+        "text": "Regular casual contact can grow into firm ties",
+        "correct": true
+      },
+      {
+        "text": "Closing facilities can weaken local bonds",
+        "correct": true
+      },
+      {
+        "text": "It matters less than individual personality",
+        "correct": false
+      },
+      {
+        "text": "Its benefits have been proven to be causal",
+        "correct": false
+      },
+      {
+        "text": "Busy public spaces raise heatwave risks",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker notes that libraries let people stay without buying anything, that repeated low-pressure contact can turn into relationships, and that closing facilities can erode connections. Critics are said to question causation, and lively spaces were linked to better heatwave outcomes, not worse."
+  },
+  {
+    "id": "mcm-l-035",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Our focus today is demographic ageing, a phenomenon now affecting most high-income societies and an increasing number of middle-income ones. Two forces drive it: declining fertility, as families have fewer children, and rising life expectancy, as people survive longer into old age. The conventional way to gauge its consequences is the so-called old-age dependency ratio, which compares the number of people above retirement age with the number of working age. As that ratio climbs, the argument runs, a shrinking workforce must finance pensions and health care for a growing population of retirees, putting public finances under strain. I'd like to problematise that framing, however, because the ratio rests on assumptions that are increasingly questionable. First, it treats age as a proxy for economic activity, yet many people now work well beyond traditional retirement ages, while many of working age are not employed at all. A more informative measure would compare those actually in work with those who are not, irrespective of age. Second, the ratio counts older people solely as dependants, overlooking their substantial unpaid contributions, from caring for grandchildren to volunteering, without which other adults might be unable to work. Third, productivity growth can offset a smaller workforce, since each worker produces more. None of this means that ageing poses no challenges. Health care costs in particular tend to rise steeply in later life, and pension systems designed decades ago may need reform. But the apocalyptic tone of much public commentary owes more to a crude statistic than to a careful reading of the evidence."
+    },
+    "question": "Why does the speaker regard the old-age dependency ratio as misleading?",
+    "options": [
+      {
+        "text": "It exaggerates the cost of care in later life",
+        "correct": false
+      },
+      {
+        "text": "It disregards the unpaid work of older people",
+        "correct": true
+      },
+      {
+        "text": "It relies on outdated life expectancy figures",
+        "correct": false
+      },
+      {
+        "text": "It underestimates how far fertility has fallen",
+        "correct": false
+      },
+      {
+        "text": "It assumes a person's age shows whether they work",
+        "correct": true
+      },
+      {
+        "text": "It wrongly counts children as part of the workforce",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says the ratio treats age as a proxy for economic activity and overlooks older people's unpaid contributions such as childcare and volunteering. The speaker accepts that health care costs do rise steeply in later life, and says nothing about the accuracy of life expectancy or fertility data."
+  },
+  {
+    "id": "mcm-l-036",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let's look now at volunteering, and specifically at the claim, often repeated in the media, that people simply don't volunteer anymore. When researchers examine survey data in a number of countries, the picture is more complicated than a straightforward decline. What has fallen in many places is long-term, formal commitment to a single organisation, the kind of volunteering where someone serves on a committee or helps at the same charity shop every week for twenty years. What has grown, by contrast, is what's sometimes called episodic volunteering: people giving time to a one-off event, a weekend clean-up, a fundraising run, or a short project that fits around other commitments. So why the shift? One explanation is time pressure. Many households now have two working adults and less predictable hours, which makes regular weekly commitments difficult. Another is a change in motivation. Younger volunteers in particular often say they want to develop skills or gain experience that will help their careers, and they prefer roles where they can see a clear, immediate result. This creates a real challenge for organisations. Traditional charities were built around a stable core of loyal volunteers, and they often struggle to fill leadership positions such as treasurer or chair, which require continuity. Some have responded by breaking larger roles into smaller tasks, or by offering flexible, remote options. The lesson, then, isn't that people have become less generous with their time, but that the form their generosity takes has changed, and organisations need to adapt."
+    },
+    "question": "According to the speaker, what explains the change in how people volunteer?",
+    "options": [
+      {
+        "text": "Busier and less regular working lives",
+        "correct": true
+      },
+      {
+        "text": "A general fall in people's generosity",
+        "correct": false
+      },
+      {
+        "text": "Stricter legal rules for charities",
+        "correct": false
+      },
+      {
+        "text": "A wish to build skills for a career",
+        "correct": true
+      },
+      {
+        "text": "Fewer chances to help at one-off events",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker gives time pressure from two working adults with unpredictable hours, and a motivation to gain career-relevant skills. The speaker explicitly says people have not become less generous, and one-off volunteering has grown rather than shrunk."
+  },
+  {
+    "id": "mcm-l-037",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Today I'll be introducing a concept from network sociology that has proved remarkably durable: the strength of so-called weak ties. The terminology needs clarifying. Strong ties are our close relationships, family members and intimate friends, with whom we interact frequently and share considerable emotional investment. Weak ties are acquaintances: former colleagues, people we met at a conference, the friend of a friend. The influential, and initially surprising, proposition was that weak ties are disproportionately valuable for certain purposes, most famously finding employment. The reasoning is structural rather than psychological. Our close friends tend to know one another and to move in the same circles as we do, so the information they possess largely overlaps with our own. Acquaintances, by contrast, bridge into different social clusters and therefore channel novel information, such as a vacancy we would otherwise never hear about. Studies of job seekers have repeatedly found that useful leads often come through such peripheral contacts rather than through intimate ones. The concept has since been extended well beyond the labour market. Weak ties appear to facilitate the diffusion of innovations, and some researchers argue they underpin social cohesion at the scale of whole communities, linking groups that might otherwise remain insular. I want to add two caveats, however. Strong ties remain indispensable for emotional and practical support, particularly during adversity; nobody should conclude that acquaintances can substitute for close relationships. And the advantage of weak ties presupposes that one's acquaintances actually occupy different positions; for people whose entire network is socially homogeneous, the benefit may be negligible."
+    },
+    "question": "According to the speaker, what advantages do weak ties offer?",
+    "options": [
+      {
+        "text": "They pass on news our close friends lack",
+        "correct": true
+      },
+      {
+        "text": "They give the surest support in a crisis",
+        "correct": false
+      },
+      {
+        "text": "They help everyone, whatever their network",
+        "correct": false
+      },
+      {
+        "text": "They help new practices to spread",
+        "correct": true
+      },
+      {
+        "text": "They link groups that might stay isolated",
+        "correct": true
+      },
+      {
+        "text": "They rest on frequent, intimate contact",
+        "correct": false
+      }
+    ],
+    "explanation": "Acquaintances bridge into other clusters and carry novel information, help innovations diffuse, and link groups that might remain insular. Strong ties are said to be indispensable in adversity, and the benefit may be negligible for people with homogeneous networks."
+  },
+  {
+    "id": "mcm-l-038",
+    "type": "mc-multiple-listening",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "In this lecture I want to explore the ethics of conserving paintings, a field in which technical decisions are inseparable from philosophical ones. Consider a canvas several centuries old. Its varnish has yellowed, its colours appear muddy, and there are areas where paint has flaked away entirely. What, precisely, is the conservator's obligation? Historically, restorers were often artists themselves, and they intervened liberally, repainting damaged passages, sometimes even updating compositions to suit contemporary taste. Modern conservation emerged partly as a reaction against such practices, and it is governed by several principles. The foremost is reversibility: any material a conservator adds, whether varnish, filler or retouching, should be removable by future practitioners without harming the original. The rationale is epistemic humility; our successors may possess superior techniques or a better understanding of the artist's intentions. A second principle is minimal intervention: one should do only what is necessary to stabilise the object and render it legible. A third concerns documentation, so that every treatment is recorded and later scholars can distinguish original from addition. Yet these principles generate genuine dilemmas. Cleaning, in particular, is irreversible; once a layer is removed it cannot be restored. Controversies have erupted when cleaned works appeared startlingly brighter than audiences expected, with critics alleging that subtle final glazes applied by the artist had been stripped away along with the dirt. Whether such complaints reflect genuine losses or merely attachment to a familiar, darkened appearance is often fiercely disputed."
+    },
+    "question": "What does the speaker say about the cleaning of paintings?",
+    "options": [
+      {
+        "text": "It generally leaves pictures looking darker",
+        "correct": false
+      },
+      {
+        "text": "It is banned under modern conservation rules",
+        "correct": false
+      },
+      {
+        "text": "Its effects can never afterwards be reversed",
+        "correct": true
+      },
+      {
+        "text": "It is the least disputed part of the work",
+        "correct": false
+      },
+      {
+        "text": "It ought to be repeated every few decades",
+        "correct": false
+      },
+      {
+        "text": "It has led critics to allege lost glazes",
+        "correct": true
+      },
+      {
+        "text": "It is now carried out mainly by painters",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says cleaning is irreversible and that critics have alleged the artist's subtle final glazes were stripped away. Cleaned works appeared brighter, not darker, and the issue is described as fiercely disputed."
+  },
+  {
+    "id": "mcm-l-039",
+    "type": "mc-multiple-listening",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Today we're looking at the origins of jazz, which emerged in the early years of the twentieth century, most famously in New Orleans. Why there, and why then? Historians usually point to a combination of factors. New Orleans was a port city with an unusually mixed population, and it had a long history of public music-making. African American musicians drew on a number of existing traditions. One was the blues, with its distinctive bent notes and its roots in rural work songs and spirituals. Another was ragtime, a piano style with a strongly syncopated rhythm, meaning accents fall in unexpected places against the beat. A third was the brass band, which was central to parades, social clubs and, notably, funerals, where bands would play slowly on the way to the cemetery and then break into lively music on the way back. What distinguished early jazz from these sources was largely its approach to performance. Instead of reading every note from a score, musicians improvised, often several at once, weaving separate melodic lines around one another. This collective improvisation gave the music its dense, energetic texture. Now, jazz didn't remain local for long. Many musicians moved north to cities such as Chicago and New York in the following decades, part of a much larger migration, and the new technology of sound recording allowed the music to reach audiences who had never visited the South. By the nineteen twenties, jazz had become a national craze and was beginning to attract listeners abroad."
+    },
+    "question": "According to the speaker, which musical traditions fed into early jazz?",
+    "options": [
+      {
+        "text": "Operatic arias imported from Europe",
+        "correct": false
+      },
+      {
+        "text": "Songs with bent, expressive notes",
+        "correct": true
+      },
+      {
+        "text": "Syncopated piano compositions",
+        "correct": true
+      },
+      {
+        "text": "Classical string quartets",
+        "correct": false
+      },
+      {
+        "text": "Folk dances from Scandinavia",
+        "correct": false
+      },
+      {
+        "text": "Music of parading street bands",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker names the blues with its bent notes, syncopated ragtime piano, and brass bands used in parades and funerals. Opera, string quartets and Scandinavian folk dance are never mentioned."
+  },
+  {
+    "id": "mcm-l-040",
+    "type": "mc-multiple-listening",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "This morning I want to talk about community murals, the large paintings you might see on the side of a school, a shop or an underpass. Unlike a painting in a gallery, a community mural is usually created with the help of local residents, and that process is often seen as just as important as the finished picture. So what do these projects actually achieve? Let's start with what research and project reports tend to show. First, murals can change how people feel about a place. A grey wall that people walk past quickly can become a landmark that gives the street an identity. Second, the process brings people together. Residents who might never normally meet, young and old, newcomers and long-term residents, sit down together to decide what the mural should show, and many say they got to know their neighbours this way. Now, it's important not to exaggerate. You'll sometimes hear that murals reduce crime, and while some neighbourhoods report less graffiti on painted walls, there's little strong evidence about crime more generally. Murals also need looking after. Paint fades in the sun and rain, and without a plan for repairs, a bright mural can look neglected within ten years or so. There can also be disagreements. Choosing images that represent everyone in a diverse community isn't easy, and if some groups feel left out, a mural can create tension rather than reduce it. So the best projects involve wide consultation and a long-term maintenance plan from the very beginning."
+    },
+    "question": "According to the speaker, what are the benefits of community murals?",
+    "options": [
+      {
+        "text": "They are proven to lower crime",
+        "correct": false
+      },
+      {
+        "text": "They need little care once done",
+        "correct": false
+      },
+      {
+        "text": "They give a street its own character",
+        "correct": true
+      },
+      {
+        "text": "They draw large numbers of tourists to the area",
+        "correct": false
+      },
+      {
+        "text": "They help neighbours get acquainted",
+        "correct": true
+      }
+    ],
+    "explanation": "Murals can turn a grey wall into a landmark that gives a street an identity, and planning them helps residents get to know their neighbours. The speaker says there is little strong evidence about crime and that murals need maintenance."
+  }
+]
