@@ -1,0 +1,1575 @@
+[
+  {
+    "id": "rts-002",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "You booked the chemistry laboratory centrifuge for Thursday morning, but the booking system has given the same slot to another research group. Your samples will degrade if they wait until next week. Speak to the laboratory manager, Ms Adeyemi, explain the clash and ask her to find you an alternative slot this week."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Ms Adeyemi",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for another centrifuge slot this week",
+        "keywords": [
+          "another slot",
+          "centrifuge"
+        ]
+      },
+      "reason": {
+        "point": "The booking clashed with another group and the samples will degrade",
+        "keywords": [
+          "clash",
+          "samples",
+          "degrade"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Ms Adeyemi. Would it be possible to find me another slot on the centrifuge this week? The booking system has given my Thursday morning session to a second research group as well, so we've ended up with a clash. My samples will degrade if they sit until next week, and I'd have to prepare them all over again. So if another slot on the centrifuge comes free before Friday, even a very early one, I'd gladly take it. Thank you for your help."
+  },
+  {
+    "id": "rts-003",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "You agreed to go for an early run with your flatmate, Priya, tomorrow morning, but you twisted your ankle playing football this afternoon and the nurse told you to rest it. Talk to Priya, apologise, and suggest that you go swimming together at the weekend instead."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Priya",
+        "Hi Priya",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Suggest going swimming together at the weekend instead",
+        "keywords": [
+          "swimming",
+          "weekend"
+        ]
+      },
+      "reason": {
+        "point": "Twisted an ankle and was told to rest it",
+        "keywords": [
+          "ankle",
+          "rest"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Priya, I'm really sorry, but could we go swimming at the weekend instead of running tomorrow morning? I twisted my ankle playing football this afternoon, and the nurse at the clinic told me to rest it for a few days. It's quite swollen, so pounding the pavement would only make it worse. The pool's much gentler on joints, though, so how about swimming together at the weekend, maybe Saturday afternoon? Sorry again for letting you down at such short notice."
+  },
+  {
+    "id": "rts-004",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The recycling bins on your street have not been collected for three weeks, and overflowing bags are now attracting foxes. You phone the council waste services officer, Mr Thornbury. Complain politely about the missed collections and ask him to arrange an extra pickup before the weekend."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good afternoon",
+        "Good morning",
+        "Hello Mr Thornbury",
+        "Hello, is that Mr Thornbury?"
+      ],
+      "request": {
+        "point": "Ask for an extra pickup before the weekend",
+        "keywords": [
+          "extra pickup",
+          "collection"
+        ]
+      },
+      "reason": {
+        "point": "Bins have not been emptied for three weeks and foxes are tearing the overflowing bags",
+        "keywords": [
+          "three weeks",
+          "foxes",
+          "overflow"
+        ]
+      }
+    },
+    "modelAnswer": "Good afternoon, Mr Thornbury. I'm calling to ask whether you could arrange an extra pickup of recycling on Linden Road before the weekend, as our collection has been missed repeatedly. The bins haven't been emptied for three weeks now, and the overflow has become rather unpleasant: foxes are tearing open the bags overnight and scattering waste across the pavement. Several neighbours have asked me to raise it on their behalf. An extra pickup by Friday, and confirmation that the regular collection will resume, would resolve matters. Thank you."
+  },
+  {
+    "id": "rts-005",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "You are on a work placement at a small accounting firm, working Mondays to Wednesdays. Your university has just moved a compulsory econometrics seminar to Monday mornings. Speak to your placement supervisor, Leila, explain the change and ask whether you could work Tuesdays to Thursdays instead."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Leila",
+        "Hello Leila",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Ask to switch placement days to Tuesday to Thursday",
+        "keywords": [
+          "switch",
+          "Tuesday",
+          "Thursday"
+        ]
+      },
+      "reason": {
+        "point": "A compulsory econometrics seminar has moved to Monday",
+        "keywords": [
+          "seminar",
+          "Monday",
+          "compulsory"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Leila, have you got a minute? I wanted to ask whether I could switch my placement days to Tuesday through Thursday. The university has just moved my econometrics seminar to Monday mornings, and it's compulsory, so I can't miss it without losing marks. I'd still do the same three days a week, and I can finish the quarterly expense reconciliation before the change takes effect. Would Tuesday to Thursday work for the team? I'd be happy to start the new pattern whenever it suits you."
+  },
+  {
+    "id": "rts-006",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "For your history dissertation you need to consult some fragile nineteenth-century parish registers that the university archive keeps in a restricted store. Speak to the archivist, Dr Lindqvist, explain why the originals matter for your research and ask for permission to examine them in the supervised reading room."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Dr Lindqvist",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask permission to examine the original registers in the supervised reading room",
+        "keywords": [
+          "permission",
+          "registers",
+          "reading room"
+        ]
+      },
+      "reason": {
+        "point": "The dissertation depends on annotations found only in the originals",
+        "keywords": [
+          "dissertation",
+          "annotations",
+          "digitised"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Dr Lindqvist. I wonder whether you might grant me permission to examine the nineteenth-century parish registers in the supervised reading room. My dissertation traces how baptism patterns shifted in one rural parish, and the digitised copies omit the marginal annotations the clerks added, which are precisely the evidence I'm relying on. I'd follow whatever handling conditions you set, including gloves and limited sessions. If I could have permission to consult the original registers in the reading room, even for a couple of afternoons, it would transform the argument."
+  },
+  {
+    "id": "rts-007",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Your classmate, Marcus, has invited you to join a revision group at his flat on Saturday afternoon before the statistics exam. You have a shift at the bookshop all day Saturday. Reply to Marcus, thank him, turn down the invitation and suggest another way you could revise together."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Marcus",
+        "Hi Marcus",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Decline and suggest a video call on Sunday instead",
+        "keywords": [
+          "Sunday",
+          "video call"
+        ]
+      },
+      "reason": {
+        "point": "Working a shift at the bookshop all day Saturday",
+        "keywords": [
+          "shift",
+          "bookshop"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Marcus, thanks so much for the invite, but could we do a video call on Sunday instead of meeting on Saturday? I've got a shift at the bookshop all day Saturday, and nobody can cover it this close to the end of term. I'd still love to revise for the statistics exam with you, though. I could bring the past papers I've worked through, and we could compare answers on the regression questions. Would a video call on Sunday evening work for you?"
+  },
+  {
+    "id": "rts-008",
+    "type": "respond-to-situation",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Since an update last night, your laptop cannot connect to the campus wireless network, and you must submit an online assignment by five o'clock today. Go to the university computing help desk, speak to the technician, Mr Novak, describe the problem and ask him to help you get connected urgently."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Mr Novak",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for help getting the laptop back on the wireless network",
+        "keywords": [
+          "laptop",
+          "wireless",
+          "connect"
+        ]
+      },
+      "reason": {
+        "point": "An update stopped it connecting and an assignment is due at five",
+        "keywords": [
+          "update",
+          "assignment",
+          "five"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Mr Novak. Could you please help me get my laptop back onto the campus wireless network? It installed an update last night, and since then it simply refuses to connect, although my phone works fine. I've already restarted it twice and tried forgetting the network, but nothing has changed. I have to submit an online assignment by five o'clock today, so it's rather urgent. If you could get the laptop to connect to the wireless before then, I'd be really grateful."
+  },
+  {
+    "id": "rts-009",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "You are on a placement at a local art gallery, and you have been asked to write the wall labels for a new exhibition aimed at children. You have never written for young audiences before. Speak to the assistant curator, Nadia, and ask for her advice on how to approach the task."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Nadia",
+        "Hello Nadia",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Ask for advice on writing the labels and for feedback on drafts",
+        "keywords": [
+          "advice",
+          "labels"
+        ]
+      },
+      "reason": {
+        "point": "Has only written for adults, never for children",
+        "keywords": [
+          "children",
+          "young audiences",
+          "adult"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Nadia, could I ask your advice about the wall labels for the children's exhibition? I've only ever written labels for adult visitors, so I'm not sure how much to simplify without sounding patronising. For instance, should I explain techniques like printmaking, or just focus on what children can spot in each picture? I've drafted three already, and I suspect they're too wordy for young audiences. Any advice you could give on those draft labels, even ten minutes this week, would be hugely helpful."
+  },
+  {
+    "id": "rts-010",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The lights in the shared hallway of your building have been broken for a month, and an elderly neighbour recently tripped on the stairs in the dark. You have already emailed your landlord, Mr Harcourt, twice. Phone him, complain politely and ask him to have the lighting repaired this week."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good evening",
+        "Good afternoon",
+        "Hello Mr Harcourt",
+        "Hello, is that Mr Harcourt?"
+      ],
+      "request": {
+        "point": "Ask for the hallway lighting to be repaired this week",
+        "keywords": [
+          "repaired",
+          "lighting"
+        ]
+      },
+      "reason": {
+        "point": "Lights broken for a month and a neighbour tripped in the dark",
+        "keywords": [
+          "tripped",
+          "dark",
+          "month"
+        ]
+      }
+    },
+    "modelAnswer": "Good evening, Mr Harcourt. I'd like to ask whether the hallway lighting could be repaired this week. The lights have been out for a month, and I've emailed you twice without a reply. Last Tuesday Mrs Ellison from the ground floor tripped on the stairs in the dark, and although she wasn't badly hurt, it could easily have been far worse. Given the obvious safety risk, I'd be grateful if an electrician could have the lighting repaired within the next few days. Could you confirm when they'll come?"
+  },
+  {
+    "id": "rts-011",
+    "type": "respond-to-situation",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "You missed this morning's physics practical because of a dentist appointment, and the lab report is due on Friday. Your lab partner, Theo, took detailed measurements. Ask Theo if you can borrow his notes and explain why you were absent."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Theo",
+        "Hi Theo",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Ask to borrow the notes from the practical",
+        "keywords": [
+          "borrow",
+          "notes"
+        ]
+      },
+      "reason": {
+        "point": "Missed the practical because of a dentist appointment",
+        "keywords": [
+          "dentist",
+          "appointment"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Theo, could I borrow your notes from this morning's physics practical? I had a dentist appointment that I'd booked weeks ago, and I completely forgot it clashed with the lab. I know you took really detailed measurements of the pendulum timings, and I'll need those to write up my report by Friday. If I could borrow the notes tonight, I'd copy them and get them back to you first thing tomorrow, I promise. I'll buy you a coffee for saving me."
+  },
+  {
+    "id": "rts-012",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "You have a doctor's appointment in three weeks for a persistent cough, but it has become worse and you are leaving for a field placement overseas in ten days. Phone the surgery receptionist, Mrs Whitlow, explain your situation and ask for an earlier appointment."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Mrs Whitlow",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for an earlier appointment or a cancellation slot",
+        "keywords": [
+          "earlier appointment",
+          "cancellation"
+        ]
+      },
+      "reason": {
+        "point": "The cough is worse and the student leaves for an overseas placement soon",
+        "keywords": [
+          "cough",
+          "worse",
+          "overseas"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Mrs Whitlow. I'm calling to ask whether there's any chance of an earlier appointment with a doctor. I'm currently booked in three weeks' time for a cough that I've had for about a month, but it's become noticeably worse, especially at night. The difficulty is that I'm leaving for a field placement overseas in ten days, so I'd miss the current slot entirely. I'd be happy to come in at short notice or take a cancellation. If you could find me something next week, I'd be very grateful."
+  },
+  {
+    "id": "rts-013",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "During your placement at an environmental charity, your manager, Owen, has scheduled you to lead a beach litter survey next Saturday. That is the day of your cousin's wedding. Speak to Owen, explain the clash and propose a way of rearranging the survey."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Owen",
+        "Hello Owen",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Propose moving the survey to Sunday or finding cover",
+        "keywords": [
+          "move",
+          "survey"
+        ]
+      },
+      "reason": {
+        "point": "The survey clashes with a cousin's wedding",
+        "keywords": [
+          "wedding",
+          "clash"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Owen, sorry to bring this up, but could we move next Saturday's beach litter survey? It turns out that's the day of my cousin's wedding, and I'd somehow missed the clash when I checked the rota. I'd hate to let the volunteers down. Low tide on Sunday morning is around nine, which would actually give us more shoreline to sample. Alternatively, Grace has led one before and might cover it. Would you be happy to move the survey to Sunday, or should I ask Grace?"
+  },
+  {
+    "id": "rts-014",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Your letting agent, Ms Carrow, has written to say your rent will rise by fifteen per cent next month. As a student on a fixed budget, you cannot absorb the full increase at once. Phone Ms Carrow, explain your position and negotiate a gradual increase instead."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Ms Carrow",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Negotiate phasing the rent increase in gradually",
+        "keywords": [
+          "gradually",
+          "increase"
+        ]
+      },
+      "reason": {
+        "point": "A fifteen per cent rise is too much for a fixed student budget",
+        "keywords": [
+          "fifteen per cent",
+          "budget",
+          "student loan"
+        ]
+      }
+    },
+    "modelAnswer": "Good afternoon, Ms Carrow. I'm phoning about your letter, and I'd like to ask whether the rent increase could be introduced gradually rather than all at once. A fifteen per cent rise from next month would stretch my budget considerably, since my student loan is fixed for the academic year and arrives in termly instalments. I've always paid on time and would gladly sign a longer tenancy. Would the landlord accept the increase gradually, perhaps half now and the remainder next September? I'd appreciate your putting that proposal to them."
+  },
+  {
+    "id": "rts-015",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Your flatmate, Lena, has invited you to a medieval re-enactment festival on Sunday. You would love to go, but your history essay is due on Monday morning and you still have two sections to write. Tell Lena you can't come and suggest something else you could do together."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Lena",
+        "Hi Lena",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Decline and suggest the castle museum next Saturday instead",
+        "keywords": [
+          "museum",
+          "next Saturday"
+        ]
+      },
+      "reason": {
+        "point": "A history essay is due on Monday with two sections still to write",
+        "keywords": [
+          "essay",
+          "Monday",
+          "sections"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Lena, I'm so sorry, but I can't come on Sunday. Could we go to the castle museum next Saturday instead? My history essay is due first thing Monday and I've still got two whole sections to write, including the bit on monastic land ownership. If I go out, I'll be up all night. The museum has an armour exhibition on, and by next Saturday I'll have handed the essay in, so I can actually enjoy it. Take loads of photos at the festival for me!"
+  },
+  {
+    "id": "rts-016",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Your dissertation proposal on language learning apps is due in a fortnight, but your initial reading suggests the topic is far too broad. Visit your supervisor, Professor Hale, explain your concern and ask for advice on how to narrow your research question."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Professor Hale",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for advice on narrowing the research question",
+        "keywords": [
+          "advice",
+          "narrow",
+          "research question"
+        ]
+      },
+      "reason": {
+        "point": "The reading shows the topic is far too broad",
+        "keywords": [
+          "too broad",
+          "literature"
+        ]
+      }
+    },
+    "modelAnswer": "Good afternoon, Professor Hale, and thank you for seeing me. I'd value your advice on how to narrow my research question before the proposal deadline in a fortnight. The more I read about language learning apps, the clearer it becomes that the topic is far too broad, since the literature treats motivation, vocabulary retention and pronunciation quite separately. One option would be vocabulary retention among adult beginners. Would narrowing the research question in that way be manageable within the word limit, or would you suggest a different angle?"
+  },
+  {
+    "id": "rts-017",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "You started a software development placement two weeks ago, but you still have no access to the team's code repository, so you can only read documentation. Speak to your team lead, Ravi, express your frustration politely and ask him to sort out your access as soon as possible."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Ravi",
+        "Hello Ravi",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Ask the team lead to escalate the repository access request",
+        "keywords": [
+          "access",
+          "repository"
+        ]
+      },
+      "reason": {
+        "point": "Two weeks in and only able to read documentation",
+        "keywords": [
+          "two weeks",
+          "documentation"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Ravi, do you have a moment? I wanted to ask whether you could chase up my access to the code repository today. It's been two weeks since I started, and so far I've only been able to read documentation, which has been useful but is beginning to feel like an underuse of the placement. I've raised a ticket with the systems team twice, but it seems to have stalled. If you could escalate my repository access, I could start on the authentication module we discussed. I'd really appreciate it."
+  },
+  {
+    "id": "rts-018",
+    "type": "respond-to-situation",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "You borrowed a cello from the music department for a concert, and while tuning it last night you broke one of the strings. You need it again for rehearsal on Thursday. Speak to the department technician, Mr Delgado, apologise and ask whether the string can be replaced before then."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Mr Delgado",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for the string to be replaced before Thursday",
+        "keywords": [
+          "replaced",
+          "string"
+        ]
+      },
+      "reason": {
+        "point": "Broke the string while tuning the cello",
+        "keywords": [
+          "broke",
+          "tuning"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Mr Delgado. I'm really sorry, but could a string on the department cello be replaced before Thursday? I broke it while tuning last night, probably because I turned the peg too quickly. I need the cello for rehearsal on Thursday, and I'm of course happy to pay for the new string and any repair costs. If it's easier, I could buy a replacement string from the music shop in town myself. Either way, I apologise for the trouble and would be grateful to have it replaced in time."
+  },
+  {
+    "id": "rts-019",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "You're going home for a week to visit your family, and you're expecting a parcel containing your new passport. Your neighbour, Sam, is usually at home during the day. Knock on Sam's door, explain the situation and ask if they could take in the delivery for you."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Sam",
+        "Hi Sam",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Ask the neighbour to take in the parcel",
+        "keywords": [
+          "take in",
+          "parcel"
+        ]
+      },
+      "reason": {
+        "point": "Away visiting family when the passport is delivered",
+        "keywords": [
+          "passport",
+          "family",
+          "home"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Sam, sorry to bother you. Could you possibly take in a parcel for me next week? I'm heading home to see my family on Monday, and of course the courier picked exactly that week to deliver my new passport. It needs a signature, so it can't just be left on the doorstep. You're usually around during the day, so I'd be so grateful if you could take the parcel in. I'll leave a note on my door, and I'll bring you back some of my mum's baking!"
+  },
+  {
+    "id": "rts-020",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "While working in your supervisor's microbiology lab, you accidentally contaminated a batch of bacterial cultures that a doctoral student needed for her experiment. Go to your supervisor, Dr Achterberg, apologise, explain what went wrong and ask whether you may stay late this week to prepare a replacement batch."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Dr Achterberg",
+        "Excuse me, Dr Achterberg"
+      ],
+      "request": {
+        "point": "Ask permission to stay late to prepare a replacement batch",
+        "keywords": [
+          "replacement batch",
+          "stay late"
+        ]
+      },
+      "reason": {
+        "point": "Contaminated the cultures by leaving a flask uncapped",
+        "keywords": [
+          "contaminated",
+          "uncapped"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Dr Achterberg. I owe you an apology, and I'd like to ask whether I might stay late this week to prepare a replacement batch of cultures. Yesterday afternoon I contaminated the batch that Mei needed for her antibiotic resistance assays. I'd left a flask uncapped outside the safety cabinet while answering a query, which was careless, and I've already explained this to her. If you'd let me stay late tonight and tomorrow, the replacement batch should be ready, with her timetable slipping by only two days."
+  },
+  {
+    "id": "rts-021",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Exams start in three weeks, and you have been sleeping badly and struggling to concentrate. The university wellbeing service runs drop-in sessions, and you are seeing an adviser called Jess, who prefers first names. Explain how you are feeling and ask her for practical advice on managing your stress."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Jess",
+        "Hello Jess",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Ask for practical advice and techniques for managing stress",
+        "keywords": [
+          "advice",
+          "stress"
+        ]
+      },
+      "reason": {
+        "point": "Poor sleep and trouble concentrating before exams",
+        "keywords": [
+          "sleep",
+          "concentrate",
+          "exams"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Jess, thanks for fitting me in. I was hoping you might have some practical advice on managing exam stress, because it's starting to affect my sleep. For the last fortnight I've been lying awake until two or three, replaying everything I haven't revised, and then I'm too foggy to concentrate the next day. I've tried cutting out coffee after lunch, but it hasn't made much difference. What advice would you give for breaking that cycle of stress before the exams begin? Are there workshops you'd recommend?"
+  },
+  {
+    "id": "rts-022",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "As secretary of the student sustainability society, you want the university to install drinking water refill stations in the main library, where vending machines sell many plastic bottles. Meet the estates manager, Mr Brannigan, explain your reasons and ask him to consider the proposal."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Mr Brannigan",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask the university to consider installing refill stations in the library",
+        "keywords": [
+          "refill stations",
+          "library"
+        ]
+      },
+      "reason": {
+        "point": "Vending machines sell many plastic bottles that end up as waste",
+        "keywords": [
+          "plastic bottles",
+          "vending machines"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Mr Brannigan, and thank you for meeting me. On behalf of the sustainability society, I'd like to ask whether the university would consider installing water refill stations in the main library. At the moment the only option is the vending machines, which sell a remarkable number of plastic bottles, many of which end up in general waste. Our members surveyed library users last month, and most said they'd carry a reusable bottle if they could fill it there. Would you put refill stations for the library to the estates committee?"
+  },
+  {
+    "id": "rts-023",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "You share a flat with Kai, and you pay the electricity bill and then collect everyone's share. Kai has forgotten to pay you back for the last two months, and you are now short of money. Talk to Kai, raise the problem politely and ask him to settle up and set up a regular transfer."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Kai",
+        "Hi Kai",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Ask Kai to settle up and set up a regular transfer",
+        "keywords": [
+          "settle up",
+          "transfer"
+        ]
+      },
+      "reason": {
+        "point": "Kai owes two months of electricity and you are short of money",
+        "keywords": [
+          "two months",
+          "short",
+          "electricity"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Kai, can I have a quick word about the electricity bill? I hate bringing it up, but could you settle up for the last two months and set up a regular transfer? I've been covering your share since the autumn, and it's left me a bit short this month, especially with textbooks to buy. I know it's easy to forget when I'm the one chasing everyone. If you could settle up this week and set up a monthly transfer for the fifth, neither of us would have to think about it."
+  },
+  {
+    "id": "rts-024",
+    "type": "respond-to-situation",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "You are doing a placement at a local history museum. The university has offered you a free place on an oral history training day next Friday, which is one of your placement days. Speak to your museum supervisor, Dr Fenwick, explain the opportunity and ask whether you may attend."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Dr Fenwick",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for next Friday off to attend the training day",
+        "keywords": [
+          "Friday",
+          "training day"
+        ]
+      },
+      "reason": {
+        "point": "A free place on an oral history course that would help the museum's work",
+        "keywords": [
+          "oral history",
+          "free place",
+          "useful"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Dr Fenwick. May I ask whether I could have next Friday off from the placement to attend a training day? The university has offered me a free place on an oral history course, which covers how to record and archive interviews with older residents. It would be directly useful for the community memories project we're starting here next month, and I'd make up the hours on Monday. Would you be happy for me to attend the training day on Friday on that basis?"
+  },
+  {
+    "id": "rts-025",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Your seminar presentation is scheduled for next Wednesday, but you have just been invited to an assessment centre for a graduate job on the same day. Speak to your teaching assistant, Alex, who leads your seminar group, explain the clash and ask to swap your slot with another student."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Alex",
+        "Hello Alex",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Ask to swap the presentation slot with another student",
+        "keywords": [
+          "swap",
+          "slot"
+        ]
+      },
+      "reason": {
+        "point": "A graduate job assessment centre falls on the same Wednesday",
+        "keywords": [
+          "assessment centre",
+          "graduate",
+          "Wednesday"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Alex, sorry to spring this on you, but would it be feasible to swap my presentation slot with another student? I've just been invited to an assessment centre for a graduate job next Wednesday, and they're unwilling to reschedule, so it clashes directly with the seminar. Hannah, another student who's due to present the following week, has already said she's happy to trade if you agree. My presentation slides on curriculum reform are nearly finished, so the swap wouldn't need extra time. Would you be willing to let us swap slots?"
+  },
+  {
+    "id": "rts-026",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Your flatmate, Zoe, lent you her laptop while yours was being repaired, and you accidentally spilt tea on the keyboard. A few keys now stick. Tell Zoe what happened, apologise, and ask whether you can take it to a repair shop at your own cost."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Zoe",
+        "Hi Zoe",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Ask to take the laptop to a repair shop and pay for it",
+        "keywords": [
+          "repair shop",
+          "pay"
+        ]
+      },
+      "reason": {
+        "point": "Spilt tea on the keyboard and some keys stick",
+        "keywords": [
+          "spilt",
+          "tea",
+          "keys"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Zoe, I'm so sorry, but I spilt tea on your laptop keyboard this morning, and I'd like to take it to a repair shop and pay for it. I turned it off straight away and dried it, but a few keys are still sticking, mainly around the space bar. I feel awful, especially after you were kind enough to lend it to me. The repair shop on the high street can usually turn it around in a day. Would you let me take it there tomorrow, at my cost?"
+  },
+  {
+    "id": "rts-027",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Professor Varga has invited you to present your research on early photography at a departmental symposium next month. That week you will be abroad on a research trip that cannot be moved. Speak to Professor Varga, thank her, decline the invitation and suggest another way you could contribute."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Professor Varga",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Decline and offer a recorded presentation or a poster",
+        "keywords": [
+          "recorded presentation",
+          "poster"
+        ]
+      },
+      "reason": {
+        "point": "Will be abroad on a research trip that cannot be moved",
+        "keywords": [
+          "abroad",
+          "collection",
+          "moved"
+        ]
+      }
+    },
+    "modelAnswer": "Good afternoon, Professor Varga. I'm genuinely honoured by the invitation, but I'm sorry to say I can't attend the symposium; might I contribute a recorded presentation or a poster instead? That week I'll be abroad consulting a private collection of early daguerreotypes, and the visit was arranged months ago with the owner's family, so it can't be moved. A poster could be discussed in my absence, or a short recorded presentation could be played during the session. I'd be delighted to prepare either. Thank you again for thinking of me."
+  },
+  {
+    "id": "rts-028",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "You volunteer at a community centre, and you have noticed that bicycles are regularly chained to the wheelchair ramp at the entrance, so some visitors cannot get in. Speak to the centre manager, Mrs Doyle, raise the issue politely and ask her to take action."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Mrs Doyle",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask the manager to take action, such as a sign and bike racks",
+        "keywords": [
+          "sign",
+          "bike racks"
+        ]
+      },
+      "reason": {
+        "point": "Bicycles chained to the wheelchair ramp stop visitors getting in",
+        "keywords": [
+          "wheelchair",
+          "ramp",
+          "visitors"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Mrs Doyle. Could we put up a sign and some bike racks to stop people chaining bicycles to the wheelchair ramp? Over the past few weeks I've seen it happen almost every evening, and on Tuesday one of the visitors from the lunch club couldn't get into the building at all; she had to wait outside until we moved them. A clear sign by the entrance and bike racks near the car park would probably solve it. Would you be willing to arrange that before it happens again?"
+  },
+  {
+    "id": "rts-029",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "On your summer research placement, your results contradict the hypothesis the team expected to confirm. You must present them at next week's lab meeting and you are nervous about it. Speak to a postdoctoral researcher, Hana, whom you work with daily, and ask for her advice on how to present the findings."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Hana",
+        "Hello Hana",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Ask for advice on how to present and frame the findings",
+        "keywords": [
+          "advice",
+          "present"
+        ]
+      },
+      "reason": {
+        "point": "The results contradict the expected hypothesis and the speaker is nervous",
+        "keywords": [
+          "contradict",
+          "hypothesis",
+          "nervous"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Hana, could I ask your advice on how to present my results at next week's lab meeting? My enzyme activity data contradict the hypothesis we were all expecting to confirm, and I'm honestly nervous. I've rechecked the calibration and repeated the assay three times, so I don't think it's an error. Should I present the unexpected findings first, or walk through the method so people trust the data? Any advice would really help, because I don't want it to sound as if the project has failed."
+  },
+  {
+    "id": "rts-030",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Your flatmate, Ollie, often leaves dirty dishes in the sink for days, and you have noticed mould growing around the drain. You are worried it could make someone ill. Talk to Ollie, raise the problem tactfully and suggest a cleaning rota."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Ollie",
+        "Hi Ollie",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Suggest a cleaning rota for the kitchen",
+        "keywords": [
+          "cleaning",
+          "rota"
+        ]
+      },
+      "reason": {
+        "point": "Dishes left for days have led to mould that could make someone ill",
+        "keywords": [
+          "mould",
+          "dishes",
+          "ill"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Ollie, have you got a sec? Could we set up a cleaning rota for the kitchen? The dishes have been piling up in the sink for days at a time lately, and there's actually mould growing round the drain now. I'm not trying to have a go, honestly, but it's the sort of thing that can make someone ill, especially with four of us sharing. If each of us took one evening and one weekend slot on a cleaning rota, nobody would get stuck with everything. Would that work for you?"
+  },
+  {
+    "id": "rts-031",
+    "type": "respond-to-situation",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "You live next door to Robin, who has a large garden. You throw away lots of vegetable peelings every week and would like to compost them, but you have no outdoor space. Chat to Robin over the fence and ask whether you could add your scraps to Robin's compost heap."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Robin",
+        "Hi Robin",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Ask to add vegetable scraps to the neighbour's compost heap",
+        "keywords": [
+          "compost heap",
+          "scraps"
+        ]
+      },
+      "reason": {
+        "point": "No outdoor space and lots of peelings thrown away",
+        "keywords": [
+          "outdoor space",
+          "peelings"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Robin, can I ask a quick favour? Would you mind if I added my vegetable scraps to your compost heap? I cook a lot, so I end up binning loads of peelings every week, and it feels like such a waste. The trouble is my flat hasn't got any outdoor space at all. I'd bring the scraps round twice a week in a sealed tub and add them to the compost heap myself, so it wouldn't be extra work. If it's too much hassle, just say so."
+  },
+  {
+    "id": "rts-032",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Your student loan payment has been delayed by two weeks because of an administrative error, and your rent is due on Monday. Visit your bank and speak to the adviser, Mr Sato. Explain the situation and ask for a temporary increase to your overdraft limit."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Mr Sato",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for a temporary increase to the overdraft limit",
+        "keywords": [
+          "overdraft",
+          "temporary increase"
+        ]
+      },
+      "reason": {
+        "point": "The student loan is delayed and rent is due on Monday",
+        "keywords": [
+          "student loan",
+          "delayed",
+          "rent"
+        ]
+      }
+    },
+    "modelAnswer": "Good afternoon, Mr Sato. I was hoping you could help me with a temporary increase to my overdraft limit. My student loan payment has been delayed by two weeks because of an administrative error at the funding office, and unfortunately my rent is due on Monday. I've brought the letter confirming the new payment date, so you can see the money is definitely coming. Could you raise my overdraft for about a fortnight, until the loan arrives? I'd bring the account back into credit straight away."
+  },
+  {
+    "id": "rts-033",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "During your placement at a heritage trust, you have been asked to deliver guided tours using a script written twenty years ago. Some of its claims have since been questioned by historians. Speak to the volunteer coordinator, Imogen, explain your concern and propose updating parts of the script."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Imogen",
+        "Hello Imogen",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Propose updating the tour script with revised wording",
+        "keywords": [
+          "updating",
+          "script"
+        ]
+      },
+      "reason": {
+        "point": "The twenty-year-old script contains claims historians now question",
+        "keywords": [
+          "questioned",
+          "historians",
+          "twenty years"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Imogen, could I run something by you? I'd like to propose updating a few passages of the tour script before I start leading groups. It was written about twenty years ago, and some of its claims, particularly the story that the east wing was built for a royal visit, have since been questioned by historians, who now think it was simply a storage extension. I'd hate to present a contested anecdote as settled fact. Would you be open to me updating the script and sending you revised wording for approval?"
+  },
+  {
+    "id": "rts-034",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "You uploaded your coursework essay to the online system just before the deadline, but you have now realised you submitted an earlier draft by mistake. Rather than wait for an email reply, you visit the module convenor, Dr Ramsay, during office hours. Apologise and ask whether you may submit the final version."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Dr Ramsay",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask to submit the final version of the essay",
+        "keywords": [
+          "final version",
+          "submit"
+        ]
+      },
+      "reason": {
+        "point": "An earlier draft was uploaded by mistake before the deadline",
+        "keywords": [
+          "earlier draft",
+          "mistake",
+          "deadline"
+        ]
+      }
+    },
+    "modelAnswer": "Good afternoon, Dr Ramsay. I'm afraid I've made an embarrassing mistake, and I'd like to ask whether I might submit the final version of my coursework essay. Just before the deadline yesterday I uploaded an earlier draft by accident, because the file names were almost identical. The final version was completed on time, and the document history on my laptop shows it was last edited before the deadline. I understand if a penalty applies, but may I submit the final version so that the correct essay is marked?"
+  },
+  {
+    "id": "rts-035",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "For the past fortnight your home broadband has been cutting out every evening, which makes it impossible to attend your online lectures. Phone your internet provider, speak to the customer adviser, Ms Reyes, complain politely and ask for an engineer to visit."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good evening",
+        "Good afternoon",
+        "Hello Ms Reyes",
+        "Hello, is that Ms Reyes?"
+      ],
+      "request": {
+        "point": "Ask for an engineer to visit",
+        "keywords": [
+          "engineer",
+          "visit"
+        ]
+      },
+      "reason": {
+        "point": "Broadband cuts out every evening during online lectures",
+        "keywords": [
+          "broadband",
+          "cutting out",
+          "lectures"
+        ]
+      }
+    },
+    "modelAnswer": "Good evening, Ms Reyes. I'm calling because I'd like to arrange for an engineer to visit my flat. For about a fortnight my broadband has been cutting out every evening, usually between seven and ten, and it reconnects only after I restart the router. That's exactly when my online lectures run, so I've missed parts of several sessions. I've checked the cables and tried a different socket, but nothing's helped. Could you book an engineer this week, please? I'd also appreciate a note on my account about the lost service."
+  },
+  {
+    "id": "rts-036",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "You are making a short film for your media course and need a simple acoustic soundtrack. Your friend, Femi, plays guitar brilliantly. Ask Femi whether he would record some music for your film and explain why you think he would be perfect for it."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Femi",
+        "Hi Femi",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Ask Femi to record guitar music for the soundtrack",
+        "keywords": [
+          "record",
+          "soundtrack"
+        ]
+      },
+      "reason": {
+        "point": "His acoustic fingerpicking style matches the film's mood",
+        "keywords": [
+          "acoustic",
+          "fingerpicking",
+          "mood"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Femi, I've got a cheeky favour to ask. Would you record a simple acoustic soundtrack for my short film? It's a quiet piece about my grandad's allotment, and I'd much rather have real guitar than stock music. Honestly, you're the first person I thought of, because that fingerpicking style you played at Leo's party is exactly the mood I'm after. It'd only be about three minutes, and you'd get full credit. Could we record the soundtrack some evening next week?"
+  },
+  {
+    "id": "rts-037",
+    "type": "respond-to-situation",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Beth, who coordinates volunteers at the students' union, has asked you to marshal at a charity fun run on Saturday morning. You have promised to help a friend move house that day. Reply to Beth, decline politely and offer to help with the event in a different way."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Beth",
+        "Hello Beth",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Decline marshalling and offer to help with publicity instead",
+        "keywords": [
+          "publicity",
+          "posters"
+        ]
+      },
+      "reason": {
+        "point": "Already promised to help a friend move house",
+        "keywords": [
+          "move house",
+          "friend"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Beth, thanks for thinking of me for the fun run. I can't marshal on Saturday morning, I'm afraid, but could I help with publicity instead? I promised ages ago to help a friend move house that day, and she's hired a van specially. I'd still like to support the charity, though. I could design some posters for the event and share them on our course group chats this week, so that more runners sign up. Would publicity like that be useful?"
+  },
+  {
+    "id": "rts-038",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Your marine biology module includes a fieldwork week, and you have been placed in the group that collects samples by boat. You suffer from severe seasickness. Speak to the module leader, Dr Ingram, explain the problem and ask to be moved to the shore-based group."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Dr Ingram",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask to be moved to the shore group or swap with someone",
+        "keywords": [
+          "moved",
+          "shore"
+        ]
+      },
+      "reason": {
+        "point": "Severe seasickness makes boat work impossible",
+        "keywords": [
+          "seasickness",
+          "boat"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Dr Ingram. I wanted to ask whether I could be moved to the shore group for the fieldwork week. I've been allocated to the boat sampling team, but I suffer from quite severe seasickness, and on previous trips I've been unable to work at all once we were out at sea. If someone in the shore group would prefer the boat, perhaps we could simply swap. I'd still collect comparable data from the rock pools, so could I be moved to the shore group without my project suffering?"
+  },
+  {
+    "id": "rts-039",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "You are finishing a placement at a physiotherapy clinic, and the clinic director, Dr Sorensen, has invited you to extend it by a month. You cannot, because your final exams begin soon. Speak to Dr Sorensen, thank him, decline the offer and suggest an alternative arrangement."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Dr Sorensen",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Decline and ask to return for the summer instead",
+        "keywords": [
+          "return",
+          "summer"
+        ]
+      },
+      "reason": {
+        "point": "Final exams begin soon and need revision time",
+        "keywords": [
+          "final exams",
+          "revision"
+        ]
+      }
+    },
+    "modelAnswer": "Good afternoon, Dr Sorensen. Thank you so much for the offer to extend my placement; I'm afraid I'll have to decline, but might I return in the summer instead? My final exams begin in three weeks, and the clinical reasoning paper in particular demands more revision than I could manage alongside full days here. I'd be keen to continue with the post-operative knee rehabilitation cases, so returning for the summer, from early July, would suit me perfectly if the clinic could accommodate it."
+  },
+  {
+    "id": "rts-040",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "You are planning fieldwork for your environmental science master's degree. One option is to fly overseas to study coral reefs; the other is to study a local estuary. You are concerned about the carbon cost of flying. Ask your supervisor, Dr Halloran, for advice on which option to choose."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Dr Halloran",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask for advice on choosing the fieldwork site",
+        "keywords": [
+          "advice",
+          "fieldwork site"
+        ]
+      },
+      "reason": {
+        "point": "Worried about the carbon cost of flying overseas",
+        "keywords": [
+          "carbon",
+          "flying"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Dr Halloran. I'd appreciate your advice on choosing my fieldwork site, as I'm torn between the two options. The coral reef project is undeniably exciting, but flying overseas would carry a considerable carbon cost, which sits uncomfortably with a dissertation on environmental stewardship. The local estuary would let me visit repeatedly and gather a longer time series, though examiners might consider it less ambitious. Before I commit, could I have your advice on which fieldwork site would make the stronger dissertation?"
+  },
+  {
+    "id": "rts-041",
+    "type": "respond-to-situation",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "You are on a placement in the finance team of a small company, and you have an interview next week for a graduate job at a larger firm. Your mentor at work, Marta, has interviewed many candidates herself. Ask Marta for advice on how to prepare for the interview."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Marta",
+        "Hello Marta",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Ask for advice on preparing for the interview",
+        "keywords": [
+          "advice",
+          "prepare"
+        ]
+      },
+      "reason": {
+        "point": "A graduate job interview is next week and Marta has interviewed many candidates",
+        "keywords": [
+          "interview",
+          "graduate",
+          "candidates"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Marta, have you got ten minutes this week? I've got an interview next Thursday for a graduate role at a larger finance firm, and I'd love some advice on how to prepare. You've interviewed so many candidates yourself, so you probably know what makes someone stand out. I'm especially worried about the case study, where they give you a set of accounts to analyse in an hour. Any advice on how to prepare for that part would be really helpful."
+  },
+  {
+    "id": "rts-042",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The library has charged you a fine for a rare history monograph that you are certain you returned on time, and your account is now blocked. Speak to the library services manager, Mr Ashdown, complain politely and ask him to investigate and remove the charge."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Mr Ashdown",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Ask the manager to investigate and remove the charge",
+        "keywords": [
+          "investigate",
+          "charge"
+        ]
+      },
+      "reason": {
+        "point": "The book was returned on time but the account is blocked",
+        "keywords": [
+          "returned",
+          "on time",
+          "blocked"
+        ]
+      }
+    },
+    "modelAnswer": "Good afternoon, Mr Ashdown. I'd be grateful if you could investigate a fine on my account and, if possible, remove the charge. I've been billed for a monograph on medieval trade routes, which I'm quite certain I returned on time; I dropped it in the returns chute on the fourteenth and still have the email receipt. Because of the fine, my account is blocked, so I can't borrow anything for my dissertation. Could you investigate whether the book was mis-shelved and cancel the charge?"
+  },
+  {
+    "id": "rts-043",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "You must choose your optional modules for next year by Friday, and you are torn between a theoretical philosophy of education course and a practical classroom placement. Callum, a final-year student who mentors first-years, has taken both. Ask Callum for his advice."
+    },
+    "rubric": {
+      "relationship": "semi-formal",
+      "greetings": [
+        "Hi Callum",
+        "Hello Callum",
+        "Morning",
+        "Sorry to bother you"
+      ],
+      "request": {
+        "point": "Ask for advice on choosing between the optional modules",
+        "keywords": [
+          "advice",
+          "optional modules"
+        ]
+      },
+      "reason": {
+        "point": "Torn between the philosophy course and the classroom placement",
+        "keywords": [
+          "torn",
+          "philosophy",
+          "placement"
+        ]
+      }
+    },
+    "modelAnswer": "Hi Callum, I hope you don't mind me asking, but could I get your advice on the optional modules? I've got to commit by Friday, and I'm genuinely torn between philosophy of education and the classroom placement. The philosophy course appeals to me intellectually, particularly the debates about whether schooling should cultivate autonomy or conformity, yet the placement seems more defensible on a teaching application. Since you've taken both, what advice would you give about choosing between those optional modules, and how demanding was each workload?"
+  },
+  {
+    "id": "rts-044",
+    "type": "respond-to-situation",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "During your placement at a research consultancy, you have been told to use an expensive commercial statistics package. You believe a free open-source alternative would do the job equally well and save money. Speak to the operations director, Mrs Fairweather, and propose trialling the alternative on your current project."
+    },
+    "rubric": {
+      "relationship": "formal",
+      "greetings": [
+        "Good morning",
+        "Good afternoon",
+        "Hello Mrs Fairweather",
+        "Excuse me"
+      ],
+      "request": {
+        "point": "Propose a trial of the free alternative on the current project",
+        "keywords": [
+          "trial",
+          "alternative"
+        ]
+      },
+      "reason": {
+        "point": "The commercial licence is expensive and switching could bring savings",
+        "keywords": [
+          "expensive",
+          "licence",
+          "savings"
+        ]
+      }
+    },
+    "modelAnswer": "Good morning, Mrs Fairweather. I'd like to propose trialling a free open-source statistics package on the survey project I'm currently handling. The commercial licence we use is expensive, yet the analyses this project requires, mainly regression and some cluster analysis, are fully supported by the open-source alternative, which is widely used in academic research. I'd run both in parallel for the first fortnight so that the outputs could be verified against each other. If the results match, the savings across the team could be substantial. Would you be willing to authorise a trial?"
+  },
+  {
+    "id": "rts-045",
+    "type": "respond-to-situation",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Your flatmate, Jade, is preparing for a saxophone recital and has been practising in her room until midnight. You have early lectures and are struggling to sleep. Talk to Jade, acknowledge how important the recital is, and negotiate different practice hours that would suit you both."
+    },
+    "rubric": {
+      "relationship": "informal",
+      "greetings": [
+        "Hey Jade",
+        "Hi Jade",
+        "Hiya",
+        "Got a sec?"
+      ],
+      "request": {
+        "point": "Negotiate finishing practice earlier, by ten",
+        "keywords": [
+          "practice",
+          "earlier"
+        ]
+      },
+      "reason": {
+        "point": "Early lectures and struggling to sleep",
+        "keywords": [
+          "lectures",
+          "sleep"
+        ]
+      }
+    },
+    "modelAnswer": "Hey Jade, can we chat about your saxophone practice? I know the recital's a huge deal, and you sound amazing, but would you mind finishing earlier, maybe by ten instead of midnight? I've got nine o'clock lectures all week, and I'm really struggling to get to sleep while you're playing. I'll happily stay at the library until eight so you've got the flat to yourself. Could you move your practice earlier in the evening, or perhaps book a practice room in the music department?"
+  }
+]
