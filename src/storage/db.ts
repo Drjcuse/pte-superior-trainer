@@ -1,13 +1,18 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { PronunciationSample, Score } from '../scoring/index.ts';
+import type { MockRun } from '../engine/mock.ts';
+import type { Pause, PronunciationSample, Score } from '../scoring/index.ts';
 import type { ItemTypeId, TraitId } from '../spec/schema.ts';
+import type { NotebookEntry } from '../analytics/notebook.ts';
 
 /** One finished attempt at one item. */
 export interface Attempt {
   id?: number;
   itemId: string;
   type: ItemTypeId;
-  mode: 'drill';
+  mode: 'drill' | 'mock';
+  /** Mock attempts: the run and the question number (0-based) they belong to. */
+  runId?: number;
+  position?: number;
   /** ISO timestamp. */
   at: string;
   /** The answer as given: text, selected indexes, and so on. */
@@ -22,6 +27,12 @@ export interface Attempt {
   transcript?: string;
   recordingMs?: number;
   stopReason?: string;
+  /** Silences measured while recording, kept so a mock answer can be scored after the test. */
+  pauses?: Pause[];
+  /** Why a spoken mock answer has no score (the recogniser failed), when it has none. */
+  unscoredReason?: string;
+  /** Mock only: why the item has no answer (time ran out, a reload cut a recording off, or Next before recording). */
+  unanswered?: 'time' | 'interrupted' | 'skipped';
 }
 
 /** Reasons she can give when reporting an item. */
@@ -53,21 +64,28 @@ export interface StoredRecording {
 }
 
 interface Schema extends DBSchema {
-  attempts: { key: number; value: Attempt; indexes: { type: ItemTypeId } };
+  attempts: { key: number; value: Attempt; indexes: { type: ItemTypeId; runId: number } };
   recordings: { key: number; value: StoredRecording };
   reports: { key: number; value: ItemReport };
+  mockRuns: { key: number; value: MockRun };
+  notebook: { key: string; value: NotebookEntry };
 }
 
 let db: Promise<IDBPDatabase<Schema>> | null = null;
 
 function open(): Promise<IDBPDatabase<Schema>> {
-  db ??= openDB<Schema>('pte-superior-trainer', 2, {
-    upgrade(database, oldVersion) {
+  db ??= openDB<Schema>('pte-superior-trainer', 3, {
+    upgrade(database, oldVersion, _newVersion, transaction) {
       if (oldVersion < 1) {
         database.createObjectStore('attempts', { keyPath: 'id', autoIncrement: true }).createIndex('type', 'type');
         database.createObjectStore('recordings', { keyPath: 'attemptId' });
       }
       if (oldVersion < 2) database.createObjectStore('reports', { keyPath: 'id', autoIncrement: true });
+      if (oldVersion < 3) {
+        transaction.objectStore('attempts').createIndex('runId', 'runId');
+        database.createObjectStore('mockRuns', { keyPath: 'id', autoIncrement: true });
+        database.createObjectStore('notebook', { keyPath: 'key' });
+      }
     },
   });
   return db;
@@ -105,22 +123,28 @@ export async function listReports(): Promise<ItemReport[]> {
 /** Everything she has saved, as one JSON-ready object. Recordings stay on the device. */
 export interface ExportFile {
   app: 'pte-superior-trainer';
-  version: 1;
+  version: 2;
   exportedAt: string;
   settings: unknown;
+  plan: unknown;
   attempts: Attempt[];
   reports: ItemReport[];
+  mockRuns: MockRun[];
+  notebook: NotebookEntry[];
 }
 
-export async function exportData(settings: unknown): Promise<ExportFile> {
+export async function exportData(settings: unknown, plan: unknown): Promise<ExportFile> {
   const database = await open();
   return {
     app: 'pte-superior-trainer',
-    version: 1,
+    version: 2,
     exportedAt: new Date().toISOString(),
     settings,
+    plan,
     attempts: await database.getAll('attempts'),
     reports: await database.getAll('reports'),
+    mockRuns: await database.getAll('mockRuns'),
+    notebook: await database.getAll('notebook'),
   };
 }
 
@@ -145,4 +169,108 @@ export async function pronunciationHistory(): Promise<PronunciationSample[]> {
     const measured = attempt.type === 'read-aloud' || attempt.type === 'repeat-sentence';
     return measured && pronunciation ? [{ at: attempt.at, score: pronunciation.score }] : [];
   });
+}
+
+// ---------- mock runs ----------
+
+export async function createMockRun(run: MockRun): Promise<number> {
+  return (await open()).add('mockRuns', run);
+}
+
+export async function getMockRun(id: number): Promise<MockRun | undefined> {
+  return (await open()).get('mockRuns', id);
+}
+
+/** Newest first. */
+export async function listMockRuns(): Promise<MockRun[]> {
+  return (await (await open()).getAll('mockRuns')).toReversed();
+}
+
+/** Saves run state that answers nothing: entering an item, its draft, a deadline. */
+export async function putMockRun(run: MockRun): Promise<void> {
+  await (await open()).put('mockRuns', run);
+}
+
+/**
+ * Saves the answers to one or more mock items and the run's new position in a single
+ * transaction, so a crash can never leave an answer saved with the item still open
+ * (which would let it be answered twice). Returns the new attempt ids, in order.
+ */
+export async function commitMockAnswers(
+  run: MockRun,
+  answers: readonly { attempt: Attempt; recording?: { blob: Blob; mimeType: string } }[],
+): Promise<number[]> {
+  const database = await open();
+  const tx = database.transaction(['attempts', 'recordings', 'mockRuns'], 'readwrite');
+  const ids: number[] = [];
+  for (const { attempt, recording } of answers) {
+    const id = await tx.objectStore('attempts').add(attempt);
+    if (recording) await tx.objectStore('recordings').put({ attemptId: id, ...recording });
+    ids.push(id);
+  }
+  await tx.objectStore('mockRuns').put(run);
+  await tx.done;
+  return ids;
+}
+
+/** Every attempt saved in one mock run, in question order. */
+export async function attemptsOfRun(runId: number): Promise<Attempt[]> {
+  const attempts = await (await open()).getAllFromIndex('attempts', 'runId', runId);
+  return attempts.toSorted((a, b) => (a.position ?? 0) - (b.position ?? 0));
+}
+
+export async function getAttempt(id: number): Promise<Attempt | undefined> {
+  return (await open()).get('attempts', id);
+}
+
+export async function allAttempts(): Promise<Attempt[]> {
+  return (await open()).getAll('attempts');
+}
+
+// ---------- mistake notebook ----------
+
+export async function listNotebook(): Promise<NotebookEntry[]> {
+  return (await open()).getAll('notebook');
+}
+
+export async function getNotebookEntries(keys: readonly string[]): Promise<(NotebookEntry | undefined)[]> {
+  const database = await open();
+  return Promise.all(keys.map((key) => database.get('notebook', key)));
+}
+
+export async function putNotebookEntries(entries: readonly NotebookEntry[]): Promise<void> {
+  const tx = (await open()).transaction('notebook', 'readwrite');
+  for (const entry of entries) await tx.store.put(entry);
+  await tx.done;
+}
+
+// ---------- import ----------
+
+export interface ImportWrite {
+  /** Runs to add, each with the id it had in the file (to remap its attempts). */
+  runs: { fileId: number | undefined; run: MockRun }[];
+  /** Run ids from the file that already exist here, mapped to the local id. */
+  existingRunIds: Map<number, number>;
+  attempts: Attempt[];
+  reports: ItemReport[];
+  notebook: NotebookEntry[];
+}
+
+/** Writes a merged import in one transaction, giving imported mock attempts their new run ids. */
+export async function writeImport(write: ImportWrite): Promise<void> {
+  const database = await open();
+  const tx = database.transaction(['attempts', 'reports', 'mockRuns', 'notebook'], 'readwrite');
+  const runIds = new Map(write.existingRunIds);
+  for (const { fileId, run } of write.runs) {
+    const id = await tx.objectStore('mockRuns').add(run);
+    if (fileId !== undefined) runIds.set(fileId, id);
+  }
+  for (const attempt of write.attempts) {
+    const { runId: fileRunId, ...rest } = attempt;
+    const runId = fileRunId === undefined ? undefined : runIds.get(fileRunId);
+    await tx.objectStore('attempts').add(runId === undefined ? rest : { ...rest, runId });
+  }
+  for (const report of write.reports) await tx.objectStore('reports').add(report);
+  for (const entry of write.notebook) await tx.objectStore('notebook').put(entry);
+  await tx.done;
 }

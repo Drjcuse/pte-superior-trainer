@@ -16,17 +16,25 @@ const INSTRUCTIONS: Record<Item['type'], string> = {
   'summarize-spoken-text': 'You will hear a short lecture. Write a summary for a fellow student who was not present, in 50-70 words. You have 10 minutes.',
 };
 
-interface Props {
-  item: Item;
-  onDone(outcome: Outcome, response: unknown): void;
+/** Mock exam: no Submit and no result; the runner's clock ends the item. */
+export interface WritingExam {
+  initial: string | undefined;
+  audioPlayed: boolean;
+  onChange(text: string): void;
 }
 
+type Props = { item: Item } & ({ exam?: undefined; onDone(outcome: Outcome, response: string): void } | { exam: WritingExam; onDone?: undefined });
+
 /** A typed response with the test's own tools: word count and Cut / Copy / Paste. */
-export function WritingItem({ item, onDone }: Props) {
+export function WritingItem({ item, onDone, exam }: Props) {
   const config = useConfig();
   const response = itemSpec(item.type).response;
   const seconds = response.kind === 'item-timer' ? response.seconds : 0;
-  const [text, setText] = useState('');
+  const [text, setTextState] = useState(exam?.initial ?? '');
+  const setText = (next: string) => {
+    setTextState(next);
+    exam?.onChange(next);
+  };
   const [outcome, setOutcome] = useState<Outcome | null>(null);
   const [checking, setChecking] = useState(false);
   const [spellingUnavailable, setSpellingUnavailable] = useState(false);
@@ -57,10 +65,11 @@ export function WritingItem({ item, onDone }: Props) {
     const result = scoreWriting(item, answer, config, isKnownWord);
     setOutcome(result);
     setChecking(false);
-    onDone(result, answer);
+    onDone?.(result, answer);
   }
 
-  const secondsLeft = useCountdown(seconds, outcome === null && !checking, () => void submit());
+  // In a mock the runner keeps the time (it survives a reload) and shows it in the top bar.
+  const secondsLeft = useCountdown(seconds, !exam && outcome === null && !checking, () => void submit());
 
   /** The test has its own clipboard: it only holds text cut or copied inside the response box. */
   function edit(action: 'cut' | 'copy' | 'paste') {
@@ -77,12 +86,14 @@ export function WritingItem({ item, onDone }: Props) {
   return (
     <div>
       <p className={styles.instructions}>{INSTRUCTIONS[item.type]}</p>
-      <p className={styles.timer} role="timer" aria-label="Time remaining">
-        Time remaining: {formatClock(secondsLeft)}
-      </p>
+      {!exam && (
+        <p className={styles.timer} role="timer" aria-label="Time remaining">
+          Time remaining: {formatClock(secondsLeft)}
+        </p>
+      )}
       {item.type === 'summarize-written-text' && <p className={styles.passage}>{item.passage}</p>}
       {item.type === 'write-essay' && <p className={styles.question}>{item.prompt}</p>}
-      {item.type === 'summarize-spoken-text' && <PromptAudio item={item} prepSeconds={0} allowReplay />}
+      {item.type === 'summarize-spoken-text' && <PromptAudio item={item} prepSeconds={0} allowReplay={!exam} alreadyPlayed={exam?.audioPlayed ?? false} />}
 
       <textarea
         ref={box}
@@ -110,7 +121,7 @@ export function WritingItem({ item, onDone }: Props) {
         <span className={styles.wordCount}>Total word count: {countWords(text)}</span>
       </div>
 
-      {!outcome && (
+      {!outcome && !exam && (
         <button type="button" className={styles.primary} disabled={checking} onClick={() => void submit()}>
           {checking ? 'Scoring…' : 'Submit'}
         </button>

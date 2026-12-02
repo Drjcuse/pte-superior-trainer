@@ -17,7 +17,7 @@ export function Home() {
     <>
       <p className={styles.muted}>
         Target: Listening {target.listening} · Reading {target.reading} · Writing {target.writing} · Speaking {target.speaking}. Pick an item type to
-        drill. Mock exams and analytics are still to come.
+        drill, or take a full <a href="#/mock">mock exam</a>. <a href="#/analytics">Analytics</a> shows your weakest items.
       </p>
       {testSpec.parts.map((part) => (
         <section key={part.id} aria-labelledby={`part-${part.id}`}>

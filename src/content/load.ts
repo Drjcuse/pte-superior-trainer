@@ -24,3 +24,8 @@ export async function loadItems<T extends ContentTypeId>(type: T): Promise<Conte
 export async function loadDrillItems<T extends ContentTypeId>(type: T): Promise<ContentItem<T>[]> {
   return drillPool(await loadItems(type), mocks as MockPlan);
 }
+
+/** One item by id, or undefined if the bank no longer has it. */
+export async function loadItem<T extends ContentTypeId>(type: T, id: string): Promise<ContentItem<T> | undefined> {
+  return (await loadItems(type)).find((item) => item.id === id);
+}

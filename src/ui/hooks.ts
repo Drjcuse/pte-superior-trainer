@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { now } from '../lib/clock.ts';
 
 function subscribeToHash(listener: () => void): () => void {
   window.addEventListener('hashchange', listener);
@@ -23,9 +24,9 @@ export function useCountdown(seconds: number, running: boolean, onDone: () => vo
   });
   useEffect(() => {
     if (!running) return;
-    const endsAt = performance.now() + seconds * 1000;
+    const endsAt = now() + seconds * 1000;
     const timer = window.setInterval(() => {
-      const remaining = Math.max(0, Math.ceil((endsAt - performance.now()) / 1000));
+      const remaining = Math.max(0, Math.ceil((endsAt - now()) / 1000));
       setLeft(remaining);
       if (remaining === 0) {
         window.clearInterval(timer);

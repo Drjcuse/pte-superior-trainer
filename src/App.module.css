@@ -45,3 +45,12 @@
   font-size: 0.9rem;
   text-align: center;
 }
+
+.banner {
+  background: #fff4d6;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  padding: 0.5rem 1.5rem;
+  margin: 0;
+  text-align: center;
+}

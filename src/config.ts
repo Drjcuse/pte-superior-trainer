@@ -61,7 +61,12 @@ export interface AppConfig {
   spellingVariants: Record<SpellingVariant, boolean>;
   /** Pooled raw percentage -> reported scale (linear), plus a per-skill offset from calibration. */
   scale: { min: number; max: number };
+  /** Offset added per skill. Not edited directly: worked out from official results in the Plan view. */
   calibrationOffset: { listening: number; reading: number; writing: number; speaking: number };
+  /** Add the calibration offsets (from her official Scored Practice Test results) to every estimate. */
+  applyCalibration: boolean;
+  /** The score table estimates are compared against. */
+  targetTable: TargetTableId;
   /** Thresholds for the heuristic estimates. None of these come from Pearson. */
   heuristics: {
     /** A content point counts as covered when this share of its keywords appears. */
@@ -91,6 +96,8 @@ export const defaultConfig: AppConfig = {
   spellingVariants: { 'en-AU': true, 'en-GB': true, 'en-US': true },
   scale: { min: 10, max: 90 },
   calibrationOffset: { listening: 0, reading: 0, writing: 0, speaking: 0 },
+  applyCalibration: false,
+  targetTable: 'superior',
   heuristics: {
     keywordCoverage: 0.5,
     veryShortSentenceWords: 5,

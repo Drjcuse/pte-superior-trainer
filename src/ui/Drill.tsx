@@ -4,7 +4,9 @@ import { drillOrder, randomOrder } from '../engine/order.ts';
 import { testFlag } from '../lib/testFlags.ts';
 import { isContentTypeId, type ContentItem, type ContentTypeId } from '../content/schemas.ts';
 import { itemSpec } from '../spec/index.ts';
-import type { Outcome } from '../engine/score.ts';
+import { traitScores } from '../engine/traits.ts';
+import { useConfig } from '../settings.tsx';
+import { recordMistakes } from '../storage/mistakes.ts';
 import { attemptsOfType, saveAttempt, updateAttempt, type Attempt } from '../storage/db.ts';
 import { ObjectiveItem } from './items/ObjectiveItem.tsx';
 import { SpeakingItem } from './items/SpeakingItem.tsx';
@@ -12,16 +14,13 @@ import { WritingItem } from './items/WritingItem.tsx';
 import { ReportItem } from './ReportItem.tsx';
 import styles from './ui.module.css';
 
-/** The per-trait scores of an outcome, keyed by trait. */
-function traitScores(outcome: Outcome): NonNullable<Attempt['traits']> {
-  return Object.fromEntries(outcome.lines.flatMap((line) => (line.trait ? [[line.trait, { score: line.score, max: line.max }]] : [])));
-}
 
 export function canDrill(type: string): type is ContentTypeId {
   return isContentTypeId(type);
 }
 
 function ItemView({ item, onSaved }: { item: ContentItem; onSaved(): void }) {
+  const config = useConfig();
   const base = (): Omit<Attempt, 'response' | 'score' | 'max' | 'hasRecording'> => ({
     itemId: item.id,
     type: item.type,
@@ -68,7 +67,10 @@ function ItemView({ item, onSaved }: { item: ContentItem; onSaved(): void }) {
       return (
         <ObjectiveItem
           item={item}
-          onDone={(outcome, response) => save({ ...base(), response, score: outcome.score, max: outcome.max, traits: traitScores(outcome), hasRecording: false })}
+          onDone={(outcome, response) => {
+            save({ ...base(), response, score: outcome.score, max: outcome.max, traits: traitScores(outcome), hasRecording: false });
+            void recordMistakes(item, response, config);
+          }}
         />
       );
   }

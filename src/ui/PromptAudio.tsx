@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ContentItem } from '../content/schemas.ts';
 import { playItemAudio } from '../engine/itemAudio.ts';
+import { now } from '../lib/clock.ts';
 import { IosAudioNote } from './IosAudioNote.tsx';
 import styles from './ui.module.css';
 
@@ -8,9 +9,9 @@ type Status = { kind: 'waiting'; secondsLeft: number } | { kind: 'playing' } | {
 
 function wait(seconds: number, onTick: (left: number) => void, signal: AbortSignal): Promise<void> {
   return new Promise((resolve, reject) => {
-    const endsAt = performance.now() + seconds * 1000;
+    const endsAt = now() + seconds * 1000;
     const tick = () => {
-      const left = Math.ceil((endsAt - performance.now()) / 1000);
+      const left = Math.ceil((endsAt - now()) / 1000);
       if (left <= 0) {
         window.clearInterval(timer);
         resolve();
@@ -31,12 +32,14 @@ interface Props {
   prepSeconds: number;
   /** Drill only: the test itself never replays audio. */
   allowReplay: boolean;
+  /** Mock resumed after a reload: the audio already played once and is not played again. */
+  alreadyPlayed?: boolean;
   onEnded?: () => void;
 }
 
 /** The status box for a listening prompt: countdown, then the audio once. */
-export function PromptAudio({ item, prepSeconds, allowReplay, onEnded }: Props) {
-  const [status, setStatus] = useState<Status>({ kind: 'waiting', secondsLeft: prepSeconds });
+export function PromptAudio({ item, prepSeconds, allowReplay, alreadyPlayed = false, onEnded }: Props) {
+  const [status, setStatus] = useState<Status>(alreadyPlayed ? { kind: 'done' } : { kind: 'waiting', secondsLeft: prepSeconds });
   const [plays, setPlays] = useState(0);
   // Held in a ref so that a new callback does not restart the audio.
   const onEndedRef = useRef(onEnded);
@@ -45,6 +48,7 @@ export function PromptAudio({ item, prepSeconds, allowReplay, onEnded }: Props) 
   });
 
   useEffect(() => {
+    if (alreadyPlayed && plays === 0) return;
     const controller = new AbortController();
     const { signal } = controller;
     (async () => {
@@ -57,7 +61,7 @@ export function PromptAudio({ item, prepSeconds, allowReplay, onEnded }: Props) 
       if (!signal.aborted) setStatus({ kind: 'error', message: error instanceof Error ? error.message : String(error) });
     });
     return () => controller.abort(new DOMException('Left the item', 'AbortError'));
-  }, [item, prepSeconds, plays]);
+  }, [item, prepSeconds, plays, alreadyPlayed]);
 
   return (
     <>
@@ -67,7 +71,7 @@ export function PromptAudio({ item, prepSeconds, allowReplay, onEnded }: Props) 
       <span>
         {status.kind === 'waiting' && `Beginning in ${status.secondsLeft} seconds`}
         {status.kind === 'playing' && 'Playing'}
-        {status.kind === 'done' && 'Completed'}
+        {status.kind === 'done' && (alreadyPlayed && plays === 0 ? 'Completed (the audio played before the page reloaded; it is not played again)' : 'Completed')}
         {status.kind === 'error' && `Could not play: ${status.message}`}
       </span>
       {allowReplay && status.kind !== 'playing' && status.kind !== 'waiting' && (

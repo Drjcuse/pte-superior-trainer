@@ -1,3 +1,4 @@
+import { now } from '../lib/clock.ts';
 import { audioContext } from './audio.ts';
 
 export interface Mic {
@@ -35,7 +36,7 @@ async function connect(): Promise<Mic> {
         analyser.getFloatTimeDomainData(samples);
         let sumOfSquares = 0;
         for (const sample of samples) sumOfSquares += sample * sample;
-        listener(Math.sqrt(sumOfSquares / samples.length), performance.now());
+        listener(Math.sqrt(sumOfSquares / samples.length), now());
       }, FRAME_MS);
       return () => window.clearInterval(timer);
     },

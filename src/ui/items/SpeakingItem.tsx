@@ -55,19 +55,30 @@ type Recognition =
   | { kind: 'done'; transcript: Transcript }
   | { kind: 'failed'; message: string };
 
+/** What the mock runner can do to a recorded item: end it (Next). */
+export interface SpeakingHandle {
+  /**
+   * Ends the item. During the recording this stops it and resolves with the answer;
+   * after it, resolves with the answer; before the recording began, resolves with null.
+   */
+  finish(): Promise<Recording | null>;
+}
+
 interface Props {
   item: Item;
   /** Called once when the recording ends. */
-  onRecorded(recording: Recording): void;
+  onRecorded?(recording: Recording): void;
   /** Called when the answer has been transcribed and scored, and again if the learner corrects a check. */
-  onScored(outcome: SpeakingOutcome, transcript: Transcript): void;
+  onScored?(outcome: SpeakingOutcome, transcript: Transcript): void;
+  /** Mock exam: no skipping, no playback, no transcript or score until the results. */
+  exam?: { register(handle: SpeakingHandle | null): void };
 }
 
 /**
  * A recorded item. The phases run on their own, in order, exactly once: there is no
  * pause, no replay and no second take within an attempt.
  */
-export function SpeakingItem({ item, onRecorded, onScored }: Props) {
+export function SpeakingItem({ item, onRecorded, onScored, exam }: Props) {
   const config = useConfig();
   const [mic, setMic] = useState<Mic | null>(null);
   const [micError, setMicError] = useState<string | null>(null);
@@ -77,6 +88,26 @@ export function SpeakingItem({ item, onRecorded, onScored }: Props) {
   const [corrections, setCorrections] = useState<Record<string, boolean>>({});
   const [history, setHistory] = useState<PronunciationSample[]>([]);
   const run = useRef<BrowserRun | null>(null);
+  const completion = useRef<Promise<Recording | null>>(Promise.resolve(null));
+  const statusRef = useRef<RunStatus | null>(null);
+  useEffect(() => {
+    statusRef.current = status;
+  });
+  useEffect(() => {
+    if (!exam) return;
+    exam.register({
+      finish() {
+        const current = statusRef.current;
+        if (current?.phase === 'completed') return Promise.resolve(current.recording);
+        if (current?.phase === 'recording') {
+          run.current?.finishRecording();
+          return completion.current;
+        }
+        return Promise.resolve(null);
+      },
+    });
+    return () => exam.register(null);
+  }, [exam]);
   const callbacks = useRef({ onRecorded, onScored });
   useEffect(() => {
     callbacks.current = { onRecorded, onScored };
@@ -112,9 +143,12 @@ export function SpeakingItem({ item, onRecorded, onScored }: Props) {
     const browserRun = createBrowserRun(mic, (signal) => playItemAudio(item, signal), config);
     run.current = browserRun;
 
+    const recording = runSpeakingItem(phases, browserRun.deps, setStatus, controller.signal);
+    completion.current = recording.catch(() => null);
     (async () => {
-      const recorded = await runSpeakingItem(phases, browserRun.deps, setStatus, controller.signal);
-      callbacks.current.onRecorded(recorded);
+      const recorded = await recording;
+      callbacks.current.onRecorded?.(recorded);
+      if (exam) return;
       setRecognition({ kind: 'working', percent: null });
       try {
         const transcript = await transcribe(recorded.blob, config.asrModel, (percent) => {
@@ -128,7 +162,7 @@ export function SpeakingItem({ item, onRecorded, onScored }: Props) {
       if (!controller.signal.aborted) setMicError(error instanceof Error ? error.message : String(error));
     });
     return () => controller.abort(new DOMException('Left the item', 'AbortError'));
-  }, [mic, item, config]);
+  }, [mic, item, config, exam]);
 
   const recording = status?.phase === 'completed' ? status.recording : null;
   const transcript = recognition?.kind === 'done' ? recognition.transcript : null;
@@ -140,7 +174,7 @@ export function SpeakingItem({ item, onRecorded, onScored }: Props) {
   useEffect(() => {
     if (outcome && transcript && reported.current !== outcome.score) {
       reported.current = outcome.score;
-      callbacks.current.onScored(outcome, transcript);
+      callbacks.current.onScored?.(outcome, transcript);
     }
   });
 
@@ -173,12 +207,12 @@ export function SpeakingItem({ item, onRecorded, onScored }: Props) {
           <strong>Recorded answer</strong>
           <span role="status">Current status: {statusText(status)}</span>
           <progress className={styles.progress} value={progress} max={1} aria-label="Recording progress" />
-          {status?.phase === 'countdown' && (
+          {!exam && status?.phase === 'countdown' && (
             <button type="button" className={styles.secondary} onClick={() => run.current?.skipCountdown()}>
               Skip the wait
             </button>
           )}
-          {status?.phase === 'recording' && (
+          {!exam && status?.phase === 'recording' && (
             <button type="button" className={styles.secondary} onClick={() => run.current?.finishRecording()}>
               Finish recording
             </button>
@@ -186,7 +220,7 @@ export function SpeakingItem({ item, onRecorded, onScored }: Props) {
         </div>
       )}
 
-      {recording && (
+      {recording && !exam && (
         <section aria-label="Your answer">
           <p>
             {STOP_REASONS[recording.stopReason]} Length: {(recording.durationMs / 1000).toFixed(1)} s.

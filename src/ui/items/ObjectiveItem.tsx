@@ -25,7 +25,8 @@ const INSTRUCTIONS: Record<Item['type'], string> = {
   'write-from-dictation': 'You will hear a sentence. Type the sentence exactly as you hear it.',
 };
 
-function emptyResponse(item: Item): ObjectiveResponse {
+/** The response before she has answered anything (also what an unreached mock question scores). */
+export function emptyResponse(item: Item): ObjectiveResponse {
   switch (item.type) {
     case 'reorder-paragraphs': {
       const inOrder = item.paragraphs.map((_, index) => index);
@@ -47,16 +48,24 @@ function emptyResponse(item: Item): ObjectiveResponse {
   }
 }
 
-interface Props {
-  item: Item;
-  onDone(outcome: Outcome, response: unknown): void;
+/** Mock exam: no checking, no key, no replay. The answer goes to the runner as it changes. */
+export interface ObjectiveExam {
+  initial: ObjectiveResponse | undefined;
+  audioPlayed: boolean;
+  onChange(response: ObjectiveResponse): void;
 }
 
-/** One objective item in drill mode: answer, check, then see the key and the reasons. */
-export function ObjectiveItem({ item, onDone }: Props) {
+type Props = { item: Item } & ({ exam?: undefined; onDone(outcome: Outcome, response: ObjectiveResponse): void } | { exam: ObjectiveExam; onDone?: undefined });
+
+/** One objective item. Drill: answer, check, then see the key and the reasons. Mock: answer only. */
+export function ObjectiveItem({ item, onDone, exam }: Props) {
   const config = useConfig();
   const spec = itemSpec(item.type);
-  const [response, setResponse] = useState(() => emptyResponse(item));
+  const [response, setResponseState] = useState(() => exam?.initial ?? emptyResponse(item));
+  const setResponse = (next: ObjectiveResponse) => {
+    setResponseState(next);
+    exam?.onChange(next);
+  };
   const [outcome, setOutcome] = useState<Outcome | null>(null);
   const revealed = outcome !== null;
   const prepSeconds = spec.prep.kind === 'fixed' ? spec.prep.seconds : 0;
@@ -64,7 +73,7 @@ export function ObjectiveItem({ item, onDone }: Props) {
   const check = () => {
     const result = scoreObjective(item, response, config);
     setOutcome(result);
-    onDone(result, response);
+    onDone?.(result, response);
   };
 
   const choices = response.kind === 'choices' ? response.selected : [];
@@ -75,7 +84,7 @@ export function ObjectiveItem({ item, onDone }: Props) {
   return (
     <div>
       <p className={styles.instructions}>{INSTRUCTIONS[item.type]}</p>
-      {'audio' in item && <PromptAudio item={item} prepSeconds={prepSeconds} allowReplay />}
+      {'audio' in item && <PromptAudio item={item} prepSeconds={prepSeconds} allowReplay={!exam} alreadyPlayed={exam?.audioPlayed ?? false} />}
       {'passage' in item && <p className={styles.passage}>{item.passage}</p>}
       {'question' in item && <p className={styles.question}>{item.question}</p>}
 
@@ -131,7 +140,7 @@ export function ObjectiveItem({ item, onDone }: Props) {
         />
       )}
 
-      {!revealed && (
+      {!revealed && !exam && (
         <button type="button" className={styles.primary} onClick={check}>
           Check answer
         </button>

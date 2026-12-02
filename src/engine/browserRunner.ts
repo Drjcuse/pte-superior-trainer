@@ -1,4 +1,5 @@
 import type { AppConfig } from '../config.ts';
+import { now } from '../lib/clock.ts';
 import { findPauses, type LoudnessFrame } from '../scoring/fluency.ts';
 import { playTone } from './audio.ts';
 import type { Mic } from './mic.ts';
@@ -28,7 +29,7 @@ export function createBrowserRun(
   const deps: RunnerDeps = {
     countdown(seconds, onTick, signal) {
       return new Promise((resolve, reject) => {
-        const endsAt = performance.now() + seconds * 1000;
+        const endsAt = now() + seconds * 1000;
         const stopListening = mic.onLoudness((rms) => roomNoise.push(rms));
         const done = (error?: Error) => {
           window.clearInterval(timer);
@@ -40,7 +41,7 @@ export function createBrowserRun(
         };
         const onAbort = () => done(signal.reason as Error);
         const tick = () => {
-          const left = Math.ceil((endsAt - performance.now()) / 1000);
+          const left = Math.ceil((endsAt - now()) / 1000);
           if (left <= 0) done();
           else onTick(left);
         };
@@ -58,7 +59,7 @@ export function createBrowserRun(
         const detector = new SilenceDetector(silence, cutoffMs);
         roomNoise.forEach((rms) => detector.calibrate(rms));
         const active = startRecording(mic.stream);
-        const startedAt = performance.now();
+        const startedAt = now();
         detector.start(startedAt);
         let ended = false;
         const frames: LoudnessFrame[] = [];
@@ -69,7 +70,7 @@ export function createBrowserRun(
           stopListening();
           signal.removeEventListener('abort', onAbort);
           finish = null;
-          const durationMs = performance.now() - startedAt;
+          const durationMs = now() - startedAt;
           void active.stop().then((blob) => {
             const pauses = findPauses(frames, detector.threshold, config.fluency.pauseSeconds * 1000);
             if (stopReason) resolve({ blob, mimeType: active.mimeType, durationMs, stopReason, pauses });
@@ -77,11 +78,11 @@ export function createBrowserRun(
           });
         };
         const onAbort = () => end(null);
-        const stopListening = mic.onLoudness((rms, now) => {
-          const elapsedMs = now - startedAt;
+        const stopListening = mic.onLoudness((rms, at) => {
+          const elapsedMs = at - startedAt;
           frames.push({ ms: elapsedMs, rms });
           onProgress(Math.min(elapsedMs, limits.maxSeconds * 1000));
-          const event = detector.frame(rms, now);
+          const event = detector.frame(rms, at);
           if (elapsedMs >= limits.maxSeconds * 1000) end('time-limit');
           else if (event === 'stop-no-speech') end('no-speech');
           else if (event === 'stop-silence') end('silence');

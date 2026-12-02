@@ -1,3 +1,4 @@
+import { timeFactor } from '../lib/clock.ts';
 import type { VOICES } from '../content/schemas.ts';
 import { countWords, words } from '../lib/text.ts';
 import { sentences } from '../scoring/tokens.ts';
@@ -96,7 +97,8 @@ function speakOne(text: string, voicing: Voicing<SpeechSynthesisVoice>, speed: n
     const utterance = new SpeechSynthesisUtterance(text);
     if (voicing.voice) utterance.voice = voicing.voice;
     utterance.lang = voicing.voice?.lang ?? 'en-GB';
-    utterance.rate = speed;
+    // Tests compress time; browsers cap the rate at 10.
+    utterance.rate = Math.min(10, speed * timeFactor);
     utterance.pitch = voicing.pitch;
     const onAbort = () => {
       speechSynthesis.cancel();

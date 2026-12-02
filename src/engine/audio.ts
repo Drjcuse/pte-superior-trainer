@@ -1,3 +1,5 @@
+import { timeFactor } from '../lib/clock.ts';
+
 /**
  * All sound goes through one Web Audio context: prompt audio, tones and playback of
  * recordings. (An <audio> element can leave speech capture hanging on iOS.)
@@ -45,6 +47,8 @@ export function playBuffer(buffer: AudioBuffer, signal: AbortSignal): Promise<vo
   signal.throwIfAborted();
   const source = audioContext().createBufferSource();
   source.buffer = buffer;
+  // Tests compress time: prompts play faster too (always 1 in normal use).
+  source.playbackRate.value = timeFactor;
   source.connect(audioContext().destination);
   return playNode(source, signal);
 }
@@ -58,5 +62,5 @@ export function playTone(signal: AbortSignal, seconds = 0.3, frequency = 880): P
   oscillator.frequency.value = frequency;
   gain.gain.value = 0.2;
   oscillator.connect(gain).connect(ctx.destination);
-  return playNode(oscillator, signal, seconds);
+  return playNode(oscillator, signal, seconds / timeFactor);
 }
