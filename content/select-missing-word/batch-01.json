@@ -150,7 +150,7 @@
     "difficulty": "B2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Students preparing for exams often give up sleep so they can study for a few more hours. It seems logical: more time with the textbook should mean more learning. However, research on sleep suggests this trade can backfire. During deep sleep, the brain appears to replay and strengthen the memories formed during the day, moving them into more stable long-term storage. Without enough sleep, much of what was studied late at night may simply fade. In other words, a student who stays up until three in the morning may end up remembering"
     },
@@ -382,7 +382,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Movable type is often credited to a single European workshop in the fifteenth century, but the story is older and more international. Craftsmen in China had experimented with movable characters centuries earlier, and metal type was in use in Korea before it appeared in Europe. Why, then, did printing transform European society so rapidly? Part of the answer may lie in the writing systems themselves. A language written with a few dozen letters needs only a small set of reusable pieces, whereas a script with thousands of characters makes each new page far more laborious to set. The European breakthrough, in other words, owed a great deal to"
     },
@@ -614,7 +614,7 @@
     "difficulty": "B2",
     "topic": "technology",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Many websites ask for passwords that mix capital letters, numbers and symbols. The idea is to make passwords harder to guess, but these rules often backfire. People find complex passwords hard to remember, so they write them down or use the same one on many different sites. Security experts increasingly suggest a different approach: choose a long phrase made of several random, ordinary words. Such a phrase is easy for a person to remember, yet because of its length, it is very hard for a computer to"
     },

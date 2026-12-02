@@ -115,6 +115,13 @@ describe('speech synthesis fallback', () => {
     expect(assigned.get('uk-female')?.voice).toBe(voices[2]);
   });
 
+  it('gives the Australian slot an en-AU voice, or a British one when there is none', () => {
+    const voices = [{ lang: 'en-US' }, { lang: 'en-GB' }, { lang: 'en-AU' }];
+    expect(assignVoices(['au-male'], voices).get('au-male')?.voice).toBe(voices[2]);
+    expect(assignVoices(['au-male'], voices.slice(0, 2)).get('au-male')?.voice).toBe(voices[1]);
+    expect(assignVoices(['au-male'], voices.slice(0, 1)).get('au-male')?.voice).toBe(voices[0]);
+  });
+
   it('stops when the user leaves the item', async () => {
     const spoken = stubSynth([{ name: 'A', lang: 'en-GB' }]);
     const controller = new AbortController();

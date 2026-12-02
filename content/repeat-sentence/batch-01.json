@@ -49,7 +49,7 @@
     "difficulty": "B2",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Safety goggles must be worn at all times inside the chemistry laboratory."
     }
@@ -159,7 +159,7 @@
     "difficulty": "B2",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Please bring waterproof boots for tomorrow's practical session at the wetland."
     }
@@ -225,7 +225,7 @@
     "difficulty": "C1",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Before the practical begins, check that every reagent bottle is clearly labelled with its contents."
     }
@@ -335,7 +335,7 @@
     "difficulty": "C1",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Bees and other pollinators are essential to the production of many food crops."
     }
@@ -401,7 +401,7 @@
     "difficulty": "C1",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "The geology field trip has been postponed because of heavy rain forecast for the weekend."
     }
@@ -511,7 +511,7 @@
     "difficulty": "C1",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Soil erosion accelerates rapidly once the vegetation protecting the ground has been removed."
     }
@@ -577,7 +577,7 @@
     "difficulty": "C1",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Any spilled acid should be reported to the lab technician immediately."
     }
@@ -687,7 +687,7 @@
     "difficulty": "C1",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Overfishing can trigger a chain reaction that alters the entire structure of a marine food web."
     }
@@ -753,7 +753,7 @@
     "difficulty": "C2",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Quantum mechanics describes a realm in which the properties of particles remain indeterminate until they are measured."
     }
@@ -863,7 +863,7 @@
     "difficulty": "C2",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Rewilding initiatives seek to restore self-sustaining ecosystems rather than preserve landscapes in a fixed and idealised state."
     }
@@ -929,7 +929,7 @@
     "difficulty": "C2",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Entropy offers a compelling explanation for why certain physical processes appear to unfold in only one temporal direction."
     }
@@ -1039,7 +1039,7 @@
     "difficulty": "C2",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Carbon offsetting schemes have been criticised for allowing polluters to defer meaningful reductions in their own emissions."
     }
@@ -1105,7 +1105,7 @@
     "difficulty": "C2",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Seemingly trivial contamination of a single sample can entirely invalidate months of painstaking measurement and careful statistical analysis."
     }

@@ -16,7 +16,7 @@
     "difficulty": "B2",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "The ancient city was built beside a wide and fertile river."
     }
@@ -104,7 +104,7 @@
     "difficulty": "B2",
     "topic": "arts",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Many famous painters were poor during their own lifetimes."
     }
@@ -192,7 +192,7 @@
     "difficulty": "C1",
     "topic": "education",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Applicants who miss the deadline will not be considered for funding."
     }
@@ -280,7 +280,7 @@
     "difficulty": "C1",
     "topic": "economics",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Trade barriers can protect domestic jobs but frequently raise consumer prices."
     }
@@ -368,7 +368,7 @@
     "difficulty": "C1",
     "topic": "society",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Trust in public institutions has declined steadily in many democracies."
     }
@@ -456,7 +456,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Few written records survive from this period of early settlement."
     }
@@ -544,7 +544,7 @@
     "difficulty": "C1",
     "topic": "arts",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "The composer reworked a traditional melody for a full string ensemble."
     }
@@ -632,7 +632,7 @@
     "difficulty": "C2",
     "topic": "education",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Plagiarism, whether deliberate or inadvertent, carries serious academic consequences."
     }
@@ -720,7 +720,7 @@
     "difficulty": "C2",
     "topic": "economics",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Monopolistic firms may exploit their dominance to extract excessive profits."
     }
@@ -808,7 +808,7 @@
     "difficulty": "C2",
     "topic": "society",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Surveillance in public spaces raises difficult questions about privacy and consent."
     }
@@ -896,7 +896,7 @@
     "difficulty": "C2",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "The manuscript had lain unnoticed in a monastery for several centuries."
     }

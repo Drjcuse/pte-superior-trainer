@@ -16,7 +16,7 @@
     "difficulty": "B2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "In this part of the lecture, we'll consider why sleep matters for learning. For a long time, sleep was seen as a {{passive}} state, a simple break from the activity of the day. We now know that the brain remains very busy at night. During deep sleep, memories formed during the day appear to be replayed and gradually {{strengthened}}. This process helps move information from short-term storage into more {{permanent}} networks. Students who stay up all night before an exam may therefore be working against themselves. They lose the very stage at which new material becomes {{stable}}. Regular sleep also supports {{concentration}} and mood, so a consistent routine is one of the simplest and most {{effective}} study habits you can adopt."
     }
@@ -104,7 +104,7 @@
     "difficulty": "C1",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Earthquakes occur because the rigid outer shell of the planet is fragmented into plates that move extremely slowly. In most places this motion is {{gradual}} and causes no harm. Along certain boundaries, however, friction can leave rocks {{locked}} together while the surrounding plates keep moving. Strain accumulates over decades or centuries until the rock abruptly fails, releasing energy as seismic waves. The magnitude of the resulting earthquake depends largely on how much of the fault {{ruptures}} at once. Scientists still cannot {{forecast}} the precise timing of individual earthquakes, but they can map {{hazardous}} zones with considerable confidence, which allows engineers to design more resilient {{structures}}."
     }
@@ -192,7 +192,7 @@
     "difficulty": "C1",
     "topic": "society",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Many wealthy countries are experiencing a steady rise in the average age of their populations. This shift results from two trends: people are living longer, and families are having fewer children. The consequences are {{considerable}}. As the share of older residents grows, so does demand for health care and pensions, while the number of people of working age who {{finance}} these services may decline. Governments have responded in different ways, from raising the retirement age to encouraging {{immigration}}. Yet an older society is not simply a burden. Older adults contribute a great deal through volunteering, caring for grandchildren and passing on {{expertise}}. The real challenge is to design workplaces and cities that allow people to remain {{active}} and {{independent}} for longer."
     }
@@ -280,7 +280,7 @@
     "difficulty": "C2",
     "topic": "arts",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "An unreliable narrator is a storyteller whose account the reader gradually learns to {{distrust}}. The unreliability may stem from deliberate deceit, from limited understanding, or from self-deception so {{pervasive}} that the narrator cannot recognise it. The technique places unusual demands on the reader, who must attend not only to what is said but to what is {{omitted}}, and to the gap between events and their interpretation. Subtle {{contradictions}}, a defensive tone or the puzzled reactions of other characters often serve as clues. When handled skilfully, the device can be profoundly {{unsettling}}, because it reveals how {{readily}} we accept a confident voice as an authority, and how much of what we call truth depends on who is telling the story."
     }
@@ -368,7 +368,7 @@
     "difficulty": "C1",
     "topic": "technology",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Systems that learn from data are only as good as the examples they are given. If certain groups are {{scarce}} in the training data, a model may perform noticeably worse for them. This is not because the software holds prejudices of its own, but because it has absorbed the {{patterns}}, and the gaps, in historical records. A hiring tool trained on past decisions, for instance, could {{replicate}} earlier discrimination even though no one intended it. Detecting such problems is not {{straightforward}}, since a system may appear accurate overall while failing badly for a particular {{minority}}. Responsible developers therefore test performance across different groups and keep humans {{accountable}} for important decisions."
     }

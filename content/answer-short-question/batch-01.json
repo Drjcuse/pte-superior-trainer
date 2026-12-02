@@ -20,7 +20,7 @@
     "difficulty": "B2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Which organ in the human body pumps blood through the arteries and veins?"
     },
@@ -149,7 +149,7 @@
     "difficulty": "C1",
     "topic": "arts",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "What is the name for a large group of musicians who play classical music together under a conductor?"
     },
@@ -290,7 +290,7 @@
     "difficulty": "C2",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "What term describes a species that is brought into a new region and spreads harmfully there?"
     },
@@ -432,7 +432,7 @@
     "difficulty": "C1",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "What do we call the process by which a liquid slowly turns into gas at its surface, below boiling point?"
     },
@@ -565,7 +565,7 @@
     "difficulty": "C2",
     "topic": "technology",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "What word describes a device that converts one form of energy into another, such as a microphone?"
     },
@@ -698,7 +698,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "What adjective describes a disease that is constantly present among people in one particular region?"
     },
@@ -824,7 +824,7 @@
     "difficulty": "C2",
     "topic": "arts",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "What term describes a fourteen-line poem that follows a fixed rhyme scheme?"
     },

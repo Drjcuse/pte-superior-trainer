@@ -136,6 +136,11 @@ export function Settings() {
         ))}
       </Group>
 
+      <p className={styles.muted}>
+        Listening audio: synthetic voices made with Piper from public-domain, CC0 and CC BY 4.0 data (CSTR VCTK Corpus, University of
+        Edinburgh). <a href={`${import.meta.env.BASE_URL}audio/CREDITS.md`}>Voices and licences</a>.
+      </p>
+
       <button type="button" className={styles.secondary} onClick={reset}>
         Reset to defaults
       </button>

@@ -40,6 +40,18 @@ export default defineConfig({
             options: { cacheName: 'dictionaries' },
           },
           {
+            // Listening-item audio: fetched the first time an item plays, then kept.
+            urlPattern: /\/audio\/.+\.mp3$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'item-audio', expiration: { maxEntries: 2000 } },
+          },
+          {
+            // Which items have an MP3. Kept for offline use, refreshed when online.
+            urlPattern: /\/audio\/manifest\.json$/,
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'item-audio-manifest' },
+          },
+          {
             // The speech recogniser's runtime (about 27 MB): fetched on first use, then kept.
             // The Whisper model itself is cached by transformers.js in its own cache.
             urlPattern: /\.wasm$/,

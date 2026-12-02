@@ -11,12 +11,18 @@ export function audioScript(item: ContentItem): { speed: number; turns: Turn[] }
   return { speed: audio.speed, turns: [{ voice: audio.voice, text: spokenText(audio.text) }] };
 }
 
-/** id -> path of the pre-generated MP3, relative to the app root. Empty until audio is generated. */
+/** public/audio/manifest.json, written by scripts/generate-audio.py. */
+interface AudioManifest {
+  items: Record<string, { file: string; seconds: number }>;
+}
+
+/** id -> path of the pre-generated MP3, relative to the app root. Empty when there is no manifest. */
 let manifest: Promise<Record<string, string>> | null = null;
 
 function loadManifest(): Promise<Record<string, string>> {
   manifest ??= fetch(`${import.meta.env.BASE_URL}audio/manifest.json`)
-    .then((response) => (response.ok ? (response.json() as Promise<Record<string, string>>) : {}))
+    .then((response) => (response.ok ? (response.json() as Promise<AudioManifest>) : ({ items: {} } as AudioManifest)))
+    .then((data) => Object.fromEntries(Object.entries(data.items).map(([id, entry]) => [id, entry.file])))
     .catch(() => ({}));
   return manifest;
 }

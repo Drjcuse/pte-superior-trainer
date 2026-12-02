@@ -69,9 +69,11 @@ export function assignVoices<V extends { lang: string }>(slots: readonly VoiceSl
   const pitches = [1, 0.8, 1.2, 0.65];
   const assigned = new Map<VoiceSlot, Voicing<V>>();
   [...new Set(slots)].forEach((slot, index) => {
-    const lang = slot.startsWith('uk') ? 'en-gb' : 'en-us';
+    const lang = slot.startsWith('uk') ? 'en-gb' : slot.startsWith('au') ? 'en-au' : 'en-us';
     const free = english.filter((voice) => !used.has(voice));
-    const voice = free.find((v) => v.lang.toLowerCase().replace('_', '-') === lang) ?? free[0] ?? english[0];
+    const accent = (wanted: string) => free.find((v) => v.lang.toLowerCase().replace('_', '-') === wanted);
+    // No Australian voice in this browser: a British one is the nearer accent.
+    const voice = accent(lang) ?? (lang === 'en-au' ? accent('en-gb') : undefined) ?? free[0] ?? english[0];
     if (voice) used.add(voice);
     assigned.set(slot, { voice, pitch: pitches[index % pitches.length]! });
   });

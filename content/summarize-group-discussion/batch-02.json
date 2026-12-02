@@ -292,7 +292,7 @@
       "turns": [
         {
           "speaker": "Kwame",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "So, the reading this week was about firms moving to a four-day working week without cutting pay. My view is that the productivity case is stronger than people assume. When staff know they have one less day, they cut pointless meetings and concentrate harder. Tired workers make expensive mistakes."
         },
         {
@@ -307,7 +307,7 @@
         },
         {
           "speaker": "Kwame",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Fair enough, Elena, the samples weren't random. But even allowing for that, the firms reported lower staff turnover. Recruiting and training replacements is costly, so some of the extra expense pays for itself."
         },
         {
@@ -327,7 +327,7 @@
         },
         {
           "speaker": "Kwame",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "So perhaps my original claim was too broad. I'd now say the four-day week clearly benefits office-based firms, while other sectors need to experiment with their own versions and measure the results."
         },
         {
@@ -572,7 +572,7 @@
       "turns": [
         {
           "speaker": "Desmond",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "The essay question asks whether the printing press caused the Reformation. I'd argue it was close to decisive. Before movable type, a dissenting theologian could be silenced locally. Afterwards, pamphlets circulated in thousands of copies within weeks, and the authorities simply couldn't suppress them fast enough."
         },
         {
@@ -587,7 +587,7 @@
         },
         {
           "speaker": "Desmond",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "But the woodcuts were printed too, Anika. That rather supports my point. And the sermons were frequently preached from printed texts."
         },
         {
@@ -602,7 +602,7 @@
         },
         {
           "speaker": "Desmond",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I accept that politics determined where it survived. Perhaps I should reframe: printing was a necessary condition for the speed and scale of the movement, but not a sufficient one. Without print, I doubt it would have spread across so many regions within a single generation."
         },
         {
@@ -851,7 +851,7 @@
         },
         {
           "speaker": "Rhys",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I like the idea, Zainab, but I'm worried about accuracy. People's memories change over time. Someone remembering events from fifty years ago might mix up dates or exaggerate. If we base the whole project on interviews, we could end up with stories that aren't true. And the people who agree to talk to us might not be typical of the workforce."
         },
         {
@@ -861,7 +861,7 @@
         },
         {
           "speaker": "Rhys",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "That's true, the company records have their own bias. I hadn't thought about that."
         },
         {
@@ -876,7 +876,7 @@
         },
         {
           "speaker": "Rhys",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Okay, I'm more positive now. But I still disagree with making the interviews the main source. I'd rather use them alongside the documents, not instead of them."
         },
         {
@@ -891,7 +891,7 @@
         },
         {
           "speaker": "Rhys",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "That's a good argument for starting the interviews first, then. Let's contact the residents this week and look at the archives while we wait to hear back."
         }
       ]
@@ -1441,7 +1441,7 @@
         },
         {
           "speaker": "Jasper",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "That's great for you, Valentina, but I think gap years are a bit of a privilege. Travelling abroad costs a fortune. Students from poorer families can't spend a year volunteering overseas, so if universities start valuing gap years, they're effectively rewarding wealth."
         },
         {
@@ -1456,7 +1456,7 @@
         },
         {
           "speaker": "Jasper",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Fair enough, I was picturing the glamorous version. My other concern is momentum, though. Some people take a year out and never come back to education. They get used to earning a wage and the idea of being a student again loses its appeal."
         },
         {
@@ -1466,7 +1466,7 @@
         },
         {
           "speaker": "Jasper",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Hmm, I hadn't thought of it that way. I suppose it's only a problem if they later regret it and find it harder to return."
         },
         {
@@ -1878,7 +1878,7 @@
         },
         {
           "speaker": "Bram",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I'm not against young people having a voice, Isla, but sixteen-year-olds are still developing their judgement. Most haven't lived independently or had to manage a household budget. I'd argue eighteen is a sensible line because that's when people gain most other adult rights."
         },
         {
@@ -1888,7 +1888,7 @@
         },
         {
           "speaker": "Bram",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "That's an interesting point about habit. I hadn't heard that. But couldn't it also mean teenagers simply vote the way their parents do?"
         },
         {
@@ -1908,7 +1908,7 @@
         },
         {
           "speaker": "Bram",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Well, if it came with proper education, I'd be more open to it. I'm still not fully convinced, honestly. I think there's a risk that political parties start targeting schools with campaigns, which makes me uncomfortable."
         },
         {
@@ -1918,7 +1918,7 @@
         },
         {
           "speaker": "Bram",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Maybe. Let's say I've moved from opposing it to being cautiously open, provided the education comes first and there are clear rules on campaigning."
         }
       ]
@@ -2307,7 +2307,7 @@
         },
         {
           "speaker": "Ravi",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I'm going to be the awkward one here. It was painted illegally on private property. If the council protects it, the owner loses control of their own wall, and you send a message that if your vandalism is popular enough, it's rewarded."
         },
         {
@@ -2317,7 +2317,7 @@
         },
         {
           "speaker": "Ravi",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Increased the value for whom, though? That's my other concern. Street art often becomes a marketing tool. Developers advertise the creative atmosphere, rents go up, and the people who made the area interesting get priced out."
         },
         {
@@ -2337,7 +2337,7 @@
         },
         {
           "speaker": "Ravi",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I could accept a voluntary agreement. My objection was mainly to the council overriding the owner's rights. If the developer chooses to keep it, that's their decision. And if they refuse, then honestly, I'd let it go. Street art is meant to be temporary. Photograph it, document it, and let artists paint somewhere new."
         },
         {

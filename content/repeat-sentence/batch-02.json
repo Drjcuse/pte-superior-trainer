@@ -60,7 +60,7 @@
     "difficulty": "B2",
     "topic": "economics",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Small businesses often struggle to borrow money when interest rates rise quickly."
     }
@@ -148,7 +148,7 @@
     "difficulty": "B2",
     "topic": "society",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Public libraries offer a quiet space for people who cannot study at home."
     }
@@ -236,7 +236,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Primary sources must be read critically, since every author writes with a particular purpose in mind."
     }
@@ -324,7 +324,7 @@
     "difficulty": "C1",
     "topic": "arts",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Tonight's film screening has moved to the main lecture theatre."
     }
@@ -412,7 +412,7 @@
     "difficulty": "C1",
     "topic": "education",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Learners tend to remember more when they explain new material to someone else in their own words."
     }
@@ -500,7 +500,7 @@
     "difficulty": "C1",
     "topic": "economics",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Many households save less than they intend because spending feels more urgent than planning."
     }
@@ -588,7 +588,7 @@
     "difficulty": "C1",
     "topic": "society",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "The gap between rich and poor neighbourhoods is often visible in average life expectancy."
     }
@@ -676,7 +676,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "The spread of railways transformed not only travel but also the way people measured time."
     }
@@ -764,7 +764,7 @@
     "difficulty": "C2",
     "topic": "arts",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Modernist writers deliberately fragmented narrative structure in order to convey the disorientation of rapidly changing urban life."
     }
@@ -852,7 +852,7 @@
     "difficulty": "C2",
     "topic": "education",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Students intending to defer their enrolment should be aware that scholarship eligibility is not automatically preserved during their absence."
     }
@@ -940,7 +940,7 @@
     "difficulty": "C2",
     "topic": "economics",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Speculative bubbles tend to form when investors extrapolate recent gains indefinitely, disregarding the underlying value of assets."
     }
@@ -1028,7 +1028,7 @@
     "difficulty": "C2",
     "topic": "society",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Rapid urbanisation can fragment traditional support networks, leaving recent arrivals from rural areas more vulnerable to isolation and exploitation."
     }
@@ -1116,7 +1116,7 @@
     "difficulty": "C2",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "The abolition of serfdom, though legally decisive, did little at first to alter the economic dependence of peasants."
     }

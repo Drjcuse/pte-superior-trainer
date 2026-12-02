@@ -14,7 +14,7 @@
         },
         {
           "speaker": "Callum",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I'm not convinced, Amara. Plenty of first years have never handled concentrated acid before. Open-ended labs sound wonderful, but if students are improvising with hazardous chemicals, the risk goes up sharply, and the demonstrators can't supervise twenty different experiments at once. Somebody could get seriously hurt."
         },
         {
@@ -29,7 +29,7 @@
         },
         {
           "speaker": "Callum",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Sorry, but I disagree that the worksheets teach nothing. You can't design an experiment until you've mastered basic technique, things like pipetting accurately or keeping a proper lab notebook. Those skills only come from repetition."
         },
         {
@@ -39,7 +39,7 @@
         },
         {
           "speaker": "Callum",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Well, if the plans are checked in advance, I can accept that. My objection was really about safety, not about inquiry as such."
         },
         {
@@ -406,7 +406,7 @@
       "turns": [
         {
           "speaker": "Felix",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Let's get started. The faculty is drafting a policy on generative writing tools in assessed essays, and they've asked for student input. My instinct is that a blanket prohibition is unenforceable. Detection software is notoriously unreliable, and you'd end up accusing honest students on the strength of a probability score. And the tools are already embedded in ordinary word processors, so the boundary is far from clear."
         },
         {
@@ -431,7 +431,7 @@
         },
         {
           "speaker": "Felix",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Sorry, can I bring us back to something practical? Perhaps the answer lies in assessment design rather than surveillance. If a proportion of the grade came from an oral defence, where students explain their reasoning, then outsourcing becomes self-defeating."
         },
         {
@@ -446,7 +446,7 @@
         },
         {
           "speaker": "Felix",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "So we're converging on permitted but declared use, combined with a short viva for major assignments."
         }
       ]
@@ -672,7 +672,7 @@
         },
         {
           "speaker": "Theo",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "In principle I agree, but journals operate under severe constraints on space and reviewer time. If they're inundated with inconclusive findings, readers will drown in noise. A null result from an underpowered study tells you almost nothing. Editors have to make choices, and novelty is part of what makes a paper worth reading."
         },
         {
@@ -682,7 +682,7 @@
         },
         {
           "speaker": "Theo",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Hold on, Karim. Preregistration can become a straitjacket. Some of the most fruitful discoveries were serendipitous; somebody noticed an anomaly they hadn't predicted. Rigid protocols could suppress exactly that kind of exploration. Penicillin is the classic example of a discovery nobody planned."
         },
         {
@@ -692,7 +692,7 @@
         },
         {
           "speaker": "Theo",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Fine, if the distinction is transparent, I'm much less troubled. My concern was really about reviewers penalising anything outside the original plan. Transparency is the real safeguard."
         },
         {
@@ -702,7 +702,7 @@
         },
         {
           "speaker": "Theo",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "That I can endorse. A well-powered null is a finding in its own right."
         },
         {
@@ -1093,7 +1093,7 @@
       "turns": [
         {
           "speaker": "Jonah",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "So, lecture recordings. The department is thinking of stopping them because attendance has dropped, and some lecturers blame the recordings. I can understand why. Half the seats in our statistics module are empty by the third week. Lecturers find it quite demoralising to talk to a room that's mostly empty."
         },
         {
@@ -1108,7 +1108,7 @@
         },
         {
           "speaker": "Jonah",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I agree that accessibility matters, Greta, and I'm not arguing for abolishing them for everyone. But there's something lost when a lecture hall is almost empty. You can't ask a question of a video, and lecturers say the atmosphere has gone flat."
         },
         {
@@ -1118,7 +1118,7 @@
         },
         {
           "speaker": "Jonah",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "That's a fair point. Though I still think recordings make it too easy to put things off. Some people plan to watch twelve hours the night before the exam."
         },
         {
@@ -1133,7 +1133,7 @@
         },
         {
           "speaker": "Jonah",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I could support that, as long as students with genuine reasons for missing class get an alternative task."
         },
         {
@@ -1511,7 +1511,7 @@
         },
         {
           "speaker": "Tomas",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "And there's a subtler problem. These devices encourage people to outsource their perception of their own bodies. I know people who feel exhausted only after their app tells them they slept badly. It's a kind of medicalisation of ordinary life. Feeling tired should come from your body, not a screen."
         },
         {
@@ -1521,7 +1521,7 @@
         },
         {
           "speaker": "Tomas",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I don't deny that, but I'd contest the idea that more data automatically means better health. Interpretation is everything, and most users have no training in it. A number on a screen can mislead as easily as it informs."
         },
         {
@@ -1536,7 +1536,7 @@
         },
         {
           "speaker": "Tomas",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "So perhaps the line is this: wearables can be valuable for fitness and motivation, but anything framed as a diagnosis should meet clinical standards of validation."
         },
         {
@@ -1790,7 +1790,7 @@
         },
         {
           "speaker": "Liam",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "And what about emergencies? I've got a younger brother who's sometimes ill, and my mum needs to be able to reach me. I wouldn't feel comfortable locking my phone away for hours. It's not about social media for me at all."
         },
         {
@@ -1805,7 +1805,7 @@
         },
         {
           "speaker": "Liam",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I still disagree with the lockers, though. Couldn't people just keep their phones on silent and in their bags? That should be enough."
         },
         {
@@ -1820,7 +1820,7 @@
         },
         {
           "speaker": "Liam",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Okay, that would help. If there's a way to be contacted in an emergency, I'm happy for it to go ahead, since it's only one floor. It's a good compromise."
         },
         {
@@ -2194,7 +2194,7 @@
         },
         {
           "speaker": "Yusuf",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "I understand the intention, Farah, but I think it could be misused. If no evidence is needed, some people will use those days to finish an essay or go home early for the weekend. Then the staff will start treating the whole scheme with suspicion."
         },
         {
@@ -2204,7 +2204,7 @@
         },
         {
           "speaker": "Yusuf",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "Maybe, but I'm not convinced it helps the people who are really unwell. Three days off doesn't replace proper support. My worry is the university uses this as a cheap alternative to hiring more counsellors. Waiting lists for counselling are already long."
         },
         {
@@ -2219,7 +2219,7 @@
         },
         {
           "speaker": "Yusuf",
-          "voice": "uk-male",
+          "voice": "au-male",
           "text": "That would ease my concern a lot. It turns the absence into a chance to connect people with support, rather than just a day off. Tutors would need some training, of course."
         },
         {

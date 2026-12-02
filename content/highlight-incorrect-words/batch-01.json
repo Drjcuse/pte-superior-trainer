@@ -16,7 +16,7 @@
     "difficulty": "B2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Most adults need between seven and nine hours of sleep each night, yet many regularly get far less. During deep sleep, the body repairs {{muscle|tissue}} and the brain sorts the memories of the day, deciding which to keep. When rest is cut short, people often feel {{irritable|anxious}} and find it harder to {{concentrate|cooperate}}. Over months, poor sleep has also been linked to weight gain and weaker {{immunity|digestion}}. Simple habits help, such as going to bed at the same time and keeping screens out of the {{bedroom|kitchen}}."
     }
@@ -104,7 +104,7 @@
     "difficulty": "C2",
     "topic": "science",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Enzymes accelerate biochemical reactions by factors that can exceed many millions, yet they emerge from each reaction chemically {{unaltered|unharmed}}. Their potency stems largely from the geometry of the active site, a pocket whose contours {{complement|resemble}} the transition state of the reaction rather than the starting {{molecule|compound}}. By stabilising that fleeting configuration, the enzyme lowers the energy {{barrier|threshold}} that must be overcome. Even modest changes in temperature or acidity can distort this pocket, which is why most enzymes function only within a {{narrow|stable}} range of conditions."
     }
@@ -192,7 +192,7 @@
     "difficulty": "C1",
     "topic": "society",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Long commutes have become a defining feature of life in many expanding cities. Because housing near city centres is often {{unaffordable|unavailable}}, workers move further out and accept journeys of an hour or more each way. Researchers who study wellbeing have found that time spent commuting is among the least {{enjoyable|productive}} parts of the day. It also erodes the hours available for exercise, sleep and {{family|community}} life. Some employers now allow staff to work from home on certain days, a change that has {{reshaped|revived}} demand for office space and suburban {{property|transport}}."
     }
@@ -280,7 +280,7 @@
     "difficulty": "C2",
     "topic": "arts",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Translating poetry poses difficulties that prose rarely presents, because meaning in verse is inseparable from sound. A translator who preserves the literal {{sense|content}} of a line may sacrifice its rhythm, while one who reproduces the metre may be forced into {{awkward|archaic}} phrasing. Some practitioners therefore abandon fidelity altogether and produce what they candidly call {{versions|imitations}}, poems that respond to the original rather than replicate it. Critics remain {{divided|sceptical}} about this approach, but it has yielded some of the most {{vivid|enduring}} poetry in many languages."
     }
@@ -368,7 +368,7 @@
     "difficulty": "C2",
     "topic": "technology",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Recommendation algorithms infer preferences from behaviour, treating each click or pause as a {{signal|measure}} of interest. Because they optimise for engagement, they may {{amplify|reward}} material that provokes strong reactions, irrespective of its accuracy. Over time, this can narrow the range of content a user {{encounters|trusts}}, a phenomenon whose magnitude researchers continue to {{dispute|investigate}}. Some designers now inject deliberate {{diversity|randomness}} into their systems, accepting a marginal {{decline|drop}} in engagement for the sake of a healthier information environment."
     }
@@ -456,7 +456,7 @@
     "difficulty": "B2",
     "topic": "education",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Reading for pleasure is one of the best predictors of success at school. Children who read widely build a larger {{vocabulary|library}} and become more {{comfortable|patient}} with complex sentences. Teachers can encourage this habit by letting pupils choose their own {{books|topics}} rather than always assigning them. Short, regular sessions of quiet reading in {{class|groups}} also help a great deal, especially for children who have few books at {{home|hand}}."
     }

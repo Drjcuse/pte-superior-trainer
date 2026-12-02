@@ -155,7 +155,7 @@
     "difficulty": "C1",
     "topic": "education",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "When students revise, the most popular strategy is to reread their notes or textbook, often highlighting key passages. It feels productive, and the material starts to seem very familiar. The trouble is that familiarity is not the same as learning. A substantial body of research suggests that a far more effective approach is what's called retrieval practice, that is, trying to recall information from memory, for example by testing yourself with flashcards or writing down everything you can remember about a topic. Now, here's the interesting part. Retrieval practice often feels harder and less pleasant than rereading, and students frequently judge it to be less useful. Yet in experiments, those who test themselves usually remember considerably more a week later. So the lesson is that the feeling of fluency during study can be misleading, and a little struggle is often a sign that learning is actually taking place."
     },
@@ -395,7 +395,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Before the nineteenth century, most towns kept their own local time, set by the position of the sun. So when it was noon in one city, it might be several minutes earlier or later in a town just to the west or east. For most of history, this didn't matter much, because travel was slow. The railways changed that. Once trains connected distant towns on fixed timetables, a patchwork of local times became a real source of confusion and even danger, as timetables were hard to coordinate. And so railway companies began adopting a single standard time across their networks, and governments eventually followed. Now, what's worth noticing is that this shift wasn't simply technical. Many people resented being told that the clock no longer matched the sun, and some towns maintained two clocks for years. In a sense, the railways changed how people experienced time itself."
     },
@@ -639,7 +639,7 @@
     "difficulty": "C2",
     "topic": "economics",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Certain products become more valuable the more people use them, a phenomenon economists term network effects. A telephone is useless if you're its only owner; its worth grows with every additional subscriber. The same logic applies to payment systems, marketplaces and social platforms. Now, the consequence that interests economists most is a tendency towards concentration. Once one network gains a lead, new users are drawn to it precisely because everyone else is already there, and that self-reinforcing dynamic can produce markets dominated by a single provider, even if a rival offers a technically superior product. Such dominance needn't result from any wrongdoing; it can emerge quite naturally. But it does pose a dilemma for regulators, because conventional competition policy assumes that challengers can enter a market on equal terms. Some economists therefore propose measures like interoperability requirements, which would let users of different networks communicate, thereby weakening the advantage of sheer size without dismantling the dominant firm."
     },
@@ -879,7 +879,7 @@
     "difficulty": "C2",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Ecologists use the term trophic cascade to describe how changes at the top of a food chain ripple down through lower levels. The textbook illustration involves reintroducing a large predator to an ecosystem from which it had been eliminated. The narrative runs roughly as follows: predators reduce or redistribute grazing animals, grazing pressure on young trees along riverbanks eases, vegetation recovers, and riverbanks stabilise, benefiting birds, beavers and fish. It's an elegant story, and the general principle that predators can exert far-reaching influence is well supported. Now, what's more contentious is the magnitude and simplicity of such effects in particular cases. Subsequent studies have pointed out that drought, human hunting, and the presence of other predators also shaped vegetation, and that some recovery has been patchier than early accounts suggested. The broader lesson, then, is that ecosystems rarely respond to a single lever, and restoration projects should be wary of promising dramatic, predictable outcomes from reintroducing one species."
     },
@@ -1119,7 +1119,7 @@
     "difficulty": "C1",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Loneliness is often treated as a purely emotional problem, something unpleasant but not really a medical matter. However, a growing body of research suggests that chronic loneliness and social isolation are associated with poorer physical health, including higher risks of heart disease, weakened immune responses and earlier death. Some researchers have even compared the size of the risk to that of well-known factors like smoking or physical inactivity, although those comparisons are debated. Now, it's important to distinguish two things. Social isolation means having few contacts, while loneliness is the painful feeling that your relationships aren't what you want them to be. You can be surrounded by people and still feel lonely. Both seem to matter for health, but in somewhat different ways. So interventions that simply increase contact, such as group activities, may not help someone whose loneliness comes from a lack of close, meaningful relationships."
     },

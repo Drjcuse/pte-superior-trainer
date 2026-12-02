@@ -129,7 +129,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "The name Silk Road conjures up an image of a single highway along which camel caravans plodded from China to the Mediterranean. In reality, the term was coined only in the nineteenth century, by a European geographer, and it describes something far messier: a shifting web of overland and sea routes. Very few merchants travelled the whole distance. Goods tended to pass from hand to hand, changing owners in oasis towns and market cities along the way. And silk was only one commodity among many; spices, glass, horses and paper all moved along these networks. Arguably the most consequential cargo wasn't material at all. Religions, technologies and, unfortunately, diseases spread along the same paths."
     },
@@ -377,7 +377,7 @@
     "difficulty": "C2",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Historians have long debated the longer-term consequences of the Black Death, which killed perhaps a third or more of Europe's population in the mid-fourteenth century. One influential line of argument runs as follows. With so many labourers dead, the survivors found that their labour was suddenly scarce, so they could command higher wages or move in search of better terms. Landowners and authorities responded with legislation attempting to freeze wages at pre-plague levels, but enforcement proved patchy at best. Over subsequent generations, the argument goes, the bargaining power of ordinary workers grew, helping to erode the obligations that had bound peasants to the land. Not every historian accepts this narrative in full, but the scarcity of labour itself is rarely disputed."
     },
@@ -625,7 +625,7 @@
     "difficulty": "C1",
     "topic": "economics",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Students often find the idea of comparative advantage puzzling at first. Suppose one country is better than its neighbour at producing both cloth and wine. Surely it gains nothing by trading? Yet the classical argument shows otherwise. What matters isn't absolute efficiency but opportunity cost: what each country gives up to produce a little more of one good. If the first country is vastly better at cloth but only slightly better at wine, it can do well to concentrate on cloth and import wine, while its neighbour does the reverse. Both can then end up consuming more than they could alone. Of course, the model ignores who wins and loses within each country, which is where much of the real political argument lies."
     },
@@ -873,7 +873,7 @@
     "difficulty": "C2",
     "topic": "environment",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "While warming tends to dominate public debate, the oceans face a parallel and in some respects less tractable problem. Seawater absorbs a substantial share of the carbon dioxide we emit, which has slowed atmospheric warming somewhat, but at a chemical cost. Dissolved carbon dioxide forms carbonic acid, gradually making the water more acidic and, crucially, reducing the availability of carbonate. Carbonate is the raw material that corals, molluscs and many plankton use to build their shells and skeletons. Organisms can still form shells under such conditions, but doing so demands more energy, leaving less for growth and reproduction. And because ocean chemistry responds over centuries, even an abrupt halt to emissions would not swiftly reverse the change."
     },
@@ -1125,7 +1125,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Screening programmes are generally presented as an unambiguous good: find disease early, treat it early, save lives. The reality is somewhat more nuanced. Sensitive tests inevitably detect some abnormalities that, left alone, would never have progressed to cause symptoms within a person's lifetime. Because clinicians cannot reliably distinguish these indolent cases from dangerous ones, many are treated anyway, exposing patients to surgery, medication and anxiety from which they derive no benefit whatsoever. This phenomenon, termed overdiagnosis, is notoriously difficult to quantify, since no individual can ever know that their particular condition was harmless. None of this means screening is futile; for certain conditions the benefits are well established. But it does argue for presenting the trade-offs candidly."
     },

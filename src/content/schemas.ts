@@ -20,7 +20,7 @@ export const TOPICS = [
 export const DIFFICULTIES = ['B2', 'C1', 'C2'] as const;
 
 /** Abstract voice slots; scripts/generate-audio maps each to a real TTS voice. */
-export const VOICES = ['uk-female', 'uk-male', 'us-female', 'us-male'] as const;
+export const VOICES = ['uk-female', 'uk-male', 'us-female', 'us-male', 'au-male'] as const;
 
 /**
  * Speaking rate used to estimate audio length from a script before the MP3 exists

@@ -60,7 +60,7 @@
     "difficulty": "C1",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "A balanced diet provides most of the nutrients that the body requires."
     }
@@ -148,7 +148,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Inoculation against infectious diseases was once regarded with deep suspicion."
     }
@@ -236,7 +236,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Excessive consumption of sugar has been associated with numerous metabolic disorders."
     }
@@ -324,7 +324,7 @@
     "difficulty": "C1",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Mental illness affects people of all ages, regardless of their background."
     }
@@ -412,7 +412,7 @@
     "difficulty": "C1",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Doctors recommend that antibiotics should only be taken when genuinely necessary."
     }
@@ -500,7 +500,7 @@
     "difficulty": "C1",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Unless infections are treated promptly, they can spread rapidly through hospitals."
     }
@@ -588,7 +588,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Asymptomatic carriers may unwittingly transmit the virus to vulnerable acquaintances."
     }
@@ -676,7 +676,7 @@
     "difficulty": "C1",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Nurses play an essential role in monitoring recovery after surgery."
     }
@@ -764,7 +764,7 @@
     "difficulty": "C1",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Symptoms often disappear within a week, although some patients need further treatment."
     }
@@ -852,7 +852,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "uk-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "Psychiatric conditions are frequently misdiagnosed because their symptoms overlap considerably."
     }
