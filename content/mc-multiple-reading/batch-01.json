@@ -1,0 +1,706 @@
+[
+  {
+    "id": "mcm-r-002",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "science",
+    "passage": "Few features of contemporary research are as widely lamented, and as stubbornly persistent, as the asymmetry between positive and null findings. A study that detects an effect is more likely to be written up, submitted and accepted than one that does not, and the cumulative consequence is a literature that systematically overstates the size, and sometimes the very existence, of the phenomena it describes. Meta-analysts, who pool results across studies, are especially exposed: if unpublished null results languish in file drawers, even an impeccably conducted synthesis will inherit the distortion. Statistical techniques exist to estimate how many missing studies would be needed to overturn a pooled conclusion, but these rely on assumptions about why studies go unpublished that are themselves difficult to verify. Pre-registration, in which researchers lodge their hypotheses and analysis plans before collecting data, is often presented as the remedy. Its advocates contend that it constrains the flexibility that allows analysts, often without any intent to deceive, to try several analyses and report whichever happens to cross the threshold of significance. Sceptics accept this but question how far the reform reaches. Pre-registration, they observe, does nothing by itself to ensure that a completed study is published; a registered trial with disappointing results can still be quietly abandoned. Moreover, much valuable research is exploratory by nature, and a rigid insistence on prior specification risks devaluing work whose purpose is to generate hypotheses rather than test them. A more modest consensus has emerged around registered reports, a format in which journals agree to publish a study on the strength of its design, before any results exist. Because acceptance is decided in advance, the outcome can no longer influence whether the work appears in print. Even here, however, uptake remains uneven across disciplines, and the format suits confirmatory studies far better than open-ended inquiry.",
+    "question": "According to the passage, which of the following are true of the bias towards positive findings and the attempts to counter it?",
+    "options": [
+      {
+        "text": "Methods for estimating missing studies depend on premises that are hard to confirm.",
+        "correct": true
+      },
+      {
+        "text": "Pre-registration has been shown to work best for exploratory, hypothesis-generating research.",
+        "correct": false
+      },
+      {
+        "text": "Registered reports separate the decision to publish from what a study eventually finds.",
+        "correct": true
+      },
+      {
+        "text": "Lodging a study plan in advance does not, on its own, ensure that unwelcome results appear.",
+        "correct": true
+      },
+      {
+        "text": "Registered reports have now been adopted to a similar extent across most disciplines.",
+        "correct": false
+      },
+      {
+        "text": "Pooling results across many studies largely protects meta-analyses from the distortion.",
+        "correct": false
+      },
+      {
+        "text": "Analysts who try several analyses are usually deliberately misleading their readers.",
+        "correct": false
+      }
+    ],
+    "explanation": "Registered reports fix acceptance before results exist, sceptics note a registered trial can still go unpublished, and the missing-study estimates rest on assumptions 'difficult to verify'. Meta-analyses are said to be 'especially exposed', not protected, and flexible analysis is described as often occurring 'without any intent to deceive'."
+  },
+  {
+    "id": "mcm-r-003",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "science",
+    "passage": "When the idea that continents move across the face of the Earth was first proposed in the early twentieth century, it drew on an impressive range of evidence. The coastlines of South America and Africa appeared to fit together, matching rock formations and fossils of the same plants and reptiles turned up on opposite sides of the Atlantic, and traces of ancient glaciation were found in regions that now lie close to the equator. Yet for several decades most geologists rejected the proposal. It is tempting to read this as simple conservatism, but historians of science have generally offered a more sympathetic account. The theory's central weakness was that it lacked a plausible mechanism: no one could explain what force could push vast continents through the solid rock of the ocean floor, and the forces that were suggested were shown by physicists to be far too weak. The situation changed after the Second World War, largely because of evidence from the sea floor rather than from the continents. Surveys revealed long underwater mountain ranges, and magnetic measurements showed symmetrical stripes of rock on either side of them, recording reversals in the Earth's magnetic field. The most persuasive interpretation was that new crust forms at these ridges and spreads outwards, carrying continents with it as parts of larger plates. Within roughly a decade, plate tectonics had become the organising framework of geology. The episode is often cited as a cautionary tale about ignoring good ideas, yet it can equally be read as an example of science working reasonably well. The original evidence was suggestive but incomplete, and acceptance eventually came not because opinion simply shifted but because new kinds of data made the theory testable in ways it had not been before.",
+    "question": "Which statements would the writer agree with?",
+    "options": [
+      {
+        "text": "The early dismissal of continental drift was not merely a matter of stubbornness.",
+        "correct": true
+      },
+      {
+        "text": "Physicists strengthened the theory by identifying the force that moved continents.",
+        "correct": false
+      },
+      {
+        "text": "The decisive support for moving continents came chiefly from studying the oceans.",
+        "correct": true
+      },
+      {
+        "text": "Expert opinion swung behind the theory before any new evidence had been gathered.",
+        "correct": false
+      },
+      {
+        "text": "Plate tectonics stayed controversial among geologists until the end of the century.",
+        "correct": false
+      },
+      {
+        "text": "The proposal was first rejected because its fossil evidence was shown to be false.",
+        "correct": false
+      }
+    ],
+    "explanation": "The writer says historians reject a story of 'simple conservatism' and that the turning point came from 'evidence from the sea floor rather than from the continents'. Physicists showed the proposed forces were 'far too weak', so they did not supply the mechanism."
+  },
+  {
+    "id": "mcm-r-004",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "science",
+    "passage": "Biologists routinely speak of species as though the term denoted a natural unit as unambiguous as a chemical element, yet the concept has proved remarkably resistant to a single definition. The most familiar formulation, the biological species concept, defines a species as a group of populations whose members can interbreed and produce fertile offspring but are reproductively isolated from other such groups. Its appeal lies in tying classification to a process, gene flow, that plausibly explains why species remain distinct. Its limitations, however, are considerable. It is inapplicable to organisms that reproduce asexually, which include a vast proportion of microbial life, and it is awkward to apply to fossils, whose breeding behaviour cannot be observed. It also struggles with the many plants and some animals that hybridise freely in nature while nonetheless maintaining recognisably distinct forms. Rival definitions emphasise other criteria. Morphological approaches group organisms by shared physical characteristics, which makes them usable for fossils but vulnerable to the existence of cryptic species, populations that look almost identical yet are genetically divergent. Phylogenetic approaches define species as the smallest groups sharing a distinct common ancestry, a criterion that, applied strictly, tends to multiply the number of recognised species, sometimes splitting what were long regarded as single species into several. Some philosophers of biology have concluded that the search for one correct definition is misconceived, and that a plurality of concepts, each suited to particular questions, is preferable. Others counter that such pluralism carries practical costs: conservation law frequently protects organisms at the species level, and if the number of species in a group can rise or fall according to which definition is adopted, so too can the apparent rarity of particular populations and the legal protection they receive.",
+    "question": "According to the passage, which of the following are true of attempts to define a species?",
+    "options": [
+      {
+        "text": "The definition chosen can have consequences that extend beyond scientific classification.",
+        "correct": true
+      },
+      {
+        "text": "Most philosophers of biology expect a single correct definition eventually to be agreed.",
+        "correct": false
+      },
+      {
+        "text": "Classifying organisms by appearance can overlook genetically separate groups that look alike.",
+        "correct": true
+      },
+      {
+        "text": "An interbreeding test is of little use for organisms that reproduce asexually.",
+        "correct": true
+      },
+      {
+        "text": "Hybridisation in the wild has been found to support the biological species concept.",
+        "correct": false
+      },
+      {
+        "text": "Phylogenetic definitions, applied strictly, usually reduce the number of species that scientists recognise.",
+        "correct": false
+      }
+    ],
+    "explanation": "The biological concept is 'inapplicable' to asexual organisms, morphological methods are vulnerable to cryptic species, and the choice of definition can change legal protection. Phylogenetic approaches 'multiply' species rather than reduce them, and hybridisation is presented as a problem for the biological concept."
+  },
+  {
+    "id": "mcm-r-005",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "science",
+    "passage": "The claim that most of the matter in the universe is invisible rests not on direct detection but on inference. When astronomers measured how fast stars and gas orbit the centres of spiral galaxies, they expected the speeds to decline with distance, much as the outer planets of the solar system move more slowly than the inner ones. Instead, orbital speeds in many galaxies remain roughly constant far beyond the visible disc. If the familiar laws of gravity hold, this implies a large quantity of unseen mass, a halo of so-called dark matter enveloping each galaxy. This interpretation draws strength from its convergence with independent lines of evidence. The bending of light by massive galaxy clusters, the pattern of temperature fluctuations in the radiation left over from the early universe, and computer simulations of how cosmic structure forms all appear to require substantially more matter than can be seen. For most cosmologists, it is this concordance, rather than any single observation, that makes dark matter compelling. Nonetheless, decades of experiments designed to detect dark matter particles directly have yielded no confirmed signal, and a minority of researchers argue that the inference may be mistaken at its root. Rather than positing invisible mass, they propose modifying the law of gravity itself at the very low accelerations found in the outskirts of galaxies. Such theories reproduce galactic rotation with striking economy, but they have had considerably more difficulty accounting for the behaviour of galaxy clusters and the large-scale structure of the cosmos. The debate thus turns partly on which kind of evidence one treats as most fundamental: the detailed dynamics of individual galaxies, where modified gravity performs well, or the broad cosmological picture, where dark matter remains far more successful.",
+    "question": "Which of the following does the author suggest about the case for dark matter?",
+    "options": [
+      {
+        "text": "Most specialists are persuaded because separate kinds of evidence point the same way.",
+        "correct": true
+      },
+      {
+        "text": "Its main rival performs better for individual galaxies than for the universe as a whole.",
+        "correct": true
+      },
+      {
+        "text": "Stars in the outer regions of spiral galaxies orbit more slowly than the familiar laws of gravity predict.",
+        "correct": false
+      },
+      {
+        "text": "Most cosmologists have come to regard the inference of invisible mass as mistaken.",
+        "correct": false
+      },
+      {
+        "text": "Supporters of modified gravity concede that clusters are better explained by their theory.",
+        "correct": false
+      },
+      {
+        "text": "Detectors have recently produced the first confirmed sighting of dark matter particles.",
+        "correct": false
+      },
+      {
+        "text": "Modified gravity accounts for large-scale cosmic structure more simply than dark matter.",
+        "correct": false
+      }
+    ],
+    "explanation": "Dark matter is compelling to most cosmologists because of the 'concordance' of independent evidence, and modified gravity does well for single galaxies but struggles with clusters and large-scale structure. No direct detection has been confirmed, and outer orbital speeds stay constant rather than falling."
+  },
+  {
+    "id": "mcm-r-006",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "health",
+    "passage": "The placebo effect is frequently invoked as evidence of the mind's power over the body, but researchers increasingly caution that the term bundles together several quite different phenomena. Part of the improvement seen in patients who receive an inert treatment reflects not any response to the treatment itself but a statistical pattern: people tend to seek help when their symptoms are at their worst, and many conditions would ease somewhat over the following weeks whatever was done. Natural fluctuation, and the tendency of patients to report what they believe clinicians wish to hear, also inflate apparent effects. When these factors are accounted for, genuine placebo responses do remain, but they are concentrated in particular kinds of outcome. Subjective symptoms such as pain, nausea and fatigue appear to respond most readily, whereas objectively measured markers of disease, such as the size of a tumour or the level of a substance in the blood, seldom change. In one widely discussed type of experiment, asthma patients given a sham inhaler reported feeling considerably better, even though measurements of their lung function showed no comparable improvement. This pattern carries both promise and risk. On the one hand, it suggests that the context of care, including a clinician's manner, the time spent listening and the rituals of treatment, can meaningfully relieve suffering. Some studies have even reported benefits when patients were told openly that they were receiving a placebo, which, if confirmed, would sidestep the ethical problem of deception. On the other hand, a patient who feels better while an underlying condition progresses unchecked may be worse off for the reassurance. Critics therefore argue that the value of placebo responses lies in complementing effective treatments, not in replacing them.",
+    "question": "According to the passage, which of the following are true of placebo responses?",
+    "options": [
+      {
+        "text": "They are detected most reliably in objective measures, such as tumour size or blood tests.",
+        "correct": false
+      },
+      {
+        "text": "They can only occur when patients are misled about what they are receiving.",
+        "correct": false
+      },
+      {
+        "text": "Part of the improvement credited to them would have happened without any treatment.",
+        "correct": true
+      },
+      {
+        "text": "Critics want them to take the place of conventional drugs for chronic pain.",
+        "correct": false
+      },
+      {
+        "text": "Feeling better is not proof that the illness itself has been brought under control.",
+        "correct": true
+      }
+    ],
+    "explanation": "Many conditions 'would ease somewhat' regardless of treatment, and the asthma example shows patients feeling better without any change in lung function. Objective markers 'seldom change', and open-label studies suggest deception may not be needed."
+  },
+  {
+    "id": "mcm-r-007",
+    "type": "mc-multiple-reading",
+    "difficulty": "B2",
+    "topic": "health",
+    "passage": "Teenagers are often accused of laziness when they struggle to get up for school, but research on sleep suggests that the problem is largely biological. During adolescence, the body's internal clock shifts later, so that many young people do not feel sleepy until late in the evening and naturally wake later in the morning. At the same time, teenagers still need a lot of sleep, commonly estimated at eight to ten hours a night. When school begins early, the result for many students is a daily shortage of sleep that weekend lie-ins cannot fully repair. The effects of this shortage go beyond tiredness. Studies have linked insufficient sleep in adolescents to poorer concentration and memory, lower mood and a higher risk of accidents among young drivers. For this reason, a number of school districts have experimented with starting the day later, sometimes by as little as half an hour or an hour. Several evaluations of such changes found that students slept longer on school nights rather than simply going to bed later, and some reported fewer absences and late arrivals. However, later start times are not without difficulties. Bus timetables that serve several schools may need to be reorganised, which can raise costs. After-school sports and part-time jobs may finish later, and parents who work early shifts may find it harder to arrange their mornings. Some researchers also point out that a later start will help less if teenagers spend the extra evening hours looking at bright screens, which can delay sleep further. Supporters of the change accept these points but argue that the benefits to health and learning are large enough to justify the practical adjustments.",
+    "question": "Which of the following does the passage state or imply about starting the school day later?",
+    "options": [
+      {
+        "text": "It only helps when the school day begins at least two hours later.",
+        "correct": false
+      },
+      {
+        "text": "In some cases students gained sleep instead of just going to bed later.",
+        "correct": true
+      },
+      {
+        "text": "It makes it easier for parents on early shifts to organise their mornings.",
+        "correct": false
+      },
+      {
+        "text": "Its benefits could be reduced by students' use of screens at night.",
+        "correct": true
+      },
+      {
+        "text": "It may make transport for schools more expensive to run.",
+        "correct": true
+      },
+      {
+        "text": "It has been shown to move teenagers' internal clocks back to an earlier time.",
+        "correct": false
+      }
+    ],
+    "explanation": "Evaluations found students 'slept longer on school nights rather than simply going to bed later', bus reorganisation 'can raise costs', and bright screens can delay sleep. The passage mentions changes of only half an hour or an hour, and says early-shift parents may find mornings harder, not easier."
+  },
+  {
+    "id": "mcm-r-008",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "health",
+    "passage": "Intuition suggests that detecting a disease earlier can only be beneficial, and population screening programmes have long been promoted on precisely that premise. Epidemiologists, however, have documented several ways in which screening can appear more successful than it is. The first is lead-time bias: if a tumour is identified two years earlier than it otherwise would have been but the patient dies at the same age, survival measured from diagnosis lengthens by two years even though no life has been extended. The second is length bias. Slow-growing tumours spend longer in a detectable but symptomless phase and are therefore disproportionately likely to be found by periodic screening, whereas aggressive tumours often emerge between rounds. Screened populations consequently contain a higher share of indolent disease, which flatters their outcomes. The most contentious problem is overdiagnosis, the detection of abnormalities that, though they meet the pathological criteria for cancer, would never have progressed to cause symptoms or death within the person's lifetime. Because it is generally impossible to tell, for an individual patient, whether a given lesion falls into this category, almost all are treated, exposing some people to surgery, radiation and anxiety from which they could not have benefited. Estimates of the scale of overdiagnosis vary considerably according to the cancer, the population and the method of calculation, a variability that has fuelled persistent disputes between proponents and sceptics of particular programmes. None of this implies that screening is futile. For some cancers, well-conducted randomised trials, which avoid the biases described above by comparing death rates rather than survival times, have demonstrated a reduction in mortality. The point is rather that improved survival statistics alone cannot establish benefit, and that the decision to be screened involves a trade-off which patients are entitled to have explained to them.",
+    "question": "Which statements would the writer agree with?",
+    "options": [
+      {
+        "text": "Randomised trials have found that no form of cancer screening reduces deaths.",
+        "correct": false
+      },
+      {
+        "text": "Longer survival after diagnosis is not in itself evidence that screening saves lives.",
+        "correct": true
+      },
+      {
+        "text": "Doctors can usually tell which detected lesions are harmless and so leave most of them untreated.",
+        "correct": false
+      },
+      {
+        "text": "Arguments over overdiagnosis persist partly because estimates of its extent differ.",
+        "correct": true
+      },
+      {
+        "text": "Lead-time bias arises because screened patients tend to die at a younger age.",
+        "correct": false
+      },
+      {
+        "text": "Scheduled screening tends to catch a smaller share of fast-developing tumours.",
+        "correct": true
+      }
+    ],
+    "explanation": "Lead-time bias shows survival can lengthen 'even though no life has been extended', aggressive tumours 'often emerge between rounds', and varying estimates have 'fuelled persistent disputes'. It is 'generally impossible to tell' which lesions are harmless, and some trials did show lower mortality."
+  },
+  {
+    "id": "mcm-r-009",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "health",
+    "passage": "Few areas of biomedical research have attracted as much public enthusiasm in recent years as the study of the gut microbiome, the vast community of bacteria and other microorganisms that inhabit the human digestive tract. These microbes help to break down dietary fibre that human enzymes cannot digest, producing compounds that nourish the cells lining the colon, and they appear to play a role in training the immune system early in life. Differences in microbial composition have been reported between healthy people and those with a range of conditions, from inflammatory bowel disease to obesity and depression. Such findings have fuelled a flourishing market in probiotic supplements and in diets marketed as improving gut health. Many researchers, however, regard the commercial claims as running well ahead of the science. A central difficulty is that most of the associations reported so far are correlational: a distinctive microbial profile in people with a disease might contribute to the illness, but it might equally be a consequence of it, or of the medicines and dietary changes that often accompany it. Experiments in which microbes from affected people are transferred into germ-free mice have suggested causal links in some cases, yet mice differ from humans in diet, anatomy and microbial makeup, so such results are difficult to extrapolate. A further complication is individuality. The composition of the microbiome varies so much between people that it has proved difficult to define what a healthy one looks like, and supplements containing a few bacterial strains often fail to establish themselves in the gut for long. There are established medical uses, most notably the transfer of stool from healthy donors to treat certain persistent intestinal infections, but these remain the exception rather than the rule.",
+    "question": "According to the passage, which of the following are true of research on the gut microbiome?",
+    "options": [
+      {
+        "text": "It has found that probiotic supplements lastingly reshape the bacterial population of the gut.",
+        "correct": false
+      },
+      {
+        "text": "It suggests that gut bacteria mainly weaken the immune system in childhood.",
+        "correct": false
+      },
+      {
+        "text": "Its findings from experiments on mice may not transfer easily to people.",
+        "correct": true
+      },
+      {
+        "text": "It has defined a standard bacterial profile that indicates a healthy gut.",
+        "correct": false
+      },
+      {
+        "text": "It has seldom shown whether microbial differences cause illness or result from it.",
+        "correct": true
+      }
+    ],
+    "explanation": "Most associations are 'correlational', so a microbial profile could be a cause or a consequence, and mouse results are 'difficult to extrapolate'. The passage says a healthy microbiome has proved hard to define and that supplements often fail to establish themselves."
+  },
+  {
+    "id": "mcm-r-010",
+    "type": "mc-multiple-reading",
+    "difficulty": "B2",
+    "topic": "environment",
+    "passage": "Cities are often several degrees warmer than the countryside around them, a pattern known as the urban heat island. Dark roofs and roads absorb sunlight during the day and release the heat slowly at night, while buildings block the wind, and machines and vehicles add heat of their own. As heatwaves become more frequent in many regions, city governments are looking for ways to cool their streets, and planting trees has become one of the most popular options. Trees cool the air in two main ways. Their leaves provide shade, which stops pavements and walls from heating up, and they release water vapour through their leaves, a process that uses energy from the surrounding air. Measurements in many cities have found that streets with a full cover of trees can be noticeably cooler at ground level than nearby streets without them. Trees also bring other benefits, such as soaking up some rainwater and making streets more pleasant to walk along. However, tree planting is not a quick or simple solution. A young tree may take many years to grow large enough to provide much shade, and many newly planted trees die in their first years because they are not watered or because their roots have too little space under pavements. In very dry cities, the water needed to keep trees alive can be a serious concern. There are also questions of fairness: in many cities, wealthier neighbourhoods already have more trees than poorer ones, and new planting programmes do not always reach the areas that need cooling most. For these reasons, experts usually recommend combining trees with other measures, such as lighter-coloured roofs and roads that reflect more sunlight.",
+    "question": "According to the passage, which of the following are true of using trees to cool cities?",
+    "options": [
+      {
+        "text": "They cool streets chiefly by blocking the wind between buildings.",
+        "correct": false
+      },
+      {
+        "text": "Part of their cooling effect comes from the moisture they give off.",
+        "correct": true
+      },
+      {
+        "text": "Experts see them as a replacement for lighter-coloured roofs and roads.",
+        "correct": false
+      },
+      {
+        "text": "Their full benefit usually takes a number of years to develop.",
+        "correct": true
+      },
+      {
+        "text": "They lower temperatures mainly by reflecting sunlight back into the sky.",
+        "correct": false
+      },
+      {
+        "text": "They are already more common in poorer areas than in richer ones.",
+        "correct": false
+      },
+      {
+        "text": "They may be hard to keep alive where water is in short supply.",
+        "correct": true
+      }
+    ],
+    "explanation": "Trees cool partly by releasing water vapour, young trees take 'many years' to give much shade, and water can be 'a serious concern' in dry cities. Reflecting sunlight is what lighter roofs and roads do, and experts recommend combining these with trees rather than replacing them."
+  },
+  {
+    "id": "mcm-r-011",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "environment",
+    "passage": "Rewilding, broadly defined as the restoration of ecosystems by reducing human management and allowing natural processes to reassert themselves, has gained considerable momentum in conservation circles. Its advocates contrast it with traditional approaches that attempt to hold a landscape in a particular state, for instance by mowing meadows or clearing scrub to preserve habitats valued for their rare plants or birds. Such interventions, they argue, freeze ecosystems at an arbitrary moment in history and demand indefinite expenditure. Rewilding instead aims to restore the processes, such as grazing by large herbivores, flooding and natural woodland regeneration, that once shaped landscapes without human direction. The reintroduction of species lost from a region is often central to these projects. Large herbivores can create a shifting mosaic of open ground and woodland, and predators may alter where grazing animals feed, with effects that cascade through plant communities. Yet the strength of such cascades is contested. Some celebrated examples have been reassessed by later research, which found that changes attributed largely to returning predators also reflected other factors, including shifts in climate, human hunting and the recovery of other species. Rewilding also raises social questions that its more enthusiastic proponents have sometimes underestimated. In densely populated regions, land given over to natural processes may be land withdrawn from farming, and the return of predators can provoke strong opposition from livestock keepers. Critics further point out that the open-ended character of rewilding sits uneasily with conservation laws that specify the habitats a site must protect. Many practitioners have consequently moved towards more pragmatic versions, in which natural processes are encouraged within limits negotiated with local communities, rather than pursued as an end in themselves.",
+    "question": "Which of the following does the author suggest about rewilding?",
+    "options": [
+      {
+        "text": "It has generally been welcomed by livestock keepers in crowded regions.",
+        "correct": false
+      },
+      {
+        "text": "It seeks to keep landscapes exactly as they looked at a particular, carefully chosen point in history.",
+        "correct": false
+      },
+      {
+        "text": "Some claims about the influence of returning predators have proved overstated.",
+        "correct": true
+      },
+      {
+        "text": "Many of those who carry it out have adopted more negotiated, compromise approaches.",
+        "correct": true
+      },
+      {
+        "text": "Its supporters regard conventional habitat management as costly and somewhat arbitrary.",
+        "correct": true
+      },
+      {
+        "text": "It fits comfortably within laws that require particular habitats to be kept.",
+        "correct": false
+      }
+    ],
+    "explanation": "Advocates say traditional management freezes ecosystems 'at an arbitrary moment' and demands 'indefinite expenditure', later research found predator effects also reflected other factors, and many practitioners now work within negotiated limits. Holding a landscape in a fixed state describes traditional conservation, which rewilding rejects."
+  },
+  {
+    "id": "mcm-r-012",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "environment",
+    "passage": "Paying for trees to be planted or forests to be protected has become a common way for organisations and individuals to offset their greenhouse gas emissions. The logic is straightforward: growing trees absorb carbon dioxide from the atmosphere, so financing forestry can, in principle, balance emissions released elsewhere. Several features of forest carbon, however, make the accounting considerably less straightforward than the logic suggests. The first concerns additionality. An offset is meaningful only if the carbon storage it pays for would not have happened anyway. If a protected forest was never under realistic threat of clearance, payments to preserve it buy no additional benefit, yet assessing what would have occurred without the payment requires estimating a hypothetical future. The second concerns permanence. Carbon released by burning fossil fuels remains in the atmosphere for centuries, whereas carbon stored in a forest can be released within days by fire, disease or a change in land use. Many schemes address this risk by holding back a proportion of credits as a buffer, though whether such buffers are large enough as fires grow more severe is debated. A third difficulty is leakage: protecting one area of forest may simply displace logging or farming to another. None of this means that forests are unimportant for the climate; on the contrary, halting deforestation is widely regarded as essential. The objection is narrower. It is that treating a forest credit as exactly equivalent to a tonne of avoided fossil emissions may overstate what has been achieved, encouraging buyers to delay cutting their own emissions. Some analysts therefore suggest that forest finance be presented as a contribution to conservation rather than as a precise cancellation of emissions.",
+    "question": "Which statements would the writer agree with?",
+    "options": [
+      {
+        "text": "Forest carbon may be released long before the emissions it offsets have left the atmosphere.",
+        "correct": true
+      },
+      {
+        "text": "Forest credits might lead some buyers to postpone reducing their own emissions.",
+        "correct": true
+      },
+      {
+        "text": "Leakage refers to protected trees absorbing less carbon than was predicted.",
+        "correct": false
+      },
+      {
+        "text": "Protecting existing forests contributes little of real value to the wider effort against climate change.",
+        "correct": false
+      },
+      {
+        "text": "Judging whether an offset is genuine involves estimating what would otherwise have happened.",
+        "correct": true
+      },
+      {
+        "text": "Forest finance should be abandoned in favour of direct cuts to emissions.",
+        "correct": false
+      },
+      {
+        "text": "Buffer reserves have been shown to be ample for the current level of fire risk.",
+        "correct": false
+      }
+    ],
+    "explanation": "Additionality requires 'estimating a hypothetical future', forest carbon can be released 'within days' while fossil carbon lasts centuries, and treating credits as exact equivalents may encourage buyers 'to delay cutting their own emissions'. The writer calls halting deforestation 'essential' and suggests re-presenting forest finance, not abandoning it."
+  },
+  {
+    "id": "mcm-r-013",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "environment",
+    "passage": "Peatlands cover only a small fraction of the world's land surface, yet they are commonly estimated to hold more carbon than all of the world's forests combined. They form where waterlogged conditions slow the decay of dead plant material, so that it accumulates, often over thousands of years, as layers of partly decomposed matter. As long as the peat remains wet, the carbon it contains is largely locked away. For centuries, however, peatlands were widely regarded as unproductive land in need of improvement. Many were drained for agriculture or forestry, or so that peat could be cut for fuel and garden compost. Drainage allows oxygen to penetrate the peat, and the microbes that then break it down release carbon dioxide steadily for as long as the land stays dry. Drained peat is also prone to fires that can smoulder underground for weeks, and the ground itself gradually sinks as the peat disappears, which in low-lying areas can increase the risk of flooding. Restoring these landscapes usually begins with raising the water table, often by blocking drainage ditches. Rewetting can substantially reduce carbon dioxide emissions, although it may temporarily increase releases of methane, a more potent greenhouse gas over short periods, as waterlogged conditions return. Most assessments conclude that the overall climate benefit of rewetting is still positive over time, but the methane effect complicates simple claims about immediate gains. Restoration also has costs for those who farm drained peat, and some researchers have promoted crops that can be grown on wet ground, such as certain reeds and mosses, as a way of keeping the land productive while preserving the peat beneath.",
+    "question": "According to the passage, which of the following are true of peatlands?",
+    "options": [
+      {
+        "text": "Restoring them brings financial gains for those who farm drained land.",
+        "correct": false
+      },
+      {
+        "text": "Drained peatland tends to rise in level as its organic matter dries out.",
+        "correct": false
+      },
+      {
+        "text": "They store most of their carbon in the trees growing on their surface.",
+        "correct": false
+      },
+      {
+        "text": "Draining them lets carbon escape steadily while the land stays dry.",
+        "correct": true
+      },
+      {
+        "text": "Rewetting them can briefly increase the release of one greenhouse gas.",
+        "correct": true
+      }
+    ],
+    "explanation": "Drained peat releases carbon dioxide 'steadily for as long as the land stays dry', and rewetting 'may temporarily increase releases of methane'. The passage says drained ground sinks, carbon is held in the peat itself, and restoration imposes costs on farmers."
+  },
+  {
+    "id": "mcm-r-014",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "technology",
+    "passage": "It has become commonplace to claim that the algorithms which recommend news, videos and posts trap their users in filter bubbles, exposing them only to views they already hold and thereby deepening political division. The argument has an intuitive appeal: systems optimised to maximise engagement will, it seems, learn to serve people more of whatever they have previously clicked on. Empirical research, however, has painted a more complicated picture. Several studies of online news consumption have found that most users encounter a wider range of sources online than the filter-bubble thesis predicts, partly because social networks expose people to material shared by acquaintances with differing views. Some research even suggests that people's offline information diets, shaped by the newspapers they buy and the company they keep, can be at least as narrow. Where strongly one-sided consumption does occur, it tends to be concentrated among a relatively small group of highly engaged users, who actively seek out partisan content rather than passively receiving it. This does not mean that recommendation systems are harmless. Critics note that even modest algorithmic nudges, repeated across billions of interactions, may have significant cumulative effects, and that platforms rarely allow independent researchers full access to the data needed to assess them. Others argue that the more serious problem is not isolation from opposing views but the kind of content that engagement-driven systems tend to amplify: material that provokes outrage may spread widely precisely because it is shared both by those who endorse it and by those who denounce it. On this view, exposure to the other side, far from moderating opinion, may sometimes harden it, if what users see of their opponents is their most inflammatory expressions.",
+    "question": "Which of the following does the author suggest about recommendation algorithms?",
+    "options": [
+      {
+        "text": "They have been shown to have no measurable effect on political attitudes.",
+        "correct": false
+      },
+      {
+        "text": "They are the main cause of people's offline news sources becoming narrower.",
+        "correct": false
+      },
+      {
+        "text": "Seeing content from the other side may sometimes deepen rather than ease hostility.",
+        "correct": true
+      },
+      {
+        "text": "Users with very one-sided habits are mostly passive recipients of what is suggested.",
+        "correct": false
+      },
+      {
+        "text": "The claim that they cut most users off from opposing views lacks strong support.",
+        "correct": true
+      },
+      {
+        "text": "Assessing them is hampered by limited outside access to platform data.",
+        "correct": true
+      }
+    ],
+    "explanation": "Studies find most users meet a wider range of sources than the filter-bubble thesis predicts, exposure to opponents' most inflammatory content 'may sometimes harden' opinion, and platforms rarely give researchers full data access. One-sided users are said to 'actively seek out' partisan content, and the author warns the systems are not harmless."
+  },
+  {
+    "id": "mcm-r-015",
+    "type": "mc-multiple-reading",
+    "difficulty": "B2",
+    "topic": "technology",
+    "passage": "Many everyday devices, from mobile phones to washing machines, are now harder to repair than similar products were a generation ago. Batteries are glued in place rather than held by clips, special screws require tools that ordinary users do not own, and spare parts and repair manuals are sometimes available only to repairers approved by the manufacturer. In some cases, a replacement part will not work properly until it has been electronically paired with the device, a step that independent repair shops may not be able to carry out. Supporters of a right to repair argue that these practices increase costs for consumers and create unnecessary electronic waste, because people replace devices that could have been fixed cheaply. They also point out that independent repairers provide local jobs, and that a longer product life reduces the environmental impact of manufacturing, which for many electronic devices is greater than the impact of using them. Manufacturers have offered several reasons for their approach. Sealed designs can make devices thinner and more resistant to water, and they argue that poorly done repairs may create safety risks, particularly with batteries, or allow access to security features that protect users' data. Critics accept that some of these concerns are real but question whether they justify restricting parts and information so widely. In recent years, a number of governments have introduced rules requiring manufacturers to supply spare parts for a set number of years or to make repair information available. Some companies have also begun selling repair kits directly to customers. It is too early to say how much these changes will extend the life of devices in practice, since many consumers may still choose to buy new models for other reasons.",
+    "question": "According to the passage, which of the following are true of the debate over repairing electronic devices?",
+    "options": [
+      {
+        "text": "New government rules on spare parts have already made devices last much longer on average.",
+        "correct": false
+      },
+      {
+        "text": "For many devices, producing them does more environmental harm than using them.",
+        "correct": true
+      },
+      {
+        "text": "Manufacturers say that some limits on repair help to keep users safe.",
+        "correct": true
+      },
+      {
+        "text": "Independent repair shops can now pair replacement parts with any device.",
+        "correct": false
+      },
+      {
+        "text": "Critics reject every safety concern that manufacturers have raised.",
+        "correct": false
+      }
+    ],
+    "explanation": "Manufacturers argue poor repairs may create safety risks, and the passage says manufacturing's impact is greater than that of use for many devices. Critics 'accept that some of these concerns are real', and it is 'too early to say' how much the new rules will extend device life."
+  },
+  {
+    "id": "mcm-r-016",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "technology",
+    "passage": "Every major wave of technological change has revived the fear that machines will leave large numbers of people permanently without work. Historically, that fear has not been borne out at the level of whole economies: although mechanisation eliminated vast numbers of agricultural and manufacturing jobs, total employment continued to grow as new industries and occupations emerged. Economists often explain this by noting that automation tends to lower the cost of goods and services, raising demand and incomes elsewhere, and that it frequently automates particular tasks rather than entire jobs. This task-based view has become influential. A bank clerk's job, for instance, consists of many activities, only some of which can be taken over by a machine; when routine tasks are automated, the remaining work may shift towards advising customers or handling complex cases. Whether employment in an occupation then falls or rises depends on how much demand expands as costs fall. Optimism about the aggregate picture, however, can obscure painful transitions. The workers whose tasks are automated are not necessarily those who obtain the new jobs, which may require different skills, be located in different regions or emerge only after many years. Research on earlier periods of industrial change suggests that communities heavily dependent on a single declining industry can suffer lasting falls in employment and wages. Some economists also argue that recent automation has tended to favour highly educated workers while hollowing out middle-skill routine jobs, contributing to wider inequality. Whether current advances in artificial intelligence will follow historical patterns is disputed. Earlier automation mainly affected routine manual and clerical tasks, whereas newer systems can perform some non-routine cognitive work, such as drafting text or analysing images. Some analysts see this as a difference of degree; others think it may be a difference in kind.",
+    "question": "Which statements would the writer agree with?",
+    "options": [
+      {
+        "text": "Economists agree that artificial intelligence will follow the pattern of earlier technology.",
+        "correct": false
+      },
+      {
+        "text": "Automating some tasks within a job can alter its content without eliminating it.",
+        "correct": true
+      },
+      {
+        "text": "Workers displaced by machines are generally the ones who fill the new jobs that follow.",
+        "correct": false
+      },
+      {
+        "text": "Earlier waves of automation mainly replaced skilled, non-routine professional work.",
+        "correct": false
+      },
+      {
+        "text": "Automation tends to push up the price of goods, which in turn reduces demand.",
+        "correct": false
+      },
+      {
+        "text": "Past fears of mass unemployment across whole economies have largely not come true.",
+        "correct": true
+      }
+    ],
+    "explanation": "Total employment 'continued to grow' despite mechanisation, and the bank clerk example shows a job shifting towards other work when routine tasks are automated. Displaced workers 'are not necessarily those who obtain the new jobs', and automation is said to lower costs rather than raise them."
+  },
+  {
+    "id": "mcm-r-017",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "technology",
+    "passage": "It is a paradox of the information age that a medieval manuscript kept in a monastery library may prove more durable than a document created on a computer a few decades ago. Parchment, kept in stable conditions, can survive for centuries with no intervention, whereas digital information depends on a chain of technologies, each of which is liable to fail or become obsolete. Storage media degrade; the devices required to read them cease to be manufactured; and even when the bits themselves survive intact, the software needed to interpret them may no longer run on contemporary machines. Archivists have developed two principal strategies in response. Migration involves periodically converting files into current formats, so that they remain readable with available software. Its drawback is that each conversion risks subtle losses, of formatting, embedded functionality or descriptive metadata, which may accumulate imperceptibly over successive generations. Emulation, by contrast, preserves the original files unchanged and instead recreates, in software, the older computing environment in which they were designed to run. This approach is more faithful to the original experience, which matters a great deal for interactive works such as games or digital art, but it shifts the problem rather than solving it: the emulators themselves must be maintained as computing platforms continue to change. Beyond these technical questions lies a more fundamental difficulty. Physical archives can tolerate a degree of neglect; a box of letters forgotten in an attic may be rediscovered intact generations later. Digital collections afford no such grace. They require continuous, deliberate investment of money and expertise, and a lapse of even a few years may render material irretrievable. Preservation thus becomes less a matter of storage than of sustained institutional commitment, which is precisely what many organisations, subject to shifting budgets and priorities, find hardest to guarantee.",
+    "question": "According to the passage, which of the following are true of preserving digital material?",
+    "options": [
+      {
+        "text": "Information can survive physically and yet be impossible to make sense of.",
+        "correct": true
+      },
+      {
+        "text": "Digital collections can usually be recovered intact after long periods of neglect.",
+        "correct": false
+      },
+      {
+        "text": "Migration suits interactive works best because it reproduces the experience of the original most closely.",
+        "correct": false
+      },
+      {
+        "text": "Parchment manuscripts need more active care than digital files in order to survive.",
+        "correct": false
+      },
+      {
+        "text": "Converting files again and again can gradually wear away features of the original.",
+        "correct": true
+      },
+      {
+        "text": "Emulation does away with the need for further upkeep once it has been set up.",
+        "correct": false
+      },
+      {
+        "text": "Its long-term success rests more on continuing institutional support than on storage.",
+        "correct": true
+      }
+    ],
+    "explanation": "Bits may 'survive intact' while the software to interpret them no longer runs, each migration 'risks subtle losses' that accumulate, and preservation is 'less a matter of storage than of sustained institutional commitment'. Emulators 'must be maintained', and it is emulation, not migration, that is faithful to the original experience."
+  },
+  {
+    "id": "mcm-r-018",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "arts",
+    "passage": "Few debates in the conservation of paintings are as protracted as the dispute over cleaning. Over time, the varnish applied to protect a painting yellows and darkens, and earlier restorers frequently added layers of overpaint to conceal damage or to adjust compositions to the tastes of their day. Removing these accretions can reveal colours of startling brilliance, and proponents of thorough cleaning argue that the restorer's duty is to recover, as far as the surviving evidence permits, what the artist actually put on the canvas. Opponents have long countered that this aspiration rests on a questionable premise. Some painters, they contend, applied thin translucent glazes over their colours to soften and unify them, and such glazes may be chemically similar to varnish, so that aggressive cleaning risks stripping away the artist's own final adjustments along with later grime. Moreover, pigments themselves change: certain blues fade and certain greens darken, so that even a flawlessly cleaned surface does not present the colours the artist saw. Restoring brilliance to some passages while others have irreversibly altered may yield an image whose internal balance is further from the original than the darkened one it replaced. Contemporary practice has absorbed elements of both positions. Conservators now place great emphasis on reversibility, preferring materials that a future generation could remove, and on documentation, recording each stage of treatment through technical analysis and imaging. Scientific techniques can sometimes distinguish original layers from later ones with a confidence unavailable to earlier restorers. Yet these advances do not dissolve the underlying question, which is not purely technical. Deciding how a painting ought to look involves judgements about artistic intention, historical authenticity and the legitimacy of the changes wrought by time, and on such questions informed specialists continue to differ.",
+    "question": "Which of the following does the author suggest about the cleaning of old paintings?",
+    "options": [
+      {
+        "text": "Taking off discoloured varnish may also remove work the painter meant to be seen.",
+        "correct": true
+      },
+      {
+        "text": "Earlier restorers generally avoided changing the compositions they worked on.",
+        "correct": false
+      },
+      {
+        "text": "A perfectly cleaned picture may still not show the colours its creator saw.",
+        "correct": true
+      },
+      {
+        "text": "Present-day conservators favour treatments that can later be undone.",
+        "correct": true
+      },
+      {
+        "text": "Opponents of cleaning hold that varnish should never be applied to paintings.",
+        "correct": false
+      },
+      {
+        "text": "Modern scientific methods have finally settled how paintings ought to be restored.",
+        "correct": false
+      }
+    ],
+    "explanation": "Glazes may resemble varnish, so cleaning risks 'stripping away the artist's own final adjustments', pigments change so even a flawless cleaning does not give the artist's colours, and conservators now stress 'reversibility'. Science has not settled the matter because the question 'is not purely technical'."
+  },
+  {
+    "id": "mcm-r-019",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "arts",
+    "passage": "That poetry is what gets lost in translation is among the most quoted remarks about literature, and like many aphorisms it captures a truth while concealing its own simplifications. A poem's meaning is inseparable from its sound, its rhythm and the particular associations of its words, none of which survive transfer into another language intact. A word that, in the original, carries echoes of earlier poems or of everyday idiom may have no counterpart that does the same work. Faced with such losses, translators must decide which of the poem's qualities to prioritise, knowing that fidelity to one will often entail betrayal of another. Broadly, two tendencies can be distinguished. Some translators favour close renderings that preserve the literal sense and, often, the line structure of the original, accepting a degree of awkwardness as the price of accuracy; such versions are frequently intended to sit beside the original on the facing page, guiding readers with partial access to the source language. Others aim to produce a poem that works on its own terms in the new language, reproducing rhyme, metre or tone at the cost of departing, sometimes substantially, from the literal content. Critics of the latter approach complain that the result may tell readers more about the translator than about the poet; critics of the former respond that a literal version may be accurate in every phrase and yet fail to convey why anyone thought the original was a poem at all. Yet translation is not solely a process of loss. Translations have introduced new forms and techniques into receiving literatures, and some have become celebrated works in their own right, read long after more accurate versions have been forgotten. On this view, the translator is less a transmitter of fixed meaning than a co-creator, and the relevant question is not what has been lost but what has been made.",
+    "question": "Which statements would the writer agree with?",
+    "options": [
+      {
+        "text": "Rhyme and metre are usually reproduced without altering the literal content.",
+        "correct": false
+      },
+      {
+        "text": "Close translations are often meant to be read alongside the original text.",
+        "correct": true
+      },
+      {
+        "text": "Translators can normally keep both a poem's sound and its sense intact.",
+        "correct": false
+      },
+      {
+        "text": "Free translations are generally more faithful to a poem's literal meaning.",
+        "correct": false
+      },
+      {
+        "text": "The well-known saying about poetry and translation is wholly mistaken.",
+        "correct": false
+      },
+      {
+        "text": "A version that renders every literal meaning may still fail as a poem.",
+        "correct": true
+      }
+    ],
+    "explanation": "Close renderings are 'frequently intended to sit beside the original on the facing page', and a literal version 'may be accurate in every phrase' yet not convey why the original was a poem. The writer says the saying 'captures a truth', and free versions depart from the literal content."
+  },
+  {
+    "id": "mcm-r-020",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "arts",
+    "passage": "Museums in many countries hold objects that were acquired during periods of colonial rule, military conquest or unequal exchange, and requests for their return have become a prominent issue in cultural policy. Those who favour restitution argue that such objects were frequently removed without meaningful consent and that they carry religious, historical or communal significance for the peoples from whom they were taken, significance that cannot be fully appreciated when they are displayed as specimens in distant galleries. For some communities, the return of particular items, including ancestral human remains, is regarded as a matter of dignity rather than of heritage management. Museums that resist return have advanced several arguments. Some maintain that their collections, by bringing together objects from many cultures under one roof, allow visitors to understand connections between civilisations in a way that dispersed collections could not. Others raise concerns about the conditions in which returned objects would be kept, although critics regard this argument as paternalistic, noting that it implies only institutions in wealthy countries can be trusted with conservation. In some cases, national laws prevent museums from permanently removing items from their collections, even when the institution itself might be willing to do so. In practice, the debate has moved beyond a simple choice between keeping and returning. Arrangements now include long-term loans, shared ownership and joint research projects between museums and source communities. Establishing the history of how an object was acquired, known as provenance research, has become an essential first step, since records are often incomplete and the circumstances of acquisition vary widely. Supporters of restitution sometimes caution, however, that such intermediate solutions can become a way of delaying return indefinitely while appearing to address the issue.",
+    "question": "According to the passage, which of the following are true of the debate over returning museum objects?",
+    "options": [
+      {
+        "text": "Some supporters of return regard loans and shared ownership as a full solution.",
+        "correct": false
+      },
+      {
+        "text": "Tracing how objects were obtained is hindered by gaps in the historical record.",
+        "correct": true
+      },
+      {
+        "text": "Museums resisting return all claim that source countries lack proper storage facilities.",
+        "correct": false
+      },
+      {
+        "text": "Return is mostly sought for objects of little religious or communal importance.",
+        "correct": false
+      },
+      {
+        "text": "Laws can stop a museum from giving up items it might be willing to return.",
+        "correct": true
+      }
+    ],
+    "explanation": "National laws can prevent removal 'even when the institution itself might be willing', and provenance research is needed because 'records are often incomplete'. Supporters of restitution warn that intermediate arrangements may delay return, and only some resisting museums raise conservation concerns."
+  },
+  {
+    "id": "mcm-r-021",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "arts",
+    "passage": "Since the middle of the twentieth century, a growing number of musicians have sought to perform music of earlier periods in the manner in which it would originally have been heard. This historically informed performance movement draws on surviving instruments, treatises on playing technique and other documentary evidence to reconstruct such features as tuning, tempo, ornamentation and the size of ensembles. Its practitioners typically play on instruments built to period designs, such as stringed instruments fitted with gut rather than metal strings, which produce a lighter, more transparent sound than their modern equivalents. Early on, the movement attracted criticism for claiming a kind of authenticity that critics thought impossible. The evidence, they noted, is often fragmentary or ambiguous, and treatises written by individual teachers may describe ideals rather than common practice. More fundamentally, even a perfect reconstruction of a historical sound could not recreate the original experience of listening, since modern audiences bring different expectations, having heard everything composed in the intervening centuries. Some critics went further, arguing that the movement reflected modern taste as much as historical fact, and that its characteristic brisk tempos and restrained vibrato said more about late twentieth-century aesthetics than about earlier ones. Many performers have since abandoned the word authentic in favour of terms that make more modest claims. They tend to treat historical evidence as a source of ideas and constraints rather than a set of rules, and some now apply historically informed techniques to music of the nineteenth century. The movement's influence has also spread to musicians playing modern instruments, many of whom now use lighter articulation and smaller ensembles in earlier music. Whatever the merits of its original claims, the movement has substantially altered how much of the standard repertoire is played.",
+    "question": "Which of the following does the author suggest about historically informed performance?",
+    "options": [
+      {
+        "text": "Many of its performers have become more cautious about what they claim.",
+        "correct": true
+      },
+      {
+        "text": "Its stylistic choices may partly reflect the tastes of its own time.",
+        "correct": true
+      },
+      {
+        "text": "Its critics argued that metal strings were more historically accurate than gut.",
+        "correct": false
+      },
+      {
+        "text": "It has since been given up by most performers in favour of modern styles.",
+        "correct": false
+      },
+      {
+        "text": "It has affected the playing of musicians who use modern instruments.",
+        "correct": true
+      },
+      {
+        "text": "Its techniques are restricted to music written before the nineteenth century.",
+        "correct": false
+      },
+      {
+        "text": "It relies mainly on recordings made during the periods it reconstructs.",
+        "correct": false
+      }
+    ],
+    "explanation": "Performers have dropped 'authentic' for 'more modest claims', modern-instrument players now use lighter articulation, and critics argued its tempos and vibrato reflected late twentieth-century taste. The passage cites instruments and treatises, not recordings, and notes the techniques are now applied to nineteenth-century music."
+  }
+]

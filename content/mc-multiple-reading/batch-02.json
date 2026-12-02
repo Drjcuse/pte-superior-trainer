@@ -1,0 +1,671 @@
+[
+  {
+    "id": "mcm-r-022",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "economics",
+    "passage": "For much of the twentieth century, the standard textbook account of the minimum wage was straightforward. If the state forces employers to pay more for labour than the market rate, they will buy less of it, and the workers the policy was meant to help will be the first to lose their jobs. Empirical work from the 1990s onwards complicated this picture. Several studies comparing neighbouring regions, one of which had raised its wage floor while the other had not, found little or no fall in employment among low-paid workers. One explanation draws on the idea of monopsony: where a few large employers dominate a local labour market, they can hold wages below the value of what workers produce, and a modest legal minimum may then raise pay without reducing hiring, or may even draw more people into work. Sceptics reply that such findings are fragile. They point out that employers may adjust in less visible ways, cutting hours, training or non-wage benefits rather than jobs, and that effects which are invisible over a year or two may emerge later as firms gradually replace staff with machines. Most economists now accept that the outcome depends heavily on the size of the increase relative to local wages. A minimum set at a small fraction of the typical wage is likely to have very different consequences from one that approaches it, and evidence drawn from moderate increases cannot simply be extended to ambitious ones. The debate has therefore shifted from whether minimum wages destroy jobs to the more practical question of where the threshold of harm lies.",
+    "question": "Which of the following points are made in the passage about the minimum wage?",
+    "options": [
+      {
+        "text": "Monopsony allows dominant employers to pay workers more than their output is worth.",
+        "correct": false
+      },
+      {
+        "text": "Most economists now agree that minimum wages have no effect on employment.",
+        "correct": false
+      },
+      {
+        "text": "Firms facing a higher minimum may cut costs in ways other than reducing staff numbers.",
+        "correct": true
+      },
+      {
+        "text": "Studies comparing neighbouring regions found heavy job losses wherever the minimum was raised.",
+        "correct": false
+      },
+      {
+        "text": "Older models predicted a wage floor would hurt some workers it aimed to help.",
+        "correct": true
+      },
+      {
+        "text": "Results from modest rises offer little guidance about the effects of very steep ones.",
+        "correct": true
+      }
+    ],
+    "explanation": "The passage says the textbook view predicted job losses for the intended beneficiaries, that sceptics note employers may cut hours, training or benefits instead of jobs, and that evidence from moderate increases cannot be extended to ambitious ones. Monopsony is described as holding wages below, not above, the value of workers' output."
+  },
+  {
+    "id": "mcm-r-023",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "economics",
+    "passage": "The paradox of thrift, popularised in the wake of the Great Depression, captures a tension between private prudence and collective outcomes. For an individual household, setting aside a larger share of income is unambiguously sensible: it builds a buffer against misfortune and accumulates resources for the future. Yet if every household attempts to save more at the same moment, aggregate spending contracts, firms see their revenues fall, and the resulting layoffs and wage cuts depress incomes. Total saving may then fail to rise at all, since saving is a residual of an income that has itself shrunk. Proponents regard this as a compelling rationale for counter-cyclical public expenditure: when private actors retrench, the state should borrow and spend to sustain demand. The argument is not, however, uncontested. Critics observe that the paradox presupposes an economy operating below capacity, with idle workers and machinery; in conditions of full employment, additional saving can instead finance investment, lowering interest rates and enlarging the productive stock of the future. Others contend that the mechanism is blunted in open economies, where a fall in domestic consumption may be partly offset by demand from abroad. A further strand of criticism is concerned less with the logic than with its political uses, warning that the paradox is sometimes invoked to justify sustained deficits long after the slump that warranted them has passed. What emerges from these exchanges is not a refutation but a qualification: the paradox describes a real hazard, yet its force is contingent on circumstances that policymakers must diagnose rather than assume.",
+    "question": "Which of the following does the author suggest about the paradox of thrift?",
+    "options": [
+      {
+        "text": "Its critics have succeeded in showing that the underlying logic is false.",
+        "correct": false
+      },
+      {
+        "text": "It implies that saving more is a foolish choice even for an individual household.",
+        "correct": false
+      },
+      {
+        "text": "Whether it applies depends on how fully an economy's resources are being used.",
+        "correct": true
+      },
+      {
+        "text": "It was originally put forward by opponents of government borrowing.",
+        "correct": false
+      },
+      {
+        "text": "Foreign demand for a country's goods can reduce the strength of the effect.",
+        "correct": true
+      },
+      {
+        "text": "Under full employment, extra saving tends to push interest rates upwards.",
+        "correct": false
+      }
+    ],
+    "explanation": "The author says the paradox presupposes idle capacity and is blunted in open economies where foreign demand offsets falling consumption. The strongest distractor is wrong because the author calls the outcome a qualification, not a refutation, and saving is described as individually sensible."
+  },
+  {
+    "id": "mcm-r-024",
+    "type": "mc-multiple-reading",
+    "difficulty": "B2",
+    "topic": "economics",
+    "passage": "Many large cities suffer from traffic congestion, and one response that economists have long favoured is to charge drivers for using the busiest roads at the busiest times. The reasoning is simple. A driver who enters a crowded street slows down everyone else, but does not pay for the delay he or she causes. A charge makes drivers consider this hidden cost, so that some of them travel at a different time, choose another route, share a car or take public transport instead. Cities that have introduced such schemes have usually seen traffic in the charging zone fall noticeably, and journeys for buses and delivery vehicles have become more reliable. The policy is rarely popular at first, however. Before a scheme starts, many residents expect it to be unfair and ineffective, and politicians are often reluctant to support it. Interestingly, public opinion frequently becomes more favourable once people experience the quieter streets. Critics raise several concerns. A flat daily charge takes a larger share of a poor worker's income than a rich one's, especially if that worker has no good alternative to driving. Some shop owners fear that customers will go elsewhere, although the evidence on this point is mixed. Supporters respond that the money raised can be spent on better buses and safer cycling routes, which tend to benefit lower-income residents most. They also argue that doing nothing is not free, because congestion already wastes time, fuel and money every day.",
+    "question": "According to the passage, which of the following are true of congestion charges?",
+    "options": [
+      {
+        "text": "They tend to gain public approval after people have lived with them.",
+        "correct": true
+      },
+      {
+        "text": "They are usually welcomed by residents before they are introduced.",
+        "correct": false
+      },
+      {
+        "text": "They have clearly been shown to reduce sales in local shops.",
+        "correct": false
+      },
+      {
+        "text": "They take roughly the same proportion of income from wealthy and poor drivers.",
+        "correct": false
+      },
+      {
+        "text": "They lead some motorists to alter the timing or method of their trips.",
+        "correct": true
+      }
+    ],
+    "explanation": "The passage says drivers shift their travel time, route or mode, and that opinion often becomes more favourable once people experience quieter streets. Evidence on shop sales is described as mixed, so a clear fall in sales is not supported."
+  },
+  {
+    "id": "mcm-r-025",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "economics",
+    "passage": "When small loans to poor entrepreneurs first attracted international attention, microfinance was celebrated as a tool that could lift millions out of poverty without the need for charity. Lenders reported high repayment rates, often by lending to groups whose members were jointly responsible for each other's debts, so that social pressure took the place of collateral. Stories of women who had used a modest loan to buy a sewing machine or a few goats and gone on to build thriving businesses circulated widely. Rigorous evaluations, many of them randomised trials in which some neighbourhoods were offered access to credit and others were not, produced a more sober picture. On average, access to microloans did not lead to large increases in household income, consumption or children's schooling. Borrowers did, however, tend to invest more in existing businesses, and some used the loans to manage irregular income, smoothing spending over lean months or covering emergencies without selling assets. A small minority of borrowers who already ran businesses saw substantial gains, which suggests that credit is most useful to those with the skills and opportunities to use it productively. Defenders of the sector argue that the early expectations were unrealistic rather than that the tool itself had failed, and that greater flexibility in repayment schedules could improve outcomes. Critics, by contrast, warn that in some markets aggressive lending has led to over-indebtedness, with households taking out new loans to repay old ones.",
+    "question": "Which of the following can be inferred from the passage about microfinance?",
+    "options": [
+      {
+        "text": "Lenders usually charged less interest than conventional commercial banks.",
+        "correct": false
+      },
+      {
+        "text": "Its gains have not been spread evenly across all those who borrow.",
+        "correct": true
+      },
+      {
+        "text": "Its defenders now openly accept that it has failed as a means of reducing poverty.",
+        "correct": false
+      },
+      {
+        "text": "Shared liability let lenders manage without conventional security for loans.",
+        "correct": true
+      },
+      {
+        "text": "Randomised studies found that it substantially raised school attendance.",
+        "correct": false
+      },
+      {
+        "text": "Critics blame over-indebtedness chiefly on rigid repayment schedules.",
+        "correct": false
+      }
+    ],
+    "explanation": "Group members' joint responsibility meant social pressure replaced collateral, and only a small minority of borrowers who already ran businesses saw large gains. Critics blame aggressive lending, not rigid schedules; flexible schedules are a suggestion made by defenders."
+  },
+  {
+    "id": "mcm-r-026",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "history",
+    "passage": "The introduction of printing with movable metal type in mid-fifteenth-century Europe is often credited with transforming the continent almost overnight. Within a few decades presses had been established in most major cities, and the cost of books fell sharply as hand copying gave way to mechanical reproduction. Historians who emphasise the press's revolutionary impact point to the Protestant Reformation, whose leaders exploited cheap pamphlets to spread their arguments far faster than church authorities could respond. They also argue that print fixed texts in identical copies, allowing scholars in different countries to compare the same tables, maps and editions, and so to correct and build on each other's work. Other historians urge caution. Literacy rates remained low for generations, so most people encountered printed ideas only when they were read aloud or explained by others. Manuscript copying did not disappear; it continued alongside print for well over a century, especially for texts intended for small audiences. Moreover, early printed books were frequently riddled with errors, and pirated editions could spread mistakes as efficiently as they spread knowledge. Some scholars also note that movable type had been developed earlier in East Asia without producing comparable upheavals, which suggests that the technology alone cannot explain what happened in Europe. Social, religious and commercial conditions, they argue, determined how the invention was used. The most persuasive accounts now treat printing as an amplifier of changes already under way rather than as their single cause.",
+    "question": "According to the passage, which of the following are true?",
+    "options": [
+      {
+        "text": "Print could circulate inaccurate material as readily as reliable work.",
+        "correct": true
+      },
+      {
+        "text": "Church authorities exploited the new presses more quickly than the reformers did.",
+        "correct": false
+      },
+      {
+        "text": "Movable type was invented in Europe before it appeared anywhere else.",
+        "correct": false
+      },
+      {
+        "text": "Most ordinary Europeans could read printed pamphlets for themselves.",
+        "correct": false
+      },
+      {
+        "text": "Experience in East Asia implies that circumstances shaped print's effects.",
+        "correct": true
+      },
+      {
+        "text": "Copying by hand continued for a long period after presses appeared.",
+        "correct": true
+      },
+      {
+        "text": "Printing made books more expensive because presses were so scarce.",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage says manuscript copying continued for over a century, that pirated editions spread mistakes as efficiently as knowledge, and that earlier movable type in East Asia shows technology alone cannot explain Europe's changes. Literacy stayed low, so most people heard printed ideas read aloud rather than reading them."
+  },
+  {
+    "id": "mcm-r-027",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "history",
+    "passage": "Few historical labels have been as thoroughly discredited among specialists as the 'Dark Ages', yet the phrase persists in popular usage. Its origins lie in the self-image of Renaissance humanists, who cast the centuries separating them from classical antiquity as an interval of barbarism, partly to enhance the lustre of their own revival of ancient learning. Later Protestant and Enlightenment writers found the label congenial for polemical reasons of their own. Modern scholarship has dismantled much of this caricature. Monastic scriptoria preserved and copied classical texts; legal and administrative practices of Roman provenance survived, in modified form, in the successor kingdoms; and the eastern Roman empire, together with the Islamic world, sustained vigorous intellectual traditions throughout the period. Some historians have consequently preferred to speak of a 'transformation' of the Roman world rather than its fall, emphasising continuity and gradual adaptation. This revisionism has itself provoked a counter-reaction. A number of archaeologists contend that, in the western provinces at least, the material evidence points to a genuine and precipitous decline: pottery became cruder and scarcer, buildings smaller and less durable, and coinage largely vanished from everyday exchange. For these scholars, an exclusive emphasis on cultural continuity risks obscuring a collapse in living standards that would have been keenly felt by ordinary people. The disagreement turns partly on evidence and partly on emphasis, since elite literary culture and the material conditions of the majority need not have moved in step. The emerging consensus, insofar as one exists, is that neither 'darkness' nor seamless continuity adequately describes a period whose character varied markedly by region and social stratum.",
+    "question": "Which of the following does the author suggest about the term 'Dark Ages' and the debate surrounding it?",
+    "options": [
+      {
+        "text": "The 'transformation' model stresses an abrupt break with Roman institutions.",
+        "correct": false
+      },
+      {
+        "text": "Survival of learned culture does not exclude a fall in everyday living standards.",
+        "correct": true
+      },
+      {
+        "text": "Renaissance humanists wished to diminish the cultural achievements of classical antiquity.",
+        "correct": false
+      },
+      {
+        "text": "The label originally served the purposes of the scholars who promoted it.",
+        "correct": true
+      },
+      {
+        "text": "Intellectual life declined to the same degree across all former Roman lands.",
+        "correct": false
+      },
+      {
+        "text": "Archaeologists broadly agree that the period was one of smooth continuity.",
+        "correct": false
+      }
+    ],
+    "explanation": "Humanists used the label partly to enhance the lustre of their own revival, and the author notes that elite culture and the material conditions of the majority need not have moved together. The 'transformation' model emphasises continuity, not rupture, and humanists revived ancient learning rather than belittling it."
+  },
+  {
+    "id": "mcm-r-028",
+    "type": "mc-multiple-reading",
+    "difficulty": "B2",
+    "topic": "history",
+    "passage": "Before the nineteenth century, most towns set their clocks by the sun. Noon was simply the moment when the sun stood highest in the sky, and because this moment arrives later the further west you go, a town in the west of a country kept a slightly different time from one in the east. For centuries this caused few problems, since travel was slow and no one could notice a difference of a few minutes between distant places. The railways changed this. Trains moved fast enough for local differences to matter, and timetables that listed a separate local time for every station were confusing for passengers and dangerous for railway staff, who needed to know exactly where other trains were on a single track. In Britain, railway companies gradually adopted London time for all their services during the 1840s. Many towns followed, but not all of them willingly. Some people saw the change as an attack on local identity, and a few towns displayed clocks with two minute hands, one showing local time and one showing railway time. It was several decades before a single standard time was made legal across the country. In the United States, where distances were far greater, a single national time was impractical. Instead, the railways divided the country into several broad time zones in the 1880s, an arrangement the government later made official. Historians often use this story to show how a new technology can reshape something as basic as the way people measure the day.",
+    "question": "According to the passage, which of the following are true?",
+    "options": [
+      {
+        "text": "Mixed local times created dangers for railway workers as well as confusion.",
+        "correct": true
+      },
+      {
+        "text": "The United States chose a single time for the whole of the country.",
+        "correct": false
+      },
+      {
+        "text": "The American zone system was eventually given legal recognition.",
+        "correct": true
+      },
+      {
+        "text": "Every British town accepted railway time without any objection.",
+        "correct": false
+      },
+      {
+        "text": "The British government imposed one standard time before the railway companies did.",
+        "correct": false
+      },
+      {
+        "text": "Clock time varied between towns according to how far east or west they were.",
+        "correct": true
+      }
+    ],
+    "explanation": "Solar noon arrives later further west, separate station times were confusing for passengers and dangerous for staff, and the government later made the railways' time zones official. The United States did not adopt one national time, because its distances made that impractical."
+  },
+  {
+    "id": "mcm-r-029",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "history",
+    "passage": "The demographic catastrophe of the mid-fourteenth century, in which plague carried off perhaps a third or more of Europe's population, has long been regarded as a watershed in the continent's economic history. The orthodox interpretation is essentially Malthusian: with labour suddenly scarce and land comparatively abundant, the bargaining power of surviving peasants and workers increased, real wages rose, and the obligations binding tenants to their lords began to erode. Contemporary legislation lends this view some support. In England, statutes enacted within a few years of the outbreak attempted to fix wages at their pre-plague levels and to restrict the movement of labourers, measures whose very existence implies that employers were struggling to contain upward pressure on pay. Yet the purely demographic account struggles to explain divergent outcomes. In much of central and eastern Europe, which also suffered severe mortality, the subsequent centuries witnessed not the loosening but the intensification of servile obligations. Historians sceptical of demographic determinism therefore stress the configuration of political power: where lords were able to coordinate, and where towns offered peasants few alternatives, scarcity of labour could be met with coercion rather than concession. Others add that the enforcement of wage legislation was uneven, and that its failure in some regions owed as much to the weakness of local administration as to the defiance of workers. The plague, on this reading, did not dictate outcomes so much as alter the stakes of struggles whose resolution depended on pre-existing institutions. Even so, few would deny that the sheer scale of mortality created pressures that no social order could entirely ignore.",
+    "question": "Which of the following points are made in the passage?",
+    "options": [
+      {
+        "text": "The presence of towns could influence how lords responded to scarce labour.",
+        "correct": true
+      },
+      {
+        "text": "Historians have now discarded population loss as a factor in what followed.",
+        "correct": false
+      },
+      {
+        "text": "After the plague, land became scarcer in relation to the number of workers.",
+        "correct": false
+      },
+      {
+        "text": "Deaths in eastern Europe were too few to influence relations between lords and labourers.",
+        "correct": false
+      },
+      {
+        "text": "Wage laws failed everywhere chiefly because labourers openly refused to obey them.",
+        "correct": false
+      },
+      {
+        "text": "Attempts to cap pay by law indicate that wages were tending to climb.",
+        "correct": true
+      },
+      {
+        "text": "A shortage of workers did not on its own ensure better terms for peasants.",
+        "correct": true
+      }
+    ],
+    "explanation": "Wage-fixing statutes imply upward pressure on pay; eastern Europe shows scarcity could be met with coercion; and towns offering alternatives shaped lords' responses. Eastern Europe is said to have suffered severe mortality, and the final sentence keeps population loss as a real pressure."
+  },
+  {
+    "id": "mcm-r-030",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "education",
+    "passage": "Homework is one of the most familiar features of schooling, yet research on its value is less conclusive than many parents assume. Reviews of the evidence generally find a positive association between homework and achievement for older secondary students, but for younger children the relationship is weak or barely detectable. Several explanations have been proposed. Younger pupils may lack the study habits and concentration needed to work productively without a teacher, and the tasks set for them are often designed to keep them busy rather than to consolidate specific skills. Researchers also caution that a correlation between homework and good results does not prove that one causes the other: highly motivated students might both complete more homework and perform better for independent reasons. The quantity of work matters as well. Beyond a moderate amount, additional time spent on assignments appears to yield diminishing returns and, in some studies, is linked to stress, poorer sleep and less time for physical activity. Equity is a further concern. Students whose parents can help them, or who have a quiet room and a reliable internet connection, are better placed to benefit, so homework may widen gaps that schools are trying to close. None of this means that homework should be abolished. Advocates point out that well-designed tasks, such as brief retrieval practice or reading for pleasure, can reinforce learning and build independence. The quality and purpose of assignments, rather than the hours they consume, seem to be what counts.",
+    "question": "According to the passage, which of the following are true of homework?",
+    "options": [
+      {
+        "text": "It may favour pupils whose homes offer more support and resources.",
+        "correct": true
+      },
+      {
+        "text": "The author argues that it should be abolished for younger pupils.",
+        "correct": false
+      },
+      {
+        "text": "Longer assignments reliably produce proportionally larger gains.",
+        "correct": false
+      },
+      {
+        "text": "Research has now proved that it is the direct cause of higher examination results.",
+        "correct": false
+      },
+      {
+        "text": "Its link with attainment looks stronger for teenagers than for young children.",
+        "correct": true
+      }
+    ],
+    "explanation": "Reviews find a positive association for older secondary students but a weak one for younger children, and pupils with parental help, quiet rooms and internet access are better placed to benefit. The passage stresses that correlation does not prove causation and explicitly rejects abolition."
+  },
+  {
+    "id": "mcm-r-031",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "education",
+    "passage": "The notion that individuals learn most effectively when instruction is tailored to their preferred sensory modality, whether visual, auditory or kinaesthetic, enjoys remarkable currency among teachers and the wider public. Its intuitive appeal is unsurprising: people plainly differ in their preferences, and it seems a small step to infer that honouring those preferences will enhance learning. Yet that inference is precisely what the empirical literature has failed to vindicate. To substantiate the so-called meshing hypothesis, a study would need to show an interaction effect: learners classified as visual should outperform others when taught visually and underperform when taught verbally, with the reverse holding for verbal learners. Reviews of the research have found very few studies with designs capable of detecting such an interaction, and those that exist generally fail to find it. Critics of the hypothesis are careful, however, not to overstate their conclusion. They do not deny that learners differ in prior knowledge, working-memory capacity or motivation, all of which demonstrably affect outcomes. Nor do they dispute that presenting material in more than one format can be beneficial; but this advantage appears to accrue to virtually all learners, and to depend on the nature of the content rather than on the learner's supposed style. Geometry is better conveyed with diagrams, and a foreign language's sound system through listening, irrespective of who is being taught. The persistence of the belief may owe something to its flattering implication that failure to learn reflects a mismatch in delivery rather than any deficiency of effort, and something to the commercial interests that have grown up around diagnostic questionnaires. The opportunity cost, sceptics argue, lies in time and resources diverted from techniques with stronger evidential support.",
+    "question": "Which of the following does the author suggest about the learning styles hypothesis?",
+    "options": [
+      {
+        "text": "Most studies on the subject were designed to detect an interaction effect.",
+        "correct": false
+      },
+      {
+        "text": "Critics maintain that learners do not really differ from one another in any important way.",
+        "correct": false
+      },
+      {
+        "text": "The best format for teaching depends mainly on the individual student.",
+        "correct": false
+      },
+      {
+        "text": "Using several formats appears to help nearly everyone, not one group of learners.",
+        "correct": true
+      },
+      {
+        "text": "Its appeal may partly lie in shifting blame for failure away from the learner.",
+        "correct": true
+      },
+      {
+        "text": "Evidence that people have preferred ways of learning is insufficient to support it.",
+        "correct": true
+      }
+    ],
+    "explanation": "The author says the step from differing preferences to better learning is exactly what research has failed to support, that multi-format benefits accrue to virtually all learners, and that the belief flatters by blaming delivery rather than effort. Critics explicitly accept that learners differ in knowledge, memory and motivation."
+  },
+  {
+    "id": "mcm-r-032",
+    "type": "mc-multiple-reading",
+    "difficulty": "B2",
+    "topic": "education",
+    "passage": "In many countries, secondary schools begin their day early in the morning, sometimes before eight o'clock. Sleep researchers have questioned this practice. During adolescence, the body's internal clock shifts, so that teenagers naturally feel sleepy later at night and find it hard to wake early. This change is biological rather than simply a matter of bad habits, although late-night use of phones and screens can make it worse. When school starts early, many teenagers do not get the amount of sleep that experts recommend for their age, and tiredness has been linked to poorer concentration, low mood and a higher risk of accidents among young drivers. Some school districts have experimented with moving the start of the day later by half an hour or more. Reports from these schools often describe fewer late arrivals, better attendance and students who seem more alert in morning lessons. However, the change is not simple to make. Later starts can mean later finishing times, which affect after-school sports, part-time jobs and the care of younger brothers and sisters. Bus companies may need to reorganise their routes, and this can increase costs. Some parents also worry that teenagers will just stay up even later if they know they can sleep in. Researchers who have studied such schools generally report that students do go to bed slightly later, but that they still gain sleep overall because they wake up much later. For this reason, many experts believe the benefits are worth the practical difficulties.",
+    "question": "According to the passage, which of the following are true?",
+    "options": [
+      {
+        "text": "Students at later-starting schools usually end up with less sleep.",
+        "correct": false
+      },
+      {
+        "text": "The tendency of teenagers to sleep late has a physical cause.",
+        "correct": true
+      },
+      {
+        "text": "Experts say older teenagers need less sleep than younger children.",
+        "correct": false
+      },
+      {
+        "text": "Screen use is the main cause of teenagers' tiredness in the morning.",
+        "correct": false
+      },
+      {
+        "text": "Schools that moved to later starts tended to report more pupils arriving late.",
+        "correct": false
+      },
+      {
+        "text": "Starting later can cause difficulties for families and school transport.",
+        "correct": true
+      }
+    ],
+    "explanation": "The passage calls the teenage shift in sleep timing biological, and lists effects on sports, jobs, childcare and bus routes. Screens only make the shift worse, and students at later-starting schools gain sleep overall."
+  },
+  {
+    "id": "mcm-r-033",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "education",
+    "passage": "Over recent decades, the proportion of top grades awarded in many school and university systems has risen markedly, prompting concern about what is commonly called grade inflation. Critics argue that when a large share of students receive the highest marks, grades lose their power to distinguish between levels of achievement. Employers and admissions officers then rely more heavily on other signals, such as the reputation of an institution, personal connections or additional tests, which may disadvantage capable applicants from less prestigious backgrounds. Several pressures are said to drive the trend. Institutions compete for students and may fear that strict marking will deter applicants; teachers whose evaluations depend partly on student satisfaction may be reluctant to give low grades; and in some systems funding is linked to completion and attainment figures. Not everyone accepts that rising grades are a problem. Defenders note that teaching methods, access to learning resources and students' preparation may genuinely have improved, in which case higher marks would reflect real gains rather than lower standards. They also argue that assessment should measure whether students have met defined criteria, not rank them against one another, so there is no reason why most students should not succeed. Distinguishing between these explanations is difficult, because the tests and tasks themselves change over time, making direct comparison across years unreliable. Some systems have responded by reporting a student's rank within a cohort alongside the grade, or by recalibrating grade boundaries, although such measures often provoke objections from those who benefited from the previous arrangement.",
+    "question": "According to the passage, which of the following are true of grade inflation and the debate around it?",
+    "options": [
+      {
+        "text": "Changes in assessment make it hard to compare standards across years.",
+        "correct": true
+      },
+      {
+        "text": "Less informative grades may push selectors towards signals that favour the privileged.",
+        "correct": true
+      },
+      {
+        "text": "Teachers may be influenced by the way their own performance is judged.",
+        "correct": true
+      },
+      {
+        "text": "Recalibrating grade boundaries has generally been accepted without dispute.",
+        "correct": false
+      },
+      {
+        "text": "Rising grades can be confidently attributed to better teaching.",
+        "correct": false
+      },
+      {
+        "text": "Defenders of higher grades believe students should mainly be ranked against their peers.",
+        "correct": false
+      }
+    ],
+    "explanation": "Selectors fall back on reputation and connections that may disadvantage applicants from less prestigious backgrounds, teachers rated on student satisfaction may avoid low grades, and changing tests make cross-year comparison unreliable. Defenders want assessment against criteria, not ranking, and the author says the competing explanations are hard to distinguish."
+  },
+  {
+    "id": "mcm-r-034",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "society",
+    "passage": "Gentrification, the influx of more affluent residents into formerly working-class neighbourhoods, is among the most contested phenomena in contemporary urban scholarship. The prevailing narrative in public debate is one of displacement: rising rents and property values, it is argued, force long-standing residents out, eroding established communities and replacing local businesses with establishments catering to newcomers. Some quantitative studies have, however, complicated this narrative. Tracking individual households over time, they have found that residents of gentrifying areas are not invariably more likely to move than comparable residents of neighbourhoods that are not gentrifying, and that those who remain may benefit from improved services, safer streets and greater commercial amenity. Proponents of this revisionist account infer that the harms of gentrification have been exaggerated. Their critics respond on several fronts. Methodologically, studies that track who leaves may miss 'exclusionary displacement': the low-income households who would previously have moved into the area but are now priced out, a loss that leaves no trace in the records of departing residents. Others emphasise forms of harm that mobility statistics cannot capture, such as the cultural estrangement experienced by residents who stay in a neighbourhood that no longer feels like theirs, or the political marginalisation that follows when newcomers come to dominate local decision-making. A third line of argument concerns heterogeneity: aggregate figures may conceal acute pressures on particular groups, such as private renters without tenure protection, even where homeowners prosper. The upshot is that the question of whether gentrification causes displacement admits of no single answer; it depends on what is counted, over what period and for whom.",
+    "question": "Which of the following does the author suggest about research on gentrification?",
+    "options": [
+      {
+        "text": "Homeowners and private tenants are likely to be affected in much the same way.",
+        "correct": false
+      },
+      {
+        "text": "Tracking departures may fail to register people who can no longer afford to arrive.",
+        "correct": true
+      },
+      {
+        "text": "Residents who stay may suffer losses that relocation data cannot reveal.",
+        "correct": true
+      },
+      {
+        "text": "Household tracking shows that newcomers seldom take part in local politics.",
+        "correct": false
+      },
+      {
+        "text": "Revisionist studies found residents leave gentrifying areas much faster than elsewhere.",
+        "correct": false
+      },
+      {
+        "text": "The author concludes that the harms of gentrification have been overstated.",
+        "correct": false
+      }
+    ],
+    "explanation": "Critics note that studies of who leaves miss 'exclusionary displacement' of households priced out of moving in, and that stayers may suffer cultural estrangement and political marginalisation invisible in mobility statistics. The author does not side with the revisionists, concluding that the answer depends on what is counted and for whom."
+  },
+  {
+    "id": "mcm-r-035",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "society",
+    "passage": "Claims that modern societies are experiencing a loneliness epidemic have become common in newspapers and political speeches. Yet researchers who study the subject caution that the evidence is more complicated than the headlines suggest. Part of the difficulty is definitional. Social isolation, an objective condition measured by how often people see or speak to others, is not the same as loneliness, a subjective feeling that one's relationships are inadequate. A person can live alone and rarely meet others without feeling lonely, while someone surrounded by family and colleagues may feel deeply alone. Surveys that ask people directly whether they feel lonely can also be distorted, because the word carries a stigma and some respondents, particularly men, may be reluctant to use it about themselves. For this reason many researchers prefer scales that ask indirect questions, such as how often people feel left out or lack companionship. When such measures are applied consistently over time, several studies have found that average levels of loneliness have changed less than is commonly assumed. That does not mean the issue is unimportant. Persistent loneliness has been associated with poorer physical and mental health, and its distribution matters: some research suggests that young adults now report loneliness at least as often as older people, contrary to the stereotype of the isolated pensioner. Critics of the epidemic framing argue that it may encourage short-lived campaigns rather than sustained attention to the groups most at risk.",
+    "question": "According to the passage, which of the following are true?",
+    "options": [
+      {
+        "text": "The common image of loneliness as mainly a problem of old age may mislead.",
+        "correct": true
+      },
+      {
+        "text": "Indirect survey questions are regarded as less trustworthy than direct ones.",
+        "correct": false
+      },
+      {
+        "text": "Spending little time with others is not the same as feeling lonely.",
+        "correct": true
+      },
+      {
+        "text": "Consistent measures show that loneliness has risen sharply in recent decades.",
+        "correct": false
+      },
+      {
+        "text": "Critics of the 'epidemic' label think loneliness needs no public attention.",
+        "correct": false
+      },
+      {
+        "text": "Some people may understate their loneliness when asked about it directly.",
+        "correct": true
+      },
+      {
+        "text": "Long-term loneliness shows no clear link with people's physical health.",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage separates objective isolation from subjective loneliness, notes that stigma makes some respondents reluctant to admit loneliness, and says young adults report it at least as often as older people. Consistent indirect measures show less change than assumed, not a sharp rise."
+  },
+  {
+    "id": "mcm-r-036",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "society",
+    "passage": "Participatory budgeting, first developed in a Brazilian city in the late 1980s, allows residents rather than officials alone to decide how part of a municipal budget is spent. In a typical process, citizens attend neighbourhood meetings, propose projects such as new playgrounds or street lighting, and then vote on which proposals should receive funding. The idea has since spread to many local governments around the world. Supporters claim several benefits. They argue that it draws people into civic life who rarely take part in conventional politics, that it directs resources towards neighbourhoods with the greatest needs, and that the visibility of the process reduces opportunities for corruption. Early studies of the original programme did find that spending shifted towards poorer districts and that participation among low-income residents was unusually high. Experience elsewhere has been more varied. In many places only a small share of the budget is put to a public vote, so the process may have more symbolic than practical significance. Attendance at meetings can be dominated by residents who already have time, confidence and local connections, reproducing the inequalities the process was meant to reduce. Some critics also suggest that the focus on small, visible projects can distract attention from larger decisions about taxation or major infrastructure, which remain in the hands of professionals. Researchers have therefore concluded that the outcomes of participatory budgeting depend less on the basic idea than on design choices, including how much money is at stake, how meetings are organised and whether officials are committed to implementing the results.",
+    "question": "Which of the following can be inferred from the passage about participatory budgeting?",
+    "options": [
+      {
+        "text": "Its practical impact may be small where little money is involved.",
+        "correct": true
+      },
+      {
+        "text": "It reliably draws mostly low-income participants in every city where it operates.",
+        "correct": false
+      },
+      {
+        "text": "It usually hands residents control over decisions about taxation.",
+        "correct": false
+      },
+      {
+        "text": "Results achieved where it began have not always been reproduced elsewhere.",
+        "correct": true
+      },
+      {
+        "text": "It was intended to replace elected councils and officials entirely.",
+        "correct": false
+      },
+      {
+        "text": "How a scheme is set up strongly affects what it achieves.",
+        "correct": true
+      }
+    ],
+    "explanation": "Experience outside the original city has been 'more varied', a small budget share may make the process symbolic, and researchers conclude that design choices drive outcomes. Taxation and major infrastructure stay with professionals, and meetings elsewhere can be dominated by already advantaged residents."
+  },
+  {
+    "id": "mcm-r-037",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "society",
+    "passage": "A recurrent theme in sociological writing of the late twentieth century was the apparent decline of associational life in wealthy democracies. Membership of trade unions, fraternal societies, churches and parent-teacher organisations had fallen, it was argued, and with it the stock of 'social capital', the networks of trust and reciprocity that facilitate collective action. Television, suburban commuting and the passing of a generation shaped by wartime solidarity were advanced as plausible culprits. The thesis attracted wide attention, not least because it seemed to offer an explanation for declining electoral turnout and eroding confidence in institutions. Its critics, however, raised objections of both measurement and interpretation. Some contended that the decline was an artefact of counting the wrong things: as older, membership-based organisations withered, newer forms of engagement, such as professionally managed advocacy groups, informal networks, self-help circles and, later, online communities, proliferated, yet these were less readily captured by conventional surveys. Others conceded that a change had occurred but questioned whether it amounted to a loss. Advocacy organisations that require nothing of their supporters beyond a subscription may sustain influential lobbying while doing little to cultivate face-to-face trust; whether this represents an impoverishment depends on what one believes associations are for. A further objection concerned causal direction: diminished trust might be a consequence rather than a cause of disaffection with institutions. Few would now defend the strongest version of the decline thesis, but its central intuition, that democratic vitality depends on habits formed in ordinary associational life, continues to inform research and policy.",
+    "question": "According to the passage, which of the following are true of the debate about associational life?",
+    "options": [
+      {
+        "text": "The decline thesis blamed falling membership chiefly on union militancy.",
+        "correct": false
+      },
+      {
+        "text": "Subscription-based advocacy groups excel at building personal trust among their members.",
+        "correct": false
+      },
+      {
+        "text": "Critics agreed that lost trust caused falling confidence in institutions.",
+        "correct": false
+      },
+      {
+        "text": "The idea that everyday associations sustain democracy has been dropped.",
+        "correct": false
+      },
+      {
+        "text": "Standard surveys may have undercounted newer kinds of civic involvement.",
+        "correct": true
+      },
+      {
+        "text": "Whether subscription groups mark a loss turns on one's view of associations' purpose.",
+        "correct": true
+      }
+    ],
+    "explanation": "Critics argued newer forms of engagement were less readily captured by conventional surveys, and whether the shift to subscription groups is a loss depends on what one believes associations are for. The central intuition still informs research, and critics questioned rather than accepted the causal direction from trust to disaffection."
+  },
+  {
+    "id": "mcm-r-038",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "arts",
+    "passage": "Few decisions in the museum world provoke as much controversy as the cleaning of old paintings. Over centuries, the varnish applied to protect a picture tends to yellow and darken, and dirt, smoke and earlier retouching accumulate on its surface. Removing these layers can reveal colours of surprising brightness, and supporters of thorough cleaning argue that this brings viewers closer to what the artist intended. Opponents are less confident. They point out that some painters may have applied thin transparent glazes over their final layers, which can be difficult to distinguish from later varnish and may be lost in an aggressive cleaning. They also note that audiences have often admired famous works in their darkened state for generations, so that a sudden transformation can seem like a loss rather than a recovery. A further complication is that pigments themselves change with time: some blues fade and certain greens turn brown, so even a perfectly cleaned surface may not look as it did when it left the studio. Modern conservation has tried to respond to these concerns through a set of principles. Interventions should be documented carefully, and any new material added to a painting should, as far as possible, be removable by future conservators who may have better techniques. Scientific analysis, such as examining cross-sections of paint under a microscope, now guides many decisions. Even so, conservators acknowledge that choices about how far to clean involve judgement and taste as well as technical expertise.",
+    "question": "According to the passage, which of the following are true of painting conservation?",
+    "options": [
+      {
+        "text": "Scientific analysis has removed the need for personal judgement.",
+        "correct": false
+      },
+      {
+        "text": "Cleaning risks stripping away layers the painter applied on purpose.",
+        "correct": true
+      },
+      {
+        "text": "Removing varnish can return a painting exactly to its original appearance.",
+        "correct": false
+      },
+      {
+        "text": "Conservators try to ensure that what they add can later be taken off.",
+        "correct": true
+      },
+      {
+        "text": "Viewers generally prefer famous works as soon as they have been cleaned.",
+        "correct": false
+      }
+    ],
+    "explanation": "Opponents warn that the painter's own glazes may be lost in aggressive cleaning, and modern principles require added material to be removable by future conservators. Because pigments change over time, even a perfectly cleaned surface cannot match its original look."
+  },
+  {
+    "id": "mcm-r-039",
+    "type": "mc-multiple-reading",
+    "difficulty": "C2",
+    "topic": "arts",
+    "passage": "The movement for historically informed performance, which gathered momentum in the second half of the twentieth century, sought to recover the sound of earlier music by reviving period instruments, smaller ensembles and the stylistic conventions documented in contemporary treatises. Gut strings replaced steel, valveless horns returned, and tempos and ornamentation were reconsidered in light of the historical record. Its early proponents frequently couched their project in the language of authenticity, implying that their renditions approximated what composers had actually intended and heard. That claim has since been subjected to searching critique. One objection is evidential: treatises are often prescriptive rather than descriptive, recording what their authors thought musicians ought to do rather than what they habitually did, and many conventions were transmitted orally and left no written trace. A second objection is philosophical. Even a flawless reconstruction of the sound would not reproduce the experience of the original audience, whose ears had been formed by an entirely different musical environment; to a listener steeped in later repertoire, a gut-strung ensemble cannot mean what it meant to its first hearers. Some critics went further, arguing that the movement's crisp articulation and brisk tempos owed more to modern taste than to historical evidence, and were in that sense as much a product of their own era as the romanticised performances they displaced. Many performers have responded by abandoning the vocabulary of authenticity while retaining the practices, defending them not as faithful replicas but as illuminating interpretations that reveal textures and balances obscured by later instruments. In this more modest form, the movement has been absorbed into the mainstream, and even orchestras using modern instruments now routinely adopt elements of period style.",
+    "question": "Which of the following points are made in the passage about historically informed performance?",
+    "options": [
+      {
+        "text": "Orchestras using modern instruments have largely resisted its influence.",
+        "correct": false
+      },
+      {
+        "text": "Its first advocates avoided claiming to capture what composers intended.",
+        "correct": false
+      },
+      {
+        "text": "Many performers now present it as interpretation rather than replication.",
+        "correct": true
+      },
+      {
+        "text": "Written sources may be an unreliable guide to how musicians actually played.",
+        "correct": true
+      },
+      {
+        "text": "Recreating the sound perfectly would also recreate the original listening experience.",
+        "correct": false
+      },
+      {
+        "text": "Its practitioners have mostly given up playing on period instruments.",
+        "correct": false
+      },
+      {
+        "text": "Its characteristic style may partly mirror the tastes of its own period.",
+        "correct": true
+      }
+    ],
+    "explanation": "Treatises are often prescriptive and many conventions were oral, critics argue the brisk style reflects modern taste, and performers now defend the practices as illuminating interpretations rather than replicas. The author explicitly says a flawless sound reconstruction would not reproduce the original audience's experience."
+  },
+  {
+    "id": "mcm-r-040",
+    "type": "mc-multiple-reading",
+    "difficulty": "C1",
+    "topic": "arts",
+    "passage": "Museums in former imperial capitals hold large collections of objects acquired from other parts of the world, often during periods of colonial rule. In recent years, requests for the return of such objects to their places of origin have become more frequent and more prominent. Advocates of repatriation argue that many items were taken by force, through unequal treaties or under conditions in which genuine consent was impossible, and that holding them perpetuates an injustice. They also emphasise that some objects are not merely artworks but have religious or ancestral significance for living communities, whose ability to practise their traditions may depend on them. Museums that resist return have offered several arguments. Some describe themselves as universal institutions that allow visitors to compare cultures side by side, an opportunity that dispersal would reduce. Others have raised concerns about the conservation facilities or political stability of the countries requesting return, although critics regard this argument as paternalistic, noting that it implies only certain nations can be trusted with their own heritage. In many cases, the legal position is unclear, since laws in some countries prevent national museums from permanently giving away items in their collections. Not every case is equally straightforward, either: some objects were bought or exchanged legitimately, and records of how an item was acquired may be incomplete. As a result, a range of compromises has emerged, including long-term loans, shared research projects and digital reproductions, alongside a growing number of outright returns. Supporters of repatriation tend to regard loans as inadequate, since they leave ownership unchanged.",
+    "question": "According to the passage, which of the following are true?",
+    "options": [
+      {
+        "text": "Critics see doubts about other nations' care of objects as condescending.",
+        "correct": true
+      },
+      {
+        "text": "Every object in these collections was obtained through force or coercion.",
+        "correct": false
+      },
+      {
+        "text": "Some objects may be needed by communities for continuing religious practice.",
+        "correct": true
+      },
+      {
+        "text": "Museums claim that returning objects would improve comparison between cultures.",
+        "correct": false
+      },
+      {
+        "text": "National laws can stop some museums from parting with items for good.",
+        "correct": true
+      },
+      {
+        "text": "Supporters of return generally consider long-term loans an acceptable solution.",
+        "correct": false
+      }
+    ],
+    "explanation": "The passage says some objects matter for communities' traditions, that some laws prevent permanent disposal, and that critics call conservation concerns paternalistic. Supporters regard loans as inadequate because ownership is unchanged, and some objects were acquired legitimately."
+  }
+]
