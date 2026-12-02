@@ -1,0 +1,1151 @@
+[
+  {
+    "id": "swt-002",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "science",
+    "passage": "For a long time, biologists assumed that life could survive only within a narrow band of conditions: moderate temperatures, neutral water and a steady supply of sunlight or the food it produces. That assumption began to crumble when researchers found thriving microbial communities in places once considered sterile, including boiling hot springs, acidic mine drainage and vents on the deep ocean floor where no light ever reaches. Organisms adapted to such settings are now known collectively as extremophiles. Their discovery matters well beyond the study of unusual microbes. Some extremophiles draw energy not from sunlight but from chemical reactions between water and rock, which shows that an entire ecosystem can exist independently of the sun. This finding has reshaped the search for life elsewhere in the solar system. Icy moons with liquid oceans beneath their frozen crusts, previously dismissed as too cold and dark to be of interest, have become leading candidates for exploration, because chemical energy may be available there even if sunlight is not. Extremophiles have also yielded practical benefits; enzymes that remain stable at high temperatures, for instance, are essential to laboratory techniques that copy genetic material. Nevertheless, researchers caution against overstating the implications. Showing that life can persist in harsh conditions on Earth does not show that it could originate there, and the question of how life first arose under any conditions remains unresolved. The extremophiles widen the range of places worth examining, but they do not guarantee that anything will be found.",
+    "contentPoints": [
+      {
+        "point": "Life survives in extreme environments once thought sterile",
+        "keywords": [
+          "extremophiles",
+          "extreme",
+          "survive"
+        ]
+      },
+      {
+        "point": "Some ecosystems run on chemical energy rather than sunlight",
+        "keywords": [
+          "chemical energy",
+          "sunlight"
+        ]
+      },
+      {
+        "point": "This makes icy moons promising targets in the search for life",
+        "keywords": [
+          "icy moons",
+          "search"
+        ]
+      },
+      {
+        "point": "Survival does not prove life could originate there",
+        "keywords": [
+          "originate"
+        ]
+      }
+    ],
+    "modelAnswer": "The discovery of extremophiles, microbes that survive in extreme environments and sometimes run on chemical energy rather than sunlight, has made icy moons with hidden oceans promising targets in the search for life beyond Earth, although surviving in harsh conditions does not show that life could originate in them."
+  },
+  {
+    "id": "swt-003",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "health",
+    "passage": "Doctors in many countries report that a considerable share of their appointments involve problems that are not, strictly speaking, medical. Patients arrive with complaints such as fatigue, low mood or vague pain that are closely linked to isolation, debt, poor housing or a lack of purpose. Prescribing medication in these cases may relieve symptoms briefly, yet it leaves the underlying causes untouched. In response, some health systems have adopted what is known as social prescribing. Under this approach, a doctor refers the patient to a link worker, who spends time understanding what matters to that person and then connects them with local activities: gardening groups, walking clubs, volunteering, advice on benefits or arts classes. Advocates argue that the model treats people as whole human beings rather than collections of symptoms, and that it may ease pressure on overstretched clinics by reducing repeat visits. Early evaluations have been encouraging, with participants often describing improved wellbeing and stronger social connections. However, the evidence base remains thin. Many studies are small, lack comparison groups and rely on participants reporting their own feelings, which makes it difficult to separate the effect of the scheme from the natural tendency of problems to improve over time. There is also a practical concern. Social prescribing depends on a network of community organisations, many of which are run by volunteers on fragile budgets, so referring more patients to them without additional funding could overwhelm the very services the approach relies on.",
+    "contentPoints": [
+      {
+        "point": "Many appointments concern social rather than medical problems",
+        "keywords": [
+          "social",
+          "non-medical",
+          "isolation"
+        ]
+      },
+      {
+        "point": "Social prescribing refers patients to community activities via link workers",
+        "keywords": [
+          "social prescribing",
+          "community",
+          "link worker"
+        ]
+      },
+      {
+        "point": "Evidence is promising but weak",
+        "keywords": [
+          "evidence",
+          "small"
+        ]
+      },
+      {
+        "point": "Community groups may be overwhelmed without funding",
+        "keywords": [
+          "funding",
+          "overwhelm"
+        ]
+      }
+    ],
+    "modelAnswer": "Because many patients consult doctors about non-medical problems such as isolation, social prescribing uses link workers to refer them to community activities, an approach that appears to improve wellbeing although the evidence comes from small studies and the volunteer groups involved could be overwhelmed without extra funding."
+  },
+  {
+    "id": "swt-004",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "environment",
+    "passage": "Each generation of observers tends to take the ecological conditions of its own youth as the natural benchmark against which later change is measured. Fishers who began their careers when stocks were already depleted regard those diminished catches as normal, and their successors, inheriting an even poorer sea, recalibrate once more. Ecologists call this phenomenon the shifting baseline, and they regard it as one of the more insidious obstacles to conservation, because it allows profound degradation to accumulate without ever registering as a crisis. The concept has acquired particular significance in debates over rewilding, the practice of restoring ecosystems by reintroducing absent species, removing artificial barriers and allowing natural processes to reassert themselves with minimal management. Proponents contend that, without some reference to a richer historical state, restoration risks merely preserving an impoverished landscape that happens to be familiar. Historical records, old photographs, archaeological remains and even fishing logbooks have therefore been mobilised to reconstruct what particular places once supported. Yet the search for an authentic baseline raises awkward questions of its own. Ecosystems have never been static, and choosing any single moment as the template is inevitably somewhat arbitrary; moreover, a warming climate may render past conditions unattainable regardless of human effort. Consequently, many practitioners now argue that rewilding should aim not at recreating a vanished past but at restoring functioning processes, such as grazing, flooding and predation, that allow ecosystems to adapt to circumstances no previous generation has encountered.",
+    "contentPoints": [
+      {
+        "point": "Each generation treats the degraded state it knows as normal (shifting baseline)",
+        "keywords": [
+          "shifting baseline",
+          "generation",
+          "normal"
+        ]
+      },
+      {
+        "point": "Rewilding uses historical records to identify richer past ecosystems",
+        "keywords": [
+          "rewilding",
+          "historical"
+        ]
+      },
+      {
+        "point": "Choosing a baseline is arbitrary and climate change may make it unattainable",
+        "keywords": [
+          "arbitrary",
+          "climate"
+        ]
+      },
+      {
+        "point": "Restoration should target functioning processes rather than a past state",
+        "keywords": [
+          "processes"
+        ]
+      }
+    ],
+    "modelAnswer": "Since each generation accepts the degraded ecosystems of its youth as normal, a shifting baseline that hides decline, rewilding draws on historical evidence of richer landscapes, yet because any baseline is arbitrary and climate change may place it out of reach, many argue for restoring natural processes instead."
+  },
+  {
+    "id": "swt-005",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "economics",
+    "passage": "At first sight, it seems puzzling that so many firms choose to locate in large cities, where rents, wages and congestion costs are far higher than in smaller towns. If businesses simply sought to minimise expenses, one would expect them to disperse across the countryside. Economists explain the pattern through the idea of agglomeration economies, the advantages that arise when many firms and workers gather in the same place. Three mechanisms are usually identified. First, a large concentration of employers creates a deep labour market, so firms can find specialised staff quickly and workers can change jobs without moving home. Second, clustering allows companies to share suppliers, transport links and specialised services that no single firm could sustain on its own. Third, and perhaps most importantly, proximity encourages the informal exchange of ideas; knowledge spreads through conversations, job moves and chance encounters, which helps explain why innovative industries tend to concentrate in a handful of locations. These benefits can outweigh the higher costs, making dense urban areas more productive per worker than elsewhere. However, agglomeration also has a darker side. As successful cities attract ever more investment and talent, housing becomes unaffordable for many residents, and regions without such clusters may fall further behind, widening geographical inequality. Some observers predicted that digital communication would weaken the pull of cities by making distance irrelevant, but so far the evidence suggests that face-to-face contact remains surprisingly valuable for many kinds of work.",
+    "contentPoints": [
+      {
+        "point": "Firms cluster in cities despite high costs because of agglomeration economies",
+        "keywords": [
+          "agglomeration",
+          "cities",
+          "costs"
+        ]
+      },
+      {
+        "point": "Benefits include deep labour markets, shared suppliers and exchange of ideas",
+        "keywords": [
+          "labour",
+          "suppliers",
+          "ideas"
+        ]
+      },
+      {
+        "point": "Clustering raises housing costs and regional inequality",
+        "keywords": [
+          "housing",
+          "inequality"
+        ]
+      },
+      {
+        "point": "Face-to-face contact still matters despite digital communication",
+        "keywords": [
+          "face-to-face",
+          "digital"
+        ]
+      }
+    ],
+    "modelAnswer": "Firms accept the higher costs of large cities because agglomeration economies, namely deep labour markets, shared suppliers and the exchange of ideas, raise productivity, though such clustering also makes housing unaffordable and deepens regional inequality, and digital communication has not yet replaced the value of face-to-face contact."
+  },
+  {
+    "id": "swt-006",
+    "type": "summarize-written-text",
+    "difficulty": "B2",
+    "topic": "history",
+    "passage": "Before the middle of the fifteenth century, books in Europe were copied by hand, usually by trained scribes working in monasteries or, later, in workshops attached to universities. Producing a single volume could take months, so books were rare and expensive, and only wealthy institutions and individuals could afford them. The introduction of printing with movable metal type changed this situation remarkably quickly. Within a few decades, printing workshops had opened in cities across the continent, and the number of books in circulation grew enormously. Because printed copies were much cheaper than manuscripts, a wider range of people could own them, including merchants, lawyers and skilled craftsmen. The new technology had several important effects. It helped standardise spelling and grammar, since printers needed consistent forms for large print runs. It allowed scholars in different countries to work from identical texts, which made it easier to compare ideas and correct errors. It also made it possible for religious and political arguments to spread rapidly, as short pamphlets could be printed and distributed in large numbers. Historians generally agree that printing contributed to the growth of literacy, but they warn against seeing it as the only cause. Rising trade, expanding towns and the spread of schools also encouraged people to learn to read. In addition, for many years most people still could not read at all, and they continued to receive news and stories through speech, sermons and public readings rather than from books.",
+    "contentPoints": [
+      {
+        "point": "Before printing, hand-copied books were rare and expensive",
+        "keywords": [
+          "hand",
+          "expensive",
+          "rare"
+        ]
+      },
+      {
+        "point": "Printing made books cheaper and more widely available",
+        "keywords": [
+          "printing",
+          "cheaper"
+        ]
+      },
+      {
+        "point": "Effects included standard spelling, shared texts and rapid spread of arguments",
+        "keywords": [
+          "spelling",
+          "pamphlets",
+          "texts"
+        ]
+      },
+      {
+        "point": "Printing was not the only cause of rising literacy",
+        "keywords": [
+          "literacy",
+          "trade",
+          "schools"
+        ]
+      }
+    ],
+    "modelAnswer": "Printing replaced the slow copying of rare, expensive books by hand with cheaper texts that standardised spelling, gave scholars identical copies and spread pamphlets quickly, contributing to literacy even though trade, growing towns and schools also mattered and many people still relied on speech."
+  },
+  {
+    "id": "swt-007",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "education",
+    "passage": "Most students prepare for examinations by rereading their notes and highlighting important passages. These strategies feel productive, because the material becomes increasingly familiar with each pass. Research in cognitive psychology, however, suggests that this sense of familiarity is misleading. Recognising information when it is in front of you is quite different from being able to recall it without prompts, and only the second ability is tested in most exams. A more effective approach is retrieval practice: deliberately trying to bring information to mind, for example by answering questions, explaining a topic aloud or writing down everything one remembers before checking. Numerous laboratory and classroom experiments have found that students who practise retrieval remember far more after several days or weeks than students who spend the same time restudying. The act of retrieval appears to strengthen memory itself, rather than merely measuring what has already been learned. The benefits are greatest when practice is spaced out over time and when it involves some effort, which is why retrieval that feels difficult is often more useful than retrieval that feels easy. Despite this evidence, the technique remains underused. Students tend to avoid it precisely because it exposes gaps in their knowledge and therefore feels less pleasant than rereading. Teachers, meanwhile, may associate testing with stress and grading. Researchers therefore recommend presenting frequent quizzes as low-stakes learning tools that carry no marks, so that students can experience the benefits of retrieval without the anxiety that formal assessment often produces.",
+    "contentPoints": [
+      {
+        "point": "Rereading creates misleading familiarity",
+        "keywords": [
+          "rereading",
+          "familiarity"
+        ]
+      },
+      {
+        "point": "Retrieval practice improves long-term memory more than restudying",
+        "keywords": [
+          "retrieval",
+          "memory",
+          "restudying"
+        ]
+      },
+      {
+        "point": "Benefits are greatest when spaced and effortful",
+        "keywords": [
+          "spaced",
+          "effort"
+        ]
+      },
+      {
+        "point": "Low-stakes quizzes can overcome students' reluctance",
+        "keywords": [
+          "low-stakes",
+          "quizzes"
+        ]
+      }
+    ],
+    "modelAnswer": "Although rereading notes creates a misleading sense of familiarity, retrieval practice, especially when spaced and requiring effort, strengthens long-term memory far more than restudying, so researchers recommend low-stakes quizzes that let reluctant students benefit without the anxiety of formal assessment."
+  },
+  {
+    "id": "swt-008",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "technology",
+    "passage": "Software engineers borrowed the term technical debt from finance to describe an uncomfortable reality of their craft. When developers choose an expedient solution over a more robust one, perhaps to meet a deadline or to test an idea quickly, they effectively borrow time from the future. The shortcut delivers immediate value, but it incurs interest: every subsequent change to the affected code becomes slower, riskier and more expensive, because engineers must work around the original compromise. Left unaddressed, such debt compounds until a system becomes so brittle that even trivial modifications provoke unexpected failures elsewhere. The metaphor is illuminating partly because it resists the moralistic assumption that all shortcuts are mistakes. Just as a business may sensibly borrow to seize an opportunity, a team may rationally accept technical debt to reach users before a competitor does, provided the decision is deliberate and the debt is subsequently repaid through refactoring. The real danger lies in debt that accumulates inadvertently, through haste, inexperience or the gradual erosion of an original design as requirements evolve, and which nobody records or acknowledges. Unfortunately, the costs of technical debt are notoriously difficult to quantify, which places engineers at a disadvantage when negotiating with managers who can readily measure the commercial value of new features but not the invisible drag imposed by neglected code. Consequently, some organisations now reserve a fixed proportion of development time for maintenance, treating repayment not as an optional luxury but as a recurring obligation comparable to servicing a loan.",
+    "contentPoints": [
+      {
+        "point": "Shortcuts in code create technical debt that makes later changes costlier",
+        "keywords": [
+          "technical debt",
+          "shortcut",
+          "costlier"
+        ]
+      },
+      {
+        "point": "Deliberate debt can be rational if repaid through refactoring",
+        "keywords": [
+          "deliberate",
+          "refactoring"
+        ]
+      },
+      {
+        "point": "Unrecorded, inadvertent debt is the real danger and is hard to quantify",
+        "keywords": [
+          "inadvertent",
+          "quantify"
+        ]
+      },
+      {
+        "point": "Some firms reserve fixed time for maintenance",
+        "keywords": [
+          "maintenance",
+          "fixed"
+        ]
+      }
+    ],
+    "modelAnswer": "Comparing coding shortcuts to borrowing, the concept of technical debt holds that such compromises make later changes costlier, which can be rational if deliberate and repaid through refactoring, whereas inadvertent debt is hard to quantify and so some organisations reserve a fixed share of time for maintenance."
+  },
+  {
+    "id": "swt-009",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "arts",
+    "passage": "Few activities in the museum world provoke as much controversy as the cleaning of old paintings. Over centuries, the protective varnish applied to many oil paintings turns yellow or brown, and layers of dirt and earlier retouching accumulate on the surface. Removing these layers can reveal colours of startling brightness that viewers had never seen, and supporters of cleaning argue that this allows audiences to experience the work much as the artist intended. Critics, however, have repeatedly accused restorers of going too far. They point out that some painters may have applied thin glazes or tinted varnishes as a final stage of their work, and that solvents strong enough to remove later grime may also strip away these delicate original layers. Once removed, such layers cannot be restored, so an error in judgement causes permanent damage. The debate is complicated by the fact that the artist's intention is rarely documented. Restorers must interpret technical evidence, such as microscopic samples of paint, alongside historical knowledge of the materials available at the time. Even then, experts frequently disagree. There is also a question of taste. Audiences who have grown used to the warm, mellow tones of aged varnish may find a freshly cleaned painting harsh or even garish, although this reaction may reflect familiarity rather than accuracy. As a result, most institutions now favour cautious, reversible methods and publish detailed records of each treatment, so that future specialists can reassess decisions using techniques not yet invented.",
+    "contentPoints": [
+      {
+        "point": "Cleaning removes discoloured varnish and reveals bright original colours",
+        "keywords": [
+          "cleaning",
+          "varnish",
+          "colours"
+        ]
+      },
+      {
+        "point": "Critics fear removing artists' original glazes permanently",
+        "keywords": [
+          "glazes",
+          "permanent"
+        ]
+      },
+      {
+        "point": "Artists' intentions are undocumented and experts disagree",
+        "keywords": [
+          "intention",
+          "disagree"
+        ]
+      },
+      {
+        "point": "Museums now prefer cautious reversible methods with records",
+        "keywords": [
+          "reversible",
+          "records"
+        ]
+      }
+    ],
+    "modelAnswer": "Cleaning old paintings can strip yellowed varnish to reveal vivid colours, but because it may permanently remove original glazes and experts disagree about undocumented intentions, most museums now prefer cautious, reversible treatments and keep detailed records for future specialists to reassess."
+  },
+  {
+    "id": "swt-010",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "society",
+    "passage": "When people think about the relationships that shape their lives, they usually focus on close family members and good friends. Sociologists who study social networks, however, have drawn attention to the surprising importance of weak ties: acquaintances, former colleagues and people one meets only occasionally. The reasoning is straightforward. Close friends tend to know one another and move in the same circles, so they mostly share the same information. Acquaintances, by contrast, connect us to different groups whose knowledge and opportunities we would otherwise never encounter. Studies of job seekers have repeatedly found that new positions are often learned about through casual contacts rather than close friends, precisely because those contacts hear about openings that the job seeker's immediate circle does not. Weak ties also appear to matter beyond employment. Brief, friendly interactions with neighbours, shopkeepers or fellow commuters have been associated with a greater sense of belonging and improved mood, even among people who already have strong relationships. These findings carry implications for how communities are designed. Neighbourhoods with shared public spaces, such as parks, libraries and markets, create opportunities for repeated casual encounters, while environments dominated by private cars and isolated housing reduce them. Nevertheless, weak ties are no substitute for close relationships. Acquaintances seldom provide the sustained emotional and practical support that people need during illness or crisis, so a healthy social life appears to require both kinds of connection rather than one at the expense of the other.",
+    "contentPoints": [
+      {
+        "point": "Weak ties connect people to new information and groups",
+        "keywords": [
+          "weak ties",
+          "acquaintances",
+          "information"
+        ]
+      },
+      {
+        "point": "Job seekers often find positions through casual contacts",
+        "keywords": [
+          "job",
+          "positions"
+        ]
+      },
+      {
+        "point": "Casual encounters improve wellbeing and depend on public spaces",
+        "keywords": [
+          "belonging",
+          "public spaces"
+        ]
+      },
+      {
+        "point": "Weak ties cannot replace close relationships",
+        "keywords": [
+          "close",
+          "support"
+        ]
+      }
+    ],
+    "modelAnswer": "Weak ties with acquaintances give people access to new information, often leading job seekers to positions and fostering a sense of belonging that public spaces help to create, yet they cannot replace the sustained support of close relationships, so both kinds of connection are needed."
+  },
+  {
+    "id": "swt-011",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "science",
+    "passage": "Science is often portrayed as a self-correcting enterprise in which erroneous findings are inevitably exposed when other researchers attempt to reproduce them. In recent years, however, large coordinated efforts to repeat published experiments, particularly in psychology and biomedicine, have reported that a disconcertingly large proportion of results could not be replicated, or yielded effects considerably weaker than originally claimed. This so-called replication crisis has prompted extensive soul-searching about the incentives that govern academic research. Several contributing factors have been identified. Journals have traditionally favoured novel, striking and statistically significant results, which encourages researchers to pursue surprising hypotheses and to analyse their data in multiple ways until something reaches significance, a practice that inflates the rate of false positives. Small sample sizes exacerbate the problem by making chance fluctuations look like genuine effects. Meanwhile, replication studies have historically carried little prestige, so few scientists undertook them. In response, reformers have championed a range of measures. Preregistration requires researchers to specify their hypotheses and analytical methods before collecting data, thereby constraining selective reporting. Some journals now accept papers on the basis of their design alone, committing to publish regardless of the outcome. Data sharing allows others to scrutinise analyses directly. Sceptics caution that such reforms may impose rigid procedures ill suited to exploratory research, where flexibility is indispensable for generating new ideas. Even so, the episode has arguably vindicated the self-correcting ideal in an unexpected way, since it was scientists themselves who exposed the weaknesses of their own disciplines.",
+    "contentPoints": [
+      {
+        "point": "Many published findings fail to replicate (replication crisis)",
+        "keywords": [
+          "replication",
+          "replicated"
+        ]
+      },
+      {
+        "point": "Causes: bias toward novel significant results, flexible analysis, small samples",
+        "keywords": [
+          "significant",
+          "samples",
+          "journals"
+        ]
+      },
+      {
+        "point": "Reforms include preregistration and data sharing",
+        "keywords": [
+          "preregistration",
+          "data sharing"
+        ]
+      },
+      {
+        "point": "Reforms may hinder exploratory research, but scientists exposing the problem shows self-correction",
+        "keywords": [
+          "exploratory",
+          "self-correcting"
+        ]
+      }
+    ],
+    "modelAnswer": "The finding that many published results cannot be replicated, attributed to journals rewarding significant results and to small samples, has prompted reforms such as preregistration and data sharing which may constrain exploratory work, although the fact that scientists exposed the crisis themselves arguably confirms that science is self-correcting."
+  },
+  {
+    "id": "swt-012",
+    "type": "summarize-written-text",
+    "difficulty": "B2",
+    "topic": "health",
+    "passage": "Most adults know that regular exercise is good for their health, but fewer realise that the amount of time they spend sitting may matter as well. In many modern societies, people sit for long periods at work, while travelling and during their free time in front of screens. Researchers have found that long hours of sitting are linked with a higher risk of heart disease, type two diabetes and early death, even among people who exercise regularly. In other words, a short visit to the gym does not fully cancel out a day spent almost entirely in a chair. One reason may be that muscles are largely inactive when the body is seated, which affects how it processes sugar and fats in the blood. The encouraging news is that small changes appear to help. Standing up and moving for a few minutes every half an hour, walking during phone calls or taking the stairs instead of the lift can all reduce the total time spent sitting. Some workplaces now provide desks that can be raised so that employees can stand for part of the day. However, experts point out that standing still for hours is not a perfect solution either, since it can cause problems for the back and legs. The main message is that the body works best when it changes position often, and that light activity spread throughout the day is valuable in addition to more intense exercise.",
+    "contentPoints": [
+      {
+        "point": "Long periods of sitting increase health risks",
+        "keywords": [
+          "sitting",
+          "risk",
+          "disease"
+        ]
+      },
+      {
+        "point": "Regular exercise does not fully cancel the effect",
+        "keywords": [
+          "exercise",
+          "cancel"
+        ]
+      },
+      {
+        "point": "Small breaks and movement help reduce sitting",
+        "keywords": [
+          "breaks",
+          "moving"
+        ]
+      },
+      {
+        "point": "Standing all day is not ideal; frequent position changes are best",
+        "keywords": [
+          "standing",
+          "position"
+        ]
+      }
+    ],
+    "modelAnswer": "Long hours of sitting raise the risk of disease even for people who exercise, since gym sessions do not cancel out inactivity, so experts recommend short breaks for moving around, while warning that standing all day is not ideal and that changing position often works best."
+  },
+  {
+    "id": "swt-013",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "environment",
+    "passage": "On a hot summer afternoon, the centre of a large city can be several degrees warmer than the surrounding countryside. This phenomenon, known as the urban heat island effect, arises because dark roofs, roads and pavements absorb solar energy during the day and release it slowly at night, while buildings trap warm air and limit the cooling effect of wind. Vehicles, air conditioners and industrial activity add further heat. Meanwhile, the scarcity of trees and vegetation removes an important natural cooling mechanism, since plants release water vapour that lowers the temperature of the air around them. The consequences are serious. Higher urban temperatures increase energy demand for cooling, worsen air quality and pose a particular threat to elderly people and those with chronic illnesses during heatwaves. As climate change makes extreme heat more frequent, city authorities have begun to look for ways to reduce the effect. Common strategies include planting street trees, creating parks, painting roofs in pale reflective colours and installing green roofs covered with vegetation. Each approach has advantages, and many cities combine several of them. Yet the benefits are not always distributed fairly. Wealthier neighbourhoods often already enjoy more trees and green space, while poorer districts, which tend to be denser and hotter, may receive less investment. Some researchers also warn that greening projects can raise property values and push out the very residents they were meant to help, so planners increasingly argue that cooling measures must be paired with policies that protect affordable housing.",
+    "contentPoints": [
+      {
+        "point": "Cities are hotter due to heat-absorbing surfaces and lack of vegetation",
+        "keywords": [
+          "heat island",
+          "surfaces",
+          "vegetation"
+        ]
+      },
+      {
+        "point": "Heat raises energy use, harms air quality and vulnerable people",
+        "keywords": [
+          "energy",
+          "vulnerable",
+          "air quality"
+        ]
+      },
+      {
+        "point": "Remedies include trees, reflective roofs and green roofs",
+        "keywords": [
+          "trees",
+          "reflective",
+          "green roofs"
+        ]
+      },
+      {
+        "point": "Benefits are unequal and greening may displace poorer residents",
+        "keywords": [
+          "poorer",
+          "affordable housing"
+        ]
+      }
+    ],
+    "modelAnswer": "The urban heat island effect, caused by heat-absorbing surfaces and scarce vegetation, increases energy use, worsens air quality and endangers vulnerable residents, and although trees, reflective paint and green roofs can cool cities, poorer districts often benefit least, so such measures should be paired with protection of affordable housing."
+  },
+  {
+    "id": "swt-014",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "economics",
+    "passage": "It might seem self-evident that a country endowed with abundant oil, gas or minerals should prosper, yet economists have long observed that resource-rich nations frequently grow more slowly than comparable countries with few natural assets. This apparent paradox, commonly termed the resource curse, has been attributed to several interlocking mechanisms. The first is economic. When commodity exports surge, the inflow of foreign currency tends to strengthen the national exchange rate, rendering manufacturing and agriculture uncompetitive abroad; these sectors consequently wither, leaving the economy dangerously dependent on a single volatile commodity. Because global commodity prices fluctuate dramatically, governments reliant on resource revenue experience alternating booms and busts that make long-term planning exceedingly difficult. The second mechanism is political. Revenue derived from resources, rather than from taxing citizens, may loosen the accountability that binds rulers to the governed, since a state that does not depend on taxpayers has less incentive to respond to their demands. Concentrated, easily captured wealth can also fuel corruption and, in extreme cases, armed conflict over control of extraction sites. Nonetheless, the curse is by no means inevitable. Several countries have managed their endowments prudently, often by channelling revenue into sovereign wealth funds that save windfalls for future generations and insulate public spending from price swings. Scholars increasingly conclude that the quality of institutions established before resources are discovered largely determines whether abundance becomes a blessing or an affliction, which implies that the curse is fundamentally political rather than geological.",
+    "contentPoints": [
+      {
+        "point": "Resource-rich countries often grow more slowly (resource curse)",
+        "keywords": [
+          "resource curse",
+          "resource-rich",
+          "slowly"
+        ]
+      },
+      {
+        "point": "Exports strengthen the currency, harming other sectors, and prices are volatile",
+        "keywords": [
+          "currency",
+          "manufacturing",
+          "volatile"
+        ]
+      },
+      {
+        "point": "Resource revenue weakens accountability and fuels corruption",
+        "keywords": [
+          "accountability",
+          "corruption"
+        ]
+      },
+      {
+        "point": "Strong prior institutions and wealth funds can avert the curse",
+        "keywords": [
+          "institutions",
+          "wealth funds"
+        ]
+      }
+    ],
+    "modelAnswer": "Resource-rich countries often grow slowly because commodity exports strengthen the currency, undermine manufacturing and expose budgets to volatile prices while weakening accountability and encouraging corruption, yet this resource curse can be avoided through sovereign wealth funds, with sound institutions ultimately deciding whether abundance proves beneficial."
+  },
+  {
+    "id": "swt-015",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "history",
+    "passage": "The voyages that linked Europe and the Americas from the late fifteenth century onwards set in motion one of the most far-reaching biological transformations in human history. Historians refer to it as the Columbian Exchange: the transfer of plants, animals, people and microorganisms between the two hemispheres, which had developed separately for thousands of years. Crops domesticated in the Americas, such as maize, potatoes, tomatoes and cassava, spread across Europe, Africa and Asia, where they eventually became staple foods. The potato, which yields a large amount of energy from a small plot of land, is often credited with supporting population growth in parts of northern Europe. In the opposite direction, wheat, sugar cane, horses, cattle and pigs were introduced into the Americas, transforming landscapes and ways of life. Horses, for example, reshaped hunting and warfare among many peoples of the North American plains. The most devastating element of the exchange, however, was disease. Indigenous populations had no previous exposure to illnesses such as smallpox and measles, and epidemics killed a very large proportion of them, often before European settlers had even reached their communities. This catastrophic decline weakened resistance to colonisation and contributed to the forced transportation of enslaved Africans to work on plantations. Because its effects are still visible in diets, farming and populations worldwide, many scholars regard the exchange as a starting point of the globalised world, while emphasising that its benefits and costs were shared extremely unequally.",
+    "contentPoints": [
+      {
+        "point": "Contact between hemispheres transferred plants, animals and diseases",
+        "keywords": [
+          "exchange",
+          "plants",
+          "animals"
+        ]
+      },
+      {
+        "point": "American crops like potatoes and maize became global staples",
+        "keywords": [
+          "potatoes",
+          "maize",
+          "staple"
+        ]
+      },
+      {
+        "point": "Disease devastated Indigenous populations and aided colonisation",
+        "keywords": [
+          "disease",
+          "Indigenous",
+          "colonisation"
+        ]
+      },
+      {
+        "point": "It began globalisation, with unequal benefits and costs",
+        "keywords": [
+          "globalised",
+          "unequal"
+        ]
+      }
+    ],
+    "modelAnswer": "The Columbian Exchange moved plants and animals between the hemispheres, making American crops such as maize and potatoes global staples, but the diseases it carried devastated Indigenous peoples and eased colonisation, so this starting point of a globalised world distributed its benefits and costs very unequally."
+  },
+  {
+    "id": "swt-016",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "education",
+    "passage": "In many multilingual societies, children begin formal schooling in a language they scarcely speak at home, frequently a former colonial language or a dominant national one. Policymakers have often defended this arrangement on pragmatic grounds, reasoning that early immersion in a language of wider communication maximises pupils' eventual access to higher education and employment. A substantial body of research, however, suggests that the strategy is frequently counterproductive. Children taught initially in an unfamiliar language must simultaneously decode an alien linguistic system and grasp new concepts, with the result that many fall behind in literacy and arithmetic during the formative early years, and some abandon school altogether. By contrast, programmes that begin instruction in the mother tongue and introduce a second language gradually tend to produce stronger literacy in both languages, because reading skills and conceptual understanding acquired in a familiar language appear to transfer readily to subsequent ones. Mother-tongue instruction is also associated with greater parental involvement, since families can follow what their children are learning. Implementation, nevertheless, is fraught with difficulty. Some languages lack standardised writing systems, textbooks and trained teachers; in linguistically diverse urban classrooms, pupils may speak a dozen different home languages; and parents themselves sometimes resist, perceiving local languages as an impediment to social mobility. Consequently, the most promising approaches appear to be carefully phased bilingual programmes accompanied by sustained investment in materials and teacher training, rather than either abrupt immersion or exclusive reliance on the home language.",
+    "contentPoints": [
+      {
+        "point": "Teaching in an unfamiliar language causes children to fall behind",
+        "keywords": [
+          "unfamiliar",
+          "fall behind"
+        ]
+      },
+      {
+        "point": "Mother-tongue instruction improves literacy that transfers to other languages",
+        "keywords": [
+          "mother tongue",
+          "literacy",
+          "transfer"
+        ]
+      },
+      {
+        "point": "Implementation is hard: few materials, diverse classrooms, parental resistance",
+        "keywords": [
+          "materials",
+          "parents",
+          "diverse"
+        ]
+      },
+      {
+        "point": "Phased bilingual programmes with investment are best",
+        "keywords": [
+          "bilingual",
+          "phased",
+          "teacher training"
+        ]
+      }
+    ],
+    "modelAnswer": "Because children taught in an unfamiliar language often fall behind, mother tongue instruction, whose literacy skills transfer to later languages, tends to work better, but given scarce materials, diverse classrooms and sceptical parents, carefully phased bilingual programmes supported by investment in teacher training appear most promising."
+  },
+  {
+    "id": "swt-017",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "technology",
+    "passage": "Satellite navigation has made getting lost almost a thing of the past. A smartphone can now guide a driver or pedestrian through an unfamiliar city with step-by-step instructions, recalculating the route instantly after a wrong turn. The convenience is undeniable, yet some researchers have begun to ask whether constant reliance on these tools affects our own ability to find our way. Navigating without assistance is a demanding mental task. It requires people to observe landmarks, estimate distances and directions, and build an internal map of how places relate to one another. Several studies have suggested that people who follow turn-by-turn directions remember less about the routes they have travelled and form weaker mental maps than those who navigate using a paper map or their own observations. Some research has also indicated that habitual users of navigation apps perform worse on tests of spatial memory, although it is not yet clear whether the technology causes this difference or whether people with weaker spatial skills simply rely on it more. These findings matter because spatial memory is linked to brain regions that also support other forms of memory, and some scientists speculate that exercising these skills could help maintain them in later life. Nevertheless, few experts recommend abandoning navigation tools. Instead, they suggest using them more actively, for instance by studying the overall route before setting off, switching off spoken instructions in familiar areas or occasionally attempting a journey without assistance.",
+    "contentPoints": [
+      {
+        "point": "Reliance on satellite navigation may weaken our own navigation skills",
+        "keywords": [
+          "navigation",
+          "reliance"
+        ]
+      },
+      {
+        "point": "Turn-by-turn users form weaker mental maps and spatial memory",
+        "keywords": [
+          "mental maps",
+          "spatial memory",
+          "turn-by-turn"
+        ]
+      },
+      {
+        "point": "Causation is unclear",
+        "keywords": [
+          "cause",
+          "unclear"
+        ]
+      },
+      {
+        "point": "Experts suggest using tools more actively rather than abandoning them",
+        "keywords": [
+          "actively",
+          "abandoning"
+        ]
+      }
+    ],
+    "modelAnswer": "Research suggests that reliance on satellite navigation, particularly turn-by-turn directions, leaves people with weaker mental maps and poorer spatial memory, although whether the tools cause this remains unclear, so experts advise using them more actively rather than abandoning them altogether."
+  },
+  {
+    "id": "swt-018",
+    "type": "summarize-written-text",
+    "difficulty": "B2",
+    "topic": "arts",
+    "passage": "In many cities, large painted murals now cover walls that were once blank or covered in graffiti. Some are commissioned by local councils, while others are organised by community groups or the artists themselves. Supporters believe that public murals can bring real benefits to a neighbourhood. A colourful artwork can make a grey street more attractive, encourage people to walk through areas they once avoided and give residents a sense of pride in where they live. When local people are invited to help design or paint a mural, the project can also bring together neighbours who might never otherwise meet, including young people and older residents. Many murals tell stories about the history of an area, celebrating local heroes, industries or cultural traditions that might otherwise be forgotten. In addition, popular murals sometimes attract visitors, which can help local cafes and shops. However, public art is not always welcomed by everyone. Some residents complain that they were not asked for their opinion before a large image appeared on their street. Others worry that murals painted to attract tourists may make an area fashionable, leading to higher rents that force long-term residents and small businesses to leave. There are also practical questions, since outdoor paintings fade, crack and need repairs that someone must pay for. For these reasons, many artists now believe that the most successful murals are those created with, rather than simply for, the communities that will live alongside them every day.",
+    "contentPoints": [
+      {
+        "point": "Murals improve neighbourhoods and create pride",
+        "keywords": [
+          "murals",
+          "pride",
+          "attractive"
+        ]
+      },
+      {
+        "point": "Community involvement brings neighbours together and tells local history",
+        "keywords": [
+          "community",
+          "history",
+          "neighbours"
+        ]
+      },
+      {
+        "point": "Concerns: lack of consultation, rising rents, maintenance costs",
+        "keywords": [
+          "rents",
+          "consulted",
+          "repairs"
+        ]
+      },
+      {
+        "point": "Best murals are made with communities",
+        "keywords": [
+          "with"
+        ]
+      }
+    ],
+    "modelAnswer": "Public murals can make streets attractive, give residents pride and bring neighbours together around local history, but because some people are not consulted, rising rents may follow and repairs cost money, the best murals are created with the community rather than merely for it."
+  },
+  {
+    "id": "swt-019",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "society",
+    "passage": "The rapid expansion of remote working, accelerated by the pandemic of the early twenty-twenties, has begun to change the way people relate to the places where they live. When a large share of office employees no longer commute daily, the traditional division between business districts that empty at night and residential suburbs that empty during the day starts to break down. Some observers see this as an opportunity. Local high streets in residential areas may benefit as people who work from home spend more money near where they live, buying lunch, using gyms and visiting shops that previously depended on evening and weekend trade. Parents may have more time for family life, and workers freed from commuting can choose to live further from city centres, where housing is often cheaper and more spacious. However, the shift also creates difficulties. City-centre businesses that relied on office workers, such as sandwich shops and dry cleaners, have lost a large part of their customer base, and public transport systems funded by fares face falling revenue. Not everyone can work remotely; many jobs in health care, retail, manufacturing and transport still require a physical presence, so the benefits are concentrated among higher-paid professionals. Moreover, some employees report feeling isolated and less connected to colleagues. As a result, many organisations have settled on hybrid arrangements, although it remains unclear what long-term balance between home and office will emerge and how cities will adapt.",
+    "contentPoints": [
+      {
+        "point": "Remote work is blurring the line between business districts and suburbs",
+        "keywords": [
+          "remote",
+          "suburbs",
+          "districts"
+        ]
+      },
+      {
+        "point": "Local neighbourhoods and workers gain spending and flexibility",
+        "keywords": [
+          "local",
+          "commuting",
+          "spending"
+        ]
+      },
+      {
+        "point": "City-centre businesses and transport lose out, and benefits are unequal",
+        "keywords": [
+          "city-centre",
+          "transport",
+          "higher-paid"
+        ]
+      },
+      {
+        "point": "Hybrid arrangements emerging, long-term outcome unclear",
+        "keywords": [
+          "hybrid",
+          "unclear"
+        ]
+      }
+    ],
+    "modelAnswer": "The growth of remote work is weakening the divide between business districts and suburbs, boosting local spending and freeing workers from commuting, yet it harms city-centre shops and transport revenue, favours higher-paid professionals and can isolate staff, leaving hybrid arrangements whose long-term effects remain unclear."
+  },
+  {
+    "id": "swt-020",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "science",
+    "passage": "Professional scientists have always relied to some extent on the observations of amateurs, but digital technology has transformed this relationship into a large-scale collaboration known as citizen science. Members of the public now contribute to research projects by counting birds in their gardens, recording the dates on which plants flower, monitoring water quality in local streams or classifying images of distant galaxies through websites. The appeal for researchers is obvious. Many scientific questions require data collected across enormous areas or long periods, and no research team could afford to employ enough staff to gather them. Volunteers can also perform tasks, such as recognising unusual shapes in images, that computers have historically found difficult. Some projects have produced genuine discoveries, including previously unknown astronomical objects identified by participants who noticed something odd. The benefits flow in both directions. Participants often report learning a great deal about the subject and developing a deeper interest in science, and projects can strengthen public trust in research by making its methods more visible. Nevertheless, citizen science raises legitimate concerns about data quality. Volunteers vary in skill and commitment, and they tend to record observations in places that are convenient, such as near roads or towns, which can distort the overall picture. Researchers address these problems through training, by asking several people to check the same item and by statistical methods that correct for uneven sampling. When such safeguards are in place, many scientists consider volunteer data a valuable complement to, though not a replacement for, professional research.",
+    "contentPoints": [
+      {
+        "point": "Volunteers contribute data to research through citizen science",
+        "keywords": [
+          "citizen science",
+          "volunteers",
+          "data"
+        ]
+      },
+      {
+        "point": "It enables large-scale data collection and discoveries",
+        "keywords": [
+          "large-scale",
+          "discoveries"
+        ]
+      },
+      {
+        "point": "Participants learn and public trust grows",
+        "keywords": [
+          "learning",
+          "trust"
+        ]
+      },
+      {
+        "point": "Data quality concerns are addressed through training and checks",
+        "keywords": [
+          "quality",
+          "training"
+        ]
+      }
+    ],
+    "modelAnswer": "Citizen science lets volunteers gather data on a large-scale and has even produced discoveries while deepening public learning and trust, but because amateur observations vary in quality and are unevenly sampled, researchers rely on training, repeated checks and statistics to make them a useful complement to professional work."
+  },
+  {
+    "id": "swt-021",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "health",
+    "passage": "The placebo effect, whereby patients experience genuine improvement after receiving an inert treatment, has traditionally been regarded by medical researchers as a nuisance: an artefact to be subtracted from clinical trials in order to isolate the authentic pharmacological action of a drug. Over recent decades, however, investigators have begun to treat it as a phenomenon worthy of study in its own right. Experiments have demonstrated that expectation, conditioning and the ritual of clinical care can measurably alter the perception of symptoms such as pain, nausea and fatigue, and that contextual factors, including the warmth of a practitioner and even the colour or price of a pill, may modulate the response. Such findings pose an ethical dilemma. If placebos can relieve suffering, physicians might be tempted to prescribe them, yet doing so ordinarily requires deception, which violates the principle of informed consent and threatens the trust on which the therapeutic relationship depends. Intriguingly, a number of small trials have explored so-called open-label placebos, in which patients are told explicitly that they are receiving an inactive substance, and some have reported benefits for conditions involving subjective symptoms. These results suggest that conscious belief may be less essential than previously supposed, perhaps because the ritual of treatment itself triggers learned responses. Sceptics counter that the studies are small, difficult to blind and susceptible to biased self-reporting. Moreover, placebos seldom affect objective markers of disease, such as tumour growth, so enthusiasm for them must not distract from treatments whose efficacy is firmly established.",
+    "contentPoints": [
+      {
+        "point": "Placebo effect is now studied as genuine, shaped by expectation and context",
+        "keywords": [
+          "placebo",
+          "expectation",
+          "context"
+        ]
+      },
+      {
+        "point": "Prescribing placebos usually requires deception, violating consent",
+        "keywords": [
+          "deception",
+          "consent"
+        ]
+      },
+      {
+        "point": "Open-label placebos may work without deception",
+        "keywords": [
+          "open-label"
+        ]
+      },
+      {
+        "point": "Evidence is weak and placebos rarely affect objective disease",
+        "keywords": [
+          "objective",
+          "small"
+        ]
+      }
+    ],
+    "modelAnswer": "Once dismissed as an artefact, the placebo effect is now studied as a genuine response to expectation and clinical context, and although deception undermines informed consent, small trials of open-label placebos suggest benefits without it, even though such treatments rarely change objective markers of disease."
+  },
+  {
+    "id": "swt-022",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "environment",
+    "passage": "The oceans have absorbed a substantial fraction of the carbon dioxide released by human activity since the industrial revolution, thereby moderating the pace of atmospheric warming. This service, however, carries a chemical cost. When carbon dioxide dissolves in seawater, it forms carbonic acid, gradually lowering the pH of surface waters in a process termed ocean acidification. The change is subtle in absolute terms, since seawater remains slightly alkaline, but it is occurring far faster than most shifts recorded in the geological past, leaving marine organisms little time to adapt. The most immediate casualties are creatures that construct shells or skeletons from calcium carbonate, including corals, molluscs and certain microscopic plankton. Acidification reduces the availability of the carbonate ions these organisms require, compelling them to expend more energy on building and maintaining their structures, and in severe cases causing existing shells to dissolve. Because some of these organisms form the foundation of marine food webs or create reef habitats that shelter countless other species, the repercussions may cascade throughout entire ecosystems and imperil the fisheries on which many coastal communities depend. Laboratory studies indicate that responses vary considerably between species, and some populations may possess sufficient genetic diversity to acclimatise, which complicates predictions. Local interventions, such as cultivating seagrass meadows that absorb carbon or reducing nutrient pollution that intensifies acidity in coastal waters, may offer temporary relief in particular places. Ultimately, though, scientists emphasise that the only durable remedy lies in curbing carbon dioxide emissions at their source.",
+    "contentPoints": [
+      {
+        "point": "Absorbed carbon dioxide is acidifying the oceans rapidly",
+        "keywords": [
+          "carbon dioxide",
+          "acidification",
+          "rapidly"
+        ]
+      },
+      {
+        "point": "Shell-forming organisms struggle as carbonate becomes scarce",
+        "keywords": [
+          "shell-building",
+          "carbonate",
+          "corals"
+        ]
+      },
+      {
+        "point": "Effects may cascade through food webs and fisheries",
+        "keywords": [
+          "food webs",
+          "fisheries"
+        ]
+      },
+      {
+        "point": "Responses vary; only cutting emissions is a lasting remedy",
+        "keywords": [
+          "vary",
+          "emissions"
+        ]
+      }
+    ],
+    "modelAnswer": "By absorbing carbon dioxide, the oceans are undergoing rapidly accelerating acidification that deprives corals and other shell-building creatures of carbonate, threatening food webs and fisheries, and although species responses vary and local measures may help, only reducing emissions offers a lasting solution."
+  },
+  {
+    "id": "swt-023",
+    "type": "summarize-written-text",
+    "difficulty": "B2",
+    "topic": "economics",
+    "passage": "For a long time, people living in poverty in many developing countries found it almost impossible to borrow money from banks. They had no property to offer as security, the amounts they wanted were too small to be profitable for lenders, and they often lived far from any bank branch. Microfinance was developed to fill this gap. Microfinance institutions provide very small loans, along with savings accounts and sometimes insurance, to people who would otherwise be excluded from the financial system. Many programmes lend to groups of borrowers, usually women, who meet regularly and share responsibility for repayment, which encourages people to pay back on time. Early supporters hoped that these loans would allow poor families to start or expand small businesses, such as selling vegetables or making clothes, and so lift themselves out of poverty. Repayment rates were often very high, and microfinance became popular with governments and charities around the world. However, careful studies carried out later produced more mixed results. Access to small loans helped some households to manage their money, cope with emergencies and invest in businesses, but on average it did not dramatically raise incomes or reduce poverty. In some regions, borrowers took loans from several lenders at once and fell into serious debt, while high interest rates charged by some institutions caused hardship. Most experts now see microfinance as a useful tool for helping poor families manage risk, rather than as a complete solution to poverty.",
+    "contentPoints": [
+      {
+        "point": "Poor people lacked access to bank loans",
+        "keywords": [
+          "poor",
+          "banks",
+          "excluded"
+        ]
+      },
+      {
+        "point": "Microfinance provides small loans, often to groups of women",
+        "keywords": [
+          "microfinance",
+          "small loans",
+          "groups"
+        ]
+      },
+      {
+        "point": "Later studies show limited effect on poverty and some debt problems",
+        "keywords": [
+          "poverty",
+          "debt",
+          "mixed"
+        ]
+      },
+      {
+        "point": "It helps manage risk rather than solving poverty",
+        "keywords": [
+          "risk"
+        ]
+      }
+    ],
+    "modelAnswer": "Microfinance gives small loans, often to groups of women, to poor people excluded by banks, and although it helps families handle emergencies and risk, later studies found mixed effects on incomes, along with debt problems and high interest, so it is not a complete solution to poverty."
+  },
+  {
+    "id": "swt-024",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "history",
+    "passage": "For centuries, the end of the Western Roman Empire in the fifth century was narrated as a catastrophic fall: a civilisation of laws, cities and literature overwhelmed by barbarian invaders, ushering in an age of darkness. This interpretation, popularised by eighteenth-century historians, remained influential well into modern times. During the latter half of the twentieth century, however, many scholars advanced a markedly different reading. Emphasising continuity rather than rupture, they portrayed the period as a gradual transformation in which Germanic peoples, many of whom had long served in Roman armies, settled within the empire, adopted Roman administrative practices, converted to Christianity and preserved Latin as the language of law and learning. From this perspective, the successor kingdoms were less the destroyers of Roman civilisation than its heirs, and the label late antiquity replaced the pejorative term dark ages. More recently, this revisionist consensus has itself been challenged. Drawing on archaeological evidence, some historians have documented a striking decline in material conditions across former western provinces: coinage disappeared from everyday use, pottery became cruder, buildings were constructed from timber rather than stone, and even the size of cattle appears to have diminished. Such evidence, they argue, indicates a genuine collapse in economic complexity and living standards, whatever the cultural continuities among elites. The debate illustrates how historical interpretation depends on the sources consulted; literary and legal texts, produced by educated elites, tend to reveal continuity, whereas the material remains of ordinary life frequently tell a bleaker story.",
+    "contentPoints": [
+      {
+        "point": "The traditional view saw Rome's end as a catastrophic fall",
+        "keywords": [
+          "fall",
+          "catastrophic"
+        ]
+      },
+      {
+        "point": "Revisionists emphasised continuity and transformation",
+        "keywords": [
+          "continuity",
+          "transformation"
+        ]
+      },
+      {
+        "point": "Archaeology shows a real collapse in living standards",
+        "keywords": [
+          "archaeological",
+          "living standards",
+          "collapse"
+        ]
+      },
+      {
+        "point": "Interpretation depends on the sources used: elite texts versus material remains",
+        "keywords": [
+          "sources",
+          "elite",
+          "material"
+        ]
+      }
+    ],
+    "modelAnswer": "Interpretations of the end of the Western Roman Empire have shifted from a catastrophic fall to a gradual transformation marked by continuity, and back towards collapse as archaeological evidence reveals declining living standards, showing that elite texts and material remains, as different sources, support contrasting conclusions."
+  },
+  {
+    "id": "swt-025",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "education",
+    "passage": "Few aspects of schooling generate as much disagreement among parents and teachers as homework, particularly for young children. Traditionally, regular homework has been justified on several grounds: it allows pupils to practise skills learned in class, develops habits of independent study and keeps parents informed about what their children are learning. Yet research on its effectiveness presents a more complicated picture. For older secondary students, moderate amounts of homework are generally associated with higher achievement, although the benefits tend to level off and may even decline when assignments become excessive. For pupils in primary school, by contrast, studies have found little clear link between the amount of homework completed and academic results. Critics argue that, at this age, homework may do more harm than good. It can reduce time available for play, sleep, reading for pleasure and family activities, all of which contribute to children's development. It may also widen inequalities, since children whose parents have the time, education and resources to help them are likely to complete tasks more successfully than those from less advantaged homes. Defenders respond that well-designed homework need not be lengthy or stressful. Short activities, such as reading with a family member or practising multiplication tables, can reinforce learning without placing heavy demands on households. As a result, many schools have moved away from formal written assignments for younger pupils towards brief, flexible tasks, while maintaining more structured homework for older students who appear to benefit from it.",
+    "contentPoints": [
+      {
+        "point": "Homework benefits older students in moderation",
+        "keywords": [
+          "older",
+          "moderate",
+          "achievement"
+        ]
+      },
+      {
+        "point": "Little link for primary pupils",
+        "keywords": [
+          "primary",
+          "little"
+        ]
+      },
+      {
+        "point": "Homework reduces play and sleep and widens inequality",
+        "keywords": [
+          "play",
+          "sleep",
+          "inequalities"
+        ]
+      },
+      {
+        "point": "Schools shift to short, flexible tasks for young pupils",
+        "keywords": [
+          "short",
+          "flexible"
+        ]
+      }
+    ],
+    "modelAnswer": "While moderate homework raises achievement among older students, it shows little benefit in primary school and may cut into play and sleep while widening inequalities between families, so many schools now set short, flexible tasks for young pupils and reserve structured assignments for older ones."
+  },
+  {
+    "id": "swt-026",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "technology",
+    "passage": "End-to-end encryption, which ensures that only the sender and recipient of a message can read its contents, has become a default feature of many widely used communication services. For privacy advocates, this represents a hard-won protection against criminals, hostile governments and the providers themselves. Law enforcement agencies, however, contend that the technology has created a dangerous blind spot, since investigators who obtain lawful authorisation to intercept communications may nonetheless find the messages unintelligible. Some officials have therefore proposed that companies be obliged to provide exceptional access, sometimes described as a backdoor, enabling authorised agencies to decrypt messages in specific cases. The technical community has largely rejected such proposals, and its objections are fundamental rather than merely practical. Cryptographers argue that any mechanism allowing a third party to bypass encryption constitutes a vulnerability that could be discovered, stolen or abused by malicious actors; there is, in their view, no way to construct a door that admits only the virtuous. Moreover, because the underlying mathematics is publicly available, determined criminals could simply adopt alternative tools without backdoors, leaving ordinary users less secure while sophisticated wrongdoers remain unaffected. Proponents of access counter that the risks have been exaggerated and that society routinely accepts analogous trade-offs, permitting searches of homes and bank accounts under judicial oversight. Several compromise proposals have emerged, such as scanning content on users' devices before encryption, yet these have attracted similar criticism. The controversy ultimately reflects an unresolved tension between collective security and individual privacy that technical ingenuity alone seems unlikely to dissolve.",
+    "contentPoints": [
+      {
+        "point": "End-to-end encryption protects privacy but hampers police investigations",
+        "keywords": [
+          "encryption",
+          "privacy",
+          "investigators"
+        ]
+      },
+      {
+        "point": "Officials propose backdoors for exceptional access",
+        "keywords": [
+          "backdoor",
+          "access"
+        ]
+      },
+      {
+        "point": "Cryptographers say backdoors create vulnerabilities and criminals would switch tools",
+        "keywords": [
+          "vulnerability",
+          "criminals"
+        ]
+      },
+      {
+        "point": "The conflict between security and privacy remains unresolved",
+        "keywords": [
+          "security",
+          "unresolved"
+        ]
+      }
+    ],
+    "modelAnswer": "Although end-to-end encryption safeguards privacy, it frustrates investigators, prompting calls for backdoor access that cryptographers reject because any such mechanism would create a vulnerability while criminals simply switched tools, leaving an unresolved conflict between collective security and individual privacy that technology alone cannot settle."
+  },
+  {
+    "id": "swt-027",
+    "type": "summarize-written-text",
+    "difficulty": "C2",
+    "topic": "arts",
+    "passage": "It has become almost proverbial that poetry is what gets lost in translation. The aphorism captures a genuine difficulty: a poem's meaning is inseparable from its sound, rhythm, ambiguity and the web of associations its words carry within a particular language and culture. A pun, a rhyme scheme or a deliberate echo of an earlier text rarely survives transfer intact, and attempts to preserve one quality typically entail sacrificing another. A translator who reproduces the strict metre of a sonnet may be forced to distort its sense, whereas one who renders the literal meaning faithfully may produce something flat and prosaic. Some theorists have concluded that poetry is therefore fundamentally untranslatable. Yet this pessimistic verdict sits uneasily with literary history. Many of the works now regarded as cornerstones of national literatures are themselves translations or adaptations, and generations of readers have encountered ancient epics, devotional lyrics and foreign masterpieces exclusively through intermediaries. Translators have, moreover, devised diverse strategies for confronting the problem, ranging from parallel texts that place the original beside a literal version, to free imitations that seek to recreate the effect of a poem rather than its words. Increasingly, critics argue that a translation should be judged not as a defective copy but as a new poem in conversation with its source, possessing its own merits and occasionally illuminating dimensions of the original that native readers had overlooked. On this view, what is lost in translation may be partly offset by what is gained.",
+    "contentPoints": [
+      {
+        "point": "Poetry's sound and associations make translation difficult",
+        "keywords": [
+          "sound",
+          "rhythm",
+          "translation"
+        ]
+      },
+      {
+        "point": "Preserving one quality sacrifices another; some call poetry untranslatable",
+        "keywords": [
+          "sacrifice",
+          "untranslatable"
+        ]
+      },
+      {
+        "point": "Literary history shows translations are central to literature",
+        "keywords": [
+          "literary history",
+          "cornerstones"
+        ]
+      },
+      {
+        "point": "Translations can be judged as new poems that gain something",
+        "keywords": [
+          "new poem",
+          "gained"
+        ]
+      }
+    ],
+    "modelAnswer": "Since a poem's sound, rhythm and associations resist transfer, so that preserving one quality means sacrificing another, some deem poetry untranslatable, yet literary history, in which translations have become cornerstones of literature, suggests that a version is better judged as a new poem in which something may also be gained."
+  },
+  {
+    "id": "swt-028",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "society",
+    "passage": "Linguists estimate that thousands of the languages spoken in the world today are endangered, and that a considerable proportion of them may cease to be spoken by the end of this century. A language rarely disappears because its speakers die out. More commonly, it declines when parents stop passing it on to their children, usually because another language offers greater economic opportunity, social prestige or access to education. Migration to cities, national school systems and the dominance of a few global languages in media and on the internet have all accelerated this process. Why should the loss of a language matter? Researchers point out that each language encodes a distinctive way of describing the world, including knowledge about local plants, animals, landscapes and traditions that may not be recorded anywhere else. For communities, language is often closely tied to identity, and its loss can be experienced as a painful break with the past. Efforts to reverse the decline have taken many forms. Linguists record elderly speakers and produce dictionaries and grammars, while some communities have established immersion schools in which children are taught entirely in the heritage language. Digital tools, such as mobile apps and online recordings, have also made learning materials more widely available. The results have been mixed. A few languages have been successfully revived, but documentation alone cannot keep a language alive, and success appears to depend above all on whether families and communities choose to use the language in everyday life.",
+    "contentPoints": [
+      {
+        "point": "Many languages are endangered because parents stop transmitting them",
+        "keywords": [
+          "endangered",
+          "parents",
+          "children"
+        ]
+      },
+      {
+        "point": "Economic and social pressures drive decline",
+        "keywords": [
+          "economic",
+          "prestige"
+        ]
+      },
+      {
+        "point": "Languages carry unique knowledge and identity",
+        "keywords": [
+          "knowledge",
+          "identity"
+        ]
+      },
+      {
+        "point": "Revival efforts depend on everyday community use",
+        "keywords": [
+          "revival",
+          "everyday",
+          "community"
+        ]
+      }
+    ],
+    "modelAnswer": "Many languages are endangered because parents, drawn by the economic prestige of dominant languages, stop teaching them to children, threatening unique local knowledge and identity, and although documentation, immersion schools and digital tools support revival, success depends on communities using these languages in everyday life."
+  },
+  {
+    "id": "swt-029",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "science",
+    "passage": "Every year, billions of birds undertake migrations spanning thousands of kilometres, often returning to the same breeding sites with remarkable precision. How they accomplish this has puzzled scientists for centuries, and research has gradually revealed that birds rely not on a single sense but on a combination of cues. Many species use the position of the sun during the day, compensating for its movement across the sky with an internal clock. Night-flying migrants, which include most songbirds, can orient themselves using the pattern of stars around the celestial pole, a skill that experiments in planetariums have shown young birds learn during their first months of life. Birds are also able to detect the Earth's magnetic field, which provides directional information even under cloudy skies. Scientists are still investigating exactly how this magnetic sense works; leading hypotheses involve light-sensitive molecules in the eye or particles containing iron in the beak region. In addition, landmarks such as coastlines and mountain ranges, and possibly smells, help birds fine-tune their route as they approach familiar territory. Using several systems has an obvious advantage, because when one cue is unavailable another can take its place. However, human activity may interfere with these abilities. Artificial light at night can disorient migrating birds, drawing them towards cities where many collide with illuminated buildings, and some experiments suggest that electromagnetic noise may disrupt magnetic orientation. Understanding migration is therefore not only a scientific puzzle but also important for protecting bird populations.",
+    "contentPoints": [
+      {
+        "point": "Birds navigate migration using multiple cues",
+        "keywords": [
+          "migration",
+          "cues",
+          "combination"
+        ]
+      },
+      {
+        "point": "Cues include sun, stars and the magnetic field",
+        "keywords": [
+          "sun",
+          "stars",
+          "magnetic"
+        ]
+      },
+      {
+        "point": "Multiple systems provide backup when one fails",
+        "keywords": [
+          "unavailable",
+          "take over"
+        ]
+      },
+      {
+        "point": "Artificial light and electromagnetic noise disrupt navigation",
+        "keywords": [
+          "artificial light",
+          "disrupt"
+        ]
+      }
+    ],
+    "modelAnswer": "Migrating birds navigate by a combination of cues, including the sun, the stars, the magnetic field and landmarks, so that another system can take over when one is unavailable, although artificial light and electromagnetic noise may disrupt these abilities and endanger bird populations."
+  },
+  {
+    "id": "swt-030",
+    "type": "summarize-written-text",
+    "difficulty": "C1",
+    "topic": "health",
+    "passage": "Parents and teachers often complain that teenagers stay up too late and struggle to get out of bed in the morning. While this is sometimes blamed on laziness or screen use, research shows that biology plays a significant role. During adolescence, the body's internal clock shifts, so that teenagers naturally begin to feel sleepy later in the evening than younger children or adults do. At the same time, most adolescents still need around eight to ten hours of sleep each night. When school begins early in the morning, many students are therefore unable to get enough rest, however sensible their bedtime routines. Chronic sleep deprivation in teenagers has been linked with poorer concentration and academic performance, low mood, a greater risk of accidents and weaker physical health. In response, some school districts have experimented with delaying the start of the school day, sometimes by an hour or less. Evaluations of these changes have generally reported that students sleep longer, attend more regularly and feel more alert in class, and some have found improvements in grades. Nevertheless, later start times are not simple to introduce. They can complicate bus schedules, reduce time for after-school sports and part-time jobs, and create difficulties for working parents who need to drop children off early. Moreover, a later start will not help if students simply go to bed later still, so experts recommend combining schedule changes with education about healthy sleep habits, including limiting the use of bright screens late at night.",
+    "contentPoints": [
+      {
+        "point": "Adolescents' body clocks shift later, so early school causes sleep loss",
+        "keywords": [
+          "body clock",
+          "adolescents",
+          "early"
+        ]
+      },
+      {
+        "point": "Sleep deprivation harms concentration, mood and health",
+        "keywords": [
+          "deprivation",
+          "concentration",
+          "mood"
+        ]
+      },
+      {
+        "point": "Later start times improve sleep, attendance and alertness",
+        "keywords": [
+          "later start",
+          "attendance"
+        ]
+      },
+      {
+        "point": "Practical obstacles and need for sleep education",
+        "keywords": [
+          "obstacles",
+          "habits"
+        ]
+      }
+    ],
+    "modelAnswer": "Because the body clock of adolescents shifts later, early school starts cause sleep deprivation that harms concentration, mood and health, and while a later start improves rest, attendance and alertness, it faces practical obstacles and works best alongside education about healthy sleep habits."
+  }
+]
