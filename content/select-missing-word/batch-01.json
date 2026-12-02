@@ -1,0 +1,843 @@
+[
+  {
+    "id": "smw-002",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "A common misunderstanding about science is that experiments exist to prove theories true. In practice, no number of confirming observations can establish a general claim with certainty, because the very next observation might disagree. What a well-designed experiment can do is expose a theory to the risk of failure. If a hypothesis makes a precise prediction and that prediction turns out to be wrong, we have learned something definite. For this reason, many philosophers of science argue that a good theory is not one that seems to explain everything, but one that states clearly which results would"
+    },
+    "options": [
+      {
+        "text": "confirm it forever",
+        "correct": false
+      },
+      {
+        "text": "be easy to repeat",
+        "correct": false
+      },
+      {
+        "text": "count against it",
+        "correct": true
+      },
+      {
+        "text": "explain everything",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-003",
+    "type": "select-missing-word",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Most substances become denser when they freeze, so the solid form sinks in its own liquid. Water is an unusual exception. As it cools below about four degrees, its molecules begin to arrange themselves into an open, six-sided pattern, and this pattern takes up more space than liquid water does. As a result, ice is lighter than the same volume of water, and it floats. This matters a great deal for life. Because ice forms on the surface of a lake rather than at the bottom, it acts like a blanket, and fish can survive the winter in water that stays"
+    },
+    "options": [
+      {
+        "text": "unfrozen beneath it",
+        "correct": true
+      },
+      {
+        "text": "frozen to the bottom",
+        "correct": false
+      },
+      {
+        "text": "on top of the ice",
+        "correct": false
+      },
+      {
+        "text": "too cold for fish",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-004",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Similarity between two organisms is often taken as evidence of close kinship, yet evolutionary biologists have long cautioned against that inference. Dolphins and ichthyosaurs, a group of extinct marine reptiles, possess strikingly comparable streamlined bodies, dorsal fins and elongated snouts, despite being separated by an enormous genealogical distance. The resemblance arises not from shared ancestry but from analogous selective pressures: any large, fast-swimming predator confronting the hydrodynamic constraints of open water is liable to converge on a broadly similar solution. Consequently, when reconstructing lineages, researchers privilege characteristics that are unlikely to be moulded by the environment, precisely because superficial anatomical likeness can be"
+    },
+    "options": [
+      {
+        "text": "reliable evidence of kinship",
+        "correct": false
+      },
+      {
+        "text": "inherited from ancestors",
+        "correct": false
+      },
+      {
+        "text": "rare in marine life",
+        "correct": false
+      },
+      {
+        "text": "deeply misleading",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "smw-005",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "When we gaze at the night sky, it is tempting to assume we are seeing the stars as they currently are. But light travels at a finite speed, and the distances involved are immense. Light from the Sun takes roughly eight minutes to reach us, whereas light from many visible stars set out hundreds or even thousands of years ago. The night sky, in effect, is not a snapshot of the present but a collage of signals dispatched at different moments. Some of the stars we observe may have altered dramatically, or even ceased to exist, since their light departed. Astronomers are therefore fond of remarking that peering deeper into space also means peering further"
+    },
+    "options": [
+      {
+        "text": "into the future",
+        "correct": false
+      },
+      {
+        "text": "back in time",
+        "correct": true
+      },
+      {
+        "text": "towards the Sun",
+        "correct": false
+      },
+      {
+        "text": "into the present day",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-006",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Antibiotics are among the most valuable tools in modern medicine, but every time they are used, they apply selective pressure to bacterial populations. A small number of bacteria may carry mutations that allow them to survive a particular drug. When the drug kills their susceptible neighbours, these survivors face less competition and multiply. Over time, the resistant strain can come to dominate. This is why doctors are urged not to prescribe antibiotics for viral infections such as the common cold, where they offer no benefit. Each unnecessary prescription carries a hidden cost, because it quietly helps to"
+    },
+    "options": [
+      {
+        "text": "cure the common cold",
+        "correct": false
+      },
+      {
+        "text": "erode their future effectiveness",
+        "correct": true
+      },
+      {
+        "text": "strengthen the patient's own immunity",
+        "correct": false
+      },
+      {
+        "text": "eliminate resistant strains",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-007",
+    "type": "select-missing-word",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Students preparing for exams often give up sleep so they can study for a few more hours. It seems logical: more time with the textbook should mean more learning. However, research on sleep suggests this trade can backfire. During deep sleep, the brain appears to replay and strengthen the memories formed during the day, moving them into more stable long-term storage. Without enough sleep, much of what was studied late at night may simply fade. In other words, a student who stays up until three in the morning may end up remembering"
+    },
+    "options": [
+      {
+        "text": "every single page they read",
+        "correct": false
+      },
+      {
+        "text": "far more than usual",
+        "correct": false
+      },
+      {
+        "text": "to set an alarm",
+        "correct": false
+      },
+      {
+        "text": "less rather than more",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "smw-008",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Screening programmes are generally regarded as an unambiguous good: detect a disease early and treatment is likelier to succeed. Yet epidemiologists have documented a subtler phenomenon known as overdiagnosis. Highly sensitive tests increasingly identify abnormalities that, left alone, would never have progressed to cause symptoms within the patient's lifetime. Because such lesions are indistinguishable at the point of detection from genuinely dangerous ones, they are frequently treated, exposing individuals to surgery, medication and anxiety from which they could derive no conceivable benefit. Paradoxically, then, an expansion of screening may flatter survival statistics while doing little to reduce mortality, since a growing share of the people counted as cured were never"
+    },
+    "options": [
+      {
+        "text": "in any real danger",
+        "correct": true
+      },
+      {
+        "text": "screened in the first place",
+        "correct": false
+      },
+      {
+        "text": "offered any treatment",
+        "correct": false
+      },
+      {
+        "text": "detected early enough",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-009",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "On a summer night, a city centre can stay noticeably hotter than the farmland a short drive away. Part of the explanation lies in their materials. Asphalt, brick and concrete absorb large amounts of solar energy during the day and release it slowly after sunset. Cities also have fewer trees and less exposed soil, so less water evaporates, and evaporation is one of nature's most effective cooling mechanisms. Waste heat from vehicles and air conditioners adds to the effect. Planners who want to cool a city, therefore, often begin not with expensive technology but with something far simpler, such as"
+    },
+    "options": [
+      {
+        "text": "laying more asphalt",
+        "correct": false
+      },
+      {
+        "text": "installing extra air conditioners",
+        "correct": false
+      },
+      {
+        "text": "expanding urban greenery",
+        "correct": true
+      },
+      {
+        "text": "building with dark brick",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-010",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Conservation has traditionally concentrated on protecting individual species, frequently those that are charismatic or conspicuously endangered. Ecologists, however, increasingly emphasise the interdependence of organisms within a food web. The removal of a single apex predator can precipitate what is termed a trophic cascade: herbivores, released from predation, proliferate and overgraze vegetation, which in turn destabilises riverbanks, diminishes habitat for birds and insects, and alters the hydrology of entire valleys. Conversely, reintroducing such a predator has, in some landscapes, allowed degraded vegetation to recover. The lesson many draw is that a predator's significance cannot be gauged merely by tallying the animals it kills, because its influence ripples through"
+    },
+    "options": [
+      {
+        "text": "its prey species only",
+        "correct": false
+      },
+      {
+        "text": "a single season",
+        "correct": false
+      },
+      {
+        "text": "the predator's own pack",
+        "correct": false
+      },
+      {
+        "text": "the wider ecosystem",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "smw-011",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Replacing disposable plastic bags with cotton totes appears to be a self-evident environmental gain. Some life-cycle analyses, however, depict a more ambiguous picture. Cultivating cotton demands substantial quantities of water and land, so manufacturing a single tote can carry a considerably heavier footprint than producing a flimsy plastic bag. According to these analyses, the cotton alternative only becomes preferable once it has been carried on a great many shopping trips, in some estimates several hundred. The conclusion is not that plastic is harmless, but that a durable bag benefits the environment only if its owner is prepared to"
+    },
+    "options": [
+      {
+        "text": "replace it often",
+        "correct": false
+      },
+      {
+        "text": "use it for years",
+        "correct": true
+      },
+      {
+        "text": "buy a new one",
+        "correct": false
+      },
+      {
+        "text": "grow the cotton themselves",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-012",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "When economists talk about cost, they mean something broader than the price printed on a receipt. Every choice involves giving up an alternative, and the value of the best alternative forgone is known as the opportunity cost. Consider a student who spends a free afternoon at a concert, using a ticket that a friend handed over at no charge. The ticket cost nothing, but the afternoon did not: it could have been spent working a paid shift or revising for an examination. So even when no money changes hands, an economist would insist that the concert still"
+    },
+    "options": [
+      {
+        "text": "had a real cost",
+        "correct": true
+      },
+      {
+        "text": "cost nothing at all",
+        "correct": false
+      },
+      {
+        "text": "required a ticket purchase",
+        "correct": false
+      },
+      {
+        "text": "lasted all evening",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-013",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Insurance markets confront a persistent difficulty that economists label moral hazard. Once individuals are shielded from the financial consequences of a misfortune, their incentive to avert that misfortune is attenuated. A comprehensively insured driver may become marginally less vigilant; a firm confident of a government rescue may assume risks it would otherwise shun. Insurers have devised various countermeasures, most notably deductibles and co-payments, which oblige the policyholder to bear a portion of any loss. The rationale is subtle but compelling: by ensuring that the insured retain some exposure to the outcome, these mechanisms restore at least part of the motivation to"
+    },
+    "options": [
+      {
+        "text": "take greater risks",
+        "correct": false
+      },
+      {
+        "text": "rescue failing firms",
+        "correct": false
+      },
+      {
+        "text": "act with caution",
+        "correct": true
+      },
+      {
+        "text": "cancel the policy",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-014",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Why are strawberries so inexpensive in early summer and so costly in midwinter? The explanation lies largely on the supply side of the market. In summer, local growers harvest enormous quantities simultaneously, and sellers must compete to find buyers before the fruit perishes. With such abundance, prices tumble. In winter, by contrast, strawberries must be cultivated in heated greenhouses or transported over long distances, which raises costs, and far fewer reach the shelves. Since consumer appetite for the fruit remains fairly constant throughout the year, the seasonal swing in price stems almost entirely from fluctuations in"
+    },
+    "options": [
+      {
+        "text": "how much is available",
+        "correct": true
+      },
+      {
+        "text": "how much people want them",
+        "correct": false
+      },
+      {
+        "text": "the colour of the fruit",
+        "correct": false
+      },
+      {
+        "text": "the shops' opening hours",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-015",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Movable type is often credited to a single European workshop in the fifteenth century, but the story is older and more international. Craftsmen in China had experimented with movable characters centuries earlier, and metal type was in use in Korea before it appeared in Europe. Why, then, did printing transform European society so rapidly? Part of the answer may lie in the writing systems themselves. A language written with a few dozen letters needs only a small set of reusable pieces, whereas a script with thousands of characters makes each new page far more laborious to set. The European breakthrough, in other words, owed a great deal to"
+    },
+    "options": [
+      {
+        "text": "being entirely original",
+        "correct": false
+      },
+      {
+        "text": "a larger set of characters",
+        "correct": false
+      },
+      {
+        "text": "falling paper prices",
+        "correct": false
+      },
+      {
+        "text": "its compact alphabet",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "smw-016",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The pandemic that swept across Europe in the mid-fourteenth century killed, by many estimates, a third or more of the continent's population. Its demographic consequences were catastrophic, yet its economic aftermath was, for some survivors, paradoxically advantageous. With labourers suddenly scarce, landowners found themselves competing for workers, and peasants in many regions were able to demand higher wages or more favourable tenancy terms. Authorities attempted to legislate wages back to their earlier levels, but such statutes proved difficult to enforce against the sheer arithmetic of scarcity. Historians therefore frequently cite the episode as a stark illustration of how a collapse in population can strengthen the bargaining position of"
+    },
+    "options": [
+      {
+        "text": "the great landowners",
+        "correct": false
+      },
+      {
+        "text": "the legislating authorities",
+        "correct": false
+      },
+      {
+        "text": "the surviving workforce",
+        "correct": true
+      },
+      {
+        "text": "the plague's victims",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-017",
+    "type": "select-missing-word",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The Romans are famous for their roads, and with good reason. They built tens of thousands of kilometres of paved routes across their empire, many of them remarkably straight. But these roads were not built mainly for traders or ordinary travellers. Their first purpose was military: they allowed soldiers to march quickly to wherever trouble broke out, with supplies following close behind. Merchants certainly benefited later on, but for the people who planned them, a good road was above all a way of"
+    },
+    "options": [
+      {
+        "text": "attracting foreign tourists",
+        "correct": false
+      },
+      {
+        "text": "deploying troops rapidly",
+        "correct": true
+      },
+      {
+        "text": "helping local merchants",
+        "correct": false
+      },
+      {
+        "text": "slowing down invaders",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-018",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Ask students how they revise, and many will describe rereading their notes or highlighting key passages. These methods feel productive because the material becomes familiar, and familiarity is easily mistaken for mastery. A substantial body of research points in a different direction. Trying to recall information from memory, for example by answering practice questions with the book closed, tends to produce far more durable learning, even though it feels harder and more frustrating at the time. The struggle is not a sign that the method is failing; it is part of what makes it work. A student who feels completely comfortable while revising may therefore be"
+    },
+    "options": [
+      {
+        "text": "close to full mastery",
+        "correct": false
+      },
+      {
+        "text": "using the ideal method",
+        "correct": false
+      },
+      {
+        "text": "testing themselves often enough",
+        "correct": false
+      },
+      {
+        "text": "overestimating their progress",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "smw-019",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Some parents fear that raising a child with two languages will confuse them or hinder their development. It is true that bilingual toddlers occasionally blend words from both languages within a single sentence, and they may possess a smaller vocabulary in each language than a monolingual peer. Yet when both languages are tallied together, their overall vocabulary is typically comparable. Switching between languages mid-sentence is a normal developmental stage rather than a symptom of difficulty, and it diminishes with time. For most families, then, there is little justification for deciding to"
+    },
+    "options": [
+      {
+        "text": "give up the second language",
+        "correct": true
+      },
+      {
+        "text": "speak both at home",
+        "correct": false
+      },
+      {
+        "text": "expect any word mixing",
+        "correct": false
+      },
+      {
+        "text": "count both vocabularies together",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-020",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Economists of education distinguish between two accounts of why graduates tend to out-earn non-graduates. The human capital account holds that university instruction genuinely augments productivity: students acquire knowledge and skills that employers value. The signalling account, by contrast, contends that a degree functions principally as a credential, certifying traits such as perseverance and conscientiousness that the student already possessed. The distinction carries considerable practical weight. If signalling predominates, then universally expanding access to degrees may yield disappointing returns, because once almost everyone holds the credential, it can no longer serve to"
+    },
+    "options": [
+      {
+        "text": "impart useful knowledge",
+        "correct": false
+      },
+      {
+        "text": "set candidates apart",
+        "correct": true
+      },
+      {
+        "text": "lower tuition costs",
+        "correct": false
+      },
+      {
+        "text": "expand university access",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-021",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "It seems obvious that more efficient technology should reduce our consumption of resources. If engines burn less fuel per kilometre, surely we will burn less fuel overall. Yet history offers repeated counterexamples. When steam engines became more efficient in the nineteenth century, coal use rose rather than fell, because cheaper power made steam worthwhile for many new purposes. The same pattern can appear with lighting, computing and transport: efficiency lowers the cost of each use, and people respond by using more. Efficiency gains on their own may therefore end up"
+    },
+    "options": [
+      {
+        "text": "cutting total fuel use",
+        "correct": false
+      },
+      {
+        "text": "making power more expensive",
+        "correct": false
+      },
+      {
+        "text": "raising total demand",
+        "correct": true
+      },
+      {
+        "text": "ending the steam era",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-022",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Engineers who automate complex systems often envisage the human operator's role shrinking to that of an occasional supervisor. There is, however, a well-documented irony in this arrangement. The more reliably the automation performs, the less frequently operators exercise the manual skills the system was designed to relieve them of, and those skills inevitably atrophy. Yet the occasions on which automation relinquishes control are, almost by definition, the anomalous and unforeseen ones, precisely the circumstances demanding the greatest expertise. The operator is thus summoned to intervene at the moment of maximal difficulty, equipped with skills that the very reliability of the system has"
+    },
+    "options": [
+      {
+        "text": "steadily sharpened",
+        "correct": false
+      },
+      {
+        "text": "kept in daily use",
+        "correct": false
+      },
+      {
+        "text": "quietly eroded",
+        "correct": true
+      },
+      {
+        "text": "made easy to learn",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-023",
+    "type": "select-missing-word",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Many websites ask for passwords that mix capital letters, numbers and symbols. The idea is to make passwords harder to guess, but these rules often backfire. People find complex passwords hard to remember, so they write them down or use the same one on many different sites. Security experts increasingly suggest a different approach: choose a long phrase made of several random, ordinary words. Such a phrase is easy for a person to remember, yet because of its length, it is very hard for a computer to"
+    },
+    "options": [
+      {
+        "text": "figure out",
+        "correct": true
+      },
+      {
+        "text": "display on screen",
+        "correct": false
+      },
+      {
+        "text": "spell correctly",
+        "correct": false
+      },
+      {
+        "text": "save to a file",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-024",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Restoring an old painting is never a purely technical task. Over the centuries, varnish yellows, pigments fade and earlier restorers may have added layers of their own. Removing these layers can reveal brighter, sharper colours that modern audiences have never seen. But critics point out that some of what is removed may be the artist's own final glazes, which are often thin and easily damaged. Once removed, they cannot be put back. For this reason, many conservators now prefer cautious methods that can be undone, on the principle that it is better to do too little than to"
+    },
+    "options": [
+      {
+        "text": "use reversible methods",
+        "correct": false
+      },
+      {
+        "text": "work too slowly",
+        "correct": false
+      },
+      {
+        "text": "reveal brighter colours",
+        "correct": false
+      },
+      {
+        "text": "risk permanent loss",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "smw-025",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Listeners commonly conceive of music as an accumulation of sounds, yet composers and performers have long recognised that silence is no mere absence within a work but one of its constituent materials. A rest positioned immediately before a climactic chord heightens anticipation; a pause sustained beyond the listener's expectation can generate a tension more acute than any dissonance. Performers who rush through such moments, anxious to fill every instant with sound, frequently deprive a piece of its dramatic architecture. To regard the gaps between notes as dispensable, then, is to misunderstand them fundamentally, for in skilled hands silence becomes"
+    },
+    "options": [
+      {
+        "text": "simply wasted time",
+        "correct": false
+      },
+      {
+        "text": "a medium of expression",
+        "correct": true
+      },
+      {
+        "text": "a performer's careless mistake",
+        "correct": false
+      },
+      {
+        "text": "an absence of music",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-026",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "When audiences recall a film, they tend to recall its images: a face, a landscape, a pursuit through narrow streets. Yet much of what they experienced emotionally while watching was conveyed by the score. Film composers use sound to cue the audience's feelings, sometimes before anything has happened on screen. A few low, sustained notes can render an empty room menacing; a tender melody can make a farewell almost unbearable. Indeed, if the identical scene is paired with contrasting music, its mood can be transformed entirely. A soundtrack, then, does not merely ornament the pictures; it actively helps to"
+    },
+    "options": [
+      {
+        "text": "repeat the dialogue",
+        "correct": false
+      },
+      {
+        "text": "decorate each scene",
+        "correct": false
+      },
+      {
+        "text": "shorten the film",
+        "correct": false
+      },
+      {
+        "text": "shape our emotions",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "smw-027",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "One might expect that a person in distress is more likely to receive help when many people are present. Social psychologists have found that the opposite is often true. When an emergency unfolds in front of a crowd, each onlooker tends to assume that someone else has already acted or is better qualified to do so. Responsibility is spread so thinly that no individual feels it strongly. People also look to one another for cues, and if everyone appears calm, each concludes that nothing serious is happening. Paradoxically, then, a victim's chances of being helped may actually fall as the number of witnesses"
+    },
+    "options": [
+      {
+        "text": "becomes smaller",
+        "correct": false
+      },
+      {
+        "text": "grows larger",
+        "correct": true
+      },
+      {
+        "text": "remains calm",
+        "correct": false
+      },
+      {
+        "text": "looks for cues",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-028",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Urban regeneration is routinely presented as an unqualified benefit: derelict buildings are refurbished, new businesses open, and crime in the area often declines. Sociologists studying gentrification, however, draw attention to the distribution of these gains. As a neighbourhood becomes more desirable, rents and property values escalate, and long-standing residents on modest incomes may find themselves priced out of the very streets they inhabited throughout the years of neglect. The community that ultimately enjoys the revitalised district may thus bear little resemblance to the one that endured its decline. Critics therefore insist that the success of regeneration be judged not merely by the improvement of the place but by the fate of"
+    },
+    "options": [
+      {
+        "text": "its original inhabitants",
+        "correct": true
+      },
+      {
+        "text": "the newly opened businesses",
+        "correct": false
+      },
+      {
+        "text": "the derelict buildings",
+        "correct": false
+      },
+      {
+        "text": "rising property values",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-029",
+    "type": "select-missing-word",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Working from home offers obvious advantages. There is no lengthy commute, employees can structure their own day, and many report accomplishing more without constant interruptions. Surveys of remote workers, however, frequently reveal a drawback that is easily overlooked. Deprived of casual conversations in the corridor or a spontaneous coffee with colleagues, some people gradually begin to feel cut off. Over months, this isolation can erode both their morale and their sense of belonging to a team. Consequently, many organisations now encourage their remote staff to"
+    },
+    "options": [
+      {
+        "text": "work longer hours",
+        "correct": false
+      },
+      {
+        "text": "avoid casual chats with colleagues",
+        "correct": false
+      },
+      {
+        "text": "meet face to face sometimes",
+        "correct": true
+      },
+      {
+        "text": "skip their coffee breaks",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "smw-030",
+    "type": "select-missing-word",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Policymakers have increasingly drawn on behavioural science, and one of its most robust findings concerns the potency of defaults. Confronted with a decision, many people simply acquiesce in whichever option has been pre-selected for them, whether through inertia, uncertainty or a tacit assumption that the default embodies expert endorsement. Workplace pension schemes illustrate the point. Where employees must actively opt in, participation tends to be modest; where they are enrolled automatically yet remain entirely free to withdraw, participation is typically far higher. Since the menu of alternatives is identical under both arrangements, the evidence implies that conduct hinges heavily on"
+    },
+    "options": [
+      {
+        "text": "the range of choices",
+        "correct": false
+      },
+      {
+        "text": "the option set in advance",
+        "correct": true
+      },
+      {
+        "text": "employees' salary levels",
+        "correct": false
+      },
+      {
+        "text": "the eventual value of the pension",
+        "correct": false
+      }
+    ]
+  }
+]
