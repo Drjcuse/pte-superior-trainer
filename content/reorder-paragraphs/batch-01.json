@@ -1,0 +1,535 @@
+[
+  {
+    "id": "ro-003",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "science",
+    "paragraphs": [
+      "Tardigrades are microscopic animals renowned for surviving conditions that would swiftly kill almost any other living organism.",
+      "When their surroundings dry out, they retract their legs, curl into a compact barrel shape and shed nearly all the water in their bodies.",
+      "In this shrunken state, their metabolism slows to a level that is barely detectable.",
+      "Once moisture returns, they rehydrate within hours and resume normal activity, sometimes after years of dormancy."
+    ]
+  },
+  {
+    "id": "ro-004",
+    "type": "reorder-paragraphs",
+    "difficulty": "B2",
+    "topic": "health",
+    "paragraphs": [
+      "Sleep was once widely regarded as a passive state in which the brain simply rested and switched off.",
+      "Research over recent decades, however, has shown that the sleeping brain is remarkably active throughout the night.",
+      "During deep sleep in particular, it appears to replay and strengthen memories formed during the day.",
+      "For this reason, students who stay up all night before an exam may undermine the very learning they hope to secure."
+    ]
+  },
+  {
+    "id": "ro-005",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "environment",
+    "paragraphs": [
+      "Mangrove forests occupy the narrow intertidal fringe of many tropical coastlines.",
+      "Their dense, interlaced roots dissipate wave energy, attenuating storm surges before they reach inland settlements.",
+      "Beyond this protective role, the waterlogged sediments beneath them store carbon at densities rivalling those of many terrestrial forests.",
+      "Despite these benefits, vast tracts have been cleared to make way for aquaculture ponds and coastal development.",
+      "Consequently, restoration programmes are increasingly framed not as conservation luxuries but as prudent investments in infrastructure."
+    ]
+  },
+  {
+    "id": "ro-006",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "economics",
+    "paragraphs": [
+      "Economists use the term opportunity cost to describe the value of the best alternative given up whenever a choice is made.",
+      "To illustrate, consider a student who spends an evening working a paid shift rather than revising.",
+      "The wage she earns is obvious, but the real cost of that decision is the improvement in her marks that revision might have produced.",
+      "Her evening at work, in other words, was paid for with grades rather than with money."
+    ]
+  },
+  {
+    "id": "ro-007",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "history",
+    "paragraphs": [
+      "Before the middle of the fifteenth century, books in Europe were copied by hand, usually by scribes working in monasteries.",
+      "Each volume could take months to complete, which kept books scarce and expensive.",
+      "Around 1450, a goldsmith in Mainz named Johannes Gutenberg developed a press that used movable metal type.",
+      "His method allowed hundreds of identical copies to be produced in the time a scribe needed for one.",
+      "Within a few decades, printing workshops had spread to cities across the continent."
+    ]
+  },
+  {
+    "id": "ro-008",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "education",
+    "paragraphs": [
+      "Learners tend to judge the effectiveness of a study method by how fluent it feels at the time.",
+      "This heuristic is misleading, since the ease of rereading a chapter often reflects mere familiarity rather than durable comprehension.",
+      "Conversely, strategies that feel laborious, such as retrieving material from memory or interleaving different problem types, tend to yield superior long-term retention.",
+      "Researchers have labelled these desirable difficulties, a phrase capturing the paradox that productive learning is frequently uncomfortable."
+    ]
+  },
+  {
+    "id": "ro-009",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "technology",
+    "paragraphs": [
+      "Satellite navigation enables a receiver to determine its position almost anywhere on the planet's surface.",
+      "To achieve this, it continuously picks up precisely timed signals broadcast by several orbiting satellites.",
+      "Since each signal travels at a known speed, the slight delay in its arrival reveals how far away the transmitting satellite is.",
+      "By combining at least four of these distances, the receiver can calculate its location, often to within a few metres."
+    ]
+  },
+  {
+    "id": "ro-010",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "arts",
+    "paragraphs": [
+      "Fresco is a method of mural painting in which pigments are applied to freshly laid lime plaster.",
+      "As the plaster dries, a chemical reaction binds the colour into the wall itself.",
+      "This gives the finished work exceptional durability, but it also imposes severe time pressure.",
+      "Painters therefore divided large compositions into sections small enough to finish in a single day.",
+      "Art historians can still detect these daily patches, using them to reconstruct the order in which a mural was painted."
+    ]
+  },
+  {
+    "id": "ro-011",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "society",
+    "paragraphs": [
+      "When an emergency occurs in a crowded place, one might expect the presence of many witnesses to guarantee help.",
+      "Social psychologists have found, however, that individuals are often less likely to intervene when others are present.",
+      "This pattern, known as the bystander effect, is usually attributed to what researchers call a diffusion of responsibility.",
+      "In other words, each onlooker assumes that someone else is better qualified or more obliged to act, so in the end nobody does."
+    ]
+  },
+  {
+    "id": "ro-012",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "science",
+    "paragraphs": [
+      "In the mid-twentieth century, ships towing magnetometers across the ocean floor detected an unexpected pattern.",
+      "Bands of rock with alternating magnetic polarity ran parallel to the mid-ocean ridges, mirrored symmetrically on either side.",
+      "The explanation lay in a fact geologists had already established: the Earth's magnetic field has reversed repeatedly over its history.",
+      "Combining the two observations, they inferred that new crust forms at the ridges and records the prevailing field as it cools.",
+      "The striping thus furnished compelling evidence for seafloor spreading, a cornerstone of plate tectonic theory."
+    ]
+  },
+  {
+    "id": "ro-013",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "health",
+    "paragraphs": [
+      "Antibiotics have transformed the treatment of bacterial infections since the middle of the twentieth century.",
+      "Their widespread and sometimes careless use, however, exerts a powerful selective pressure on bacterial populations.",
+      "Any cell that happens to carry a mutation allowing it to survive the drug can multiply freely while its susceptible competitors die off.",
+      "Over time, such resistant strains may come to dominate, rendering once-reliable treatments ineffective and turning routine infections into serious threats."
+    ]
+  },
+  {
+    "id": "ro-014",
+    "type": "reorder-paragraphs",
+    "difficulty": "B2",
+    "topic": "environment",
+    "paragraphs": [
+      "Large cities are often several degrees warmer than the countryside around them, especially at night.",
+      "This effect is caused partly by dark surfaces such as roads, car parks and roofs, which absorb heat from the sun during the day.",
+      "They then release that stored heat slowly after sunset, keeping the air warm long after dark.",
+      "To reduce the problem, some cities are planting more trees, creating parks and painting roofs in lighter colours that reflect sunlight."
+    ]
+  },
+  {
+    "id": "ro-015",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "economics",
+    "paragraphs": [
+      "Central banks seek to keep inflation low and stable, yet they cannot control prices directly.",
+      "Instead, they influence borrowing costs, which in turn shape spending, investment and ultimately the pace at which prices rise.",
+      "These effects materialise only with long and variable lags, often of a year or more.",
+      "Policymakers must therefore act on forecasts rather than on current data, tightening before inflation becomes visible.",
+      "This pre-emptive stance is politically awkward, since it can mean raising rates while the economy still appears healthy."
+    ]
+  },
+  {
+    "id": "ro-016",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "history",
+    "paragraphs": [
+      "In September 1666, a fire that started in a bakery spread rapidly through the City of London.",
+      "Fanned by strong easterly winds, the flames leapt between closely packed timber houses and overwhelmed early attempts to stop them.",
+      "By the time the blaze was finally contained four days later, much of the medieval city lay in ruins.",
+      "In its aftermath, new regulations required that buildings be constructed of brick or stone rather than wood, and many streets were widened."
+    ]
+  },
+  {
+    "id": "ro-017",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "education",
+    "paragraphs": [
+      "In a conventional lecture course, students meet new material in class and practise applying it alone at home.",
+      "The flipped classroom, as its name suggests, reverses this arrangement.",
+      "Learners watch short recorded explanations or read set texts before each session, freeing valuable class time for problem-solving, discussion and feedback.",
+      "Supporters argue that, during these sessions, the teacher is on hand precisely when students are most likely to struggle and need guidance."
+    ]
+  },
+  {
+    "id": "ro-018",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "technology",
+    "paragraphs": [
+      "For most of history, encrypted communication depended on both parties sharing a secret key in advance.",
+      "Distributing such keys securely was a formidable logistical obstacle, particularly between strangers.",
+      "Public-key cryptography, devised in the 1970s, circumvented this difficulty by splitting the key in two.",
+      "One half can be published openly and used by anyone to encrypt a message, whereas only the holder of the corresponding private half can decrypt it.",
+      "This asymmetry underpins much of the secure traffic that now crosses the internet."
+    ]
+  },
+  {
+    "id": "ro-019",
+    "type": "reorder-paragraphs",
+    "difficulty": "B2",
+    "topic": "arts",
+    "paragraphs": [
+      "Jazz developed in the early twentieth century in the southern United States, drawing on blues, ragtime, spirituals and brass band music.",
+      "One of its defining features is improvisation, in which musicians invent melodies on the spot as they play.",
+      "This freedom does not mean that anything goes, however.",
+      "Performers usually improvise over a fixed sequence of chords that the whole band agrees on beforehand, so the new melodies still fit together."
+    ]
+  },
+  {
+    "id": "ro-020",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "society",
+    "paragraphs": [
+      "Gentrification denotes the influx of wealthier, often younger residents into historically working-class urban neighbourhoods.",
+      "Proponents typically emphasise its ostensible benefits: refurbished housing, new businesses, safer streets and a broader municipal tax base.",
+      "Critics counter that these gains, however real, accrue disproportionately to affluent newcomers, landlords and property developers.",
+      "Long-standing tenants, by contrast, frequently confront escalating rents and evictions that eventually displace them from the very communities whose distinctive character first attracted investment."
+    ]
+  },
+  {
+    "id": "ro-021",
+    "type": "reorder-paragraphs",
+    "difficulty": "B2",
+    "topic": "science",
+    "paragraphs": [
+      "A rainbow appears when sunlight shines through falling raindrops while the sun is low and behind the observer.",
+      "As the light enters each drop, it bends and splits into its different colours.",
+      "It is then reflected off the back of the drop and bends again on the way out.",
+      "Because each colour leaves at a slightly different angle, the colours form separate bands across the sky, with red on the outside and violet on the inside."
+    ]
+  },
+  {
+    "id": "ro-022",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "health",
+    "paragraphs": [
+      "The placebo effect refers to measurable improvement following an intervention that has no inherent therapeutic activity.",
+      "Its magnitude depends heavily on context, including the patient's expectations and the perceived authority of the clinician.",
+      "The phenomenon has a darker counterpart, termed the nocebo effect.",
+      "Here, negative expectations, such as anticipating side effects described on a leaflet, can themselves precipitate genuine symptoms.",
+      "Clinicians thus face a delicate ethical tension between informing patients fully and inadvertently inducing harm."
+    ]
+  },
+  {
+    "id": "ro-023",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "environment",
+    "paragraphs": [
+      "Species introduced to an island from elsewhere, whether deliberately or by accident, can sometimes spread with alarming speed.",
+      "Freed from the predators and diseases that kept them in check at home, they may multiply unchecked.",
+      "Native wildlife, which evolved in isolation without such competitors or predators, is often poorly equipped to cope.",
+      "As a result, a single introduction can trigger the decline or even extinction of several local species within a few decades."
+    ]
+  },
+  {
+    "id": "ro-024",
+    "type": "reorder-paragraphs",
+    "difficulty": "B2",
+    "topic": "economics",
+    "paragraphs": [
+      "The price of fresh fruit in shops and markets often changes sharply from one season to the next.",
+      "In summer, for example, farmers harvest large quantities of strawberries, so there is plenty available to buy.",
+      "To attract enough buyers for all this fruit before it spoils, sellers lower their prices.",
+      "In winter, by contrast, supply falls because the fruit must be grown in heated greenhouses or imported, and the same strawberries become much more expensive."
+    ]
+  },
+  {
+    "id": "ro-025",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "history",
+    "paragraphs": [
+      "For centuries after the fall of ancient Egypt, its hieroglyphic script remained unreadable.",
+      "The impasse began to dissolve after 1799, when soldiers in the Nile delta unearthed a stone slab bearing a single decree in three scripts.",
+      "Because one of these was ancient Greek, which scholars could already read, the inscription offered a potential key.",
+      "Even so, decipherment demanded more than mechanical comparison, since earlier investigators had wrongly assumed that every hieroglyph represented an idea rather than a sound.",
+      "Only in 1822 did Jean-Francois Champollion demonstrate that the script combined phonetic and symbolic signs."
+    ]
+  },
+  {
+    "id": "ro-026",
+    "type": "reorder-paragraphs",
+    "difficulty": "B2",
+    "topic": "education",
+    "paragraphs": [
+      "Many parents read stories aloud to their young children before bedtime, often as part of a nightly routine.",
+      "This simple habit appears to have benefits that go far beyond entertainment or helping a child fall asleep.",
+      "Children who are read to regularly tend to start school with a larger vocabulary than their classmates.",
+      "They also seem to find it easier to concentrate and to follow longer pieces of writing when they begin to read on their own."
+    ]
+  },
+  {
+    "id": "ro-027",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "technology",
+    "paragraphs": [
+      "Software developers working in teams face a constant risk of accidentally overwriting one another's changes.",
+      "Version control systems address this by recording every modification to a project as a separate, labelled snapshot.",
+      "Should a new change introduce a fault, the team can compare snapshots to locate the problem or simply return to an earlier state.",
+      "Such tools have become so central that few professional software projects today are run without them."
+    ]
+  },
+  {
+    "id": "ro-028",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "arts",
+    "paragraphs": [
+      "Medieval European painting generally arranged figures according to their spiritual importance rather than their position in space.",
+      "In early fifteenth-century Florence, however, artists began to adopt a geometric system known as linear perspective.",
+      "Under this scheme, parallel lines receding from the viewer converge on a single vanishing point, producing a convincing illusion of depth.",
+      "The innovation thus reoriented painting toward the vantage of an individual observer, a shift some historians read as emblematic of emerging humanist values."
+    ]
+  },
+  {
+    "id": "ro-029",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "society",
+    "paragraphs": [
+      "For much of the twentieth century, office work meant a daily commute into a city centre.",
+      "The spread of fast home internet connections gradually made this routine less necessary.",
+      "When many offices closed temporarily during the recent pandemic, the shift accelerated dramatically.",
+      "Some employees discovered that they preferred working from home and resisted returning full time.",
+      "Their reluctance has left many central business districts with half-empty buildings and struggling cafes."
+    ]
+  },
+  {
+    "id": "ro-030",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "science",
+    "paragraphs": [
+      "Many bats hunt at night in complete darkness, relying on sound rather than sight to find their food.",
+      "They emit rapid, high-pitched calls that are mostly beyond the range of human hearing.",
+      "When these calls strike an object, such as a moth or a branch, part of the sound bounces back toward the bat.",
+      "By analysing the timing and quality of the returning echoes, a bat can judge the size, distance and movement of its prey."
+    ]
+  },
+  {
+    "id": "ro-031",
+    "type": "reorder-paragraphs",
+    "difficulty": "B2",
+    "topic": "health",
+    "paragraphs": [
+      "Vaccines protect people by safely training the immune system to recognise and fight a particular germ.",
+      "When enough people in a community are vaccinated, the germ finds it hard to spread from person to person.",
+      "This means that even those who cannot be vaccinated, such as newborn babies or patients with weak immune systems, are less likely to catch it.",
+      "Experts call this indirect protection herd immunity, and it is one reason why high vaccination rates matter."
+    ]
+  },
+  {
+    "id": "ro-032",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "environment",
+    "paragraphs": [
+      "Peatlands cover only a small fraction of the land surface, yet they hold a disproportionate share of terrestrial carbon.",
+      "This store accumulates because waterlogged conditions starve decomposers of oxygen, so plant remains decay extremely slowly.",
+      "When peatlands are drained for agriculture or forestry, however, the process is abruptly reversed.",
+      "Exposed to air, the organic material oxidises, releasing carbon dioxide that has been locked away for millennia.",
+      "Rewetting degraded sites has accordingly attracted interest as a comparatively inexpensive means of curbing emissions."
+    ]
+  },
+  {
+    "id": "ro-033",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "economics",
+    "paragraphs": [
+      "The principle of comparative advantage elucidates why trade can prove mutually beneficial even when one country outperforms another in producing every good.",
+      "To see how, imagine two countries, one of which makes both cloth and wine more efficiently than its partner.",
+      "What matters is not this absolute superiority but the relative cost of each good, measured in terms of the other forgone.",
+      "If the stronger country specialises in the product where its lead is greatest, the weaker partner can concentrate on the remaining one.",
+      "Both then end up with more of each good than they could have produced in isolation."
+    ]
+  },
+  {
+    "id": "ro-034",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "history",
+    "paragraphs": [
+      "The Silk Road was not a single highway but a shifting network of overland routes linking China with Central Asia, Persia and the Mediterranean.",
+      "Few merchants ever travelled its entire length; instead, goods passed through many hands, changing owners at each trading city.",
+      "Along with silk, spices and precious metals, these exchanges carried less tangible but equally consequential cargo.",
+      "Religions, artistic styles and techniques such as papermaking, for example, travelled the same paths."
+    ]
+  },
+  {
+    "id": "ro-035",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "education",
+    "paragraphs": [
+      "High-stakes examinations are typically introduced to hold schools accountable for the quality of their teaching.",
+      "Once results determine funding or rankings, however, institutions face strong incentives to raise scores by whatever means are available.",
+      "The most common response is to narrow the curriculum, devoting disproportionate time to tested content and drilled exam technique.",
+      "Scores may consequently rise while the broader competencies they were meant to signal stagnate or even decline.",
+      "This divergence exemplifies a more general principle: an indicator tends to lose its informative value once it becomes a target."
+    ]
+  },
+  {
+    "id": "ro-036",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "technology",
+    "paragraphs": [
+      "The earliest electronic computers, built during the 1940s for military and scientific calculations, occupied entire rooms.",
+      "They relied on thousands of glass vacuum valves, which generated considerable heat and failed with frustrating regularity.",
+      "In the following decade, these components were gradually superseded by transistors, which were smaller and far more dependable.",
+      "This substitution paved the way for machines that were cheaper, faster and dramatically more compact, bringing computing within reach of businesses and universities."
+    ]
+  },
+  {
+    "id": "ro-037",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "arts",
+    "paragraphs": [
+      "When photography emerged in the nineteenth century, some painters feared that their profession would become obsolete.",
+      "After all, a camera could record a likeness more accurately and far more quickly than any human hand.",
+      "Yet the new medium arguably liberated painting rather than replacing it.",
+      "Freed from the duty of faithful representation, artists began to explore colour, light and form for their own sake.",
+      "Impressionism, with its fascination with fleeting effects of light, grew partly out of this exploration."
+    ]
+  },
+  {
+    "id": "ro-038",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "society",
+    "paragraphs": [
+      "Across much of the world, life expectancy has risen steadily over the past century, thanks largely to better sanitation and medicine.",
+      "At the same time, birth rates in many countries have fallen well below their historical levels.",
+      "Together, these trends are shifting the age profile of populations, with older people making up an ever larger share of the total.",
+      "Governments consequently face difficult questions about funding pensions, health services and long-term care as the working-age population contracts."
+    ]
+  },
+  {
+    "id": "ro-039",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "science",
+    "paragraphs": [
+      "Convergent evolution occurs when unrelated lineages independently acquire similar traits in response to comparable environmental pressures.",
+      "A striking illustration is the streamlined, fusiform body shared by sharks, dolphins and the extinct ichthyosaurs.",
+      "Despite descending from fish, mammals and reptiles respectively, these animals arrived at almost identical solutions to the hydrodynamic demands of fast swimming.",
+      "Such parallels suggest that the range of viable designs available to natural selection may be more constrained than its apparent creativity implies."
+    ]
+  },
+  {
+    "id": "ro-040",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "health",
+    "paragraphs": [
+      "The human gut is home to trillions of microbes, most of them bacteria.",
+      "Many of these organisms feed on dietary fibre, which our own digestive enzymes cannot break down.",
+      "As they ferment it, they produce short-chain fatty acids that nourish the cells lining the colon.",
+      "These compounds also appear to help regulate inflammation elsewhere in the body.",
+      "This may partly explain why diets rich in vegetables, beans and whole grains are associated with better long-term health."
+    ]
+  },
+  {
+    "id": "ro-041",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "environment",
+    "paragraphs": [
+      "In the 1970s, scientists warned that certain industrial chemicals could damage the ozone layer high in the atmosphere.",
+      "These compounds, widely used in refrigerators and aerosol sprays, released chlorine that destroyed ozone molecules.",
+      "The warning gained urgency in the mid-1980s, when researchers reported a dramatic seasonal thinning over Antarctica.",
+      "Within a few years, an international agreement was signed to phase out the offending substances.",
+      "Measurements now suggest that the layer is slowly recovering, though full healing will take decades."
+    ]
+  },
+  {
+    "id": "ro-042",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "economics",
+    "paragraphs": [
+      "Standard economic models assume that individuals save for retirement according to stable, well-informed preferences.",
+      "Empirical studies of workplace pension schemes have cast doubt on this premise.",
+      "When employers switch from requiring staff to opt in to enrolling them automatically unless they opt out, participation rises sharply, although the available choices are formally identical.",
+      "Such inertia implies that the architecture of a decision, rather than its substance alone, can exert a decisive influence on outcomes."
+    ]
+  },
+  {
+    "id": "ro-043",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "history",
+    "paragraphs": [
+      "In the mid-fourteenth century, a devastating plague swept across Europe within a few years, killing perhaps a third of the population.",
+      "The sudden shortage of workers that followed transformed the economic position of those who survived.",
+      "Labourers could now demand higher wages, and many peasants abandoned their lords' estates in search of better terms elsewhere.",
+      "Although authorities tried to cap pay by law and restrict workers' movement, these efforts proved largely unenforceable."
+    ]
+  },
+  {
+    "id": "ro-044",
+    "type": "reorder-paragraphs",
+    "difficulty": "C1",
+    "topic": "education",
+    "paragraphs": [
+      "Peer tutoring pairs students so that one helps the other master a topic.",
+      "It is commonly assumed that the learner receiving help gains the most from this arrangement.",
+      "Studies suggest, however, that tutors often benefit just as much, if not more.",
+      "Preparing to explain an idea forces them to organise their own knowledge and confront gaps in it.",
+      "Some educators therefore encourage students to teach one another regularly, even when both are of similar ability."
+    ]
+  },
+  {
+    "id": "ro-045",
+    "type": "reorder-paragraphs",
+    "difficulty": "C2",
+    "topic": "technology",
+    "paragraphs": [
+      "Machine learning systems derive their behaviour from patterns in the data on which they are trained.",
+      "This dependence renders them vulnerable to inheriting whatever distortions that data contains.",
+      "If historical hiring records reflect discriminatory practices, for instance, a model trained on them may learn to replicate those preferences.",
+      "Crucially, such bias can persist even when sensitive attributes are deliberately excluded, because correlated proxies like postcode may encode much of the same information.",
+      "Auditing training data and model outputs has therefore become an essential, if technically demanding, safeguard."
+    ]
+  }
+]
