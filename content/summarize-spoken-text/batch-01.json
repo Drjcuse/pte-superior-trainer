@@ -1,0 +1,816 @@
+[
+  {
+    "id": "sst-002",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Today I want to tackle a question that sounds almost childish but turns out to be rather deep: if sleep is so dangerous, why hasn't evolution simply got rid of it? An animal that's asleep can't watch for predators, can't feed and can't look after its young. You'd expect natural selection to have phased it out long ago. Instead, what we find is that animals have evolved remarkable ways of sleeping safely rather than not sleeping at all. Dolphins are the classic example. Because they have to surface to breathe, they can't afford to lose consciousness completely. So they rest one half of the brain at a time, while the other half stays alert, and the eye linked to the waking half remains open. Several species of birds do something similar. Ducks at the edge of a sleeping group, for instance, tend to keep the outward-facing eye open, watching for danger, while birds in the middle close both eyes. Now, what does all this tell us? To my mind, it's strong evidence that sleep performs some function the brain simply can't do without, whether that's clearing waste, consolidating memory or both. Evolution has worked around sleep. It hasn't been able to abolish it."
+    },
+    "contentPoints": [
+      {
+        "point": "Sleep is risky because of predators, yet evolution has not eliminated it",
+        "keywords": [
+          "sleep",
+          "evolution",
+          "predators"
+        ]
+      },
+      {
+        "point": "Dolphins rest one half of the brain at a time",
+        "keywords": [
+          "dolphins",
+          "half",
+          "brain"
+        ]
+      },
+      {
+        "point": "Birds at the edge of a group keep one eye open",
+        "keywords": [
+          "birds",
+          "eye"
+        ]
+      },
+      {
+        "point": "So sleep must serve an essential function, such as memory",
+        "keywords": [
+          "essential function",
+          "memory"
+        ]
+      }
+    ],
+    "modelAnswer": "Although sleep leaves animals exposed to predators, evolution has not eliminated it but has instead produced ways of sleeping safely. Dolphins, which must surface to breathe, rest one half of the brain while the other half stays alert, and birds at the edge of a group keep their outward eye open. Such adaptations imply that sleep serves an essential function, perhaps consolidating memory, that the brain cannot do without."
+  },
+  {
+    "id": "sst-003",
+    "type": "summarize-spoken-text",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The subject of this morning's lecture is a hypothesis that has undergone a rather instructive revision. Several decades ago, epidemiologists noticed that allergic conditions such as hay fever and asthma were noticeably less common among children from large families, particularly those with older siblings. The explanation proposed was that early exposure to infections, passed around within crowded households, somehow trained the developing immune system and made it less prone to overreacting to harmless substances like pollen. This became known as the hygiene hypothesis, and in popular culture it was swiftly distorted into the notion that we've become too clean, that washing our hands is somehow making us ill. Subsequent research, however, has complicated that picture considerably. Ordinary childhood infections don't appear to confer much protection at all. What seems to matter instead is sustained contact with a diverse range of largely harmless microorganisms, the kind found in soil, on farm animals and in the gut, with which humans co-evolved over millennia. Some researchers therefore prefer to speak of an 'old friends' hypothesis. And crucially, this reframing carries a practical implication: the remedy isn't to abandon hygiene, which still prevents genuinely dangerous diseases, but to restore microbial diversity through time outdoors and varied diets."
+    },
+    "contentPoints": [
+      {
+        "point": "Allergies were rarer in large families, which led to the hygiene hypothesis",
+        "keywords": [
+          "allergies",
+          "large families",
+          "hygiene hypothesis"
+        ]
+      },
+      {
+        "point": "The idea was popularly misread as people being too clean",
+        "keywords": [
+          "too clean"
+        ]
+      },
+      {
+        "point": "Diverse harmless microorganisms matter, not childhood infections",
+        "keywords": [
+          "infections",
+          "diverse",
+          "microorganisms"
+        ]
+      },
+      {
+        "point": "The remedy is restoring diversity, not abandoning hygiene",
+        "keywords": [
+          "hygiene",
+          "diversity",
+          "outdoor"
+        ]
+      }
+    ],
+    "modelAnswer": "Allergies were observed to be rarer in large families, giving rise to the hygiene hypothesis, which was popularly misread as a claim that people had become too clean. Later research suggests that childhood infections offer little protection; what matters is contact with diverse, harmless microorganisms found in soil, animals and the gut. The remedy is therefore not abandoning hygiene but restoring that diversity through outdoor time and varied diets."
+  },
+  {
+    "id": "sst-004",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Let's turn now to an idea that has transformed conservation thinking: the trophic cascade. The basic claim is that predators at the top of a food chain influence not just their prey but the entire ecosystem beneath them. The best-known case comes from a large national park in the western United States, where wolves were reintroduced in the mid nineteen nineties after an absence of around seventy years. In the decades that followed, researchers reported that elk numbers fell and that the surviving elk avoided certain valleys, allowing willow and aspen to regenerate along the rivers. That, in turn, was said to stabilise riverbanks and bring back beavers and songbirds. It's a wonderful story, and you may well have heard it. But I'd urge some caution. Other researchers point out that drought, human hunting and growing numbers of bears also reduced the elk population, and in many places the vegetation has recovered far less than the headline accounts suggest. So what's the lesson? Predators clearly matter, but ecosystems rarely respond to a single cause, and reintroducing one species is no guarantee of restoring a landscape."
+    },
+    "contentPoints": [
+      {
+        "point": "Top predators are said to shape whole ecosystems (trophic cascade)",
+        "keywords": [
+          "predators",
+          "ecosystems"
+        ]
+      },
+      {
+        "point": "After wolves returned to a park, elk declined and vegetation regenerated",
+        "keywords": [
+          "wolves",
+          "elk",
+          "vegetation"
+        ]
+      },
+      {
+        "point": "Drought, hunting and other predators also played a part",
+        "keywords": [
+          "drought",
+          "hunting"
+        ]
+      },
+      {
+        "point": "Ecosystems rarely respond to a single cause",
+        "keywords": [
+          "single cause"
+        ]
+      }
+    ],
+    "modelAnswer": "Trophic cascade theory holds that top predators shape whole ecosystems, and the reintroduction of wolves to a North American national park is often cited as proof, since elk declined and riverside vegetation regenerated. However, the lecturer cautions that drought, hunting and bears also reduced elk, while plant recovery has been patchier than claimed. Ecosystems rarely respond to a single cause, so returning one species cannot guarantee restoration."
+  },
+  {
+    "id": "sst-005",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What I want to look at now is how the first number we see shapes every judgement that follows. Psychologists call this anchoring. In one well-known type of experiment, participants are shown a random number, sometimes generated by spinning a wheel, and then asked to estimate something entirely unrelated, such as the price of a bottle of wine. People who saw a high number consistently give higher estimates, even though they know the number is meaningless. Now, retailers and negotiators have understood this intuitively for a long time. Think about the crossed-out original price on a sale tag. Whether or not anyone ever paid that price, it serves as an anchor that makes the discounted figure seem like a bargain. Or consider salary negotiations, where whoever names a figure first tends to pull the final agreement towards it. So should you always open with an ambitious number? Not necessarily. An anchor that's absurdly extreme can backfire and damage trust. But the broader point is that our sense of value is far less stable than economic theory traditionally assumes. It's constructed on the spot, from whatever reference points happen to be available."
+    },
+    "contentPoints": [
+      {
+        "point": "Anchoring: a random first number skews later estimates",
+        "keywords": [
+          "anchoring",
+          "random",
+          "estimates"
+        ]
+      },
+      {
+        "point": "Retailers use crossed-out original prices to make discounts look like bargains",
+        "keywords": [
+          "original price",
+          "discounts"
+        ]
+      },
+      {
+        "point": "In negotiations the first figure named pulls the agreement towards it",
+        "keywords": [
+          "negotiations",
+          "first figure"
+        ]
+      },
+      {
+        "point": "Extreme anchors can backfire; value is constructed, not stable",
+        "keywords": [
+          "backfire",
+          "value"
+        ]
+      }
+    ],
+    "modelAnswer": "Anchoring describes how an initial number, even a random one, skews subsequent estimates, as experiments in which participants price wine after seeing an arbitrary figure demonstrate. Retailers exploit this with crossed-out original prices that make discounts look like bargains, and in negotiations the first figure named pulls the final agreement towards it. Although extreme anchors can backfire, the effect shows that value is constructed on the spot rather than stable."
+  },
+  {
+    "id": "sst-006",
+    "type": "summarize-spoken-text",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "I'd like to complicate the conventional account of the printing press. We're often told that movable type, introduced in Europe in the mid fifteenth century, democratised knowledge almost overnight. In fact, its earliest consequences were rather more paradoxical. For the first few decades, printers overwhelmingly produced Latin texts, religious works and classical authors, precisely the material that had previously circulated in manuscript among a learned elite. Print, in other words, initially reinforced existing hierarchies rather than dismantling them. The more profound transformation was slower and largely unintended. Because printers needed to sell large runs to recoup their considerable investment, they gradually turned to vernacular languages, which commanded far larger markets. And in doing so, they were obliged to choose among competing regional dialects and spellings. Whichever variety a major printing centre adopted tended to become a de facto standard, disseminated across entire territories. Over the following centuries, this commercial pressure contributed substantially to the consolidation of national languages and, arguably, to the emergence of national identities themselves. So the press's revolutionary effect lay less in what it immediately disseminated than in the economic logic it imposed, a logic that reshaped language and community in ways no printer ever intended."
+    },
+    "contentPoints": [
+      {
+        "point": "Early printing mainly produced Latin texts for an elite",
+        "keywords": [
+          "Latin",
+          "elite"
+        ]
+      },
+      {
+        "point": "Commercial pressure pushed printers towards vernacular languages",
+        "keywords": [
+          "commercial",
+          "vernacular"
+        ]
+      },
+      {
+        "point": "Choosing between dialects created standard forms",
+        "keywords": [
+          "dialects",
+          "standards"
+        ]
+      },
+      {
+        "point": "This unintentionally consolidated national languages and identities",
+        "keywords": [
+          "national languages",
+          "identities",
+          "unintended"
+        ]
+      }
+    ],
+    "modelAnswer": "Contrary to the view that printing instantly democratised knowledge, early presses mainly produced Latin and religious texts for a learned elite, reinforcing existing hierarchies. The deeper impact was commercial and unintended: to reach larger markets, printers turned to vernacular languages and had to choose between regional dialects, whose printed forms became de facto standards. Over centuries, this consolidated national languages and arguably helped forge national identities."
+  },
+  {
+    "id": "sst-007",
+    "type": "summarize-spoken-text",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "OK, so today I want to give you some practical advice about studying, based on what research tells us about memory. Most students prepare for exams by reading their notes again and again, usually the night before. It feels productive, because the material looks more and more familiar. Unfortunately, familiarity isn't the same as learning. When researchers compare different study methods, rereading comes out as one of the least effective. So what works better? Two things, mainly. The first is spacing. If you spread your study sessions over several days or weeks, rather than cramming them into one long session, you'll remember much more in the long run. A little forgetting between sessions actually helps, because your brain has to work harder to bring the information back. The second is testing yourself. Instead of rereading a chapter, close the book and try to write down or explain what you remember. Then check what you missed. This kind of practice testing feels harder and less pleasant, and that's exactly why it works. So my advice is simple: start early, study a little at a time, and test yourself regularly rather than just reading."
+    },
+    "contentPoints": [
+      {
+        "point": "Rereading notes feels familiar but is among the least effective methods",
+        "keywords": [
+          "reread",
+          "familiarity",
+          "least effective"
+        ]
+      },
+      {
+        "point": "Spacing study sessions over days or weeks improves memory",
+        "keywords": [
+          "spacing",
+          "sessions"
+        ]
+      },
+      {
+        "point": "Testing yourself by writing or explaining works better than rereading",
+        "keywords": [
+          "testing",
+          "explaining"
+        ]
+      },
+      {
+        "point": "These methods feel harder, which is why they work",
+        "keywords": [
+          "harder"
+        ]
+      }
+    ],
+    "modelAnswer": "Many students reread their notes before exams, but this mainly builds a sense of familiarity and is among the least effective study methods. Memory research favours spacing sessions over days or weeks, since slight forgetting forces the brain to work harder at recall, and testing oneself by writing or explaining material before checking for gaps. These approaches feel harder, which is precisely why they produce more lasting learning."
+  },
+  {
+    "id": "sst-008",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Why do we still use technologies that nobody would design today? Economists have a term for this: path dependence. The idea is that early choices, sometimes made for quite arbitrary reasons, can lock an entire society into a particular technology long after better alternatives appear. The keyboard layout most of us type on is the usual illustration. It was devised for mechanical typewriters in the nineteenth century, and the popular story says it was arranged to stop the metal arms from jamming. Whether or not that's entirely true, the mechanical constraint vanished long ago, yet the layout remains. Why? Because millions of people had already learned it, training courses taught it, and manufacturers had no reason to sell keyboards nobody could use. Each new user made switching even less attractive for everyone else. Now, I should add that some economists dispute how inferior the old layout really is. Alternative designs haven't proved dramatically faster in careful tests. But that actually sharpens the point: lock-in doesn't require a terrible technology, just one that's good enough and widely adopted. You'll see the same pattern in railway gauges, electrical sockets and software formats."
+    },
+    "contentPoints": [
+      {
+        "point": "Path dependence: early choices lock societies into technologies",
+        "keywords": [
+          "path dependence",
+          "early choices"
+        ]
+      },
+      {
+        "point": "The keyboard layout outlived the typewriter constraint it was designed for",
+        "keywords": [
+          "keyboard",
+          "typewriters"
+        ]
+      },
+      {
+        "point": "Widespread learning made switching unattractive",
+        "keywords": [
+          "learned",
+          "switching"
+        ]
+      },
+      {
+        "point": "Lock-in only needs a technology that is good enough and widely adopted",
+        "keywords": [
+          "good enough",
+          "adopted"
+        ]
+      }
+    ],
+    "modelAnswer": "Path dependence explains how early choices, sometimes arbitrary, lock societies into technologies long after alternatives emerge. The standard keyboard layout, designed for mechanical typewriters, outlived that constraint because millions had learned it and each new user made switching less attractive. Since rival layouts have not proved clearly faster, the case shows that lock-in requires only a technology that is good enough and widely adopted."
+  },
+  {
+    "id": "sst-009",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "When photography appeared in the early nineteenth century, many painters assumed their profession was finished. One famous remark of the period declared that painting was dead. And in one sense the fear was justified. Portrait miniatures, which had provided a steady income for many modest artists, were rapidly replaced by cheap photographic portraits. Why pay for weeks of sittings when a camera could do the job in minutes? But the longer-term effect was quite the opposite of extinction. Freed from the obligation to record appearances accurately, painters began to ask what painting could do that the camera couldn't. Some focused on colour and the fleeting effects of light, which early black-and-white photographs captured poorly. Others distorted perspective or flattened space, deliberately rejecting the photographic way of seeing. Interestingly, many of these same painters also used photographs as tools, studying frozen movement, like a galloping horse, that the human eye had never clearly seen. So rather than replacing painting, photography pushed it to redefine its purpose, and that redefinition fed directly into the experiments we now call modern art."
+    },
+    "contentPoints": [
+      {
+        "point": "Photography quickly replaced portrait miniatures, threatening painters",
+        "keywords": [
+          "portrait miniatures",
+          "photography"
+        ]
+      },
+      {
+        "point": "Freed from accuracy, painters explored colour, light and perspective",
+        "keywords": [
+          "colour",
+          "light",
+          "perspective"
+        ]
+      },
+      {
+        "point": "Painters also used photographs as tools for studying movement",
+        "keywords": [
+          "tools",
+          "movement"
+        ]
+      },
+      {
+        "point": "Painting redefined its purpose, leading to modern art",
+        "keywords": [
+          "redefine",
+          "modern art"
+        ]
+      }
+    ],
+    "modelAnswer": "Photography initially threatened painters, quickly displacing the portrait miniatures that had supported many modest artists. In the longer term, however, release from the need to record appearances accurately led painters to explore colour, light and distorted perspective, areas where early cameras were weak, while they also used photographs as tools for studying movement. Photography thus forced painting to redefine its purpose, a shift that fed directly into modern art."
+  },
+  {
+    "id": "sst-010",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "I want to introduce you to one of the most counterintuitive findings in sociology. Ask people how they found their current job, and you might expect them to credit their closest friends and family, the people most motivated to help them. Yet a classic study of professional workers in the nineteen seventies found something quite different. Many respondents had heard about their job through acquaintances, people they saw only occasionally, such as former colleagues or friends of friends. The explanation is rather elegant. Your close friends tend to know each other and move in the same circles as you, so the information they have largely overlaps with what you already know. Acquaintances, by contrast, connect you to different social worlds, and that's where genuinely new information comes from. Hence the paradoxical phrase 'the strength of weak ties'. More recent research using large online networks has broadly supported the idea, though with a twist: it's ties of moderate strength, not the very weakest, that seem most useful. The practical implication is clear enough. If you're looking for opportunities, maintaining a broad network of loose connections may matter as much as cultivating deep friendships."
+    },
+    "contentPoints": [
+      {
+        "point": "Many people found jobs through acquaintances rather than close friends",
+        "keywords": [
+          "jobs",
+          "acquaintances"
+        ]
+      },
+      {
+        "point": "Close friends' information overlaps with your own",
+        "keywords": [
+          "close friends",
+          "overlaps"
+        ]
+      },
+      {
+        "point": "Acquaintances bring new information: the strength of weak ties",
+        "keywords": [
+          "new information",
+          "weak ties"
+        ]
+      },
+      {
+        "point": "Moderate ties are most useful, so keep a broad network",
+        "keywords": [
+          "moderately",
+          "networks"
+        ]
+      }
+    ],
+    "modelAnswer": "A classic sociological study found that many professionals obtained jobs through acquaintances rather than close friends. Because close friends share the same circles, their information overlaps with one's own, whereas acquaintances link to different social worlds and so supply new information, the so-called strength of weak ties. Later online research confirms this, though moderately strong ties appear most useful, suggesting that job seekers should maintain broad networks of loose connections."
+  },
+  {
+    "id": "sst-011",
+    "type": "summarize-spoken-text",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Let's move on to cities and temperature. If you've ever walked from a park into a busy city centre on a summer afternoon, you'll have felt the difference. Cities are often several degrees warmer than the countryside around them, and scientists call this the urban heat island effect. There are a few reasons for it. First, materials like concrete, asphalt and brick absorb heat during the day and release it slowly at night, so city streets stay warm long after sunset. Second, cities have fewer trees and less soil, which means less water evaporating to cool the air. And third, cars, air conditioners and factories all produce heat of their own. Now, this isn't just a matter of comfort. During heatwaves, hotter nights can be dangerous, especially for elderly people and those living in poorly ventilated housing. So what can cities do? Planting trees along streets is one of the simplest solutions, because trees provide shade and cool the air. Some cities are also painting roofs white or light colours to reflect sunlight, and others are encouraging green roofs covered in plants. None of these is expensive, and together they can make a noticeable difference."
+    },
+    "contentPoints": [
+      {
+        "point": "Cities are warmer than the countryside: the urban heat island effect",
+        "keywords": [
+          "heat island",
+          "warmer"
+        ]
+      },
+      {
+        "point": "Causes: concrete stores heat, few trees, extra heat from cars and machines",
+        "keywords": [
+          "concrete",
+          "trees"
+        ]
+      },
+      {
+        "point": "Hot nights in heatwaves endanger elderly people",
+        "keywords": [
+          "heatwaves",
+          "elderly"
+        ]
+      },
+      {
+        "point": "Solutions: street trees and reflective or green roofs",
+        "keywords": [
+          "roofs",
+          "planting"
+        ]
+      }
+    ],
+    "modelAnswer": "Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. It arises because concrete and asphalt store heat and release it at night, trees and soil are scarce, and vehicles and air conditioners generate extra heat. Since hot nights during heatwaves endanger elderly people, cities are planting street trees and installing reflective or green roofs, which are inexpensive yet effective."
+  },
+  {
+    "id": "sst-012",
+    "type": "summarize-spoken-text",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "I'd like to address a structural problem in how scientific knowledge accumulates, one that has nothing to do with fraud or incompetence. It concerns what happens to experiments that find no effect. Journals, understandably, prefer findings that are novel and positive; a study demonstrating that a drug has no measurable benefit is simply less publishable than one claiming a breakthrough. Researchers, aware of this, frequently leave null results in a drawer rather than investing months in writing them up. Individually, each decision seems innocuous. Collectively, however, they distort the published record. If twenty laboratories test the same ineffective treatment and one obtains a positive result purely by chance, that solitary success may be the only study anyone ever reads. The literature then systematically overstates how well things work. Meta-analyses, which pool published studies, inherit and even amplify the bias. Several remedies have been proposed. The most promising is preregistration, whereby researchers publicly declare their hypotheses and methods before collecting data, and some journals now commit to publishing such studies regardless of outcome. It's an unglamorous reform, but it addresses the problem at its root: an incentive structure that rewards striking results over rigour."
+    },
+    "contentPoints": [
+      {
+        "point": "Journals favour positive findings, so null results go unpublished",
+        "keywords": [
+          "null results",
+          "journals"
+        ]
+      },
+      {
+        "point": "Chance positive results dominate, so the literature overstates effects",
+        "keywords": [
+          "chance",
+          "overstates"
+        ]
+      },
+      {
+        "point": "Meta-analyses inherit and amplify the bias",
+        "keywords": [
+          "meta-analyses",
+          "bias"
+        ]
+      },
+      {
+        "point": "Preregistration, with publication regardless of outcome, is the remedy",
+        "keywords": [
+          "preregistration",
+          "regardless of outcome"
+        ]
+      }
+    ],
+    "modelAnswer": "Because journals favour positive findings, researchers often leave null results unpublished, and these individually harmless decisions collectively distort the record. If one of many laboratories testing an ineffective treatment obtains a positive result by chance, that may be the only published study, so the literature overstates effectiveness and meta-analyses amplify the bias. Preregistration, with journals committing to publish regardless of outcome, tackles the incentive to reward results over rigour."
+  },
+  {
+    "id": "sst-013",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "There's a common assumption that if you exercise regularly, you've done everything necessary for your health. I want to challenge that today, because evidence increasingly suggests that the time we spend sitting is a separate risk factor, not simply the opposite of being active. Consider an office worker who goes for a run every morning but then sits at a desk for nine hours, commutes by car and spends the evening on the sofa. By official guidelines, that person counts as physically active. Yet large observational studies have found that long periods of uninterrupted sitting are associated with higher rates of type two diabetes and heart disease, even among people who meet exercise recommendations. Why might that be? One explanation is that when the large muscles in the legs are inactive for hours, the body becomes less efficient at processing sugar and fats from the blood. Now, the encouraging news is that the solution needn't be dramatic. Experiments suggest that simply standing up and walking for a couple of minutes every half hour can improve blood sugar control. So the message isn't to abandon exercise. It's that regular movement throughout the day matters too."
+    },
+    "contentPoints": [
+      {
+        "point": "Prolonged sitting is a risk separate from lack of exercise",
+        "keywords": [
+          "sitting",
+          "separate risk",
+          "exercise"
+        ]
+      },
+      {
+        "point": "Long sitting is linked to diabetes and heart disease even in active people",
+        "keywords": [
+          "diabetes",
+          "heart disease"
+        ]
+      },
+      {
+        "point": "Inactive leg muscles process blood sugar and fats less efficiently",
+        "keywords": [
+          "muscles",
+          "sugar"
+        ]
+      },
+      {
+        "point": "Short walking breaks every half hour help",
+        "keywords": [
+          "walking",
+          "breaks"
+        ]
+      }
+    ],
+    "modelAnswer": "Regular exercise does not cancel out the harm of prolonged sitting, which appears to be a separate risk factor. Even people meeting activity guidelines show higher rates of diabetes and heart disease if they sit for long periods, possibly because idle leg muscles process blood sugar and fats less efficiently. Brief walking breaks every half hour improve blood sugar control, so frequent movement throughout the day matters alongside exercise."
+  },
+  {
+    "id": "sst-014",
+    "type": "summarize-spoken-text",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "For much of the twentieth century, economists approached shared natural resources, such as fisheries, forests and grazing land, through a rather bleak model. The reasoning went like this: when a resource belongs to everyone, each individual has an incentive to exploit it as intensively as possible, since the benefits accrue privately while the costs of depletion are dispersed among all users. The inevitable outcome, it was argued, is overuse and eventual collapse, the so-called tragedy of the commons. And the policy prescriptions followed logically: either privatise the resource or place it under centralised state control. What subsequent fieldwork revealed, however, was that this pessimism was considerably overstated. Researchers documented numerous communities, from alpine villages to coastal fishing settlements, that had sustained common resources for generations, sometimes for centuries, without either privatisation or state management. These communities had devised their own institutions: clearly defined boundaries, rules adapted to local conditions, mutual monitoring and graduated sanctions for those who broke the rules. The broader lesson isn't that collective management always succeeds, but that the tragedy is a possibility rather than a certainty, and that ordinary people are frequently more capable of self-governance than abstract models assume."
+    },
+    "contentPoints": [
+      {
+        "point": "The tragedy of the commons model predicted overuse of shared resources",
+        "keywords": [
+          "tragedy of the commons",
+          "overused"
+        ]
+      },
+      {
+        "point": "The proposed remedies were privatisation or state control",
+        "keywords": [
+          "privatisation",
+          "state control"
+        ]
+      },
+      {
+        "point": "Fieldwork found communities sustaining resources for centuries with their own rules, monitoring and sanctions",
+        "keywords": [
+          "communities",
+          "centuries",
+          "monitoring",
+          "sanctions"
+        ]
+      },
+      {
+        "point": "Collapse is possible, not certain; self-governance often works",
+        "keywords": [
+          "self-governance",
+          "possibility"
+        ]
+      }
+    ],
+    "modelAnswer": "The tragedy of the commons model held that shared resources such as fisheries and pastures would be overused, leaving privatisation or state control as the remedies. Fieldwork, however, revealed communities that had sustained such resources for centuries through their own institutions, including clear boundaries, local rules, mutual monitoring and graduated sanctions. Collapse is therefore a possibility rather than a certainty, and self-governance is often more feasible than theory assumes."
+  },
+  {
+    "id": "sst-015",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "When we think about the Black Death, which swept across Europe in the mid fourteenth century, we naturally focus on the catastrophe itself. It's estimated that somewhere between a third and a half of Europe's population died within just a few years. But historians have long been interested in what happened afterwards, because the consequences for those who survived were surprisingly significant. The key factor was labour. With so many workers dead, there simply weren't enough people to farm the land, and landowners had to compete for the peasants who remained. In much of western Europe, wages rose sharply, and many peasants were able to demand better conditions or move to wherever the pay was highest. Rulers tried to resist this. In England, for example, laws were passed to freeze wages at their pre-plague levels. These laws were widely ignored, and resentment over them contributed to major revolts later in the century. Over the long term, the old system in which peasants were tied to the land gradually weakened. So, grim as it sounds, some historians argue that the plague, by making labour scarce, improved living standards for ordinary people for several generations."
+    },
+    "contentPoints": [
+      {
+        "point": "The Black Death killed a third to a half of Europe's population",
+        "keywords": [
+          "third",
+          "half"
+        ]
+      },
+      {
+        "point": "The labour shortage pushed wages up",
+        "keywords": [
+          "labour shortage",
+          "wages"
+        ]
+      },
+      {
+        "point": "Laws to freeze wages were ignored and fed revolts",
+        "keywords": [
+          "laws",
+          "revolts"
+        ]
+      },
+      {
+        "point": "Ties to the land weakened and living standards improved",
+        "keywords": [
+          "land",
+          "living standards"
+        ]
+      }
+    ],
+    "modelAnswer": "The Black Death killed between a third and a half of Europe's population in the fourteenth century, creating a severe labour shortage. Surviving peasants could therefore demand higher wages and better conditions, and although rulers, notably in England, passed laws to freeze wages, these were widely ignored and fuelled later revolts. Consequently, the system binding peasants to the land weakened, and ordinary people's living standards improved for generations."
+  },
+  {
+    "id": "sst-016",
+    "type": "summarize-spoken-text",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Today I'd like to talk about a strange fact of modern life: many people living in large, crowded cities say they feel lonely. You'd think that being surrounded by millions of others would make it easy to meet people, but it doesn't work that way. Being near people isn't the same as being connected to them. One idea that helps explain this is the 'third place'. Your first place is your home, and your second place is where you work or study. A third place is somewhere else where you spend time regularly, like a café, a library, a park or a community centre. What makes these places special is that you see the same faces again and again, without having to make plans. Over time, those small, repeated meetings can turn into real friendships. The problem is that in many cities, these places are disappearing. Rents are rising, local shops are closing, and more of our free time is spent at home in front of screens. So if we want to reduce loneliness, one practical step is to protect and create spaces where people can meet casually and regularly."
+    },
+    "contentPoints": [
+      {
+        "point": "Many people in crowded cities feel lonely",
+        "keywords": [
+          "lonely",
+          "city"
+        ]
+      },
+      {
+        "point": "Third places such as cafés and libraries sit between home and work",
+        "keywords": [
+          "third place",
+          "café"
+        ]
+      },
+      {
+        "point": "Repeated casual encounters there turn into friendships",
+        "keywords": [
+          "encounters",
+          "friendships"
+        ]
+      },
+      {
+        "point": "These places are disappearing and should be protected",
+        "keywords": [
+          "disappear",
+          "protecting"
+        ]
+      }
+    ],
+    "modelAnswer": "Despite being surrounded by others, many city dwellers feel lonely, since physical proximity does not guarantee connection. The concept of a third place, such as a café, library or park, explains how regular, unplanned encounters with familiar faces gradually build friendships. Because rising rents, closing shops and screen-based leisure are causing these spaces to disappear, protecting and creating them is a practical way to reduce loneliness."
+  },
+  {
+    "id": "sst-017",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In many parts of the world, children begin school in a language they don't speak at home. Often it's a former colonial language or a national language, chosen because it's seen as the route to higher education and better jobs. The reasoning seems sensible enough, but research on early literacy suggests it may be counterproductive. Here's the problem. Learning to read involves two difficult tasks at once: working out how written symbols represent sounds, and understanding what the words actually mean. A child taught in their home language only has to manage the first task, because the meaning is already familiar. A child taught in an unfamiliar language faces both simultaneously, and many fall behind in the very first years, sometimes never catching up. What's more, there's good evidence that reading skills transfer between languages. Children who first become confident readers in their mother tongue tend to learn a second language more effectively later, not less. So the most successful programmes often begin in the home language and introduce the national or international language gradually. The main obstacles are practical rather than educational: training teachers and producing textbooks in dozens of local languages is expensive."
+    },
+    "contentPoints": [
+      {
+        "point": "Many children start school in an unfamiliar language rather than their home language",
+        "keywords": [
+          "home language",
+          "unfamiliar"
+        ]
+      },
+      {
+        "point": "They must decode sounds and grasp meaning at once, so many fall behind",
+        "keywords": [
+          "meaning",
+          "fall behind"
+        ]
+      },
+      {
+        "point": "Reading skills transfer and help second-language learning later",
+        "keywords": [
+          "transfer",
+          "second language"
+        ]
+      },
+      {
+        "point": "Obstacles are the cost of teachers and textbooks",
+        "keywords": [
+          "teachers",
+          "textbooks"
+        ]
+      }
+    ],
+    "modelAnswer": "Many children start school in a language not spoken at home, a policy that literacy research suggests is counterproductive. Learners in an unfamiliar language must decode written sounds and grasp meaning simultaneously, so many fall behind, whereas reading skills developed in the mother tongue transfer and support second language learning later. Successful programmes therefore begin in the home language, although training teachers and producing textbooks in local languages is costly."
+  },
+  {
+    "id": "sst-018",
+    "type": "summarize-spoken-text",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "There's a paradox at the heart of automation that engineers have recognised for decades, though it's rarely acknowledged in public discussion. The more reliable an automated system becomes, the less practice its human operators get, and yet the more critical their intervention is when something finally goes wrong. Consider the highly automated cockpit of a modern airliner, or the control room of a chemical plant. For the overwhelming majority of the time, the system performs flawlessly and the human role is reduced to monitoring. But people are notoriously poor at sustained vigilance over processes that rarely fail; attention drifts, and complacency sets in. Then, when an unusual fault occurs, precisely the kind of situation the designers couldn't anticipate, the system hands control back to an operator who may be disoriented, out of practice and given only seconds to understand what's happening. In other words, automation doesn't eliminate human error; it relocates it, concentrating human responsibility in the rarest and most demanding moments. Some designers have responded by deliberately keeping operators involved, requiring periodic manual control or simulator training, so that skills don't atrophy. The broader point is that automation should be designed around human capabilities, not merely to replace them."
+    },
+    "contentPoints": [
+      {
+        "point": "Reliable automation gives operators less practice yet makes their intervention more critical",
+        "keywords": [
+          "reliable",
+          "practice"
+        ]
+      },
+      {
+        "point": "Humans monitor rarely failing systems poorly and become complacent",
+        "keywords": [
+          "monitor",
+          "complacent"
+        ]
+      },
+      {
+        "point": "Unexpected faults hand control to unprepared operators; error is relocated",
+        "keywords": [
+          "fault",
+          "control"
+        ]
+      },
+      {
+        "point": "Remedy: periodic manual control and simulator training",
+        "keywords": [
+          "manual control",
+          "training"
+        ]
+      }
+    ],
+    "modelAnswer": "Automation creates a paradox: the more reliable a system becomes, the less practice operators receive, yet their intervention matters most when it fails. Because humans monitor rarely failing processes poorly and grow complacent, an unexpected fault may return control to someone disoriented and out of practice. Automation therefore relocates rather than removes human error, which is why some designers require periodic manual control and simulator training."
+  },
+  {
+    "id": "sst-019",
+    "type": "summarize-spoken-text",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "It's widely assumed that creativity flourishes in the absence of rules, that the artist needs, above all, unlimited freedom. I'd like to propose the opposite: that constraints are frequently the very condition of creative achievement. Consider the sonnet. Its fourteen lines and demanding rhyme scheme might appear to be an arbitrary straitjacket, yet poets have returned to it for centuries precisely because the form compels unexpected choices. When the obvious word doesn't rhyme, you're forced to discover a less predictable one, and that discovery often proves more interesting than anything you'd have written unprompted. Jazz improvisation offers a comparable case. Far from playing whatever they please, improvising musicians work within a predetermined sequence of chords, and their inventiveness is measured against that framework. There's also an experimental literary tradition in which writers impose deliberately perverse restrictions on themselves, such as composing an entire novel without using a particular letter. Psychologically, the explanation seems to be that unlimited options are paralysing; a constraint narrows the field and prompts the mind to abandon habitual solutions. None of this implies that every restriction is productive, of course. But it does suggest that the romantic image of the unfettered genius obscures how much creative work depends on carefully chosen limits."
+    },
+    "contentPoints": [
+      {
+        "point": "Creativity depends on constraints rather than unlimited freedom",
+        "keywords": [
+          "constraints",
+          "freedom"
+        ]
+      },
+      {
+        "point": "The sonnet's rhyme scheme forces unexpected choices",
+        "keywords": [
+          "sonnet",
+          "rhyme"
+        ]
+      },
+      {
+        "point": "Jazz musicians improvise within a set chord sequence",
+        "keywords": [
+          "jazz",
+          "chord"
+        ]
+      },
+      {
+        "point": "Unlimited options paralyse; limits push the mind past habitual solutions",
+        "keywords": [
+          "options",
+          "habitual"
+        ]
+      }
+    ],
+    "modelAnswer": "Rather than requiring unlimited freedom, creativity frequently depends on constraints. The strict rhyme scheme of the sonnet forces poets towards unexpected word choices, jazz musicians improvise within a fixed chord sequence, and some writers have composed novels without a particular letter. Psychologically, endless options are paralysing, whereas a limit narrows the field and pushes the mind beyond habitual solutions, so the romantic notion of the unfettered genius is misleading."
+  },
+  {
+    "id": "sst-020",
+    "type": "summarize-spoken-text",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Linguists estimate that there are roughly seven thousand languages spoken in the world today, and that a large proportion of them, perhaps as many as half, could disappear by the end of this century. Now, languages have always come and gone, so why should this concern us? I'd suggest there are two main reasons. The first is that each language encodes knowledge that may not exist anywhere else. Indigenous languages, for instance, often contain detailed vocabulary for local plants, animals and seasonal patterns, built up over many generations of close observation. When the last fluent speakers die, much of that knowledge goes with them. The second reason is more personal. For many communities, language is bound up with identity, and losing it is experienced as a profound cultural loss. So how do languages actually die? Usually it's not a sudden event. Parents decide that a dominant language offers their children better opportunities, and they stop passing on their own. Within two or three generations, the language survives only among the elderly. The encouraging news is that revival is possible. Where communities run immersion schools and use the language in daily life, younger speakers have begun to return."
+    },
+    "contentPoints": [
+      {
+        "point": "Perhaps half of the world's languages could disappear this century",
+        "keywords": [
+          "languages",
+          "disappear"
+        ]
+      },
+      {
+        "point": "Each language encodes unique knowledge, such as about local plants",
+        "keywords": [
+          "knowledge",
+          "plants"
+        ]
+      },
+      {
+        "point": "Language is bound up with community identity",
+        "keywords": [
+          "identity"
+        ]
+      },
+      {
+        "point": "Parents switch to a dominant language and stop passing theirs on",
+        "keywords": [
+          "parents",
+          "dominant language"
+        ]
+      },
+      {
+        "point": "Revival is possible through immersion schools",
+        "keywords": [
+          "revival",
+          "immersion"
+        ]
+      }
+    ],
+    "modelAnswer": "Perhaps half of the world's roughly seven thousand languages could disappear this century, which matters because each encodes unique knowledge, such as indigenous vocabulary for local plants and seasons, and is closely tied to community identity. Languages usually die gradually, when parents adopt a dominant language for their children's prospects and stop passing on their own. Nevertheless, revival is possible where communities establish immersion schools and use the language daily."
+  }
+]
