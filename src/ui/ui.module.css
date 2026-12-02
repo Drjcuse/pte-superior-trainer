@@ -55,6 +55,7 @@
 
 .examFooter {
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-end;
   align-items: center;
   gap: 0.75rem;
@@ -337,4 +338,20 @@
   border: 1px solid var(--focus);
   border-radius: 4px;
   font-size: 0.85rem;
+}
+
+/* "Report this item" opens on its own row of the footer. */
+.report {
+  order: 1;
+  flex-basis: 100%;
+  display: grid;
+  gap: 0.35rem;
+  max-width: 32rem;
+  margin-left: auto;
+}
+
+.report > div {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
 }

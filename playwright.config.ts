@@ -8,7 +8,12 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? 'github' : 'list',
-  use: { baseURL, serviceWorkers: 'allow' },
+  // Drills serve items in id order in tests (unseen items are shuffled in normal use).
+  use: {
+    baseURL,
+    serviceWorkers: 'allow',
+    storageState: { cookies: [], origins: [{ origin: new URL(baseURL).origin, localStorage: [{ name: 'pte-superior-trainer.test', value: 'id-order' }] }] },
+  },
   projects: [
     {
       name: 'chromium',

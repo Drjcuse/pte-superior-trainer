@@ -7,6 +7,8 @@ import { expect, test } from '@playwright/test';
  */
 test('Describe Image visuals have no overlapping or clipped labels @microphone', async ({ page }) => {
   test.setTimeout(120_000);
+  // Every chart in the bank, including those reserved for mocks.
+  await page.addInitScript(() => localStorage.setItem('pte-superior-trainer.test', 'id-order,all-items'));
   await page.goto('./#/drill/describe-image');
   const counter = page.getByText(/Drill · item \d+ of \d+/);
   const total = Number((await counter.textContent())?.match(/of (\d+)/)?.[1]);

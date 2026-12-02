@@ -17,6 +17,7 @@
     "preview": "vite preview",
     "e2e": "playwright test",
     "e2e:whisper": "WHISPER=1 playwright test --project=whisper",
+    "content:reserve-mocks": "node scripts/reserve-mocks.ts",
     "content:report": "node scripts/content-report.ts"
   },
   "dependencies": {

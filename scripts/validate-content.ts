@@ -1,6 +1,7 @@
 // Validates content/<itemType>/*.json against the Zod schemas. Runs before every build.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import type { MockPlan } from '../src/content/pools.ts';
 import { validateContent, type ContentFile } from '../src/content/validate.ts';
 
 const root = join(import.meta.dirname, '..', 'content');
@@ -22,7 +23,10 @@ if (existsSync(root)) {
   }
 }
 
-const { errors, counts } = validateContent(files);
+const planPath = join(root, 'mocks.json');
+if (!existsSync(planPath)) unreadable.push('content/mocks.json is missing (pnpm content:reserve-mocks)');
+const plan = existsSync(planPath) ? (JSON.parse(readFileSync(planPath, 'utf8')) as MockPlan) : undefined;
+const { errors, counts } = validateContent(files, plan);
 const all = [...unreadable, ...errors];
 
 console.table(counts);

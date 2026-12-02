@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { findDuplicates } from './duplicates.ts';
+import { checkMockPlan, type MockPlan } from './pools.ts';
 import { CONTENT_TYPE_IDS, contentSchemas, isContentTypeId, type ContentItem, type ContentTypeId } from './schemas.ts';
 
 /** One parsed file from content/<itemType>/<name>.json. */
@@ -14,13 +15,15 @@ export interface ContentFile {
 export interface ValidationResult {
   errors: string[];
   counts: Record<ContentTypeId, number>;
+  items: ContentItem[];
 }
 
 /**
  * Validates every content file against its item type's schema, checks ids are unique,
- * and rejects near-duplicates across the whole bank (see duplicates.ts for the rules).
+ * rejects near-duplicates across the whole bank (see duplicates.ts for the rules) and,
+ * given the mock plan, checks it (see pools.ts).
  */
-export function validateContent(files: ContentFile[]): ValidationResult {
+export function validateContent(files: ContentFile[], mockPlan?: MockPlan): ValidationResult {
   const errors: string[] = [];
   const counts = Object.fromEntries(CONTENT_TYPE_IDS.map((id) => [id, 0])) as Record<ContentTypeId, number>;
   const firstSeenIn = new Map<string, string>();
@@ -55,5 +58,6 @@ export function validateContent(files: ContentFile[]): ValidationResult {
   for (const pair of findDuplicates(valid)) {
     errors.push(`near-duplicate: ${pair.a} and ${pair.b} ${pair.reason}`);
   }
-  return { errors, counts };
+  if (mockPlan) errors.push(...checkMockPlan(mockPlan, valid));
+  return { errors, counts, items: valid };
 }

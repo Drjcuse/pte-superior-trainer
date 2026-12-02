@@ -1,3 +1,5 @@
+import mocks from '../../content/mocks.json';
+import { drillPool, type MockPlan } from './pools.ts';
 import type { ContentItem, ContentTypeId } from './schemas.ts';
 
 // Every content file is validated against its schema before the build
@@ -16,4 +18,9 @@ export async function loadItems<T extends ContentTypeId>(type: T): Promise<Conte
   const loaders = Object.entries(files).filter(([path]) => typeOf(path) === type);
   const batches = await Promise.all(loaders.map(([, load]) => load()));
   return (batches.flat() as ContentItem<T>[]).toSorted((a, b) => a.id.localeCompare(b.id));
+}
+
+/** The items a drill (or targeted drill) may use: the type's items minus those reserved for mocks. */
+export async function loadDrillItems<T extends ContentTypeId>(type: T): Promise<ContentItem<T>[]> {
+  return drillPool(await loadItems(type), mocks as MockPlan);
 }

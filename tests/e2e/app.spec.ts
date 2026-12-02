@@ -117,3 +117,37 @@ test('other devices do not see the iOS audio note', async ({ page }) => {
   await expect(page.getByRole('button', { name: 'Check answer' })).toBeVisible();
   await expect(page.getByText(NOTE)).toHaveCount(0);
 });
+
+test('a drill serves unseen items first; an item can be reported, and the report is in the export', async ({ page }) => {
+  await page.goto('./#/drill/mc-multiple-reading');
+  const counter = page.getByText(/Drill · item \d+ of \d+/);
+  // 40 in the bank, 15 reserved for the five mocks.
+  await expect(counter).toHaveText('Drill · item 1 of 25');
+  await page.getByLabel('Prescribing antibiotics for illnesses caused by viruses').check();
+  await page.getByRole('button', { name: 'Check answer' }).click();
+  await expect(page.getByText('Attempt saved.')).toBeVisible();
+
+  // Tried now, so it moves behind every unseen item.
+  await page.reload();
+  await expect(counter).toHaveText('Drill · item 1 of 25');
+  await expect(page.getByLabel('Prescribing antibiotics for illnesses caused by viruses')).toHaveCount(0);
+
+  await page.getByRole('button', { name: 'Report this item' }).click();
+  const form = page.getByRole('form', { name: /Report mcm-r-\d+/ });
+  const reported = (await form.getAttribute('aria-label'))!.replace('Report ', '');
+  await form.getByLabel(/What is wrong/).selectOption('More than one right answer');
+  await form.getByLabel('Note (optional)').fill('Options B and D both fit the second paragraph.');
+  await form.getByRole('button', { name: 'Save report' }).click();
+  await expect(page.getByText('Report saved.')).toBeVisible();
+
+  await page.goto('./#/history');
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Export data (JSON)' }).click();
+  const file = await (await download).path();
+  const data = JSON.parse(await (await import('node:fs/promises')).readFile(file, 'utf8'));
+  expect(data.app).toBe('pte-superior-trainer');
+  expect(data.attempts.map((a: { itemId: string }) => a.itemId)).toContain('mcm-r-001');
+  expect(data.reports).toEqual([
+    expect.objectContaining({ itemId: reported, type: 'mc-multiple-reading', reason: 'More than one right answer', note: 'Options B and D both fit the second paragraph.' }),
+  ]);
+});

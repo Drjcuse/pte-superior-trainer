@@ -3,18 +3,11 @@
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { spokenText } from '../src/content/markup.ts';
-import { CONTENT_TYPE_IDS, estimateSeconds, type ContentItem, type ContentTypeId } from '../src/content/schemas.ts';
+import { CONTENT_TYPE_IDS, estimateSeconds, type ContentItem } from '../src/content/schemas.ts';
 import { itemSpec } from '../src/spec/index.ts';
+import { DRILL_MINIMUM, MOCK_COUNT as MOCKS } from '../src/content/pools.ts';
 
-/** Drill-pool minimums from the build prompt. */
-const DRILL_MINIMUM: Record<ContentTypeId, number> = {
-  'read-aloud': 60, 'repeat-sentence': 150, 'describe-image': 50, 'retell-lecture': 25, 'answer-short-question': 80,
-  'summarize-group-discussion': 20, 'respond-to-situation': 30, 'summarize-written-text': 20, 'write-essay': 25,
-  'fib-dropdown': 50, 'mc-multiple-reading': 25, 'reorder-paragraphs': 30, 'fib-drag-drop': 45, 'mc-single-reading': 25,
-  'summarize-spoken-text': 15, 'mc-multiple-listening': 25, 'fib-listening': 25, 'highlight-correct-summary': 25,
-  'mc-single-listening': 25, 'select-missing-word': 20, 'highlight-incorrect-words': 30, 'write-from-dictation': 150,
-};
-const MOCKS = 5;
+
 
 const root = join(import.meta.dirname, '..', 'content');
 const rows = [];

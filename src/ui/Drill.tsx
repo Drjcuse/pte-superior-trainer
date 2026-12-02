@@ -1,12 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
-import { loadItems } from '../content/load.ts';
+import { loadDrillItems, loadItems } from '../content/load.ts';
+import { drillOrder, randomOrder } from '../engine/order.ts';
+import { testFlag } from '../lib/testFlags.ts';
 import { isContentTypeId, type ContentItem, type ContentTypeId } from '../content/schemas.ts';
 import { itemSpec } from '../spec/index.ts';
 import type { Outcome } from '../engine/score.ts';
-import { saveAttempt, updateAttempt, type Attempt } from '../storage/db.ts';
+import { attemptsOfType, saveAttempt, updateAttempt, type Attempt } from '../storage/db.ts';
 import { ObjectiveItem } from './items/ObjectiveItem.tsx';
 import { SpeakingItem } from './items/SpeakingItem.tsx';
 import { WritingItem } from './items/WritingItem.tsx';
+import { ReportItem } from './ReportItem.tsx';
 import styles from './ui.module.css';
 
 /** The per-trait scores of an outcome, keyed by trait. */
@@ -71,7 +74,10 @@ function ItemView({ item, onSaved }: { item: ContentItem; onSaved(): void }) {
   }
 }
 
-/** Drill mode: one item type, unlimited retries, feedback after every attempt. */
+/**
+ * Drill mode: one item type, unlimited retries, feedback after every attempt. Items reserved
+ * for mocks are left out; unseen items come first, then the weakest and longest-ago.
+ */
 export function Drill({ type }: { type: ContentTypeId }) {
   const spec = itemSpec(type);
   const [items, setItems] = useState<ContentItem[] | null>(null);
@@ -81,7 +87,10 @@ export function Drill({ type }: { type: ContentTypeId }) {
 
   useEffect(() => {
     let current = true;
-    void loadItems(type).then((loaded) => current && setItems(loaded));
+    const pool = testFlag('all-items') ? loadItems(type) : loadDrillItems(type);
+    void Promise.all([pool, attemptsOfType(type)]).then(([loaded, past]) => {
+      if (current) setItems(drillOrder(loaded, past, testFlag('id-order') ? (unseen) => [...unseen] : randomOrder));
+    });
     return () => {
       current = false;
     };
@@ -112,6 +121,7 @@ export function Drill({ type }: { type: ContentTypeId }) {
         <span role="status" className={styles.muted}>
           {saved ? 'Attempt saved.' : ''}
         </span>
+        <ReportItem key={item.id} item={item} />
         <button type="button" className={styles.secondary} onClick={() => go(index)}>
           Try again
         </button>
