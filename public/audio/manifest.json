@@ -1,0 +1,4377 @@
+{
+ "format": {
+  "codec": "mp3",
+  "bitrate": "48k",
+  "channels": 1,
+  "sampleRate": 22050
+ },
+ "voices": {
+  "uk-female": {
+   "model": "en/en_GB/cori/high/en_GB-cori-high",
+   "speaker": null,
+   "length_scale": 1.05,
+   "accent": "British (southern English)",
+   "licence": "Public domain (dataset: LibriVox recordings)",
+   "revision": "670c4b326e8dfbdbbe6c14a9c5f56d4bb93dcd05"
+  },
+  "uk-male": {
+   "model": "en/en_GB/vctk/medium/en_GB-vctk-medium",
+   "speaker": "p226",
+   "length_scale": 1.06,
+   "accent": "British (English, Surrey)",
+   "licence": "CC BY 4.0 (dataset: CSTR VCTK Corpus, University of Edinburgh)",
+   "revision": "670c4b326e8dfbdbbe6c14a9c5f56d4bb93dcd05"
+  },
+  "au-male": {
+   "model": "en/en_GB/vctk/medium/en_GB-vctk-medium",
+   "speaker": "p326",
+   "length_scale": 1.22,
+   "accent": "Australian (Sydney)",
+   "licence": "CC BY 4.0 (dataset: CSTR VCTK Corpus, University of Edinburgh)",
+   "revision": "670c4b326e8dfbdbbe6c14a9c5f56d4bb93dcd05"
+  },
+  "us-female": {
+   "model": "en/en_US/kristin/medium/en_US-kristin-medium",
+   "speaker": null,
+   "length_scale": 0.98,
+   "accent": "American",
+   "licence": "Public domain (dataset: LibriVox recordings)",
+   "revision": "670c4b326e8dfbdbbe6c14a9c5f56d4bb93dcd05"
+  },
+  "us-male": {
+   "model": "en/en_US/joe/medium/en_US-joe-medium",
+   "speaker": null,
+   "length_scale": 1.06,
+   "accent": "American",
+   "licence": "CC0 (dataset: OHF-Voice/voice-datasets)",
+   "revision": "670c4b326e8dfbdbbe6c14a9c5f56d4bb93dcd05"
+  }
+ },
+ "items": {
+  "asq-001": {
+   "file": "audio/answer-short-question/asq-001.mp3",
+   "seconds": 3.01,
+   "key": "05f64cd37b390ff9"
+  },
+  "asq-002": {
+   "file": "audio/answer-short-question/asq-002.mp3",
+   "seconds": 2.84,
+   "key": "b6b0410d34062e72"
+  },
+  "asq-003": {
+   "file": "audio/answer-short-question/asq-003.mp3",
+   "seconds": 3.76,
+   "key": "81e931653133cf2f"
+  },
+  "asq-004": {
+   "file": "audio/answer-short-question/asq-004.mp3",
+   "seconds": 4.16,
+   "key": "8d9e174b5bf3b3c0"
+  },
+  "asq-005": {
+   "file": "audio/answer-short-question/asq-005.mp3",
+   "seconds": 3.92,
+   "key": "82e30418cc2b6ed2"
+  },
+  "asq-006": {
+   "file": "audio/answer-short-question/asq-006.mp3",
+   "seconds": 3.76,
+   "key": "6c9c53798e33f51c"
+  },
+  "asq-007": {
+   "file": "audio/answer-short-question/asq-007.mp3",
+   "seconds": 4.62,
+   "key": "c6ac042ef938c578"
+  },
+  "asq-008": {
+   "file": "audio/answer-short-question/asq-008.mp3",
+   "seconds": 4.42,
+   "key": "8cff719221eb419f"
+  },
+  "asq-009": {
+   "file": "audio/answer-short-question/asq-009.mp3",
+   "seconds": 5.14,
+   "key": "59b61e55bd92df8a"
+  },
+  "asq-010": {
+   "file": "audio/answer-short-question/asq-010.mp3",
+   "seconds": 4.3,
+   "key": "d72351e904b9c320"
+  },
+  "asq-011": {
+   "file": "audio/answer-short-question/asq-011.mp3",
+   "seconds": 6.42,
+   "key": "c8dca99926569e3a"
+  },
+  "asq-012": {
+   "file": "audio/answer-short-question/asq-012.mp3",
+   "seconds": 5.13,
+   "key": "a1547d5d87bad3f9"
+  },
+  "asq-013": {
+   "file": "audio/answer-short-question/asq-013.mp3",
+   "seconds": 5.0,
+   "key": "3dd54ccca7cd91d5"
+  },
+  "asq-014": {
+   "file": "audio/answer-short-question/asq-014.mp3",
+   "seconds": 6.26,
+   "key": "f4c5df8d0aaa3355"
+  },
+  "asq-015": {
+   "file": "audio/answer-short-question/asq-015.mp3",
+   "seconds": 4.88,
+   "key": "7ed7fb681147562b"
+  },
+  "asq-016": {
+   "file": "audio/answer-short-question/asq-016.mp3",
+   "seconds": 5.98,
+   "key": "b9cd86b30d094b4a"
+  },
+  "asq-017": {
+   "file": "audio/answer-short-question/asq-017.mp3",
+   "seconds": 4.68,
+   "key": "505e859d5131d351"
+  },
+  "asq-018": {
+   "file": "audio/answer-short-question/asq-018.mp3",
+   "seconds": 5.24,
+   "key": "bf49f8fe37b1d1b4"
+  },
+  "asq-019": {
+   "file": "audio/answer-short-question/asq-019.mp3",
+   "seconds": 5.42,
+   "key": "7265eedcb6839427"
+  },
+  "asq-020": {
+   "file": "audio/answer-short-question/asq-020.mp3",
+   "seconds": 4.83,
+   "key": "4ac28c3417788d69"
+  },
+  "asq-021": {
+   "file": "audio/answer-short-question/asq-021.mp3",
+   "seconds": 6.04,
+   "key": "64782bf568f28f26"
+  },
+  "asq-022": {
+   "file": "audio/answer-short-question/asq-022.mp3",
+   "seconds": 5.15,
+   "key": "ae38f80cfda69f1a"
+  },
+  "asq-023": {
+   "file": "audio/answer-short-question/asq-023.mp3",
+   "seconds": 5.15,
+   "key": "66a52bdc01b3e388"
+  },
+  "asq-024": {
+   "file": "audio/answer-short-question/asq-024.mp3",
+   "seconds": 4.67,
+   "key": "7b0fb2f8b348a3a2"
+  },
+  "asq-025": {
+   "file": "audio/answer-short-question/asq-025.mp3",
+   "seconds": 5.99,
+   "key": "59d4b3f37a7de5a7"
+  },
+  "asq-026": {
+   "file": "audio/answer-short-question/asq-026.mp3",
+   "seconds": 4.73,
+   "key": "a600c78f54e7c0cd"
+  },
+  "asq-027": {
+   "file": "audio/answer-short-question/asq-027.mp3",
+   "seconds": 4.42,
+   "key": "f90537c9ea31970b"
+  },
+  "asq-028": {
+   "file": "audio/answer-short-question/asq-028.mp3",
+   "seconds": 6.03,
+   "key": "dd1a1fa76f2d1d8f"
+  },
+  "asq-029": {
+   "file": "audio/answer-short-question/asq-029.mp3",
+   "seconds": 5.02,
+   "key": "67896b9602274e63"
+  },
+  "asq-030": {
+   "file": "audio/answer-short-question/asq-030.mp3",
+   "seconds": 4.95,
+   "key": "5ec78c0c840fd962"
+  },
+  "asq-031": {
+   "file": "audio/answer-short-question/asq-031.mp3",
+   "seconds": 4.91,
+   "key": "b1dbc5840b0593ca"
+  },
+  "asq-032": {
+   "file": "audio/answer-short-question/asq-032.mp3",
+   "seconds": 4.9,
+   "key": "f91768c5d668909a"
+  },
+  "asq-033": {
+   "file": "audio/answer-short-question/asq-033.mp3",
+   "seconds": 4.46,
+   "key": "99832577cb7de16e"
+  },
+  "asq-034": {
+   "file": "audio/answer-short-question/asq-034.mp3",
+   "seconds": 4.39,
+   "key": "8980ea53c8de2bfb"
+  },
+  "asq-035": {
+   "file": "audio/answer-short-question/asq-035.mp3",
+   "seconds": 5.31,
+   "key": "704bf28b6bb58fc4"
+  },
+  "asq-036": {
+   "file": "audio/answer-short-question/asq-036.mp3",
+   "seconds": 5.68,
+   "key": "01429ddfa672165a"
+  },
+  "asq-037": {
+   "file": "audio/answer-short-question/asq-037.mp3",
+   "seconds": 7.13,
+   "key": "f8a4880f61e08ffc"
+  },
+  "asq-038": {
+   "file": "audio/answer-short-question/asq-038.mp3",
+   "seconds": 4.68,
+   "key": "dcddae0b1e5cd668"
+  },
+  "asq-039": {
+   "file": "audio/answer-short-question/asq-039.mp3",
+   "seconds": 4.35,
+   "key": "cd8c49a0b0d9ce0a"
+  },
+  "asq-040": {
+   "file": "audio/answer-short-question/asq-040.mp3",
+   "seconds": 3.52,
+   "key": "8a51c6cc2a12dfae"
+  },
+  "asq-041": {
+   "file": "audio/answer-short-question/asq-041.mp3",
+   "seconds": 5.07,
+   "key": "d1514c7442e7c487"
+  },
+  "asq-042": {
+   "file": "audio/answer-short-question/asq-042.mp3",
+   "seconds": 5.17,
+   "key": "9243b0c89775775a"
+  },
+  "asq-043": {
+   "file": "audio/answer-short-question/asq-043.mp3",
+   "seconds": 7.37,
+   "key": "0464774c1d07d8fe"
+  },
+  "asq-044": {
+   "file": "audio/answer-short-question/asq-044.mp3",
+   "seconds": 5.24,
+   "key": "7e9f26a5a4369f66"
+  },
+  "asq-045": {
+   "file": "audio/answer-short-question/asq-045.mp3",
+   "seconds": 5.79,
+   "key": "3a1f470acdcc21a6"
+  },
+  "asq-046": {
+   "file": "audio/answer-short-question/asq-046.mp3",
+   "seconds": 5.76,
+   "key": "1c5902e09782dbe7"
+  },
+  "asq-047": {
+   "file": "audio/answer-short-question/asq-047.mp3",
+   "seconds": 4.55,
+   "key": "324ebfffe7734ef8"
+  },
+  "asq-048": {
+   "file": "audio/answer-short-question/asq-048.mp3",
+   "seconds": 5.98,
+   "key": "dc435bf7f4fbd29e"
+  },
+  "asq-049": {
+   "file": "audio/answer-short-question/asq-049.mp3",
+   "seconds": 4.75,
+   "key": "430c54ae509080ee"
+  },
+  "asq-050": {
+   "file": "audio/answer-short-question/asq-050.mp3",
+   "seconds": 4.5,
+   "key": "fe877cdc8a5d1c5c"
+  },
+  "asq-051": {
+   "file": "audio/answer-short-question/asq-051.mp3",
+   "seconds": 5.77,
+   "key": "aa20af6b4f0ab083"
+  },
+  "asq-052": {
+   "file": "audio/answer-short-question/asq-052.mp3",
+   "seconds": 4.18,
+   "key": "e66818c76edbc2ed"
+  },
+  "asq-053": {
+   "file": "audio/answer-short-question/asq-053.mp3",
+   "seconds": 5.2,
+   "key": "ab1e30f83a76fe25"
+  },
+  "asq-054": {
+   "file": "audio/answer-short-question/asq-054.mp3",
+   "seconds": 5.76,
+   "key": "721fd2bf3108aa1a"
+  },
+  "asq-055": {
+   "file": "audio/answer-short-question/asq-055.mp3",
+   "seconds": 6.19,
+   "key": "b4673f68cbadd541"
+  },
+  "asq-056": {
+   "file": "audio/answer-short-question/asq-056.mp3",
+   "seconds": 5.74,
+   "key": "15ee02cbf5b1e012"
+  },
+  "asq-057": {
+   "file": "audio/answer-short-question/asq-057.mp3",
+   "seconds": 4.88,
+   "key": "83a27294a2107d10"
+  },
+  "asq-058": {
+   "file": "audio/answer-short-question/asq-058.mp3",
+   "seconds": 4.89,
+   "key": "c77af1e6dc27f6a5"
+  },
+  "asq-059": {
+   "file": "audio/answer-short-question/asq-059.mp3",
+   "seconds": 5.0,
+   "key": "fc35ef77631867f0"
+  },
+  "asq-060": {
+   "file": "audio/answer-short-question/asq-060.mp3",
+   "seconds": 4.76,
+   "key": "8097855c1ae97278"
+  },
+  "asq-061": {
+   "file": "audio/answer-short-question/asq-061.mp3",
+   "seconds": 4.62,
+   "key": "d4c44d2579a34e4b"
+  },
+  "asq-062": {
+   "file": "audio/answer-short-question/asq-062.mp3",
+   "seconds": 5.5,
+   "key": "8fe531ae4552acd5"
+  },
+  "asq-063": {
+   "file": "audio/answer-short-question/asq-063.mp3",
+   "seconds": 5.05,
+   "key": "1f8030768de35c6f"
+  },
+  "asq-064": {
+   "file": "audio/answer-short-question/asq-064.mp3",
+   "seconds": 5.0,
+   "key": "7a234fb185479043"
+  },
+  "asq-065": {
+   "file": "audio/answer-short-question/asq-065.mp3",
+   "seconds": 5.98,
+   "key": "3e51a7d0de34bfe6"
+  },
+  "asq-066": {
+   "file": "audio/answer-short-question/asq-066.mp3",
+   "seconds": 4.08,
+   "key": "a720228ceb1a9050"
+  },
+  "asq-067": {
+   "file": "audio/answer-short-question/asq-067.mp3",
+   "seconds": 4.54,
+   "key": "c2b85c0bec576ab7"
+  },
+  "asq-068": {
+   "file": "audio/answer-short-question/asq-068.mp3",
+   "seconds": 4.73,
+   "key": "5b3315ac4162478a"
+  },
+  "asq-069": {
+   "file": "audio/answer-short-question/asq-069.mp3",
+   "seconds": 3.54,
+   "key": "3c78bad722d3e48c"
+  },
+  "asq-070": {
+   "file": "audio/answer-short-question/asq-070.mp3",
+   "seconds": 5.53,
+   "key": "d349a82e854757ff"
+  },
+  "asq-071": {
+   "file": "audio/answer-short-question/asq-071.mp3",
+   "seconds": 6.65,
+   "key": "3499d06abe27101a"
+  },
+  "asq-072": {
+   "file": "audio/answer-short-question/asq-072.mp3",
+   "seconds": 5.35,
+   "key": "9b9fdc8fe93b5f7e"
+  },
+  "asq-073": {
+   "file": "audio/answer-short-question/asq-073.mp3",
+   "seconds": 5.04,
+   "key": "1a9e58828e705a8f"
+  },
+  "asq-074": {
+   "file": "audio/answer-short-question/asq-074.mp3",
+   "seconds": 5.48,
+   "key": "10bfe0e371dcb486"
+  },
+  "asq-075": {
+   "file": "audio/answer-short-question/asq-075.mp3",
+   "seconds": 5.54,
+   "key": "301417e93457fb4a"
+  },
+  "asq-076": {
+   "file": "audio/answer-short-question/asq-076.mp3",
+   "seconds": 5.78,
+   "key": "f319927a48c8a60c"
+  },
+  "asq-077": {
+   "file": "audio/answer-short-question/asq-077.mp3",
+   "seconds": 5.43,
+   "key": "2268eaff8dc4aba7"
+  },
+  "asq-078": {
+   "file": "audio/answer-short-question/asq-078.mp3",
+   "seconds": 4.48,
+   "key": "47e08a3dbd137cf2"
+  },
+  "asq-079": {
+   "file": "audio/answer-short-question/asq-079.mp3",
+   "seconds": 4.4,
+   "key": "b708ebc17c4ce2c6"
+  },
+  "asq-080": {
+   "file": "audio/answer-short-question/asq-080.mp3",
+   "seconds": 4.56,
+   "key": "1dd5562e0ec2f7b4"
+  },
+  "asq-081": {
+   "file": "audio/answer-short-question/asq-081.mp3",
+   "seconds": 4.83,
+   "key": "e20a2354862b1f39"
+  },
+  "asq-082": {
+   "file": "audio/answer-short-question/asq-082.mp3",
+   "seconds": 5.09,
+   "key": "8b2e42d09ec8e83e"
+  },
+  "asq-083": {
+   "file": "audio/answer-short-question/asq-083.mp3",
+   "seconds": 5.33,
+   "key": "da7f27eaaf373907"
+  },
+  "asq-084": {
+   "file": "audio/answer-short-question/asq-084.mp3",
+   "seconds": 6.46,
+   "key": "c09cd04267b52518"
+  },
+  "asq-085": {
+   "file": "audio/answer-short-question/asq-085.mp3",
+   "seconds": 2.62,
+   "key": "2c13d131907c3d91"
+  },
+  "asq-086": {
+   "file": "audio/answer-short-question/asq-086.mp3",
+   "seconds": 4.66,
+   "key": "b40895d9cdff876a"
+  },
+  "asq-087": {
+   "file": "audio/answer-short-question/asq-087.mp3",
+   "seconds": 4.59,
+   "key": "98bb07525e29ecc9"
+  },
+  "asq-088": {
+   "file": "audio/answer-short-question/asq-088.mp3",
+   "seconds": 5.64,
+   "key": "7afbc44e4e34f18e"
+  },
+  "asq-089": {
+   "file": "audio/answer-short-question/asq-089.mp3",
+   "seconds": 5.68,
+   "key": "2f003b3c80735217"
+  },
+  "asq-090": {
+   "file": "audio/answer-short-question/asq-090.mp3",
+   "seconds": 3.88,
+   "key": "28de1f537384f1c3"
+  },
+  "asq-091": {
+   "file": "audio/answer-short-question/asq-091.mp3",
+   "seconds": 4.02,
+   "key": "5b6a5c1874221867"
+  },
+  "asq-092": {
+   "file": "audio/answer-short-question/asq-092.mp3",
+   "seconds": 4.98,
+   "key": "375c54eb9e5a7f7f"
+  },
+  "asq-093": {
+   "file": "audio/answer-short-question/asq-093.mp3",
+   "seconds": 5.27,
+   "key": "435fa239e9d8449b"
+  },
+  "asq-094": {
+   "file": "audio/answer-short-question/asq-094.mp3",
+   "seconds": 5.87,
+   "key": "d41f125164f4eec3"
+  },
+  "asq-095": {
+   "file": "audio/answer-short-question/asq-095.mp3",
+   "seconds": 5.06,
+   "key": "ff0ce8f69dabb912"
+  },
+  "asq-096": {
+   "file": "audio/answer-short-question/asq-096.mp3",
+   "seconds": 5.96,
+   "key": "c1dec55deb6b8678"
+  },
+  "asq-097": {
+   "file": "audio/answer-short-question/asq-097.mp3",
+   "seconds": 4.96,
+   "key": "b2ad6229a3bd96a4"
+  },
+  "asq-098": {
+   "file": "audio/answer-short-question/asq-098.mp3",
+   "seconds": 4.33,
+   "key": "f67499d0d88a0a28"
+  },
+  "asq-099": {
+   "file": "audio/answer-short-question/asq-099.mp3",
+   "seconds": 5.14,
+   "key": "d58b8c1c4fc103e7"
+  },
+  "asq-100": {
+   "file": "audio/answer-short-question/asq-100.mp3",
+   "seconds": 5.05,
+   "key": "6256afaac8f98157"
+  },
+  "asq-101": {
+   "file": "audio/answer-short-question/asq-101.mp3",
+   "seconds": 3.81,
+   "key": "869211fa4f53a1f1"
+  },
+  "asq-102": {
+   "file": "audio/answer-short-question/asq-102.mp3",
+   "seconds": 5.15,
+   "key": "b9858789e5ba6e6c"
+  },
+  "asq-103": {
+   "file": "audio/answer-short-question/asq-103.mp3",
+   "seconds": 3.91,
+   "key": "019a9b4823b907e6"
+  },
+  "asq-104": {
+   "file": "audio/answer-short-question/asq-104.mp3",
+   "seconds": 5.45,
+   "key": "f50c95bb2979f683"
+  },
+  "asq-105": {
+   "file": "audio/answer-short-question/asq-105.mp3",
+   "seconds": 5.17,
+   "key": "75db9a887ad8cc35"
+  },
+  "asq-106": {
+   "file": "audio/answer-short-question/asq-106.mp3",
+   "seconds": 5.2,
+   "key": "caef11c36716e63c"
+  },
+  "asq-107": {
+   "file": "audio/answer-short-question/asq-107.mp3",
+   "seconds": 3.94,
+   "key": "6ab6c0abf4faa9f7"
+  },
+  "asq-108": {
+   "file": "audio/answer-short-question/asq-108.mp3",
+   "seconds": 5.61,
+   "key": "915c8b1696952a8e"
+  },
+  "asq-109": {
+   "file": "audio/answer-short-question/asq-109.mp3",
+   "seconds": 2.82,
+   "key": "dfc384f6d2f6e903"
+  },
+  "asq-110": {
+   "file": "audio/answer-short-question/asq-110.mp3",
+   "seconds": 5.4,
+   "key": "95c4b7de81c0c446"
+  },
+  "fib-l-001": {
+   "file": "audio/fib-listening/fib-l-001.mp3",
+   "seconds": 34.59,
+   "key": "6974f46dafd4cdde"
+  },
+  "fib-l-002": {
+   "file": "audio/fib-listening/fib-l-002.mp3",
+   "seconds": 45.77,
+   "key": "3407b85812708471"
+  },
+  "fib-l-003": {
+   "file": "audio/fib-listening/fib-l-003.mp3",
+   "seconds": 41.53,
+   "key": "162d4e0464409976"
+  },
+  "fib-l-004": {
+   "file": "audio/fib-listening/fib-l-004.mp3",
+   "seconds": 48.73,
+   "key": "b71da4f6e123a2b2"
+  },
+  "fib-l-005": {
+   "file": "audio/fib-listening/fib-l-005.mp3",
+   "seconds": 48.97,
+   "key": "9fed09928ad81c32"
+  },
+  "fib-l-006": {
+   "file": "audio/fib-listening/fib-l-006.mp3",
+   "seconds": 48.12,
+   "key": "ad456ca85b5b970a"
+  },
+  "fib-l-007": {
+   "file": "audio/fib-listening/fib-l-007.mp3",
+   "seconds": 41.94,
+   "key": "e5b82fd8a64e4009"
+  },
+  "fib-l-008": {
+   "file": "audio/fib-listening/fib-l-008.mp3",
+   "seconds": 48.65,
+   "key": "e844e3b18997e680"
+  },
+  "fib-l-009": {
+   "file": "audio/fib-listening/fib-l-009.mp3",
+   "seconds": 46.56,
+   "key": "04b942e14ef6bc43"
+  },
+  "fib-l-010": {
+   "file": "audio/fib-listening/fib-l-010.mp3",
+   "seconds": 53.94,
+   "key": "abb5aa2177aae9b9"
+  },
+  "fib-l-011": {
+   "file": "audio/fib-listening/fib-l-011.mp3",
+   "seconds": 39.87,
+   "key": "0b43b457f308ba38"
+  },
+  "fib-l-012": {
+   "file": "audio/fib-listening/fib-l-012.mp3",
+   "seconds": 51.73,
+   "key": "5545ac1061a32321"
+  },
+  "fib-l-013": {
+   "file": "audio/fib-listening/fib-l-013.mp3",
+   "seconds": 47.43,
+   "key": "84259f631bb6abf0"
+  },
+  "fib-l-014": {
+   "file": "audio/fib-listening/fib-l-014.mp3",
+   "seconds": 47.36,
+   "key": "3029bce3439b1f0e"
+  },
+  "fib-l-015": {
+   "file": "audio/fib-listening/fib-l-015.mp3",
+   "seconds": 51.67,
+   "key": "fe7d51cf080ae41b"
+  },
+  "fib-l-016": {
+   "file": "audio/fib-listening/fib-l-016.mp3",
+   "seconds": 53.73,
+   "key": "23e7f80cb60c3fe1"
+  },
+  "fib-l-017": {
+   "file": "audio/fib-listening/fib-l-017.mp3",
+   "seconds": 47.92,
+   "key": "65ff743aa87b4f74"
+  },
+  "fib-l-018": {
+   "file": "audio/fib-listening/fib-l-018.mp3",
+   "seconds": 39.68,
+   "key": "01d871891adc21c9"
+  },
+  "fib-l-019": {
+   "file": "audio/fib-listening/fib-l-019.mp3",
+   "seconds": 44.85,
+   "key": "7be27139dd2821a0"
+  },
+  "fib-l-020": {
+   "file": "audio/fib-listening/fib-l-020.mp3",
+   "seconds": 51.02,
+   "key": "1c1a5880b10281ad"
+  },
+  "fib-l-021": {
+   "file": "audio/fib-listening/fib-l-021.mp3",
+   "seconds": 48.93,
+   "key": "2227317d7a59ed91"
+  },
+  "fib-l-022": {
+   "file": "audio/fib-listening/fib-l-022.mp3",
+   "seconds": 43.07,
+   "key": "a4becd2a711116d8"
+  },
+  "fib-l-023": {
+   "file": "audio/fib-listening/fib-l-023.mp3",
+   "seconds": 48.02,
+   "key": "25c27d8581fa1a7e"
+  },
+  "fib-l-024": {
+   "file": "audio/fib-listening/fib-l-024.mp3",
+   "seconds": 46.69,
+   "key": "f7e63cbbd2f7e952"
+  },
+  "fib-l-025": {
+   "file": "audio/fib-listening/fib-l-025.mp3",
+   "seconds": 49.26,
+   "key": "0a1b58cd30ab92df"
+  },
+  "fib-l-026": {
+   "file": "audio/fib-listening/fib-l-026.mp3",
+   "seconds": 43.29,
+   "key": "654c11edff4537c3"
+  },
+  "fib-l-027": {
+   "file": "audio/fib-listening/fib-l-027.mp3",
+   "seconds": 39.8,
+   "key": "9811029ecbeb4a3a"
+  },
+  "fib-l-028": {
+   "file": "audio/fib-listening/fib-l-028.mp3",
+   "seconds": 45.8,
+   "key": "88bfd3c9dc687fa5"
+  },
+  "fib-l-029": {
+   "file": "audio/fib-listening/fib-l-029.mp3",
+   "seconds": 48.77,
+   "key": "bee43a6922031ce3"
+  },
+  "fib-l-030": {
+   "file": "audio/fib-listening/fib-l-030.mp3",
+   "seconds": 53.06,
+   "key": "85fda16562551584"
+  },
+  "fib-l-031": {
+   "file": "audio/fib-listening/fib-l-031.mp3",
+   "seconds": 48.22,
+   "key": "81861377a451fcb3"
+  },
+  "fib-l-032": {
+   "file": "audio/fib-listening/fib-l-032.mp3",
+   "seconds": 46.51,
+   "key": "b9e5105efb72eebd"
+  },
+  "fib-l-033": {
+   "file": "audio/fib-listening/fib-l-033.mp3",
+   "seconds": 46.48,
+   "key": "376b166eb3215f8f"
+  },
+  "fib-l-034": {
+   "file": "audio/fib-listening/fib-l-034.mp3",
+   "seconds": 46.84,
+   "key": "47cf5ef2bbcf68e3"
+  },
+  "fib-l-035": {
+   "file": "audio/fib-listening/fib-l-035.mp3",
+   "seconds": 39.6,
+   "key": "0d05f6fb82b902e0"
+  },
+  "fib-l-036": {
+   "file": "audio/fib-listening/fib-l-036.mp3",
+   "seconds": 42.54,
+   "key": "4d0511e51ad030b6"
+  },
+  "fib-l-037": {
+   "file": "audio/fib-listening/fib-l-037.mp3",
+   "seconds": 46.52,
+   "key": "ecdf13d246e38652"
+  },
+  "fib-l-038": {
+   "file": "audio/fib-listening/fib-l-038.mp3",
+   "seconds": 42.15,
+   "key": "66b84b081227b022"
+  },
+  "fib-l-039": {
+   "file": "audio/fib-listening/fib-l-039.mp3",
+   "seconds": 41.34,
+   "key": "e6eb8a309e325d85"
+  },
+  "fib-l-040": {
+   "file": "audio/fib-listening/fib-l-040.mp3",
+   "seconds": 46.33,
+   "key": "351b0fcb6331583b"
+  },
+  "hcs-001": {
+   "file": "audio/highlight-correct-summary/hcs-001.mp3",
+   "seconds": 43.28,
+   "key": "e6d9f0142e0a2b80"
+  },
+  "hcs-002": {
+   "file": "audio/highlight-correct-summary/hcs-002.mp3",
+   "seconds": 57.82,
+   "key": "18dac39788062981"
+  },
+  "hcs-003": {
+   "file": "audio/highlight-correct-summary/hcs-003.mp3",
+   "seconds": 50.07,
+   "key": "b71c4a33fb4f609b"
+  },
+  "hcs-004": {
+   "file": "audio/highlight-correct-summary/hcs-004.mp3",
+   "seconds": 54.74,
+   "key": "7ce530ddfd7afb13"
+  },
+  "hcs-005": {
+   "file": "audio/highlight-correct-summary/hcs-005.mp3",
+   "seconds": 56.86,
+   "key": "914287f908034c37"
+  },
+  "hcs-006": {
+   "file": "audio/highlight-correct-summary/hcs-006.mp3",
+   "seconds": 62.85,
+   "key": "4fae0a36b11d5505"
+  },
+  "hcs-007": {
+   "file": "audio/highlight-correct-summary/hcs-007.mp3",
+   "seconds": 51.95,
+   "key": "576a9ab1bd1da64c"
+  },
+  "hcs-008": {
+   "file": "audio/highlight-correct-summary/hcs-008.mp3",
+   "seconds": 61.62,
+   "key": "8703d6e8b1bf5f0d"
+  },
+  "hcs-009": {
+   "file": "audio/highlight-correct-summary/hcs-009.mp3",
+   "seconds": 58.55,
+   "key": "6ad66cab1822e7c3"
+  },
+  "hcs-010": {
+   "file": "audio/highlight-correct-summary/hcs-010.mp3",
+   "seconds": 56.51,
+   "key": "050cccfffffc559a"
+  },
+  "hcs-011": {
+   "file": "audio/highlight-correct-summary/hcs-011.mp3",
+   "seconds": 45.75,
+   "key": "7de714d6e73e45bf"
+  },
+  "hcs-012": {
+   "file": "audio/highlight-correct-summary/hcs-012.mp3",
+   "seconds": 66.35,
+   "key": "3173d4fc701382af"
+  },
+  "hcs-013": {
+   "file": "audio/highlight-correct-summary/hcs-013.mp3",
+   "seconds": 58.35,
+   "key": "f91cf4317ce34e2a"
+  },
+  "hcs-014": {
+   "file": "audio/highlight-correct-summary/hcs-014.mp3",
+   "seconds": 52.3,
+   "key": "5c7edb461cdbb99b"
+  },
+  "hcs-015": {
+   "file": "audio/highlight-correct-summary/hcs-015.mp3",
+   "seconds": 50.43,
+   "key": "9a45311e5a4b51ab"
+  },
+  "hcs-016": {
+   "file": "audio/highlight-correct-summary/hcs-016.mp3",
+   "seconds": 60.64,
+   "key": "b8de226ca9557b6f"
+  },
+  "hcs-017": {
+   "file": "audio/highlight-correct-summary/hcs-017.mp3",
+   "seconds": 53.77,
+   "key": "9d94faa6ec8a62b8"
+  },
+  "hcs-018": {
+   "file": "audio/highlight-correct-summary/hcs-018.mp3",
+   "seconds": 54.51,
+   "key": "d2cce84f7625a3d5"
+  },
+  "hcs-019": {
+   "file": "audio/highlight-correct-summary/hcs-019.mp3",
+   "seconds": 60.64,
+   "key": "c73aba3b65d8209f"
+  },
+  "hcs-020": {
+   "file": "audio/highlight-correct-summary/hcs-020.mp3",
+   "seconds": 57.43,
+   "key": "60c6a39fa34107f0"
+  },
+  "hcs-021": {
+   "file": "audio/highlight-correct-summary/hcs-021.mp3",
+   "seconds": 48.57,
+   "key": "42a8aad13e2d916f"
+  },
+  "hcs-022": {
+   "file": "audio/highlight-correct-summary/hcs-022.mp3",
+   "seconds": 48.15,
+   "key": "c1fd0ab6cd03d6a9"
+  },
+  "hcs-023": {
+   "file": "audio/highlight-correct-summary/hcs-023.mp3",
+   "seconds": 60.81,
+   "key": "deb27f53a1ed711b"
+  },
+  "hcs-024": {
+   "file": "audio/highlight-correct-summary/hcs-024.mp3",
+   "seconds": 61.04,
+   "key": "46ffe396ef0d8da5"
+  },
+  "hcs-025": {
+   "file": "audio/highlight-correct-summary/hcs-025.mp3",
+   "seconds": 53.76,
+   "key": "25b550f18faae3ba"
+  },
+  "hcs-026": {
+   "file": "audio/highlight-correct-summary/hcs-026.mp3",
+   "seconds": 58.42,
+   "key": "e106c52607a6ce0e"
+  },
+  "hcs-027": {
+   "file": "audio/highlight-correct-summary/hcs-027.mp3",
+   "seconds": 54.47,
+   "key": "7b1a2c9aef372047"
+  },
+  "hcs-028": {
+   "file": "audio/highlight-correct-summary/hcs-028.mp3",
+   "seconds": 48.47,
+   "key": "c0dc6918f4f5f156"
+  },
+  "hcs-029": {
+   "file": "audio/highlight-correct-summary/hcs-029.mp3",
+   "seconds": 54.78,
+   "key": "949ad2c2373d1e21"
+  },
+  "hcs-030": {
+   "file": "audio/highlight-correct-summary/hcs-030.mp3",
+   "seconds": 68.82,
+   "key": "d68442311ac501bd"
+  },
+  "hcs-031": {
+   "file": "audio/highlight-correct-summary/hcs-031.mp3",
+   "seconds": 61.74,
+   "key": "9abcb5b2b57beb0d"
+  },
+  "hcs-032": {
+   "file": "audio/highlight-correct-summary/hcs-032.mp3",
+   "seconds": 56.04,
+   "key": "8cc43d55def9117d"
+  },
+  "hcs-033": {
+   "file": "audio/highlight-correct-summary/hcs-033.mp3",
+   "seconds": 54.15,
+   "key": "dc7a11d35a2c228e"
+  },
+  "hcs-034": {
+   "file": "audio/highlight-correct-summary/hcs-034.mp3",
+   "seconds": 71.53,
+   "key": "1db6a559536dbf0c"
+  },
+  "hcs-035": {
+   "file": "audio/highlight-correct-summary/hcs-035.mp3",
+   "seconds": 56.62,
+   "key": "da33ee5c4f237b91"
+  },
+  "hcs-036": {
+   "file": "audio/highlight-correct-summary/hcs-036.mp3",
+   "seconds": 49.95,
+   "key": "328275eaef7542de"
+  },
+  "hcs-037": {
+   "file": "audio/highlight-correct-summary/hcs-037.mp3",
+   "seconds": 55.75,
+   "key": "8ab3832516a45658"
+  },
+  "hcs-038": {
+   "file": "audio/highlight-correct-summary/hcs-038.mp3",
+   "seconds": 69.05,
+   "key": "f709d9cb5e31dd7d"
+  },
+  "hcs-039": {
+   "file": "audio/highlight-correct-summary/hcs-039.mp3",
+   "seconds": 54.53,
+   "key": "825f074c1ff0a03a"
+  },
+  "hcs-040": {
+   "file": "audio/highlight-correct-summary/hcs-040.mp3",
+   "seconds": 64.84,
+   "key": "9a89f7da47964c8e"
+  },
+  "hiw-001": {
+   "file": "audio/highlight-incorrect-words/hiw-001.mp3",
+   "seconds": 32.36,
+   "key": "fbc655532f37c864"
+  },
+  "hiw-002": {
+   "file": "audio/highlight-incorrect-words/hiw-002.mp3",
+   "seconds": 29.32,
+   "key": "5e410cd589511bd3"
+  },
+  "hiw-003": {
+   "file": "audio/highlight-incorrect-words/hiw-003.mp3",
+   "seconds": 30.84,
+   "key": "87e78ec180c163e7"
+  },
+  "hiw-004": {
+   "file": "audio/highlight-incorrect-words/hiw-004.mp3",
+   "seconds": 36.6,
+   "key": "ab3f1ea99fee0fde"
+  },
+  "hiw-005": {
+   "file": "audio/highlight-incorrect-words/hiw-005.mp3",
+   "seconds": 29.84,
+   "key": "6c8099c4b8e325b8"
+  },
+  "hiw-006": {
+   "file": "audio/highlight-incorrect-words/hiw-006.mp3",
+   "seconds": 32.86,
+   "key": "568399962d0d518f"
+  },
+  "hiw-007": {
+   "file": "audio/highlight-incorrect-words/hiw-007.mp3",
+   "seconds": 31.07,
+   "key": "7784eec100e552b2"
+  },
+  "hiw-008": {
+   "file": "audio/highlight-incorrect-words/hiw-008.mp3",
+   "seconds": 33.08,
+   "key": "2569b2625e990171"
+  },
+  "hiw-009": {
+   "file": "audio/highlight-incorrect-words/hiw-009.mp3",
+   "seconds": 27.7,
+   "key": "7503c103f19a3131"
+  },
+  "hiw-010": {
+   "file": "audio/highlight-incorrect-words/hiw-010.mp3",
+   "seconds": 31.84,
+   "key": "fca72d6cefc0c1e2"
+  },
+  "hiw-011": {
+   "file": "audio/highlight-incorrect-words/hiw-011.mp3",
+   "seconds": 31.13,
+   "key": "80a379d8ea5e2d16"
+  },
+  "hiw-012": {
+   "file": "audio/highlight-incorrect-words/hiw-012.mp3",
+   "seconds": 35.79,
+   "key": "8fa2b1738bbfa7e0"
+  },
+  "hiw-013": {
+   "file": "audio/highlight-incorrect-words/hiw-013.mp3",
+   "seconds": 32.14,
+   "key": "b03ee64fd8dffc67"
+  },
+  "hiw-014": {
+   "file": "audio/highlight-incorrect-words/hiw-014.mp3",
+   "seconds": 37.89,
+   "key": "d32c66e581d761d2"
+  },
+  "hiw-015": {
+   "file": "audio/highlight-incorrect-words/hiw-015.mp3",
+   "seconds": 33.37,
+   "key": "b47f1a988974c56d"
+  },
+  "hiw-016": {
+   "file": "audio/highlight-incorrect-words/hiw-016.mp3",
+   "seconds": 28.39,
+   "key": "ecccc0906d2f0219"
+  },
+  "hiw-017": {
+   "file": "audio/highlight-incorrect-words/hiw-017.mp3",
+   "seconds": 33.3,
+   "key": "02e4b8cbc3ec16f1"
+  },
+  "hiw-018": {
+   "file": "audio/highlight-incorrect-words/hiw-018.mp3",
+   "seconds": 27.67,
+   "key": "f860cf7e68a303bc"
+  },
+  "hiw-019": {
+   "file": "audio/highlight-incorrect-words/hiw-019.mp3",
+   "seconds": 30.36,
+   "key": "7d0a706aa68dd7ba"
+  },
+  "hiw-020": {
+   "file": "audio/highlight-incorrect-words/hiw-020.mp3",
+   "seconds": 29.31,
+   "key": "c7761aed39443973"
+  },
+  "hiw-021": {
+   "file": "audio/highlight-incorrect-words/hiw-021.mp3",
+   "seconds": 31.59,
+   "key": "51dd8085d93a2af1"
+  },
+  "hiw-022": {
+   "file": "audio/highlight-incorrect-words/hiw-022.mp3",
+   "seconds": 31.13,
+   "key": "fc365129609515be"
+  },
+  "hiw-023": {
+   "file": "audio/highlight-incorrect-words/hiw-023.mp3",
+   "seconds": 24.7,
+   "key": "7aeda884301d1023"
+  },
+  "hiw-024": {
+   "file": "audio/highlight-incorrect-words/hiw-024.mp3",
+   "seconds": 27.43,
+   "key": "a74daa57cb36c187"
+  },
+  "hiw-025": {
+   "file": "audio/highlight-incorrect-words/hiw-025.mp3",
+   "seconds": 31.97,
+   "key": "cc66c3605a8689c8"
+  },
+  "hiw-026": {
+   "file": "audio/highlight-incorrect-words/hiw-026.mp3",
+   "seconds": 26.34,
+   "key": "2699b9fcec97dc52"
+  },
+  "hiw-027": {
+   "file": "audio/highlight-incorrect-words/hiw-027.mp3",
+   "seconds": 30.38,
+   "key": "f901f5e1fb4b7ad1"
+  },
+  "hiw-028": {
+   "file": "audio/highlight-incorrect-words/hiw-028.mp3",
+   "seconds": 32.25,
+   "key": "08fc7098bbc24df2"
+  },
+  "hiw-029": {
+   "file": "audio/highlight-incorrect-words/hiw-029.mp3",
+   "seconds": 31.69,
+   "key": "d9e721257b5696a3"
+  },
+  "hiw-030": {
+   "file": "audio/highlight-incorrect-words/hiw-030.mp3",
+   "seconds": 24.8,
+   "key": "76a778dea9dfdf9d"
+  },
+  "hiw-031": {
+   "file": "audio/highlight-incorrect-words/hiw-031.mp3",
+   "seconds": 33.23,
+   "key": "5d5cf7582c5397c6"
+  },
+  "hiw-032": {
+   "file": "audio/highlight-incorrect-words/hiw-032.mp3",
+   "seconds": 29.53,
+   "key": "600f6a54179137ed"
+  },
+  "hiw-033": {
+   "file": "audio/highlight-incorrect-words/hiw-033.mp3",
+   "seconds": 30.3,
+   "key": "dc9019ffd45e746e"
+  },
+  "hiw-034": {
+   "file": "audio/highlight-incorrect-words/hiw-034.mp3",
+   "seconds": 27.37,
+   "key": "89a643ec36f5fa8a"
+  },
+  "hiw-035": {
+   "file": "audio/highlight-incorrect-words/hiw-035.mp3",
+   "seconds": 30.59,
+   "key": "12d115221e2fbfdd"
+  },
+  "hiw-036": {
+   "file": "audio/highlight-incorrect-words/hiw-036.mp3",
+   "seconds": 29.55,
+   "key": "bcd3b02b956b3c5a"
+  },
+  "hiw-037": {
+   "file": "audio/highlight-incorrect-words/hiw-037.mp3",
+   "seconds": 31.92,
+   "key": "e58be2e53a59886d"
+  },
+  "hiw-038": {
+   "file": "audio/highlight-incorrect-words/hiw-038.mp3",
+   "seconds": 36.9,
+   "key": "a85ed6a99c13f5be"
+  },
+  "hiw-039": {
+   "file": "audio/highlight-incorrect-words/hiw-039.mp3",
+   "seconds": 30.77,
+   "key": "8d89bd2b43d388e2"
+  },
+  "hiw-040": {
+   "file": "audio/highlight-incorrect-words/hiw-040.mp3",
+   "seconds": 29.0,
+   "key": "dd667dc9feb0608c"
+  },
+  "hiw-041": {
+   "file": "audio/highlight-incorrect-words/hiw-041.mp3",
+   "seconds": 32.54,
+   "key": "0978a19bcc6162c4"
+  },
+  "hiw-042": {
+   "file": "audio/highlight-incorrect-words/hiw-042.mp3",
+   "seconds": 27.66,
+   "key": "d0ca9e3e5de5112c"
+  },
+  "hiw-043": {
+   "file": "audio/highlight-incorrect-words/hiw-043.mp3",
+   "seconds": 22.58,
+   "key": "e6baa1fff743ef97"
+  },
+  "hiw-044": {
+   "file": "audio/highlight-incorrect-words/hiw-044.mp3",
+   "seconds": 31.71,
+   "key": "50fb3cd80e614ae8"
+  },
+  "hiw-045": {
+   "file": "audio/highlight-incorrect-words/hiw-045.mp3",
+   "seconds": 30.05,
+   "key": "9b87adbdded82bd7"
+  },
+  "mcm-l-001": {
+   "file": "audio/mc-multiple-listening/mcm-l-001.mp3",
+   "seconds": 75.23,
+   "key": "77758b096b32018b"
+  },
+  "mcm-l-002": {
+   "file": "audio/mc-multiple-listening/mcm-l-002.mp3",
+   "seconds": 92.71,
+   "key": "a4dad58e21944151"
+  },
+  "mcm-l-003": {
+   "file": "audio/mc-multiple-listening/mcm-l-003.mp3",
+   "seconds": 102.36,
+   "key": "804e0f521fa7a646"
+  },
+  "mcm-l-004": {
+   "file": "audio/mc-multiple-listening/mcm-l-004.mp3",
+   "seconds": 99.35,
+   "key": "c40252a5d22803e4"
+  },
+  "mcm-l-005": {
+   "file": "audio/mc-multiple-listening/mcm-l-005.mp3",
+   "seconds": 118.19,
+   "key": "6863f39ec3d02d1c"
+  },
+  "mcm-l-006": {
+   "file": "audio/mc-multiple-listening/mcm-l-006.mp3",
+   "seconds": 85.41,
+   "key": "75683c5e92be20b7"
+  },
+  "mcm-l-007": {
+   "file": "audio/mc-multiple-listening/mcm-l-007.mp3",
+   "seconds": 119.23,
+   "key": "72e702eb85f1865a"
+  },
+  "mcm-l-008": {
+   "file": "audio/mc-multiple-listening/mcm-l-008.mp3",
+   "seconds": 91.4,
+   "key": "4ac4ce8987e93bb6"
+  },
+  "mcm-l-009": {
+   "file": "audio/mc-multiple-listening/mcm-l-009.mp3",
+   "seconds": 99.75,
+   "key": "61073497258586c7"
+  },
+  "mcm-l-010": {
+   "file": "audio/mc-multiple-listening/mcm-l-010.mp3",
+   "seconds": 97.83,
+   "key": "9c0c88621e18535a"
+  },
+  "mcm-l-011": {
+   "file": "audio/mc-multiple-listening/mcm-l-011.mp3",
+   "seconds": 109.61,
+   "key": "2e979a5808c3d70e"
+  },
+  "mcm-l-012": {
+   "file": "audio/mc-multiple-listening/mcm-l-012.mp3",
+   "seconds": 99.68,
+   "key": "58730b615ea31508"
+  },
+  "mcm-l-013": {
+   "file": "audio/mc-multiple-listening/mcm-l-013.mp3",
+   "seconds": 114.57,
+   "key": "118e84951499b4ba"
+  },
+  "mcm-l-014": {
+   "file": "audio/mc-multiple-listening/mcm-l-014.mp3",
+   "seconds": 93.12,
+   "key": "31cb9cdda5cca32f"
+  },
+  "mcm-l-015": {
+   "file": "audio/mc-multiple-listening/mcm-l-015.mp3",
+   "seconds": 93.99,
+   "key": "c20b474e412744ed"
+  },
+  "mcm-l-016": {
+   "file": "audio/mc-multiple-listening/mcm-l-016.mp3",
+   "seconds": 93.06,
+   "key": "b97fa062df37a9d1"
+  },
+  "mcm-l-017": {
+   "file": "audio/mc-multiple-listening/mcm-l-017.mp3",
+   "seconds": 125.84,
+   "key": "73ec4c71589a30c7"
+  },
+  "mcm-l-018": {
+   "file": "audio/mc-multiple-listening/mcm-l-018.mp3",
+   "seconds": 102.69,
+   "key": "957493c1b15a0eaf"
+  },
+  "mcm-l-019": {
+   "file": "audio/mc-multiple-listening/mcm-l-019.mp3",
+   "seconds": 116.73,
+   "key": "582bc24948139a91"
+  },
+  "mcm-l-020": {
+   "file": "audio/mc-multiple-listening/mcm-l-020.mp3",
+   "seconds": 103.95,
+   "key": "c6fceccd3201474f"
+  },
+  "mcm-l-021": {
+   "file": "audio/mc-multiple-listening/mcm-l-021.mp3",
+   "seconds": 106.76,
+   "key": "4df3fdb396fb04d3"
+  },
+  "mcm-l-022": {
+   "file": "audio/mc-multiple-listening/mcm-l-022.mp3",
+   "seconds": 95.5,
+   "key": "7ce35bf4efcadf95"
+  },
+  "mcm-l-023": {
+   "file": "audio/mc-multiple-listening/mcm-l-023.mp3",
+   "seconds": 91.84,
+   "key": "83c35be52f65d5a7"
+  },
+  "mcm-l-024": {
+   "file": "audio/mc-multiple-listening/mcm-l-024.mp3",
+   "seconds": 106.5,
+   "key": "2a15e2759a98375d"
+  },
+  "mcm-l-025": {
+   "file": "audio/mc-multiple-listening/mcm-l-025.mp3",
+   "seconds": 84.69,
+   "key": "62c5b57b8f361e75"
+  },
+  "mcm-l-026": {
+   "file": "audio/mc-multiple-listening/mcm-l-026.mp3",
+   "seconds": 97.7,
+   "key": "b5e4854dd525365d"
+  },
+  "mcm-l-027": {
+   "file": "audio/mc-multiple-listening/mcm-l-027.mp3",
+   "seconds": 101.15,
+   "key": "d6deb5b64a382aa0"
+  },
+  "mcm-l-028": {
+   "file": "audio/mc-multiple-listening/mcm-l-028.mp3",
+   "seconds": 105.69,
+   "key": "c827a9f05efa66e0"
+  },
+  "mcm-l-029": {
+   "file": "audio/mc-multiple-listening/mcm-l-029.mp3",
+   "seconds": 96.18,
+   "key": "e362bd3d2edc8c6c"
+  },
+  "mcm-l-030": {
+   "file": "audio/mc-multiple-listening/mcm-l-030.mp3",
+   "seconds": 96.43,
+   "key": "b2f7b89b812c1f9e"
+  },
+  "mcm-l-031": {
+   "file": "audio/mc-multiple-listening/mcm-l-031.mp3",
+   "seconds": 93.23,
+   "key": "57b36b1f4c9492a7"
+  },
+  "mcm-l-032": {
+   "file": "audio/mc-multiple-listening/mcm-l-032.mp3",
+   "seconds": 96.35,
+   "key": "4a7c21ba717b16f6"
+  },
+  "mcm-l-033": {
+   "file": "audio/mc-multiple-listening/mcm-l-033.mp3",
+   "seconds": 95.23,
+   "key": "efc1e66dfcc6a062"
+  },
+  "mcm-l-034": {
+   "file": "audio/mc-multiple-listening/mcm-l-034.mp3",
+   "seconds": 95.26,
+   "key": "a9005789d87d1863"
+  },
+  "mcm-l-035": {
+   "file": "audio/mc-multiple-listening/mcm-l-035.mp3",
+   "seconds": 101.23,
+   "key": "514b0cb0b2d1b579"
+  },
+  "mcm-l-036": {
+   "file": "audio/mc-multiple-listening/mcm-l-036.mp3",
+   "seconds": 94.81,
+   "key": "b539fe2e07cfcaa3"
+  },
+  "mcm-l-037": {
+   "file": "audio/mc-multiple-listening/mcm-l-037.mp3",
+   "seconds": 106.81,
+   "key": "13226c73999489e8"
+  },
+  "mcm-l-038": {
+   "file": "audio/mc-multiple-listening/mcm-l-038.mp3",
+   "seconds": 106.52,
+   "key": "a58454d879dac673"
+  },
+  "mcm-l-039": {
+   "file": "audio/mc-multiple-listening/mcm-l-039.mp3",
+   "seconds": 89.05,
+   "key": "e651a415165d9a28"
+  },
+  "mcm-l-040": {
+   "file": "audio/mc-multiple-listening/mcm-l-040.mp3",
+   "seconds": 93.0,
+   "key": "7c59c2f194830f02"
+  },
+  "mcs-l-001": {
+   "file": "audio/mc-single-listening/mcs-l-001.mp3",
+   "seconds": 30.88,
+   "key": "7ca066cd8d1301f8"
+  },
+  "mcs-l-002": {
+   "file": "audio/mc-single-listening/mcs-l-002.mp3",
+   "seconds": 44.24,
+   "key": "0946a55ac3de15b9"
+  },
+  "mcs-l-003": {
+   "file": "audio/mc-single-listening/mcs-l-003.mp3",
+   "seconds": 44.93,
+   "key": "d31c8e27f91e840b"
+  },
+  "mcs-l-004": {
+   "file": "audio/mc-single-listening/mcs-l-004.mp3",
+   "seconds": 48.59,
+   "key": "7a61cfcbf0b5fef7"
+  },
+  "mcs-l-005": {
+   "file": "audio/mc-single-listening/mcs-l-005.mp3",
+   "seconds": 43.35,
+   "key": "d6726caef087b534"
+  },
+  "mcs-l-006": {
+   "file": "audio/mc-single-listening/mcs-l-006.mp3",
+   "seconds": 42.39,
+   "key": "e1eaefaca323ec49"
+  },
+  "mcs-l-007": {
+   "file": "audio/mc-single-listening/mcs-l-007.mp3",
+   "seconds": 51.41,
+   "key": "9f87213eaeda0967"
+  },
+  "mcs-l-008": {
+   "file": "audio/mc-single-listening/mcs-l-008.mp3",
+   "seconds": 39.59,
+   "key": "c61bbff4337ad442"
+  },
+  "mcs-l-009": {
+   "file": "audio/mc-single-listening/mcs-l-009.mp3",
+   "seconds": 39.7,
+   "key": "f85f5ac389f0e25e"
+  },
+  "mcs-l-010": {
+   "file": "audio/mc-single-listening/mcs-l-010.mp3",
+   "seconds": 42.03,
+   "key": "1273c7dce4e2ff84"
+  },
+  "mcs-l-011": {
+   "file": "audio/mc-single-listening/mcs-l-011.mp3",
+   "seconds": 51.18,
+   "key": "b11ef93dc0e54843"
+  },
+  "mcs-l-012": {
+   "file": "audio/mc-single-listening/mcs-l-012.mp3",
+   "seconds": 41.81,
+   "key": "ae8da79aa329c7b2"
+  },
+  "mcs-l-013": {
+   "file": "audio/mc-single-listening/mcs-l-013.mp3",
+   "seconds": 45.93,
+   "key": "a15188d727d56e14"
+  },
+  "mcs-l-014": {
+   "file": "audio/mc-single-listening/mcs-l-014.mp3",
+   "seconds": 43.88,
+   "key": "e457e9910a3ac00c"
+  },
+  "mcs-l-015": {
+   "file": "audio/mc-single-listening/mcs-l-015.mp3",
+   "seconds": 40.49,
+   "key": "6182d301484e1d47"
+  },
+  "mcs-l-016": {
+   "file": "audio/mc-single-listening/mcs-l-016.mp3",
+   "seconds": 43.6,
+   "key": "c6717abc1da35c1c"
+  },
+  "mcs-l-017": {
+   "file": "audio/mc-single-listening/mcs-l-017.mp3",
+   "seconds": 44.4,
+   "key": "c5195cf600e43350"
+  },
+  "mcs-l-018": {
+   "file": "audio/mc-single-listening/mcs-l-018.mp3",
+   "seconds": 44.89,
+   "key": "5175597e3a896c72"
+  },
+  "mcs-l-019": {
+   "file": "audio/mc-single-listening/mcs-l-019.mp3",
+   "seconds": 36.6,
+   "key": "d1167f3df502365e"
+  },
+  "mcs-l-020": {
+   "file": "audio/mc-single-listening/mcs-l-020.mp3",
+   "seconds": 41.59,
+   "key": "ed17026f3bf4a399"
+  },
+  "mcs-l-021": {
+   "file": "audio/mc-single-listening/mcs-l-021.mp3",
+   "seconds": 41.11,
+   "key": "cf276df8df26805f"
+  },
+  "mcs-l-022": {
+   "file": "audio/mc-single-listening/mcs-l-022.mp3",
+   "seconds": 42.91,
+   "key": "ea7e0f44f93f521f"
+  },
+  "mcs-l-023": {
+   "file": "audio/mc-single-listening/mcs-l-023.mp3",
+   "seconds": 40.02,
+   "key": "bc7e206466eab262"
+  },
+  "mcs-l-024": {
+   "file": "audio/mc-single-listening/mcs-l-024.mp3",
+   "seconds": 44.31,
+   "key": "7b1642df4f3e7881"
+  },
+  "mcs-l-025": {
+   "file": "audio/mc-single-listening/mcs-l-025.mp3",
+   "seconds": 45.39,
+   "key": "aa7d9553ea021f9a"
+  },
+  "mcs-l-026": {
+   "file": "audio/mc-single-listening/mcs-l-026.mp3",
+   "seconds": 37.12,
+   "key": "c8f82eae273868f9"
+  },
+  "mcs-l-027": {
+   "file": "audio/mc-single-listening/mcs-l-027.mp3",
+   "seconds": 46.97,
+   "key": "7de4313bd33c3f8a"
+  },
+  "mcs-l-028": {
+   "file": "audio/mc-single-listening/mcs-l-028.mp3",
+   "seconds": 47.32,
+   "key": "0036ae320d93db1e"
+  },
+  "mcs-l-029": {
+   "file": "audio/mc-single-listening/mcs-l-029.mp3",
+   "seconds": 40.62,
+   "key": "ae8a3607ef6f7399"
+  },
+  "mcs-l-030": {
+   "file": "audio/mc-single-listening/mcs-l-030.mp3",
+   "seconds": 43.4,
+   "key": "914a523e4e229f55"
+  },
+  "mcs-l-031": {
+   "file": "audio/mc-single-listening/mcs-l-031.mp3",
+   "seconds": 37.85,
+   "key": "59f9d5ec4ad41b7c"
+  },
+  "mcs-l-032": {
+   "file": "audio/mc-single-listening/mcs-l-032.mp3",
+   "seconds": 43.27,
+   "key": "08bb21d11484f5ab"
+  },
+  "mcs-l-033": {
+   "file": "audio/mc-single-listening/mcs-l-033.mp3",
+   "seconds": 43.71,
+   "key": "1598ac881550e109"
+  },
+  "mcs-l-034": {
+   "file": "audio/mc-single-listening/mcs-l-034.mp3",
+   "seconds": 40.45,
+   "key": "2bec7d549a3c588d"
+  },
+  "mcs-l-035": {
+   "file": "audio/mc-single-listening/mcs-l-035.mp3",
+   "seconds": 43.59,
+   "key": "f9dfe53fcacce514"
+  },
+  "mcs-l-036": {
+   "file": "audio/mc-single-listening/mcs-l-036.mp3",
+   "seconds": 40.63,
+   "key": "2c19581ae43383ab"
+  },
+  "mcs-l-037": {
+   "file": "audio/mc-single-listening/mcs-l-037.mp3",
+   "seconds": 43.67,
+   "key": "67cd223751b80d80"
+  },
+  "mcs-l-038": {
+   "file": "audio/mc-single-listening/mcs-l-038.mp3",
+   "seconds": 48.72,
+   "key": "feabfb76ede1ed93"
+  },
+  "mcs-l-039": {
+   "file": "audio/mc-single-listening/mcs-l-039.mp3",
+   "seconds": 50.82,
+   "key": "df95db9d5ba70e2a"
+  },
+  "mcs-l-040": {
+   "file": "audio/mc-single-listening/mcs-l-040.mp3",
+   "seconds": 50.66,
+   "key": "7bcf93c212ed5c49"
+  },
+  "rl-001": {
+   "file": "audio/retell-lecture/rl-001.mp3",
+   "seconds": 70.05,
+   "key": "3d398670c0a6a4ea"
+  },
+  "rl-002": {
+   "file": "audio/retell-lecture/rl-002.mp3",
+   "seconds": 71.73,
+   "key": "455cf2866b2bfc12"
+  },
+  "rl-003": {
+   "file": "audio/retell-lecture/rl-003.mp3",
+   "seconds": 74.26,
+   "key": "581d6b331cbee29d"
+  },
+  "rl-004": {
+   "file": "audio/retell-lecture/rl-004.mp3",
+   "seconds": 70.58,
+   "key": "7d8f95a3c2149d05"
+  },
+  "rl-005": {
+   "file": "audio/retell-lecture/rl-005.mp3",
+   "seconds": 75.25,
+   "key": "7071ca179a82625f"
+  },
+  "rl-006": {
+   "file": "audio/retell-lecture/rl-006.mp3",
+   "seconds": 66.84,
+   "key": "17b2f0c81554c2a1"
+  },
+  "rl-007": {
+   "file": "audio/retell-lecture/rl-007.mp3",
+   "seconds": 82.88,
+   "key": "5a194fb0b8afd07f"
+  },
+  "rl-008": {
+   "file": "audio/retell-lecture/rl-008.mp3",
+   "seconds": 75.72,
+   "key": "e4d2715fbbb98d6b"
+  },
+  "rl-009": {
+   "file": "audio/retell-lecture/rl-009.mp3",
+   "seconds": 77.52,
+   "key": "228dcf9543c11dea"
+  },
+  "rl-010": {
+   "file": "audio/retell-lecture/rl-010.mp3",
+   "seconds": 64.93,
+   "key": "f682e12ab82bfaff"
+  },
+  "rl-011": {
+   "file": "audio/retell-lecture/rl-011.mp3",
+   "seconds": 76.49,
+   "key": "58c60f1a39b1aada"
+  },
+  "rl-012": {
+   "file": "audio/retell-lecture/rl-012.mp3",
+   "seconds": 65.91,
+   "key": "adea301b447572c7"
+  },
+  "rl-013": {
+   "file": "audio/retell-lecture/rl-013.mp3",
+   "seconds": 79.09,
+   "key": "3fa64f71ece1ea8c"
+  },
+  "rl-014": {
+   "file": "audio/retell-lecture/rl-014.mp3",
+   "seconds": 68.49,
+   "key": "962483092398984e"
+  },
+  "rl-015": {
+   "file": "audio/retell-lecture/rl-015.mp3",
+   "seconds": 73.3,
+   "key": "a448702eda75eb45"
+  },
+  "rl-016": {
+   "file": "audio/retell-lecture/rl-016.mp3",
+   "seconds": 86.39,
+   "key": "452bbe9bf0225647"
+  },
+  "rl-017": {
+   "file": "audio/retell-lecture/rl-017.mp3",
+   "seconds": 76.52,
+   "key": "05f6339c842a191f"
+  },
+  "rl-018": {
+   "file": "audio/retell-lecture/rl-018.mp3",
+   "seconds": 63.61,
+   "key": "ba063d38d800adbe"
+  },
+  "rl-019": {
+   "file": "audio/retell-lecture/rl-019.mp3",
+   "seconds": 90.73,
+   "key": "b3d8a96277fb24a3"
+  },
+  "rl-020": {
+   "file": "audio/retell-lecture/rl-020.mp3",
+   "seconds": 71.22,
+   "key": "f624d461b09befe5"
+  },
+  "rl-021": {
+   "file": "audio/retell-lecture/rl-021.mp3",
+   "seconds": 87.56,
+   "key": "18a5cf97fafee393"
+  },
+  "rl-022": {
+   "file": "audio/retell-lecture/rl-022.mp3",
+   "seconds": 79.12,
+   "key": "f90b95c468a54b26"
+  },
+  "rl-023": {
+   "file": "audio/retell-lecture/rl-023.mp3",
+   "seconds": 70.5,
+   "key": "01faf1a100f3019c"
+  },
+  "rl-024": {
+   "file": "audio/retell-lecture/rl-024.mp3",
+   "seconds": 68.99,
+   "key": "43a2dfcdc3fd39b5"
+  },
+  "rl-025": {
+   "file": "audio/retell-lecture/rl-025.mp3",
+   "seconds": 82.49,
+   "key": "18378c8657b5a61a"
+  },
+  "rl-026": {
+   "file": "audio/retell-lecture/rl-026.mp3",
+   "seconds": 80.48,
+   "key": "266d128fb0adf3e3"
+  },
+  "rl-027": {
+   "file": "audio/retell-lecture/rl-027.mp3",
+   "seconds": 81.5,
+   "key": "d8777930b924c6a7"
+  },
+  "rl-028": {
+   "file": "audio/retell-lecture/rl-028.mp3",
+   "seconds": 85.51,
+   "key": "42a6ba530222ad94"
+  },
+  "rl-029": {
+   "file": "audio/retell-lecture/rl-029.mp3",
+   "seconds": 68.83,
+   "key": "3755c415131ed380"
+  },
+  "rl-030": {
+   "file": "audio/retell-lecture/rl-030.mp3",
+   "seconds": 68.49,
+   "key": "348b1f82d11a55e4"
+  },
+  "rl-031": {
+   "file": "audio/retell-lecture/rl-031.mp3",
+   "seconds": 82.73,
+   "key": "05aab6528462acd7"
+  },
+  "rl-032": {
+   "file": "audio/retell-lecture/rl-032.mp3",
+   "seconds": 73.85,
+   "key": "c88881694fe53957"
+  },
+  "rl-033": {
+   "file": "audio/retell-lecture/rl-033.mp3",
+   "seconds": 73.26,
+   "key": "54127445039dc5b3"
+  },
+  "rl-034": {
+   "file": "audio/retell-lecture/rl-034.mp3",
+   "seconds": 95.92,
+   "key": "6598da36a505a026"
+  },
+  "rl-035": {
+   "file": "audio/retell-lecture/rl-035.mp3",
+   "seconds": 76.7,
+   "key": "38684f5af30767a4"
+  },
+  "rl-036": {
+   "file": "audio/retell-lecture/rl-036.mp3",
+   "seconds": 75.49,
+   "key": "b487dded5b42f575"
+  },
+  "rl-037": {
+   "file": "audio/retell-lecture/rl-037.mp3",
+   "seconds": 72.31,
+   "key": "a6b687c35d70ea90"
+  },
+  "rl-038": {
+   "file": "audio/retell-lecture/rl-038.mp3",
+   "seconds": 79.06,
+   "key": "c91cb5b2e5de1760"
+  },
+  "rl-039": {
+   "file": "audio/retell-lecture/rl-039.mp3",
+   "seconds": 72.86,
+   "key": "c5701ee650f1d004"
+  },
+  "rl-040": {
+   "file": "audio/retell-lecture/rl-040.mp3",
+   "seconds": 88.35,
+   "key": "d9806acc04dc9851"
+  },
+  "rs-001": {
+   "file": "audio/repeat-sentence/rs-001.mp3",
+   "seconds": 3.47,
+   "key": "0ce556429a737ce6"
+  },
+  "rs-002": {
+   "file": "audio/repeat-sentence/rs-002.mp3",
+   "seconds": 5.12,
+   "key": "bb9962df667b63bb"
+  },
+  "rs-003": {
+   "file": "audio/repeat-sentence/rs-003.mp3",
+   "seconds": 4.26,
+   "key": "35ec46051f723907"
+  },
+  "rs-004": {
+   "file": "audio/repeat-sentence/rs-004.mp3",
+   "seconds": 4.47,
+   "key": "551c23fc9e050367"
+  },
+  "rs-005": {
+   "file": "audio/repeat-sentence/rs-005.mp3",
+   "seconds": 5.36,
+   "key": "37914d644aa94285"
+  },
+  "rs-006": {
+   "file": "audio/repeat-sentence/rs-006.mp3",
+   "seconds": 4.13,
+   "key": "e289d1077ba1794b"
+  },
+  "rs-007": {
+   "file": "audio/repeat-sentence/rs-007.mp3",
+   "seconds": 4.47,
+   "key": "24a8b656d7f8f4c7"
+  },
+  "rs-008": {
+   "file": "audio/repeat-sentence/rs-008.mp3",
+   "seconds": 5.29,
+   "key": "7e042af70e95cd53"
+  },
+  "rs-009": {
+   "file": "audio/repeat-sentence/rs-009.mp3",
+   "seconds": 3.6,
+   "key": "d807ccd9bde7b8e4"
+  },
+  "rs-010": {
+   "file": "audio/repeat-sentence/rs-010.mp3",
+   "seconds": 4.08,
+   "key": "b4b9aa64085d0b86"
+  },
+  "rs-011": {
+   "file": "audio/repeat-sentence/rs-011.mp3",
+   "seconds": 4.37,
+   "key": "0836809bbbc5f51a"
+  },
+  "rs-012": {
+   "file": "audio/repeat-sentence/rs-012.mp3",
+   "seconds": 5.12,
+   "key": "d177964fb8853191"
+  },
+  "rs-013": {
+   "file": "audio/repeat-sentence/rs-013.mp3",
+   "seconds": 3.96,
+   "key": "7dbd251580dd6617"
+  },
+  "rs-014": {
+   "file": "audio/repeat-sentence/rs-014.mp3",
+   "seconds": 4.3,
+   "key": "c1bba3847cb910ca"
+  },
+  "rs-015": {
+   "file": "audio/repeat-sentence/rs-015.mp3",
+   "seconds": 4.85,
+   "key": "2404a03ba8c8d3af"
+  },
+  "rs-016": {
+   "file": "audio/repeat-sentence/rs-016.mp3",
+   "seconds": 4.39,
+   "key": "3686873f83f34018"
+  },
+  "rs-017": {
+   "file": "audio/repeat-sentence/rs-017.mp3",
+   "seconds": 4.14,
+   "key": "f754f0e154ae7d41"
+  },
+  "rs-018": {
+   "file": "audio/repeat-sentence/rs-018.mp3",
+   "seconds": 5.1,
+   "key": "97ac1fa107835fd2"
+  },
+  "rs-019": {
+   "file": "audio/repeat-sentence/rs-019.mp3",
+   "seconds": 4.34,
+   "key": "2640b27f44bbd8b1"
+  },
+  "rs-020": {
+   "file": "audio/repeat-sentence/rs-020.mp3",
+   "seconds": 4.24,
+   "key": "369643d144e0f070"
+  },
+  "rs-021": {
+   "file": "audio/repeat-sentence/rs-021.mp3",
+   "seconds": 6.93,
+   "key": "35f59545f1714241"
+  },
+  "rs-022": {
+   "file": "audio/repeat-sentence/rs-022.mp3",
+   "seconds": 4.66,
+   "key": "f203d91a4723c5db"
+  },
+  "rs-023": {
+   "file": "audio/repeat-sentence/rs-023.mp3",
+   "seconds": 5.27,
+   "key": "e207342e6528e3ee"
+  },
+  "rs-024": {
+   "file": "audio/repeat-sentence/rs-024.mp3",
+   "seconds": 5.25,
+   "key": "c6ce43707ec382f2"
+  },
+  "rs-025": {
+   "file": "audio/repeat-sentence/rs-025.mp3",
+   "seconds": 6.0,
+   "key": "a4370f965fb924ca"
+  },
+  "rs-026": {
+   "file": "audio/repeat-sentence/rs-026.mp3",
+   "seconds": 3.92,
+   "key": "b248c9aac7a637c6"
+  },
+  "rs-027": {
+   "file": "audio/repeat-sentence/rs-027.mp3",
+   "seconds": 5.78,
+   "key": "938424378140facf"
+  },
+  "rs-028": {
+   "file": "audio/repeat-sentence/rs-028.mp3",
+   "seconds": 4.9,
+   "key": "00ef6c29e9179af3"
+  },
+  "rs-029": {
+   "file": "audio/repeat-sentence/rs-029.mp3",
+   "seconds": 5.68,
+   "key": "6dc7bb10edd25372"
+  },
+  "rs-030": {
+   "file": "audio/repeat-sentence/rs-030.mp3",
+   "seconds": 4.91,
+   "key": "0dc8f9df3281b9fe"
+  },
+  "rs-031": {
+   "file": "audio/repeat-sentence/rs-031.mp3",
+   "seconds": 3.98,
+   "key": "88294ab6fd1b0c7a"
+  },
+  "rs-032": {
+   "file": "audio/repeat-sentence/rs-032.mp3",
+   "seconds": 4.7,
+   "key": "c1c02787122ed875"
+  },
+  "rs-033": {
+   "file": "audio/repeat-sentence/rs-033.mp3",
+   "seconds": 4.45,
+   "key": "20bbb5814c3bec25"
+  },
+  "rs-034": {
+   "file": "audio/repeat-sentence/rs-034.mp3",
+   "seconds": 5.89,
+   "key": "2a1731b82d6ef3c1"
+  },
+  "rs-035": {
+   "file": "audio/repeat-sentence/rs-035.mp3",
+   "seconds": 4.68,
+   "key": "0c9a3ac9157d2628"
+  },
+  "rs-036": {
+   "file": "audio/repeat-sentence/rs-036.mp3",
+   "seconds": 4.53,
+   "key": "0d6ccee27229f41e"
+  },
+  "rs-037": {
+   "file": "audio/repeat-sentence/rs-037.mp3",
+   "seconds": 6.26,
+   "key": "254ca0f678b7f158"
+  },
+  "rs-038": {
+   "file": "audio/repeat-sentence/rs-038.mp3",
+   "seconds": 6.62,
+   "key": "cf110053a2621fcf"
+  },
+  "rs-039": {
+   "file": "audio/repeat-sentence/rs-039.mp3",
+   "seconds": 4.83,
+   "key": "a7d995e173ea5ea3"
+  },
+  "rs-040": {
+   "file": "audio/repeat-sentence/rs-040.mp3",
+   "seconds": 5.57,
+   "key": "8f2a2e4307785822"
+  },
+  "rs-041": {
+   "file": "audio/repeat-sentence/rs-041.mp3",
+   "seconds": 5.41,
+   "key": "90e30b7a64bc2b43"
+  },
+  "rs-042": {
+   "file": "audio/repeat-sentence/rs-042.mp3",
+   "seconds": 6.85,
+   "key": "e43420ddff6ec343"
+  },
+  "rs-043": {
+   "file": "audio/repeat-sentence/rs-043.mp3",
+   "seconds": 6.13,
+   "key": "89036f80632aa65f"
+  },
+  "rs-044": {
+   "file": "audio/repeat-sentence/rs-044.mp3",
+   "seconds": 5.22,
+   "key": "9e11ddc204f78fc9"
+  },
+  "rs-045": {
+   "file": "audio/repeat-sentence/rs-045.mp3",
+   "seconds": 5.17,
+   "key": "edb0d7f11c14a132"
+  },
+  "rs-046": {
+   "file": "audio/repeat-sentence/rs-046.mp3",
+   "seconds": 4.53,
+   "key": "2e4c49536bbc91f6"
+  },
+  "rs-047": {
+   "file": "audio/repeat-sentence/rs-047.mp3",
+   "seconds": 5.12,
+   "key": "54ccf02277dc5d84"
+  },
+  "rs-048": {
+   "file": "audio/repeat-sentence/rs-048.mp3",
+   "seconds": 5.14,
+   "key": "40bc46045ce062ff"
+  },
+  "rs-049": {
+   "file": "audio/repeat-sentence/rs-049.mp3",
+   "seconds": 5.33,
+   "key": "2966a36ba4e9fbfb"
+  },
+  "rs-050": {
+   "file": "audio/repeat-sentence/rs-050.mp3",
+   "seconds": 6.3,
+   "key": "fd8e8737045e99e1"
+  },
+  "rs-051": {
+   "file": "audio/repeat-sentence/rs-051.mp3",
+   "seconds": 5.82,
+   "key": "0b5e955d231d7f64"
+  },
+  "rs-052": {
+   "file": "audio/repeat-sentence/rs-052.mp3",
+   "seconds": 6.69,
+   "key": "bafba2b5f79f83fe"
+  },
+  "rs-053": {
+   "file": "audio/repeat-sentence/rs-053.mp3",
+   "seconds": 4.64,
+   "key": "500cd12b0be93b6b"
+  },
+  "rs-054": {
+   "file": "audio/repeat-sentence/rs-054.mp3",
+   "seconds": 5.57,
+   "key": "8ffb46e5f2c2060d"
+  },
+  "rs-055": {
+   "file": "audio/repeat-sentence/rs-055.mp3",
+   "seconds": 3.97,
+   "key": "29b063c5aefce720"
+  },
+  "rs-056": {
+   "file": "audio/repeat-sentence/rs-056.mp3",
+   "seconds": 6.32,
+   "key": "e929142f13cf063e"
+  },
+  "rs-057": {
+   "file": "audio/repeat-sentence/rs-057.mp3",
+   "seconds": 5.89,
+   "key": "03958c66054ff6c0"
+  },
+  "rs-058": {
+   "file": "audio/repeat-sentence/rs-058.mp3",
+   "seconds": 3.68,
+   "key": "47e2197130778f96"
+  },
+  "rs-059": {
+   "file": "audio/repeat-sentence/rs-059.mp3",
+   "seconds": 5.57,
+   "key": "bbf691fe06040f4f"
+  },
+  "rs-060": {
+   "file": "audio/repeat-sentence/rs-060.mp3",
+   "seconds": 5.09,
+   "key": "1112c153cb08dea0"
+  },
+  "rs-061": {
+   "file": "audio/repeat-sentence/rs-061.mp3",
+   "seconds": 6.03,
+   "key": "194e2792aa8754ae"
+  },
+  "rs-062": {
+   "file": "audio/repeat-sentence/rs-062.mp3",
+   "seconds": 6.08,
+   "key": "20f2f172f5718245"
+  },
+  "rs-063": {
+   "file": "audio/repeat-sentence/rs-063.mp3",
+   "seconds": 5.94,
+   "key": "30a5691ea9f6888f"
+  },
+  "rs-064": {
+   "file": "audio/repeat-sentence/rs-064.mp3",
+   "seconds": 5.99,
+   "key": "ed9bc35f074b5d62"
+  },
+  "rs-065": {
+   "file": "audio/repeat-sentence/rs-065.mp3",
+   "seconds": 5.2,
+   "key": "130ae713363ed4c3"
+  },
+  "rs-066": {
+   "file": "audio/repeat-sentence/rs-066.mp3",
+   "seconds": 6.21,
+   "key": "8840460e17818ece"
+  },
+  "rs-067": {
+   "file": "audio/repeat-sentence/rs-067.mp3",
+   "seconds": 6.19,
+   "key": "dc6b710d77e41129"
+  },
+  "rs-068": {
+   "file": "audio/repeat-sentence/rs-068.mp3",
+   "seconds": 6.34,
+   "key": "07b240f2e077d380"
+  },
+  "rs-069": {
+   "file": "audio/repeat-sentence/rs-069.mp3",
+   "seconds": 4.48,
+   "key": "65498cc3214455a5"
+  },
+  "rs-070": {
+   "file": "audio/repeat-sentence/rs-070.mp3",
+   "seconds": 7.33,
+   "key": "fb457d8dab7f7a3d"
+  },
+  "rs-071": {
+   "file": "audio/repeat-sentence/rs-071.mp3",
+   "seconds": 5.77,
+   "key": "c67c78c1999ca136"
+  },
+  "rs-072": {
+   "file": "audio/repeat-sentence/rs-072.mp3",
+   "seconds": 7.64,
+   "key": "442fdd91e796296e"
+  },
+  "rs-073": {
+   "file": "audio/repeat-sentence/rs-073.mp3",
+   "seconds": 8.01,
+   "key": "de4bb2f37ca2f0a2"
+  },
+  "rs-074": {
+   "file": "audio/repeat-sentence/rs-074.mp3",
+   "seconds": 7.76,
+   "key": "c85b3a9bc0c5f641"
+  },
+  "rs-075": {
+   "file": "audio/repeat-sentence/rs-075.mp3",
+   "seconds": 8.08,
+   "key": "e38c7f39e1e5a681"
+  },
+  "rs-076": {
+   "file": "audio/repeat-sentence/rs-076.mp3",
+   "seconds": 7.38,
+   "key": "190f25ebadece700"
+  },
+  "rs-077": {
+   "file": "audio/repeat-sentence/rs-077.mp3",
+   "seconds": 6.97,
+   "key": "c7e4e03785f370f4"
+  },
+  "rs-078": {
+   "file": "audio/repeat-sentence/rs-078.mp3",
+   "seconds": 7.78,
+   "key": "5928fb111ef6404d"
+  },
+  "rs-079": {
+   "file": "audio/repeat-sentence/rs-079.mp3",
+   "seconds": 7.08,
+   "key": "f9ecdb6f8fc3719a"
+  },
+  "rs-080": {
+   "file": "audio/repeat-sentence/rs-080.mp3",
+   "seconds": 9.28,
+   "key": "d7ff9ff4dbfa97b9"
+  },
+  "rs-081": {
+   "file": "audio/repeat-sentence/rs-081.mp3",
+   "seconds": 7.56,
+   "key": "a87c6fb4c811168f"
+  },
+  "rs-082": {
+   "file": "audio/repeat-sentence/rs-082.mp3",
+   "seconds": 8.99,
+   "key": "b99937722f74c2c7"
+  },
+  "rs-083": {
+   "file": "audio/repeat-sentence/rs-083.mp3",
+   "seconds": 6.49,
+   "key": "a888ac6cf6501bb3"
+  },
+  "rs-084": {
+   "file": "audio/repeat-sentence/rs-084.mp3",
+   "seconds": 7.38,
+   "key": "55142c40c96c2a10"
+  },
+  "rs-085": {
+   "file": "audio/repeat-sentence/rs-085.mp3",
+   "seconds": 7.37,
+   "key": "1f08561963f3def9"
+  },
+  "rs-086": {
+   "file": "audio/repeat-sentence/rs-086.mp3",
+   "seconds": 6.85,
+   "key": "ca7fd91af606c351"
+  },
+  "rs-087": {
+   "file": "audio/repeat-sentence/rs-087.mp3",
+   "seconds": 7.21,
+   "key": "ebd814e765e62778"
+  },
+  "rs-088": {
+   "file": "audio/repeat-sentence/rs-088.mp3",
+   "seconds": 8.53,
+   "key": "5b5999784df5f8dc"
+  },
+  "rs-089": {
+   "file": "audio/repeat-sentence/rs-089.mp3",
+   "seconds": 8.06,
+   "key": "558aeb4aac0c9bc2"
+  },
+  "rs-090": {
+   "file": "audio/repeat-sentence/rs-090.mp3",
+   "seconds": 7.91,
+   "key": "e16e53a88bd6b96e"
+  },
+  "rs-091": {
+   "file": "audio/repeat-sentence/rs-091.mp3",
+   "seconds": 8.63,
+   "key": "9a92efbba3784c8b"
+  },
+  "rs-092": {
+   "file": "audio/repeat-sentence/rs-092.mp3",
+   "seconds": 7.22,
+   "key": "1535e5c8324adbd7"
+  },
+  "rs-093": {
+   "file": "audio/repeat-sentence/rs-093.mp3",
+   "seconds": 9.06,
+   "key": "4d80c65fe4569b3a"
+  },
+  "rs-094": {
+   "file": "audio/repeat-sentence/rs-094.mp3",
+   "seconds": 7.99,
+   "key": "25aab8e402c1b6f9"
+  },
+  "rs-095": {
+   "file": "audio/repeat-sentence/rs-095.mp3",
+   "seconds": 7.56,
+   "key": "1e74130330a385d0"
+  },
+  "rs-096": {
+   "file": "audio/repeat-sentence/rs-096.mp3",
+   "seconds": 6.93,
+   "key": "2e2db8745c659de9"
+  },
+  "rs-097": {
+   "file": "audio/repeat-sentence/rs-097.mp3",
+   "seconds": 6.34,
+   "key": "c2eb7fe243e92937"
+  },
+  "rs-098": {
+   "file": "audio/repeat-sentence/rs-098.mp3",
+   "seconds": 7.22,
+   "key": "699e302fdc6a2a40"
+  },
+  "rs-099": {
+   "file": "audio/repeat-sentence/rs-099.mp3",
+   "seconds": 7.66,
+   "key": "56390f2dd2f8aaed"
+  },
+  "rs-100": {
+   "file": "audio/repeat-sentence/rs-100.mp3",
+   "seconds": 7.26,
+   "key": "ebb44a9f42462c8a"
+  },
+  "rs-101": {
+   "file": "audio/repeat-sentence/rs-101.mp3",
+   "seconds": 8.06,
+   "key": "0a99f908a4b0b457"
+  },
+  "rs-102": {
+   "file": "audio/repeat-sentence/rs-102.mp3",
+   "seconds": 7.96,
+   "key": "882df7e1d7d5d744"
+  },
+  "rs-103": {
+   "file": "audio/repeat-sentence/rs-103.mp3",
+   "seconds": 7.92,
+   "key": "806cd1ac870d48dc"
+  },
+  "rs-104": {
+   "file": "audio/repeat-sentence/rs-104.mp3",
+   "seconds": 7.52,
+   "key": "89445d84f6cec657"
+  },
+  "rs-105": {
+   "file": "audio/repeat-sentence/rs-105.mp3",
+   "seconds": 8.42,
+   "key": "af14b31b0741bb4a"
+  },
+  "rs-106": {
+   "file": "audio/repeat-sentence/rs-106.mp3",
+   "seconds": 8.41,
+   "key": "42bc3d0ee9263af5"
+  },
+  "rs-107": {
+   "file": "audio/repeat-sentence/rs-107.mp3",
+   "seconds": 4.05,
+   "key": "a8b3ca7a20094660"
+  },
+  "rs-108": {
+   "file": "audio/repeat-sentence/rs-108.mp3",
+   "seconds": 3.83,
+   "key": "87f004a88f6fe2e0"
+  },
+  "rs-109": {
+   "file": "audio/repeat-sentence/rs-109.mp3",
+   "seconds": 4.05,
+   "key": "d92f9e6876991b07"
+  },
+  "rs-110": {
+   "file": "audio/repeat-sentence/rs-110.mp3",
+   "seconds": 3.82,
+   "key": "aaea72ba10d19b62"
+  },
+  "rs-111": {
+   "file": "audio/repeat-sentence/rs-111.mp3",
+   "seconds": 4.06,
+   "key": "fc5446e524987b10"
+  },
+  "rs-112": {
+   "file": "audio/repeat-sentence/rs-112.mp3",
+   "seconds": 4.56,
+   "key": "398948fd475932cb"
+  },
+  "rs-113": {
+   "file": "audio/repeat-sentence/rs-113.mp3",
+   "seconds": 4.32,
+   "key": "df0ce33434465c55"
+  },
+  "rs-114": {
+   "file": "audio/repeat-sentence/rs-114.mp3",
+   "seconds": 5.11,
+   "key": "e3b7de1908732bda"
+  },
+  "rs-115": {
+   "file": "audio/repeat-sentence/rs-115.mp3",
+   "seconds": 4.3,
+   "key": "c1d145a7c13459f2"
+  },
+  "rs-116": {
+   "file": "audio/repeat-sentence/rs-116.mp3",
+   "seconds": 4.1,
+   "key": "25d9fb290990cff4"
+  },
+  "rs-117": {
+   "file": "audio/repeat-sentence/rs-117.mp3",
+   "seconds": 4.25,
+   "key": "8cdaf597e7f65eb3"
+  },
+  "rs-118": {
+   "file": "audio/repeat-sentence/rs-118.mp3",
+   "seconds": 5.5,
+   "key": "05e5c42cf2436b88"
+  },
+  "rs-119": {
+   "file": "audio/repeat-sentence/rs-119.mp3",
+   "seconds": 3.41,
+   "key": "da98de0a12d52f83"
+  },
+  "rs-120": {
+   "file": "audio/repeat-sentence/rs-120.mp3",
+   "seconds": 4.25,
+   "key": "6bb9a31b0d55a1a7"
+  },
+  "rs-121": {
+   "file": "audio/repeat-sentence/rs-121.mp3",
+   "seconds": 4.4,
+   "key": "9f5a1043958ff452"
+  },
+  "rs-122": {
+   "file": "audio/repeat-sentence/rs-122.mp3",
+   "seconds": 4.82,
+   "key": "776e67ae4a11dde2"
+  },
+  "rs-123": {
+   "file": "audio/repeat-sentence/rs-123.mp3",
+   "seconds": 4.86,
+   "key": "66788a48c815bf38"
+  },
+  "rs-124": {
+   "file": "audio/repeat-sentence/rs-124.mp3",
+   "seconds": 3.47,
+   "key": "e8611e546f882843"
+  },
+  "rs-125": {
+   "file": "audio/repeat-sentence/rs-125.mp3",
+   "seconds": 4.84,
+   "key": "93c47f9591a8069f"
+  },
+  "rs-126": {
+   "file": "audio/repeat-sentence/rs-126.mp3",
+   "seconds": 4.67,
+   "key": "9e89dd4649d23c53"
+  },
+  "rs-127": {
+   "file": "audio/repeat-sentence/rs-127.mp3",
+   "seconds": 5.64,
+   "key": "fc778f39e73e1c76"
+  },
+  "rs-128": {
+   "file": "audio/repeat-sentence/rs-128.mp3",
+   "seconds": 5.76,
+   "key": "b8ec4d9a75dcae87"
+  },
+  "rs-129": {
+   "file": "audio/repeat-sentence/rs-129.mp3",
+   "seconds": 4.68,
+   "key": "2c77762a5d1e6976"
+  },
+  "rs-130": {
+   "file": "audio/repeat-sentence/rs-130.mp3",
+   "seconds": 5.18,
+   "key": "66a73ad1553b5137"
+  },
+  "rs-131": {
+   "file": "audio/repeat-sentence/rs-131.mp3",
+   "seconds": 4.71,
+   "key": "db5822c2ef79e402"
+  },
+  "rs-132": {
+   "file": "audio/repeat-sentence/rs-132.mp3",
+   "seconds": 4.39,
+   "key": "403bf66749208d21"
+  },
+  "rs-133": {
+   "file": "audio/repeat-sentence/rs-133.mp3",
+   "seconds": 4.79,
+   "key": "146a316062f16946"
+  },
+  "rs-134": {
+   "file": "audio/repeat-sentence/rs-134.mp3",
+   "seconds": 6.91,
+   "key": "c928903cee5515ca"
+  },
+  "rs-135": {
+   "file": "audio/repeat-sentence/rs-135.mp3",
+   "seconds": 5.57,
+   "key": "d82129c317ebc219"
+  },
+  "rs-136": {
+   "file": "audio/repeat-sentence/rs-136.mp3",
+   "seconds": 3.19,
+   "key": "3c6cb85caf44f6b7"
+  },
+  "rs-137": {
+   "file": "audio/repeat-sentence/rs-137.mp3",
+   "seconds": 4.89,
+   "key": "a75d42a5d8c56ac2"
+  },
+  "rs-138": {
+   "file": "audio/repeat-sentence/rs-138.mp3",
+   "seconds": 4.2,
+   "key": "9d8fb69d4e804b53"
+  },
+  "rs-139": {
+   "file": "audio/repeat-sentence/rs-139.mp3",
+   "seconds": 5.1,
+   "key": "d8258de0f49dd8af"
+  },
+  "rs-140": {
+   "file": "audio/repeat-sentence/rs-140.mp3",
+   "seconds": 5.75,
+   "key": "4ca1c45311334416"
+  },
+  "rs-141": {
+   "file": "audio/repeat-sentence/rs-141.mp3",
+   "seconds": 5.18,
+   "key": "478ab4609e4092fe"
+  },
+  "rs-142": {
+   "file": "audio/repeat-sentence/rs-142.mp3",
+   "seconds": 4.74,
+   "key": "6467e58770bd5b5c"
+  },
+  "rs-143": {
+   "file": "audio/repeat-sentence/rs-143.mp3",
+   "seconds": 5.34,
+   "key": "8642aae409f0eac1"
+  },
+  "rs-144": {
+   "file": "audio/repeat-sentence/rs-144.mp3",
+   "seconds": 4.98,
+   "key": "ba1be052e1eb36ec"
+  },
+  "rs-145": {
+   "file": "audio/repeat-sentence/rs-145.mp3",
+   "seconds": 5.5,
+   "key": "99a85bbfb8f91e93"
+  },
+  "rs-146": {
+   "file": "audio/repeat-sentence/rs-146.mp3",
+   "seconds": 5.0,
+   "key": "4ca5a383a72aaa4d"
+  },
+  "rs-147": {
+   "file": "audio/repeat-sentence/rs-147.mp3",
+   "seconds": 5.46,
+   "key": "a582b807e7ddd691"
+  },
+  "rs-148": {
+   "file": "audio/repeat-sentence/rs-148.mp3",
+   "seconds": 5.19,
+   "key": "b2133cf444935d6f"
+  },
+  "rs-149": {
+   "file": "audio/repeat-sentence/rs-149.mp3",
+   "seconds": 5.07,
+   "key": "d8e492afa324e7e5"
+  },
+  "rs-150": {
+   "file": "audio/repeat-sentence/rs-150.mp3",
+   "seconds": 6.15,
+   "key": "f9547e06f023cdcb"
+  },
+  "rs-151": {
+   "file": "audio/repeat-sentence/rs-151.mp3",
+   "seconds": 4.91,
+   "key": "1ecb9c4506fb797d"
+  },
+  "rs-152": {
+   "file": "audio/repeat-sentence/rs-152.mp3",
+   "seconds": 4.75,
+   "key": "43648b6ac162c338"
+  },
+  "rs-153": {
+   "file": "audio/repeat-sentence/rs-153.mp3",
+   "seconds": 5.15,
+   "key": "5c2385dd3531d3d8"
+  },
+  "rs-154": {
+   "file": "audio/repeat-sentence/rs-154.mp3",
+   "seconds": 5.45,
+   "key": "3ffce1ebdb6c6d91"
+  },
+  "rs-155": {
+   "file": "audio/repeat-sentence/rs-155.mp3",
+   "seconds": 3.84,
+   "key": "a7afd1d3038dbbac"
+  },
+  "rs-156": {
+   "file": "audio/repeat-sentence/rs-156.mp3",
+   "seconds": 4.97,
+   "key": "eef873dfbb54bdd6"
+  },
+  "rs-157": {
+   "file": "audio/repeat-sentence/rs-157.mp3",
+   "seconds": 4.78,
+   "key": "b1a81807e3df474d"
+  },
+  "rs-158": {
+   "file": "audio/repeat-sentence/rs-158.mp3",
+   "seconds": 4.78,
+   "key": "1a787c6274c3e4ae"
+  },
+  "rs-159": {
+   "file": "audio/repeat-sentence/rs-159.mp3",
+   "seconds": 4.83,
+   "key": "97cb7a02bd4d212c"
+  },
+  "rs-160": {
+   "file": "audio/repeat-sentence/rs-160.mp3",
+   "seconds": 4.79,
+   "key": "119b19a5314d9138"
+  },
+  "rs-161": {
+   "file": "audio/repeat-sentence/rs-161.mp3",
+   "seconds": 6.06,
+   "key": "cfe5c1bde999e9e9"
+  },
+  "rs-162": {
+   "file": "audio/repeat-sentence/rs-162.mp3",
+   "seconds": 5.78,
+   "key": "6e649d4bae5b3e02"
+  },
+  "rs-163": {
+   "file": "audio/repeat-sentence/rs-163.mp3",
+   "seconds": 5.75,
+   "key": "ce2a79c0241038b5"
+  },
+  "rs-164": {
+   "file": "audio/repeat-sentence/rs-164.mp3",
+   "seconds": 7.05,
+   "key": "683c3b8aaae1308b"
+  },
+  "rs-165": {
+   "file": "audio/repeat-sentence/rs-165.mp3",
+   "seconds": 5.06,
+   "key": "6e67d61daaefec58"
+  },
+  "rs-166": {
+   "file": "audio/repeat-sentence/rs-166.mp3",
+   "seconds": 7.37,
+   "key": "637a1d893e27b90d"
+  },
+  "rs-167": {
+   "file": "audio/repeat-sentence/rs-167.mp3",
+   "seconds": 5.04,
+   "key": "37f6faec0cfe7fce"
+  },
+  "rs-168": {
+   "file": "audio/repeat-sentence/rs-168.mp3",
+   "seconds": 5.35,
+   "key": "3444d523ac07298d"
+  },
+  "rs-169": {
+   "file": "audio/repeat-sentence/rs-169.mp3",
+   "seconds": 4.99,
+   "key": "2c47149735b1d438"
+  },
+  "rs-170": {
+   "file": "audio/repeat-sentence/rs-170.mp3",
+   "seconds": 5.15,
+   "key": "a2e626efd1d33462"
+  },
+  "rs-171": {
+   "file": "audio/repeat-sentence/rs-171.mp3",
+   "seconds": 7.48,
+   "key": "b00297eba1bbeaf4"
+  },
+  "rs-172": {
+   "file": "audio/repeat-sentence/rs-172.mp3",
+   "seconds": 4.71,
+   "key": "b97ad73b91d6d467"
+  },
+  "rs-173": {
+   "file": "audio/repeat-sentence/rs-173.mp3",
+   "seconds": 5.19,
+   "key": "d9fa43bded7d88b9"
+  },
+  "rs-174": {
+   "file": "audio/repeat-sentence/rs-174.mp3",
+   "seconds": 6.08,
+   "key": "da88486f208fed58"
+  },
+  "rs-175": {
+   "file": "audio/repeat-sentence/rs-175.mp3",
+   "seconds": 5.22,
+   "key": "024e97edd318730c"
+  },
+  "rs-176": {
+   "file": "audio/repeat-sentence/rs-176.mp3",
+   "seconds": 7.14,
+   "key": "beaab215626947ee"
+  },
+  "rs-177": {
+   "file": "audio/repeat-sentence/rs-177.mp3",
+   "seconds": 9.67,
+   "key": "edc73dd3f64cb338"
+  },
+  "rs-178": {
+   "file": "audio/repeat-sentence/rs-178.mp3",
+   "seconds": 7.58,
+   "key": "2783e6a3a116b69b"
+  },
+  "rs-179": {
+   "file": "audio/repeat-sentence/rs-179.mp3",
+   "seconds": 8.73,
+   "key": "d0251c1f49f233e9"
+  },
+  "rs-180": {
+   "file": "audio/repeat-sentence/rs-180.mp3",
+   "seconds": 8.45,
+   "key": "169e8d20df3ce4e1"
+  },
+  "rs-181": {
+   "file": "audio/repeat-sentence/rs-181.mp3",
+   "seconds": 7.87,
+   "key": "af972f19beacc332"
+  },
+  "rs-182": {
+   "file": "audio/repeat-sentence/rs-182.mp3",
+   "seconds": 6.65,
+   "key": "51be0d39342006a4"
+  },
+  "rs-183": {
+   "file": "audio/repeat-sentence/rs-183.mp3",
+   "seconds": 6.34,
+   "key": "1e5fb5f2f35e8bfb"
+  },
+  "rs-184": {
+   "file": "audio/repeat-sentence/rs-184.mp3",
+   "seconds": 7.26,
+   "key": "cb208e89753bd44f"
+  },
+  "rs-185": {
+   "file": "audio/repeat-sentence/rs-185.mp3",
+   "seconds": 7.31,
+   "key": "40bc102d4a1d0567"
+  },
+  "rs-186": {
+   "file": "audio/repeat-sentence/rs-186.mp3",
+   "seconds": 7.89,
+   "key": "2829ce1170b25d3a"
+  },
+  "rs-187": {
+   "file": "audio/repeat-sentence/rs-187.mp3",
+   "seconds": 7.88,
+   "key": "3e70033f5d1ed6f8"
+  },
+  "rs-188": {
+   "file": "audio/repeat-sentence/rs-188.mp3",
+   "seconds": 7.17,
+   "key": "dcf334ea9602425c"
+  },
+  "rs-189": {
+   "file": "audio/repeat-sentence/rs-189.mp3",
+   "seconds": 7.78,
+   "key": "d4dff659ce4c547a"
+  },
+  "rs-190": {
+   "file": "audio/repeat-sentence/rs-190.mp3",
+   "seconds": 6.92,
+   "key": "86a3006cc2e45096"
+  },
+  "rs-191": {
+   "file": "audio/repeat-sentence/rs-191.mp3",
+   "seconds": 8.02,
+   "key": "05a8c7d1f17661b1"
+  },
+  "rs-192": {
+   "file": "audio/repeat-sentence/rs-192.mp3",
+   "seconds": 7.67,
+   "key": "e3e900979746090c"
+  },
+  "rs-193": {
+   "file": "audio/repeat-sentence/rs-193.mp3",
+   "seconds": 8.36,
+   "key": "31caa140342840aa"
+  },
+  "rs-194": {
+   "file": "audio/repeat-sentence/rs-194.mp3",
+   "seconds": 8.27,
+   "key": "8016a20fe6a3e3ff"
+  },
+  "rs-195": {
+   "file": "audio/repeat-sentence/rs-195.mp3",
+   "seconds": 8.72,
+   "key": "81648b0a6544ec0f"
+  },
+  "rs-196": {
+   "file": "audio/repeat-sentence/rs-196.mp3",
+   "seconds": 8.92,
+   "key": "dc0fbae9a6583c43"
+  },
+  "rs-197": {
+   "file": "audio/repeat-sentence/rs-197.mp3",
+   "seconds": 7.6,
+   "key": "3b8d9d1522a65ff8"
+  },
+  "rs-198": {
+   "file": "audio/repeat-sentence/rs-198.mp3",
+   "seconds": 6.49,
+   "key": "8cfc6c4f283a29fb"
+  },
+  "rs-199": {
+   "file": "audio/repeat-sentence/rs-199.mp3",
+   "seconds": 7.29,
+   "key": "37dfba544aba45d7"
+  },
+  "rs-200": {
+   "file": "audio/repeat-sentence/rs-200.mp3",
+   "seconds": 9.01,
+   "key": "09571c6cca921bba"
+  },
+  "rs-201": {
+   "file": "audio/repeat-sentence/rs-201.mp3",
+   "seconds": 7.72,
+   "key": "7f6829ce8e880d7e"
+  },
+  "rs-202": {
+   "file": "audio/repeat-sentence/rs-202.mp3",
+   "seconds": 7.84,
+   "key": "f99d779bd5f63c1c"
+  },
+  "rs-203": {
+   "file": "audio/repeat-sentence/rs-203.mp3",
+   "seconds": 7.63,
+   "key": "5bd5915bee628d46"
+  },
+  "rs-204": {
+   "file": "audio/repeat-sentence/rs-204.mp3",
+   "seconds": 7.42,
+   "key": "3c4a3f9a7398881f"
+  },
+  "rs-205": {
+   "file": "audio/repeat-sentence/rs-205.mp3",
+   "seconds": 7.98,
+   "key": "89b4274dc853d6f6"
+  },
+  "rs-206": {
+   "file": "audio/repeat-sentence/rs-206.mp3",
+   "seconds": 7.28,
+   "key": "460d345ef026ba16"
+  },
+  "rs-207": {
+   "file": "audio/repeat-sentence/rs-207.mp3",
+   "seconds": 7.78,
+   "key": "085d2b24beb224e8"
+  },
+  "rs-208": {
+   "file": "audio/repeat-sentence/rs-208.mp3",
+   "seconds": 8.0,
+   "key": "d3306ba2ec004da4"
+  },
+  "rs-209": {
+   "file": "audio/repeat-sentence/rs-209.mp3",
+   "seconds": 6.71,
+   "key": "71fa7a9cbfb535f6"
+  },
+  "rs-210": {
+   "file": "audio/repeat-sentence/rs-210.mp3",
+   "seconds": 8.57,
+   "key": "e87d49bb9f6f5e48"
+  },
+  "rts-001": {
+   "file": "audio/respond-to-situation/rts-001.mp3",
+   "seconds": 13.85,
+   "key": "d5e0f2bd796383f2"
+  },
+  "rts-002": {
+   "file": "audio/respond-to-situation/rts-002.mp3",
+   "seconds": 18.04,
+   "key": "cf5cf2f2f885eae5"
+  },
+  "rts-003": {
+   "file": "audio/respond-to-situation/rts-003.mp3",
+   "seconds": 13.52,
+   "key": "8c7343605e0967d8"
+  },
+  "rts-004": {
+   "file": "audio/respond-to-situation/rts-004.mp3",
+   "seconds": 16.74,
+   "key": "0759ca1f3941a46e"
+  },
+  "rts-005": {
+   "file": "audio/respond-to-situation/rts-005.mp3",
+   "seconds": 17.83,
+   "key": "29834943e9d9861a"
+  },
+  "rts-006": {
+   "file": "audio/respond-to-situation/rts-006.mp3",
+   "seconds": 18.11,
+   "key": "43e65a5201b896b8"
+  },
+  "rts-007": {
+   "file": "audio/respond-to-situation/rts-007.mp3",
+   "seconds": 16.7,
+   "key": "8003126ad9e4421c"
+  },
+  "rts-008": {
+   "file": "audio/respond-to-situation/rts-008.mp3",
+   "seconds": 17.23,
+   "key": "6c1db33c0040cbe0"
+  },
+  "rts-009": {
+   "file": "audio/respond-to-situation/rts-009.mp3",
+   "seconds": 16.24,
+   "key": "c3aed39e211ac555"
+  },
+  "rts-010": {
+   "file": "audio/respond-to-situation/rts-010.mp3",
+   "seconds": 16.8,
+   "key": "70da82c1c9b65a42"
+  },
+  "rts-011": {
+   "file": "audio/respond-to-situation/rts-011.mp3",
+   "seconds": 13.25,
+   "key": "caa98b1e57f1e847"
+  },
+  "rts-012": {
+   "file": "audio/respond-to-situation/rts-012.mp3",
+   "seconds": 15.99,
+   "key": "9e5d077d67802670"
+  },
+  "rts-013": {
+   "file": "audio/respond-to-situation/rts-013.mp3",
+   "seconds": 15.52,
+   "key": "4ecda893db301d3c"
+  },
+  "rts-014": {
+   "file": "audio/respond-to-situation/rts-014.mp3",
+   "seconds": 16.63,
+   "key": "94728ba187ab7d0a"
+  },
+  "rts-015": {
+   "file": "audio/respond-to-situation/rts-015.mp3",
+   "seconds": 15.15,
+   "key": "637af676a09397ea"
+  },
+  "rts-016": {
+   "file": "audio/respond-to-situation/rts-016.mp3",
+   "seconds": 15.8,
+   "key": "aeedc1efb64cf21f"
+  },
+  "rts-017": {
+   "file": "audio/respond-to-situation/rts-017.mp3",
+   "seconds": 16.23,
+   "key": "9f4a1cb4b0a30e2b"
+  },
+  "rts-018": {
+   "file": "audio/respond-to-situation/rts-018.mp3",
+   "seconds": 16.99,
+   "key": "e83813e6f92d2ff3"
+  },
+  "rts-019": {
+   "file": "audio/respond-to-situation/rts-019.mp3",
+   "seconds": 14.07,
+   "key": "d7a823c5ec250413"
+  },
+  "rts-020": {
+   "file": "audio/respond-to-situation/rts-020.mp3",
+   "seconds": 19.12,
+   "key": "ac4c90eb3ddf4c47"
+  },
+  "rts-021": {
+   "file": "audio/respond-to-situation/rts-021.mp3",
+   "seconds": 18.27,
+   "key": "75c7984861dfd75d"
+  },
+  "rts-022": {
+   "file": "audio/respond-to-situation/rts-022.mp3",
+   "seconds": 17.27,
+   "key": "14a0faf55d7681b9"
+  },
+  "rts-023": {
+   "file": "audio/respond-to-situation/rts-023.mp3",
+   "seconds": 16.58,
+   "key": "cc7ef93bf81de501"
+  },
+  "rts-024": {
+   "file": "audio/respond-to-situation/rts-024.mp3",
+   "seconds": 17.05,
+   "key": "032b9206bce095ae"
+  },
+  "rts-025": {
+   "file": "audio/respond-to-situation/rts-025.mp3",
+   "seconds": 16.43,
+   "key": "3e513a245e759913"
+  },
+  "rts-026": {
+   "file": "audio/respond-to-situation/rts-026.mp3",
+   "seconds": 15.99,
+   "key": "a3ca40f17a335f7a"
+  },
+  "rts-027": {
+   "file": "audio/respond-to-situation/rts-027.mp3",
+   "seconds": 16.3,
+   "key": "b5ec5b7070815c69"
+  },
+  "rts-028": {
+   "file": "audio/respond-to-situation/rts-028.mp3",
+   "seconds": 16.07,
+   "key": "28a97752329ecae4"
+  },
+  "rts-029": {
+   "file": "audio/respond-to-situation/rts-029.mp3",
+   "seconds": 17.82,
+   "key": "e8537f202693679b"
+  },
+  "rts-030": {
+   "file": "audio/respond-to-situation/rts-030.mp3",
+   "seconds": 14.14,
+   "key": "60a481ab6c83ed15"
+  },
+  "rts-031": {
+   "file": "audio/respond-to-situation/rts-031.mp3",
+   "seconds": 15.18,
+   "key": "2bc2bcdad2242046"
+  },
+  "rts-032": {
+   "file": "audio/respond-to-situation/rts-032.mp3",
+   "seconds": 14.82,
+   "key": "a32ce5a49b68e8ef"
+  },
+  "rts-033": {
+   "file": "audio/respond-to-situation/rts-033.mp3",
+   "seconds": 17.9,
+   "key": "242a0df31a43d2d4"
+  },
+  "rts-034": {
+   "file": "audio/respond-to-situation/rts-034.mp3",
+   "seconds": 18.77,
+   "key": "3150fcdb6c8a60c6"
+  },
+  "rts-035": {
+   "file": "audio/respond-to-situation/rts-035.mp3",
+   "seconds": 13.85,
+   "key": "1432edd66d0be8ca"
+  },
+  "rts-036": {
+   "file": "audio/respond-to-situation/rts-036.mp3",
+   "seconds": 15.28,
+   "key": "4c055d2d22aace96"
+  },
+  "rts-037": {
+   "file": "audio/respond-to-situation/rts-037.mp3",
+   "seconds": 15.67,
+   "key": "78c197c34f9a4a88"
+  },
+  "rts-038": {
+   "file": "audio/respond-to-situation/rts-038.mp3",
+   "seconds": 15.12,
+   "key": "e1e08c1deec12c9c"
+  },
+  "rts-039": {
+   "file": "audio/respond-to-situation/rts-039.mp3",
+   "seconds": 17.79,
+   "key": "9636b3d7d547c1a9"
+  },
+  "rts-040": {
+   "file": "audio/respond-to-situation/rts-040.mp3",
+   "seconds": 18.21,
+   "key": "bb7ec8263b549469"
+  },
+  "rts-041": {
+   "file": "audio/respond-to-situation/rts-041.mp3",
+   "seconds": 15.5,
+   "key": "f7c0c4fea31621b0"
+  },
+  "rts-042": {
+   "file": "audio/respond-to-situation/rts-042.mp3",
+   "seconds": 15.39,
+   "key": "b7e079e537ee3283"
+  },
+  "rts-043": {
+   "file": "audio/respond-to-situation/rts-043.mp3",
+   "seconds": 15.32,
+   "key": "4b3785bc8e6d95de"
+  },
+  "rts-044": {
+   "file": "audio/respond-to-situation/rts-044.mp3",
+   "seconds": 17.78,
+   "key": "e69548cac6991dec"
+  },
+  "rts-045": {
+   "file": "audio/respond-to-situation/rts-045.mp3",
+   "seconds": 16.96,
+   "key": "823b6e23724e5c38"
+  },
+  "sgd-001": {
+   "file": "audio/summarize-group-discussion/sgd-001.mp3",
+   "seconds": 88.0,
+   "key": "a57bda473b8a6784"
+  },
+  "sgd-002": {
+   "file": "audio/summarize-group-discussion/sgd-002.mp3",
+   "seconds": 129.67,
+   "key": "1c9a90f233df6740"
+  },
+  "sgd-003": {
+   "file": "audio/summarize-group-discussion/sgd-003.mp3",
+   "seconds": 123.16,
+   "key": "702955d685bc613a"
+  },
+  "sgd-004": {
+   "file": "audio/summarize-group-discussion/sgd-004.mp3",
+   "seconds": 123.89,
+   "key": "164c3cff17a42711"
+  },
+  "sgd-005": {
+   "file": "audio/summarize-group-discussion/sgd-005.mp3",
+   "seconds": 137.31,
+   "key": "2c34c8c7021ec455"
+  },
+  "sgd-006": {
+   "file": "audio/summarize-group-discussion/sgd-006.mp3",
+   "seconds": 116.02,
+   "key": "1893ac1a1e4ea9fb"
+  },
+  "sgd-007": {
+   "file": "audio/summarize-group-discussion/sgd-007.mp3",
+   "seconds": 141.87,
+   "key": "8019111e494bbf43"
+  },
+  "sgd-008": {
+   "file": "audio/summarize-group-discussion/sgd-008.mp3",
+   "seconds": 113.07,
+   "key": "0f1a90e2e24fcdd5"
+  },
+  "sgd-009": {
+   "file": "audio/summarize-group-discussion/sgd-009.mp3",
+   "seconds": 142.39,
+   "key": "4e8307d48377a82d"
+  },
+  "sgd-010": {
+   "file": "audio/summarize-group-discussion/sgd-010.mp3",
+   "seconds": 127.74,
+   "key": "5d41739f6296447d"
+  },
+  "sgd-011": {
+   "file": "audio/summarize-group-discussion/sgd-011.mp3",
+   "seconds": 139.77,
+   "key": "df02d1b8f1b9e972"
+  },
+  "sgd-012": {
+   "file": "audio/summarize-group-discussion/sgd-012.mp3",
+   "seconds": 127.58,
+   "key": "e756314b25ae009b"
+  },
+  "sgd-013": {
+   "file": "audio/summarize-group-discussion/sgd-013.mp3",
+   "seconds": 137.67,
+   "key": "3d8dbe8017ac7128"
+  },
+  "sgd-014": {
+   "file": "audio/summarize-group-discussion/sgd-014.mp3",
+   "seconds": 128.91,
+   "key": "1122c694887a9fb3"
+  },
+  "sgd-015": {
+   "file": "audio/summarize-group-discussion/sgd-015.mp3",
+   "seconds": 115.37,
+   "key": "202e9a9a1a3a3303"
+  },
+  "sgd-016": {
+   "file": "audio/summarize-group-discussion/sgd-016.mp3",
+   "seconds": 128.89,
+   "key": "3e66360f68f8ce8c"
+  },
+  "sgd-017": {
+   "file": "audio/summarize-group-discussion/sgd-017.mp3",
+   "seconds": 140.28,
+   "key": "c5db4f9cf8d75432"
+  },
+  "sgd-018": {
+   "file": "audio/summarize-group-discussion/sgd-018.mp3",
+   "seconds": 118.94,
+   "key": "ab8e6dad256ec0a7"
+  },
+  "sgd-019": {
+   "file": "audio/summarize-group-discussion/sgd-019.mp3",
+   "seconds": 132.76,
+   "key": "d974da09daec6c89"
+  },
+  "sgd-020": {
+   "file": "audio/summarize-group-discussion/sgd-020.mp3",
+   "seconds": 111.22,
+   "key": "a06c1457d71f6572"
+  },
+  "sgd-021": {
+   "file": "audio/summarize-group-discussion/sgd-021.mp3",
+   "seconds": 122.78,
+   "key": "405f1605a95fa189"
+  },
+  "sgd-022": {
+   "file": "audio/summarize-group-discussion/sgd-022.mp3",
+   "seconds": 139.84,
+   "key": "69570d33bb386b88"
+  },
+  "sgd-023": {
+   "file": "audio/summarize-group-discussion/sgd-023.mp3",
+   "seconds": 141.59,
+   "key": "2ecd56d9e8bbf285"
+  },
+  "sgd-024": {
+   "file": "audio/summarize-group-discussion/sgd-024.mp3",
+   "seconds": 137.53,
+   "key": "28ad268a7783bfc5"
+  },
+  "sgd-025": {
+   "file": "audio/summarize-group-discussion/sgd-025.mp3",
+   "seconds": 118.81,
+   "key": "e1a4d01b17af8610"
+  },
+  "sgd-026": {
+   "file": "audio/summarize-group-discussion/sgd-026.mp3",
+   "seconds": 125.68,
+   "key": "07e009073133299e"
+  },
+  "sgd-027": {
+   "file": "audio/summarize-group-discussion/sgd-027.mp3",
+   "seconds": 121.39,
+   "key": "8411502300be4331"
+  },
+  "sgd-028": {
+   "file": "audio/summarize-group-discussion/sgd-028.mp3",
+   "seconds": 144.22,
+   "key": "bd2bc88b07d59bd4"
+  },
+  "sgd-029": {
+   "file": "audio/summarize-group-discussion/sgd-029.mp3",
+   "seconds": 127.48,
+   "key": "e52b8be4c3ecba27"
+  },
+  "sgd-030": {
+   "file": "audio/summarize-group-discussion/sgd-030.mp3",
+   "seconds": 123.07,
+   "key": "83289d8f7cebdc32"
+  },
+  "sgd-031": {
+   "file": "audio/summarize-group-discussion/sgd-031.mp3",
+   "seconds": 145.02,
+   "key": "5c270bd7a80887b7"
+  },
+  "sgd-032": {
+   "file": "audio/summarize-group-discussion/sgd-032.mp3",
+   "seconds": 122.3,
+   "key": "c406803922191dbb"
+  },
+  "sgd-033": {
+   "file": "audio/summarize-group-discussion/sgd-033.mp3",
+   "seconds": 148.83,
+   "key": "981110f123cddd6f"
+  },
+  "sgd-034": {
+   "file": "audio/summarize-group-discussion/sgd-034.mp3",
+   "seconds": 138.64,
+   "key": "b9dd5fbc59aa2045"
+  },
+  "sgd-035": {
+   "file": "audio/summarize-group-discussion/sgd-035.mp3",
+   "seconds": 121.0,
+   "key": "0510969bc7da0b0d"
+  },
+  "smw-001": {
+   "file": "audio/select-missing-word/smw-001.mp3",
+   "seconds": 31.43,
+   "key": "794514124c6fe465"
+  },
+  "smw-002": {
+   "file": "audio/select-missing-word/smw-002.mp3",
+   "seconds": 37.49,
+   "key": "6e1cd63eed0fb5fb"
+  },
+  "smw-003": {
+   "file": "audio/select-missing-word/smw-003.mp3",
+   "seconds": 34.69,
+   "key": "c3a055b2b1d636bb"
+  },
+  "smw-004": {
+   "file": "audio/select-missing-word/smw-004.mp3",
+   "seconds": 51.82,
+   "key": "e4dbca610db681b3"
+  },
+  "smw-005": {
+   "file": "audio/select-missing-word/smw-005.mp3",
+   "seconds": 38.56,
+   "key": "aafaa453ef8ad882"
+  },
+  "smw-006": {
+   "file": "audio/select-missing-word/smw-006.mp3",
+   "seconds": 38.04,
+   "key": "e982c6f05d21ca3b"
+  },
+  "smw-007": {
+   "file": "audio/select-missing-word/smw-007.mp3",
+   "seconds": 30.64,
+   "key": "96a45423e40b9fcc"
+  },
+  "smw-008": {
+   "file": "audio/select-missing-word/smw-008.mp3",
+   "seconds": 49.93,
+   "key": "ce1ddba378451eaf"
+  },
+  "smw-009": {
+   "file": "audio/select-missing-word/smw-009.mp3",
+   "seconds": 38.49,
+   "key": "561a55105cca20a5"
+  },
+  "smw-010": {
+   "file": "audio/select-missing-word/smw-010.mp3",
+   "seconds": 51.34,
+   "key": "102597fe21f94458"
+  },
+  "smw-011": {
+   "file": "audio/select-missing-word/smw-011.mp3",
+   "seconds": 38.63,
+   "key": "051cefbe594f70f2"
+  },
+  "smw-012": {
+   "file": "audio/select-missing-word/smw-012.mp3",
+   "seconds": 32.15,
+   "key": "18347b3c87d9eddc"
+  },
+  "smw-013": {
+   "file": "audio/select-missing-word/smw-013.mp3",
+   "seconds": 41.16,
+   "key": "57b82480f2feb085"
+  },
+  "smw-014": {
+   "file": "audio/select-missing-word/smw-014.mp3",
+   "seconds": 41.68,
+   "key": "db8f10c72e065620"
+  },
+  "smw-015": {
+   "file": "audio/select-missing-word/smw-015.mp3",
+   "seconds": 36.81,
+   "key": "cc0e265236fa2eb6"
+  },
+  "smw-016": {
+   "file": "audio/select-missing-word/smw-016.mp3",
+   "seconds": 48.26,
+   "key": "635ba215e9b5a8ab"
+  },
+  "smw-017": {
+   "file": "audio/select-missing-word/smw-017.mp3",
+   "seconds": 29.82,
+   "key": "dfe5152f83e9939f"
+  },
+  "smw-018": {
+   "file": "audio/select-missing-word/smw-018.mp3",
+   "seconds": 39.53,
+   "key": "ea3f5c6b3ca40a01"
+  },
+  "smw-019": {
+   "file": "audio/select-missing-word/smw-019.mp3",
+   "seconds": 34.74,
+   "key": "bcd40366c4b60253"
+  },
+  "smw-020": {
+   "file": "audio/select-missing-word/smw-020.mp3",
+   "seconds": 42.69,
+   "key": "9811c968f16d0efd"
+  },
+  "smw-021": {
+   "file": "audio/select-missing-word/smw-021.mp3",
+   "seconds": 36.11,
+   "key": "7ab827d8ddcb10c9"
+  },
+  "smw-022": {
+   "file": "audio/select-missing-word/smw-022.mp3",
+   "seconds": 44.37,
+   "key": "f8a6595ea3bd6fc5"
+  },
+  "smw-023": {
+   "file": "audio/select-missing-word/smw-023.mp3",
+   "seconds": 30.78,
+   "key": "c3ebf4c76cdd8cad"
+  },
+  "smw-024": {
+   "file": "audio/select-missing-word/smw-024.mp3",
+   "seconds": 36.66,
+   "key": "ddd21947b5815a9c"
+  },
+  "smw-025": {
+   "file": "audio/select-missing-word/smw-025.mp3",
+   "seconds": 38.59,
+   "key": "e01a47fdc0451bd6"
+  },
+  "smw-026": {
+   "file": "audio/select-missing-word/smw-026.mp3",
+   "seconds": 39.6,
+   "key": "7e3b8573a6e31e2b"
+  },
+  "smw-027": {
+   "file": "audio/select-missing-word/smw-027.mp3",
+   "seconds": 36.96,
+   "key": "115d531953821beb"
+  },
+  "smw-028": {
+   "file": "audio/select-missing-word/smw-028.mp3",
+   "seconds": 47.13,
+   "key": "a7dd373dcdbb9656"
+  },
+  "smw-029": {
+   "file": "audio/select-missing-word/smw-029.mp3",
+   "seconds": 36.84,
+   "key": "1039a91d86da5ed8"
+  },
+  "smw-030": {
+   "file": "audio/select-missing-word/smw-030.mp3",
+   "seconds": 43.01,
+   "key": "e9a72475a15edd90"
+  },
+  "sst-001": {
+   "file": "audio/summarize-spoken-text/sst-001.mp3",
+   "seconds": 66.0,
+   "key": "c94ee366358b032c"
+  },
+  "sst-002": {
+   "file": "audio/summarize-spoken-text/sst-002.mp3",
+   "seconds": 70.89,
+   "key": "1c3458b798b359d9"
+  },
+  "sst-003": {
+   "file": "audio/summarize-spoken-text/sst-003.mp3",
+   "seconds": 80.84,
+   "key": "7702794b8c649719"
+  },
+  "sst-004": {
+   "file": "audio/summarize-spoken-text/sst-004.mp3",
+   "seconds": 69.06,
+   "key": "4ad2a2cb8e099177"
+  },
+  "sst-005": {
+   "file": "audio/summarize-spoken-text/sst-005.mp3",
+   "seconds": 70.9,
+   "key": "2b03a1ad48a49d0a"
+  },
+  "sst-006": {
+   "file": "audio/summarize-spoken-text/sst-006.mp3",
+   "seconds": 87.2,
+   "key": "b90ac0fde7789cf4"
+  },
+  "sst-007": {
+   "file": "audio/summarize-spoken-text/sst-007.mp3",
+   "seconds": 69.82,
+   "key": "5b90bc2b50007157"
+  },
+  "sst-008": {
+   "file": "audio/summarize-spoken-text/sst-008.mp3",
+   "seconds": 75.57,
+   "key": "70385d99e352f275"
+  },
+  "sst-009": {
+   "file": "audio/summarize-spoken-text/sst-009.mp3",
+   "seconds": 69.92,
+   "key": "6f89653fd45be7bd"
+  },
+  "sst-010": {
+   "file": "audio/summarize-spoken-text/sst-010.mp3",
+   "seconds": 70.4,
+   "key": "f6d72a0463a1b892"
+  },
+  "sst-011": {
+   "file": "audio/summarize-spoken-text/sst-011.mp3",
+   "seconds": 70.64,
+   "key": "09da2c01a48f98dc"
+  },
+  "sst-012": {
+   "file": "audio/summarize-spoken-text/sst-012.mp3",
+   "seconds": 81.8,
+   "key": "c0480d3651cda722"
+  },
+  "sst-013": {
+   "file": "audio/summarize-spoken-text/sst-013.mp3",
+   "seconds": 71.6,
+   "key": "d17b5e4d436f3d1d"
+  },
+  "sst-014": {
+   "file": "audio/summarize-spoken-text/sst-014.mp3",
+   "seconds": 84.67,
+   "key": "95a665532af934de"
+  },
+  "sst-015": {
+   "file": "audio/summarize-spoken-text/sst-015.mp3",
+   "seconds": 66.36,
+   "key": "c6ecc6ed6d277f8c"
+  },
+  "sst-016": {
+   "file": "audio/summarize-spoken-text/sst-016.mp3",
+   "seconds": 64.73,
+   "key": "4cc6e566e515a201"
+  },
+  "sst-017": {
+   "file": "audio/summarize-spoken-text/sst-017.mp3",
+   "seconds": 76.11,
+   "key": "57bf663a9465359f"
+  },
+  "sst-018": {
+   "file": "audio/summarize-spoken-text/sst-018.mp3",
+   "seconds": 81.97,
+   "key": "b55bab23c37203c2"
+  },
+  "sst-019": {
+   "file": "audio/summarize-spoken-text/sst-019.mp3",
+   "seconds": 82.71,
+   "key": "40c9667766e3cec0"
+  },
+  "sst-020": {
+   "file": "audio/summarize-spoken-text/sst-020.mp3",
+   "seconds": 78.13,
+   "key": "13006ba15892987d"
+  },
+  "wfd-001": {
+   "file": "audio/write-from-dictation/wfd-001.mp3",
+   "seconds": 3.19,
+   "key": "1aa6f7a90e8ffbbb"
+  },
+  "wfd-002": {
+   "file": "audio/write-from-dictation/wfd-002.mp3",
+   "seconds": 4.46,
+   "key": "6e86d9522995c873"
+  },
+  "wfd-003": {
+   "file": "audio/write-from-dictation/wfd-003.mp3",
+   "seconds": 5.28,
+   "key": "bb3665dd10128871"
+  },
+  "wfd-004": {
+   "file": "audio/write-from-dictation/wfd-004.mp3",
+   "seconds": 4.66,
+   "key": "cc074b3953434eef"
+  },
+  "wfd-005": {
+   "file": "audio/write-from-dictation/wfd-005.mp3",
+   "seconds": 5.13,
+   "key": "985c1e4571e87309"
+  },
+  "wfd-006": {
+   "file": "audio/write-from-dictation/wfd-006.mp3",
+   "seconds": 5.92,
+   "key": "a3700766b69b3027"
+  },
+  "wfd-007": {
+   "file": "audio/write-from-dictation/wfd-007.mp3",
+   "seconds": 5.38,
+   "key": "4ff407c1ba67ac44"
+  },
+  "wfd-008": {
+   "file": "audio/write-from-dictation/wfd-008.mp3",
+   "seconds": 4.26,
+   "key": "4f26b1e21819d43f"
+  },
+  "wfd-009": {
+   "file": "audio/write-from-dictation/wfd-009.mp3",
+   "seconds": 4.93,
+   "key": "64d6479dfa4cd363"
+  },
+  "wfd-010": {
+   "file": "audio/write-from-dictation/wfd-010.mp3",
+   "seconds": 5.38,
+   "key": "c9119a637bbffc6d"
+  },
+  "wfd-011": {
+   "file": "audio/write-from-dictation/wfd-011.mp3",
+   "seconds": 5.18,
+   "key": "9f60ca1c2ed28451"
+  },
+  "wfd-012": {
+   "file": "audio/write-from-dictation/wfd-012.mp3",
+   "seconds": 5.05,
+   "key": "69dd2ab01021424b"
+  },
+  "wfd-013": {
+   "file": "audio/write-from-dictation/wfd-013.mp3",
+   "seconds": 4.21,
+   "key": "587159311529055f"
+  },
+  "wfd-014": {
+   "file": "audio/write-from-dictation/wfd-014.mp3",
+   "seconds": 4.97,
+   "key": "420fd929f7946b95"
+  },
+  "wfd-015": {
+   "file": "audio/write-from-dictation/wfd-015.mp3",
+   "seconds": 4.45,
+   "key": "b99e7847f4272c0c"
+  },
+  "wfd-016": {
+   "file": "audio/write-from-dictation/wfd-016.mp3",
+   "seconds": 4.96,
+   "key": "71981c70e78d8aa5"
+  },
+  "wfd-017": {
+   "file": "audio/write-from-dictation/wfd-017.mp3",
+   "seconds": 3.84,
+   "key": "e049ce5c401da9b1"
+  },
+  "wfd-018": {
+   "file": "audio/write-from-dictation/wfd-018.mp3",
+   "seconds": 5.92,
+   "key": "bccbb492139e2a44"
+  },
+  "wfd-019": {
+   "file": "audio/write-from-dictation/wfd-019.mp3",
+   "seconds": 4.33,
+   "key": "8eb1913b11683627"
+  },
+  "wfd-020": {
+   "file": "audio/write-from-dictation/wfd-020.mp3",
+   "seconds": 4.3,
+   "key": "2a5237576152f75d"
+  },
+  "wfd-021": {
+   "file": "audio/write-from-dictation/wfd-021.mp3",
+   "seconds": 4.68,
+   "key": "fe73e134cc69fe86"
+  },
+  "wfd-022": {
+   "file": "audio/write-from-dictation/wfd-022.mp3",
+   "seconds": 5.82,
+   "key": "232694070ec9e259"
+  },
+  "wfd-023": {
+   "file": "audio/write-from-dictation/wfd-023.mp3",
+   "seconds": 5.06,
+   "key": "01625c76884cf833"
+  },
+  "wfd-024": {
+   "file": "audio/write-from-dictation/wfd-024.mp3",
+   "seconds": 5.06,
+   "key": "9d07c4770176e930"
+  },
+  "wfd-025": {
+   "file": "audio/write-from-dictation/wfd-025.mp3",
+   "seconds": 5.13,
+   "key": "125877c9c6a5d9a1"
+  },
+  "wfd-026": {
+   "file": "audio/write-from-dictation/wfd-026.mp3",
+   "seconds": 4.96,
+   "key": "056bbe3b15fc2da5"
+  },
+  "wfd-027": {
+   "file": "audio/write-from-dictation/wfd-027.mp3",
+   "seconds": 4.73,
+   "key": "72798f80fc5c3162"
+  },
+  "wfd-028": {
+   "file": "audio/write-from-dictation/wfd-028.mp3",
+   "seconds": 3.55,
+   "key": "5e8f2a811a1d22f1"
+  },
+  "wfd-029": {
+   "file": "audio/write-from-dictation/wfd-029.mp3",
+   "seconds": 4.37,
+   "key": "26ab88882c142850"
+  },
+  "wfd-030": {
+   "file": "audio/write-from-dictation/wfd-030.mp3",
+   "seconds": 4.04,
+   "key": "d6ee3a059b1beb4b"
+  },
+  "wfd-031": {
+   "file": "audio/write-from-dictation/wfd-031.mp3",
+   "seconds": 5.45,
+   "key": "3f936b1472dbc5a8"
+  },
+  "wfd-032": {
+   "file": "audio/write-from-dictation/wfd-032.mp3",
+   "seconds": 4.38,
+   "key": "c13be580c50909b0"
+  },
+  "wfd-033": {
+   "file": "audio/write-from-dictation/wfd-033.mp3",
+   "seconds": 4.77,
+   "key": "2e63adec68ae847f"
+  },
+  "wfd-034": {
+   "file": "audio/write-from-dictation/wfd-034.mp3",
+   "seconds": 3.85,
+   "key": "d8c06c66f1da4ab4"
+  },
+  "wfd-035": {
+   "file": "audio/write-from-dictation/wfd-035.mp3",
+   "seconds": 5.34,
+   "key": "ad7d0ce876bf8598"
+  },
+  "wfd-036": {
+   "file": "audio/write-from-dictation/wfd-036.mp3",
+   "seconds": 3.77,
+   "key": "94880573d9fb4dbe"
+  },
+  "wfd-037": {
+   "file": "audio/write-from-dictation/wfd-037.mp3",
+   "seconds": 5.41,
+   "key": "f47245dc183fb661"
+  },
+  "wfd-038": {
+   "file": "audio/write-from-dictation/wfd-038.mp3",
+   "seconds": 5.32,
+   "key": "55b171bc413517c2"
+  },
+  "wfd-039": {
+   "file": "audio/write-from-dictation/wfd-039.mp3",
+   "seconds": 5.63,
+   "key": "a695eb7783fb073b"
+  },
+  "wfd-040": {
+   "file": "audio/write-from-dictation/wfd-040.mp3",
+   "seconds": 4.68,
+   "key": "c70b0115825915b2"
+  },
+  "wfd-041": {
+   "file": "audio/write-from-dictation/wfd-041.mp3",
+   "seconds": 5.49,
+   "key": "832c46678a0c871c"
+  },
+  "wfd-042": {
+   "file": "audio/write-from-dictation/wfd-042.mp3",
+   "seconds": 5.67,
+   "key": "f91b8957319a05ec"
+  },
+  "wfd-043": {
+   "file": "audio/write-from-dictation/wfd-043.mp3",
+   "seconds": 5.25,
+   "key": "7e40d310574b8652"
+  },
+  "wfd-044": {
+   "file": "audio/write-from-dictation/wfd-044.mp3",
+   "seconds": 4.3,
+   "key": "3f37b05bf300f49c"
+  },
+  "wfd-045": {
+   "file": "audio/write-from-dictation/wfd-045.mp3",
+   "seconds": 4.49,
+   "key": "01fc8a8061bdf9c1"
+  },
+  "wfd-046": {
+   "file": "audio/write-from-dictation/wfd-046.mp3",
+   "seconds": 5.63,
+   "key": "b934e44f8f147f73"
+  },
+  "wfd-047": {
+   "file": "audio/write-from-dictation/wfd-047.mp3",
+   "seconds": 3.96,
+   "key": "debc178d3d99d82a"
+  },
+  "wfd-048": {
+   "file": "audio/write-from-dictation/wfd-048.mp3",
+   "seconds": 4.66,
+   "key": "d21b4605707aead9"
+  },
+  "wfd-049": {
+   "file": "audio/write-from-dictation/wfd-049.mp3",
+   "seconds": 5.4,
+   "key": "f85c07182e44e8c3"
+  },
+  "wfd-050": {
+   "file": "audio/write-from-dictation/wfd-050.mp3",
+   "seconds": 5.38,
+   "key": "e84d1d89af53685e"
+  },
+  "wfd-051": {
+   "file": "audio/write-from-dictation/wfd-051.mp3",
+   "seconds": 3.87,
+   "key": "f353ec071e89501f"
+  },
+  "wfd-052": {
+   "file": "audio/write-from-dictation/wfd-052.mp3",
+   "seconds": 4.75,
+   "key": "993b48aa74ab2ade"
+  },
+  "wfd-053": {
+   "file": "audio/write-from-dictation/wfd-053.mp3",
+   "seconds": 3.83,
+   "key": "0fda33ae922a240f"
+  },
+  "wfd-054": {
+   "file": "audio/write-from-dictation/wfd-054.mp3",
+   "seconds": 4.47,
+   "key": "6f69e0e59b21b9da"
+  },
+  "wfd-055": {
+   "file": "audio/write-from-dictation/wfd-055.mp3",
+   "seconds": 4.42,
+   "key": "7a09586469232473"
+  },
+  "wfd-056": {
+   "file": "audio/write-from-dictation/wfd-056.mp3",
+   "seconds": 5.83,
+   "key": "d5e19e0d3b93bba2"
+  },
+  "wfd-057": {
+   "file": "audio/write-from-dictation/wfd-057.mp3",
+   "seconds": 5.11,
+   "key": "a694e6675cfaf45f"
+  },
+  "wfd-058": {
+   "file": "audio/write-from-dictation/wfd-058.mp3",
+   "seconds": 4.62,
+   "key": "74c2d303c386b683"
+  },
+  "wfd-059": {
+   "file": "audio/write-from-dictation/wfd-059.mp3",
+   "seconds": 4.67,
+   "key": "e98f8890f94873b8"
+  },
+  "wfd-060": {
+   "file": "audio/write-from-dictation/wfd-060.mp3",
+   "seconds": 4.78,
+   "key": "a864b273a6769df7"
+  },
+  "wfd-061": {
+   "file": "audio/write-from-dictation/wfd-061.mp3",
+   "seconds": 3.85,
+   "key": "5095e74b31801e2e"
+  },
+  "wfd-062": {
+   "file": "audio/write-from-dictation/wfd-062.mp3",
+   "seconds": 5.28,
+   "key": "7dffbf42871755c4"
+  },
+  "wfd-063": {
+   "file": "audio/write-from-dictation/wfd-063.mp3",
+   "seconds": 3.94,
+   "key": "27cd5a4a8ebf367d"
+  },
+  "wfd-064": {
+   "file": "audio/write-from-dictation/wfd-064.mp3",
+   "seconds": 4.17,
+   "key": "d306f8616e5b1958"
+  },
+  "wfd-065": {
+   "file": "audio/write-from-dictation/wfd-065.mp3",
+   "seconds": 4.25,
+   "key": "3a51e8c80bbec4de"
+  },
+  "wfd-066": {
+   "file": "audio/write-from-dictation/wfd-066.mp3",
+   "seconds": 3.95,
+   "key": "44a0668b26b0d71f"
+  },
+  "wfd-067": {
+   "file": "audio/write-from-dictation/wfd-067.mp3",
+   "seconds": 4.1,
+   "key": "1c28ea8f92a98b90"
+  },
+  "wfd-068": {
+   "file": "audio/write-from-dictation/wfd-068.mp3",
+   "seconds": 5.09,
+   "key": "bb0e08b41a126feb"
+  },
+  "wfd-069": {
+   "file": "audio/write-from-dictation/wfd-069.mp3",
+   "seconds": 5.25,
+   "key": "e0163b0aa916ee18"
+  },
+  "wfd-070": {
+   "file": "audio/write-from-dictation/wfd-070.mp3",
+   "seconds": 4.45,
+   "key": "c87121ece1472ffd"
+  },
+  "wfd-071": {
+   "file": "audio/write-from-dictation/wfd-071.mp3",
+   "seconds": 4.2,
+   "key": "411190f0c29b39b0"
+  },
+  "wfd-072": {
+   "file": "audio/write-from-dictation/wfd-072.mp3",
+   "seconds": 4.54,
+   "key": "10283aa325067d20"
+  },
+  "wfd-073": {
+   "file": "audio/write-from-dictation/wfd-073.mp3",
+   "seconds": 4.67,
+   "key": "b90da39153cf282e"
+  },
+  "wfd-074": {
+   "file": "audio/write-from-dictation/wfd-074.mp3",
+   "seconds": 4.45,
+   "key": "21977f5fc50d2441"
+  },
+  "wfd-075": {
+   "file": "audio/write-from-dictation/wfd-075.mp3",
+   "seconds": 4.99,
+   "key": "9f302102d577802c"
+  },
+  "wfd-076": {
+   "file": "audio/write-from-dictation/wfd-076.mp3",
+   "seconds": 4.1,
+   "key": "9a2e26ffc395ebd7"
+  },
+  "wfd-077": {
+   "file": "audio/write-from-dictation/wfd-077.mp3",
+   "seconds": 5.77,
+   "key": "9d838d78a217d8cb"
+  },
+  "wfd-078": {
+   "file": "audio/write-from-dictation/wfd-078.mp3",
+   "seconds": 4.49,
+   "key": "479cb41281f8d994"
+  },
+  "wfd-079": {
+   "file": "audio/write-from-dictation/wfd-079.mp3",
+   "seconds": 4.24,
+   "key": "e0a05ceed2b2e84c"
+  },
+  "wfd-080": {
+   "file": "audio/write-from-dictation/wfd-080.mp3",
+   "seconds": 5.4,
+   "key": "46222003d389a0c7"
+  },
+  "wfd-081": {
+   "file": "audio/write-from-dictation/wfd-081.mp3",
+   "seconds": 5.21,
+   "key": "86f6a5683deb50eb"
+  },
+  "wfd-082": {
+   "file": "audio/write-from-dictation/wfd-082.mp3",
+   "seconds": 5.2,
+   "key": "a6149df6af44544d"
+  },
+  "wfd-083": {
+   "file": "audio/write-from-dictation/wfd-083.mp3",
+   "seconds": 4.59,
+   "key": "fdbaae1082ec2fbf"
+  },
+  "wfd-084": {
+   "file": "audio/write-from-dictation/wfd-084.mp3",
+   "seconds": 3.49,
+   "key": "a588d9bb6daff797"
+  },
+  "wfd-085": {
+   "file": "audio/write-from-dictation/wfd-085.mp3",
+   "seconds": 5.65,
+   "key": "40372bf003188ea0"
+  },
+  "wfd-086": {
+   "file": "audio/write-from-dictation/wfd-086.mp3",
+   "seconds": 5.78,
+   "key": "40c1440e44e3a741"
+  },
+  "wfd-087": {
+   "file": "audio/write-from-dictation/wfd-087.mp3",
+   "seconds": 4.1,
+   "key": "8bb12e2c77bdf0d1"
+  },
+  "wfd-088": {
+   "file": "audio/write-from-dictation/wfd-088.mp3",
+   "seconds": 3.4,
+   "key": "fc458fc89c47063d"
+  },
+  "wfd-089": {
+   "file": "audio/write-from-dictation/wfd-089.mp3",
+   "seconds": 3.83,
+   "key": "cdfab8e2d6fb4480"
+  },
+  "wfd-090": {
+   "file": "audio/write-from-dictation/wfd-090.mp3",
+   "seconds": 3.31,
+   "key": "b1e84c77a9528307"
+  },
+  "wfd-091": {
+   "file": "audio/write-from-dictation/wfd-091.mp3",
+   "seconds": 2.87,
+   "key": "ae511fb35dd3c7fa"
+  },
+  "wfd-092": {
+   "file": "audio/write-from-dictation/wfd-092.mp3",
+   "seconds": 4.03,
+   "key": "6b21118629fbe2dd"
+  },
+  "wfd-093": {
+   "file": "audio/write-from-dictation/wfd-093.mp3",
+   "seconds": 3.33,
+   "key": "c7dbe4434278d8c6"
+  },
+  "wfd-094": {
+   "file": "audio/write-from-dictation/wfd-094.mp3",
+   "seconds": 3.82,
+   "key": "27c034532d702e35"
+  },
+  "wfd-095": {
+   "file": "audio/write-from-dictation/wfd-095.mp3",
+   "seconds": 3.85,
+   "key": "c2e1ff1d2c2b25dc"
+  },
+  "wfd-096": {
+   "file": "audio/write-from-dictation/wfd-096.mp3",
+   "seconds": 3.32,
+   "key": "c97d194b4dd3d6aa"
+  },
+  "wfd-097": {
+   "file": "audio/write-from-dictation/wfd-097.mp3",
+   "seconds": 3.7,
+   "key": "873e4d162c02ea6c"
+  },
+  "wfd-098": {
+   "file": "audio/write-from-dictation/wfd-098.mp3",
+   "seconds": 3.89,
+   "key": "22f5d5f2f849ae48"
+  },
+  "wfd-099": {
+   "file": "audio/write-from-dictation/wfd-099.mp3",
+   "seconds": 3.29,
+   "key": "978e861ee37edcd7"
+  },
+  "wfd-100": {
+   "file": "audio/write-from-dictation/wfd-100.mp3",
+   "seconds": 3.88,
+   "key": "100e86873a974d5d"
+  },
+  "wfd-101": {
+   "file": "audio/write-from-dictation/wfd-101.mp3",
+   "seconds": 4.04,
+   "key": "cb0b3f86390dd75f"
+  },
+  "wfd-102": {
+   "file": "audio/write-from-dictation/wfd-102.mp3",
+   "seconds": 4.2,
+   "key": "94a26879fe023c59"
+  },
+  "wfd-103": {
+   "file": "audio/write-from-dictation/wfd-103.mp3",
+   "seconds": 3.41,
+   "key": "b677c3bccaf08e50"
+  },
+  "wfd-104": {
+   "file": "audio/write-from-dictation/wfd-104.mp3",
+   "seconds": 3.53,
+   "key": "75b7710472c21639"
+  },
+  "wfd-105": {
+   "file": "audio/write-from-dictation/wfd-105.mp3",
+   "seconds": 3.45,
+   "key": "29bb406f591be0c5"
+  },
+  "wfd-106": {
+   "file": "audio/write-from-dictation/wfd-106.mp3",
+   "seconds": 5.02,
+   "key": "9efccbd4dd526e5f"
+  },
+  "wfd-107": {
+   "file": "audio/write-from-dictation/wfd-107.mp3",
+   "seconds": 3.55,
+   "key": "42e648efb27e3730"
+  },
+  "wfd-108": {
+   "file": "audio/write-from-dictation/wfd-108.mp3",
+   "seconds": 3.52,
+   "key": "24131f960e4b9913"
+  },
+  "wfd-109": {
+   "file": "audio/write-from-dictation/wfd-109.mp3",
+   "seconds": 3.63,
+   "key": "445f8ecf4775d481"
+  },
+  "wfd-110": {
+   "file": "audio/write-from-dictation/wfd-110.mp3",
+   "seconds": 4.83,
+   "key": "84366f5e1de19f95"
+  },
+  "wfd-111": {
+   "file": "audio/write-from-dictation/wfd-111.mp3",
+   "seconds": 3.76,
+   "key": "45c8c5202dbabcc6"
+  },
+  "wfd-112": {
+   "file": "audio/write-from-dictation/wfd-112.mp3",
+   "seconds": 5.18,
+   "key": "cbaebe3bd3731ff3"
+  },
+  "wfd-113": {
+   "file": "audio/write-from-dictation/wfd-113.mp3",
+   "seconds": 4.17,
+   "key": "740b853593ff6e10"
+  },
+  "wfd-114": {
+   "file": "audio/write-from-dictation/wfd-114.mp3",
+   "seconds": 4.57,
+   "key": "f0a4e027fbffd4bd"
+  },
+  "wfd-115": {
+   "file": "audio/write-from-dictation/wfd-115.mp3",
+   "seconds": 4.39,
+   "key": "8f82ca6eed62a346"
+  },
+  "wfd-116": {
+   "file": "audio/write-from-dictation/wfd-116.mp3",
+   "seconds": 4.63,
+   "key": "93a7fb907f782eb7"
+  },
+  "wfd-117": {
+   "file": "audio/write-from-dictation/wfd-117.mp3",
+   "seconds": 4.13,
+   "key": "348a0546636ef7ab"
+  },
+  "wfd-118": {
+   "file": "audio/write-from-dictation/wfd-118.mp3",
+   "seconds": 3.99,
+   "key": "af2b8c105bb5149a"
+  },
+  "wfd-119": {
+   "file": "audio/write-from-dictation/wfd-119.mp3",
+   "seconds": 4.28,
+   "key": "6a5471e2d6e3522b"
+  },
+  "wfd-120": {
+   "file": "audio/write-from-dictation/wfd-120.mp3",
+   "seconds": 4.37,
+   "key": "039c976eebffe74a"
+  },
+  "wfd-121": {
+   "file": "audio/write-from-dictation/wfd-121.mp3",
+   "seconds": 3.42,
+   "key": "21c650f2e7069ab7"
+  },
+  "wfd-122": {
+   "file": "audio/write-from-dictation/wfd-122.mp3",
+   "seconds": 4.55,
+   "key": "c7b0bd2098d86475"
+  },
+  "wfd-123": {
+   "file": "audio/write-from-dictation/wfd-123.mp3",
+   "seconds": 4.61,
+   "key": "d7404b5e60ab7d5c"
+  },
+  "wfd-124": {
+   "file": "audio/write-from-dictation/wfd-124.mp3",
+   "seconds": 4.3,
+   "key": "145f4559137449bd"
+  },
+  "wfd-125": {
+   "file": "audio/write-from-dictation/wfd-125.mp3",
+   "seconds": 4.57,
+   "key": "e4c4466bcd9844d1"
+  },
+  "wfd-126": {
+   "file": "audio/write-from-dictation/wfd-126.mp3",
+   "seconds": 4.33,
+   "key": "4da120171c2894c5"
+  },
+  "wfd-127": {
+   "file": "audio/write-from-dictation/wfd-127.mp3",
+   "seconds": 4.99,
+   "key": "4bddb6fda29ed6c0"
+  },
+  "wfd-128": {
+   "file": "audio/write-from-dictation/wfd-128.mp3",
+   "seconds": 3.52,
+   "key": "1a91d250073cb7d2"
+  },
+  "wfd-129": {
+   "file": "audio/write-from-dictation/wfd-129.mp3",
+   "seconds": 5.56,
+   "key": "f4b910683c5eab08"
+  },
+  "wfd-130": {
+   "file": "audio/write-from-dictation/wfd-130.mp3",
+   "seconds": 3.85,
+   "key": "856475e4a54a7065"
+  },
+  "wfd-131": {
+   "file": "audio/write-from-dictation/wfd-131.mp3",
+   "seconds": 4.37,
+   "key": "41dcf72ec06a3048"
+  },
+  "wfd-132": {
+   "file": "audio/write-from-dictation/wfd-132.mp3",
+   "seconds": 4.45,
+   "key": "638f1cff4912222f"
+  },
+  "wfd-133": {
+   "file": "audio/write-from-dictation/wfd-133.mp3",
+   "seconds": 4.79,
+   "key": "1814b9d9a7548539"
+  },
+  "wfd-134": {
+   "file": "audio/write-from-dictation/wfd-134.mp3",
+   "seconds": 5.22,
+   "key": "203bc305f15254c5"
+  },
+  "wfd-135": {
+   "file": "audio/write-from-dictation/wfd-135.mp3",
+   "seconds": 3.73,
+   "key": "b46cfffb416ac536"
+  },
+  "wfd-136": {
+   "file": "audio/write-from-dictation/wfd-136.mp3",
+   "seconds": 3.95,
+   "key": "ee10822e4d339a45"
+  },
+  "wfd-137": {
+   "file": "audio/write-from-dictation/wfd-137.mp3",
+   "seconds": 3.83,
+   "key": "c8d3f9cd5409dd10"
+  },
+  "wfd-138": {
+   "file": "audio/write-from-dictation/wfd-138.mp3",
+   "seconds": 4.76,
+   "key": "06c58277416afcc6"
+  },
+  "wfd-139": {
+   "file": "audio/write-from-dictation/wfd-139.mp3",
+   "seconds": 4.41,
+   "key": "ba756a6d5154b6d1"
+  },
+  "wfd-140": {
+   "file": "audio/write-from-dictation/wfd-140.mp3",
+   "seconds": 4.48,
+   "key": "c74b3e3aa1d9475c"
+  },
+  "wfd-141": {
+   "file": "audio/write-from-dictation/wfd-141.mp3",
+   "seconds": 4.18,
+   "key": "f9948abf86ea9502"
+  },
+  "wfd-142": {
+   "file": "audio/write-from-dictation/wfd-142.mp3",
+   "seconds": 5.29,
+   "key": "8919096cb814d802"
+  },
+  "wfd-143": {
+   "file": "audio/write-from-dictation/wfd-143.mp3",
+   "seconds": 4.59,
+   "key": "fc8459639dbd4e42"
+  },
+  "wfd-144": {
+   "file": "audio/write-from-dictation/wfd-144.mp3",
+   "seconds": 5.18,
+   "key": "5435b25a6715102b"
+  },
+  "wfd-145": {
+   "file": "audio/write-from-dictation/wfd-145.mp3",
+   "seconds": 5.38,
+   "key": "77b58466ce8a5f82"
+  },
+  "wfd-146": {
+   "file": "audio/write-from-dictation/wfd-146.mp3",
+   "seconds": 4.45,
+   "key": "f51085103d8ddaaa"
+  },
+  "wfd-147": {
+   "file": "audio/write-from-dictation/wfd-147.mp3",
+   "seconds": 6.0,
+   "key": "3146de66df0cf401"
+  },
+  "wfd-148": {
+   "file": "audio/write-from-dictation/wfd-148.mp3",
+   "seconds": 4.42,
+   "key": "747af95e46fde492"
+  },
+  "wfd-149": {
+   "file": "audio/write-from-dictation/wfd-149.mp3",
+   "seconds": 5.45,
+   "key": "dc5aaa5ae98a4915"
+  },
+  "wfd-150": {
+   "file": "audio/write-from-dictation/wfd-150.mp3",
+   "seconds": 4.75,
+   "key": "9dadb8b20a23a801"
+  },
+  "wfd-151": {
+   "file": "audio/write-from-dictation/wfd-151.mp3",
+   "seconds": 4.47,
+   "key": "c96bd8d945ef53c8"
+  },
+  "wfd-152": {
+   "file": "audio/write-from-dictation/wfd-152.mp3",
+   "seconds": 4.57,
+   "key": "26e5d0ea387a6ffa"
+  },
+  "wfd-153": {
+   "file": "audio/write-from-dictation/wfd-153.mp3",
+   "seconds": 4.81,
+   "key": "1c2fce8c544a5453"
+  },
+  "wfd-154": {
+   "file": "audio/write-from-dictation/wfd-154.mp3",
+   "seconds": 5.13,
+   "key": "7cd1c3bc31bf5212"
+  },
+  "wfd-155": {
+   "file": "audio/write-from-dictation/wfd-155.mp3",
+   "seconds": 4.67,
+   "key": "10d80505ae1dd079"
+  },
+  "wfd-156": {
+   "file": "audio/write-from-dictation/wfd-156.mp3",
+   "seconds": 4.18,
+   "key": "2de91bc58caa2c9c"
+  },
+  "wfd-157": {
+   "file": "audio/write-from-dictation/wfd-157.mp3",
+   "seconds": 4.69,
+   "key": "d18a712e028c1aca"
+  },
+  "wfd-158": {
+   "file": "audio/write-from-dictation/wfd-158.mp3",
+   "seconds": 5.04,
+   "key": "6c875a848f7e97cf"
+  },
+  "wfd-159": {
+   "file": "audio/write-from-dictation/wfd-159.mp3",
+   "seconds": 4.4,
+   "key": "b9be7a35ad3f9b81"
+  },
+  "wfd-160": {
+   "file": "audio/write-from-dictation/wfd-160.mp3",
+   "seconds": 5.26,
+   "key": "20c84dd2719dd804"
+  },
+  "wfd-161": {
+   "file": "audio/write-from-dictation/wfd-161.mp3",
+   "seconds": 5.22,
+   "key": "db7ddb656be2e90f"
+  },
+  "wfd-162": {
+   "file": "audio/write-from-dictation/wfd-162.mp3",
+   "seconds": 5.45,
+   "key": "4d2ae6d55a59bcc1"
+  },
+  "wfd-163": {
+   "file": "audio/write-from-dictation/wfd-163.mp3",
+   "seconds": 4.59,
+   "key": "1e53ab1a02e28b0b"
+  },
+  "wfd-164": {
+   "file": "audio/write-from-dictation/wfd-164.mp3",
+   "seconds": 4.41,
+   "key": "9fbf4547f29d1804"
+  },
+  "wfd-165": {
+   "file": "audio/write-from-dictation/wfd-165.mp3",
+   "seconds": 5.18,
+   "key": "d52467df8b84015f"
+  },
+  "wfd-166": {
+   "file": "audio/write-from-dictation/wfd-166.mp3",
+   "seconds": 4.5,
+   "key": "0a924850fdb5d172"
+  },
+  "wfd-167": {
+   "file": "audio/write-from-dictation/wfd-167.mp3",
+   "seconds": 4.85,
+   "key": "19eaddbef4688232"
+  },
+  "wfd-168": {
+   "file": "audio/write-from-dictation/wfd-168.mp3",
+   "seconds": 4.41,
+   "key": "f4e4ba761092a88a"
+  },
+  "wfd-169": {
+   "file": "audio/write-from-dictation/wfd-169.mp3",
+   "seconds": 5.86,
+   "key": "ce8ccdbd50cbb290"
+  },
+  "wfd-170": {
+   "file": "audio/write-from-dictation/wfd-170.mp3",
+   "seconds": 5.22,
+   "key": "2e75d0cd0d0dd43f"
+  }
+ }
+}

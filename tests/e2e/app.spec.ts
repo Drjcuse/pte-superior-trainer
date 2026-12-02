@@ -103,8 +103,14 @@ const NOTE = 'iOS: listening items unreliable until audio pack is generated.';
 
 test.describe('on an iPhone', () => {
   test.use({ userAgent: IPHONE });
-  test('listening items carry the iOS audio note, reading items do not', async ({ page }) => {
+  test('the iOS audio note shows only on a listening item without an MP3', async ({ page }) => {
     await page.goto('./#/drill/mc-single-listening');
+    await expect(page.getByRole('button', { name: 'Check answer' })).toBeVisible();
+    await expect(page.getByText(NOTE)).toHaveCount(0);
+
+    // No audio pack: the item falls back to speech synthesis, so the note appears.
+    await page.route('**/audio/manifest.json', (route) => route.fulfill({ status: 404 }));
+    await page.reload();
     await expect(page.getByText(NOTE)).toBeVisible();
     await page.goto('./#/drill/mc-single-reading');
     await expect(page.getByRole('button', { name: 'Check answer' })).toBeVisible();
@@ -150,4 +156,16 @@ test('a drill serves unseen items first; an item can be reported, and the report
   expect(data.reports).toEqual([
     expect.objectContaining({ itemId: reported, type: 'mc-multiple-reading', reason: 'More than one right answer', note: 'Options B and D both fit the second paragraph.' }),
   ]);
+});
+
+test('a listening item plays its pre-generated MP3, then caches it for offline use', async ({ page }) => {
+  await page.goto('./');
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  const mp3 = page.waitForResponse(/\/audio\/write-from-dictation\/wfd-001\.mp3$/, { timeout: 30_000 });
+  await page.goto('./#/drill/write-from-dictation');
+  expect((await mp3).ok()).toBe(true);
+  await expect(page.getByRole('status').filter({ hasText: 'Audio' })).toContainText('Completed', { timeout: 30_000 });
+  const cached = await page.evaluate(async () => (await (await caches.open('item-audio')).keys()).map((r) => r.url));
+  expect(cached.some((url) => url.endsWith('/audio/write-from-dictation/wfd-001.mp3'))).toBe(true);
 });
