@@ -1,0 +1,902 @@
+[
+  {
+    "id": "asq-003",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Which gas do plants absorb from the air in order to make their own food?"
+    },
+    "acceptedAnswers": [
+      "carbon dioxide",
+      "CO2"
+    ]
+  },
+  {
+    "id": "asq-004",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Which organ in the human body pumps blood through the arteries and veins?"
+    },
+    "acceptedAnswers": [
+      "heart",
+      "the heart"
+    ]
+  },
+  {
+    "id": "asq-005",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call the energy that is collected directly from the light of the sun?"
+    },
+    "acceptedAnswers": [
+      "solar energy",
+      "solar power",
+      "solar"
+    ]
+  },
+  {
+    "id": "asq-006",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What do we call a portable personal computer that you can rest on your lap?"
+    },
+    "acceptedAnswers": [
+      "laptop",
+      "a laptop",
+      "laptop computer",
+      "a laptop computer",
+      "notebook",
+      "notebook computer"
+    ]
+  },
+  {
+    "id": "asq-007",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call a painting or photograph of a person, usually showing their face?"
+    },
+    "acceptedAnswers": [
+      "portrait",
+      "a portrait",
+      "portraits",
+      "portraiture"
+    ]
+  },
+  {
+    "id": "asq-008",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What is the name for the smallest unit of a chemical element that keeps its properties?"
+    },
+    "acceptedAnswers": [
+      "atom",
+      "an atom",
+      "atoms"
+    ]
+  },
+  {
+    "id": "asq-009",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call an outbreak of disease that spreads rapidly across many countries or continents?"
+    },
+    "acceptedAnswers": [
+      "pandemic",
+      "a pandemic",
+      "pandemics"
+    ]
+  },
+  {
+    "id": "asq-010",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the term for the large-scale clearing of trees from a forested area?"
+    },
+    "acceptedAnswers": [
+      "deforestation"
+    ]
+  },
+  {
+    "id": "asq-011",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What is the term for a precise, finite sequence of steps for solving a problem or performing a calculation?"
+    },
+    "acceptedAnswers": [
+      "algorithm",
+      "an algorithm",
+      "algorithms"
+    ]
+  },
+  {
+    "id": "asq-012",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What is the name for a large group of musicians who play classical music together under a conductor?"
+    },
+    "acceptedAnswers": [
+      "orchestra",
+      "an orchestra",
+      "symphony orchestra",
+      "a symphony orchestra",
+      "philharmonic",
+      "a philharmonic"
+    ]
+  },
+  {
+    "id": "asq-013",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What force pulls objects towards the centre of the Earth and keeps planets in orbit?"
+    },
+    "acceptedAnswers": [
+      "gravity",
+      "gravitation",
+      "gravitational force",
+      "the force of gravity"
+    ]
+  },
+  {
+    "id": "asq-014",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the medical term for a sudden, temporary loss of consciousness, often caused by low blood pressure?"
+    },
+    "acceptedAnswers": [
+      "syncope",
+      "fainting",
+      "a faint",
+      "faint",
+      "blackout",
+      "a blackout"
+    ]
+  },
+  {
+    "id": "asq-015",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call a community of living things interacting with their physical environment?"
+    },
+    "acceptedAnswers": [
+      "ecosystem",
+      "an ecosystem",
+      "ecosystems"
+    ]
+  },
+  {
+    "id": "asq-016",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call the process of converting information into a secret code to prevent unauthorised access?"
+    },
+    "acceptedAnswers": [
+      "encryption",
+      "encrypting",
+      "encipherment"
+    ]
+  },
+  {
+    "id": "asq-017",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What figure of speech compares two different things directly using the words like or as?"
+    },
+    "acceptedAnswers": [
+      "simile",
+      "a simile",
+      "similes"
+    ]
+  },
+  {
+    "id": "asq-018",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What term describes a substance that speeds up a chemical reaction without being used up itself?"
+    },
+    "acceptedAnswers": [
+      "catalyst",
+      "a catalyst",
+      "catalysts"
+    ]
+  },
+  {
+    "id": "asq-019",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call a substance given to people to train their immune defences against one specific disease?"
+    },
+    "acceptedAnswers": [
+      "vaccine",
+      "a vaccine",
+      "vaccines",
+      "vaccination",
+      "a vaccination",
+      "immunisation",
+      "immunization",
+      "jab",
+      "a jab"
+    ]
+  },
+  {
+    "id": "asq-020",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What term describes a species that is brought into a new region and spreads harmfully there?"
+    },
+    "acceptedAnswers": [
+      "invasive species",
+      "an invasive species",
+      "invasive",
+      "alien species",
+      "an alien species",
+      "invasive alien species"
+    ]
+  },
+  {
+    "id": "asq-021",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What is the term for software whose source code is freely available for anyone to read and modify?"
+    },
+    "acceptedAnswers": [
+      "open source",
+      "open-source",
+      "open source software",
+      "open-source software"
+    ]
+  },
+  {
+    "id": "asq-022",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the term for an artwork made by sticking pieces of paper and fabric onto a surface?"
+    },
+    "acceptedAnswers": [
+      "collage",
+      "a collage",
+      "collages"
+    ]
+  },
+  {
+    "id": "asq-023",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What is the term for an animal whose body temperature changes with the temperature of its surroundings?"
+    },
+    "acceptedAnswers": [
+      "cold-blooded",
+      "cold blooded",
+      "cold-blooded animal",
+      "ectotherm",
+      "an ectotherm",
+      "ectothermic",
+      "poikilotherm",
+      "poikilothermic"
+    ]
+  },
+  {
+    "id": "asq-024",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Which kind of doctor specialises in treating problems with people's teeth and gums?"
+    },
+    "acceptedAnswers": [
+      "dentist",
+      "a dentist",
+      "dentists",
+      "dental surgeon"
+    ]
+  },
+  {
+    "id": "asq-025",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Which layer of gas high in the atmosphere protects the Earth from harmful ultraviolet radiation?"
+    },
+    "acceptedAnswers": [
+      "ozone layer",
+      "the ozone layer",
+      "ozone",
+      "ozonosphere",
+      "the ozonosphere"
+    ]
+  },
+  {
+    "id": "asq-026",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the word for an early sample model of a product, built to test a design?"
+    },
+    "acceptedAnswers": [
+      "prototype",
+      "a prototype",
+      "prototypes"
+    ]
+  },
+  {
+    "id": "asq-027",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call a long narrative poem telling the adventures of a legendary hero?"
+    },
+    "acceptedAnswers": [
+      "epic",
+      "an epic",
+      "epic poem",
+      "an epic poem",
+      "epics"
+    ]
+  },
+  {
+    "id": "asq-028",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call the process by which a liquid slowly turns into gas at its surface, below boiling point?"
+    },
+    "acceptedAnswers": [
+      "evaporation",
+      "evaporating",
+      "vaporisation",
+      "vaporization"
+    ]
+  },
+  {
+    "id": "asq-029",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What is the word for a drug that relieves pain without causing a loss of consciousness?"
+    },
+    "acceptedAnswers": [
+      "analgesic",
+      "an analgesic",
+      "analgesics",
+      "painkiller",
+      "a painkiller",
+      "pain killer",
+      "pain reliever",
+      "a pain reliever"
+    ]
+  },
+  {
+    "id": "asq-030",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What do we call the process of turning used paper, glass and metal into new products?"
+    },
+    "acceptedAnswers": [
+      "recycling",
+      "recycle"
+    ]
+  },
+  {
+    "id": "asq-031",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What is the technical term for the time delay before data begins to transfer across a network?"
+    },
+    "acceptedAnswers": [
+      "latency",
+      "network latency",
+      "lag"
+    ]
+  },
+  {
+    "id": "asq-032",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What is the word for repeating the same consonant sound at the start of neighbouring words?"
+    },
+    "acceptedAnswers": [
+      "alliteration"
+    ]
+  },
+  {
+    "id": "asq-033",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What is the name of the hot liquid rock found beneath the surface of the Earth?"
+    },
+    "acceptedAnswers": [
+      "magma",
+      "molten rock"
+    ]
+  },
+  {
+    "id": "asq-034",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the term for a harmless dummy pill given in a trial in place of the real drug?"
+    },
+    "acceptedAnswers": [
+      "placebo",
+      "a placebo",
+      "placebos",
+      "sugar pill",
+      "a sugar pill"
+    ]
+  },
+  {
+    "id": "asq-035",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What is the term for the total amount of greenhouse gases produced by a person's activities?"
+    },
+    "acceptedAnswers": [
+      "carbon footprint",
+      "a carbon footprint",
+      "footprint",
+      "ecological footprint"
+    ]
+  },
+  {
+    "id": "asq-036",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What word describes a device that converts one form of energy into another, such as a microphone?"
+    },
+    "acceptedAnswers": [
+      "transducer",
+      "a transducer",
+      "transducers"
+    ]
+  },
+  {
+    "id": "asq-037",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What form of drama, set to orchestral music, has its words almost entirely sung by trained singers?"
+    },
+    "acceptedAnswers": [
+      "opera",
+      "an opera",
+      "operas"
+    ]
+  },
+  {
+    "id": "asq-038",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What word describes an animal that is active mainly at night and sleeps during the day?"
+    },
+    "acceptedAnswers": [
+      "nocturnal",
+      "nocturnal animal",
+      "a nocturnal animal"
+    ]
+  },
+  {
+    "id": "asq-039",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Which vitamin does human skin produce when it is exposed to sunlight?"
+    },
+    "acceptedAnswers": [
+      "vitamin D",
+      "D",
+      "vitamin D3",
+      "D3"
+    ]
+  },
+  {
+    "id": "asq-040",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call a long period with much less rainfall than usual?"
+    },
+    "acceptedAnswers": [
+      "drought",
+      "a drought",
+      "droughts"
+    ]
+  },
+  {
+    "id": "asq-041",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Which simple navigation tool uses a magnetised needle to show the direction of north?"
+    },
+    "acceptedAnswers": [
+      "compass",
+      "a compass",
+      "the compass",
+      "magnetic compass"
+    ]
+  },
+  {
+    "id": "asq-042",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the term for a painting technique using water-based colours on fresh, wet plaster?"
+    },
+    "acceptedAnswers": [
+      "fresco",
+      "a fresco",
+      "frescoes",
+      "frescos",
+      "buon fresco"
+    ]
+  },
+  {
+    "id": "asq-043",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Which laboratory instrument uses lenses to reveal cells and bacteria that are invisible to the naked eye?"
+    },
+    "acceptedAnswers": [
+      "microscope",
+      "a microscope",
+      "the microscope",
+      "light microscope"
+    ]
+  },
+  {
+    "id": "asq-044",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What adjective describes a disease that is constantly present among people in one particular region?"
+    },
+    "acceptedAnswers": [
+      "endemic"
+    ]
+  },
+  {
+    "id": "asq-045",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What is the scientific term for the variety of plant and animal life in a particular habitat?"
+    },
+    "acceptedAnswers": [
+      "biodiversity",
+      "biological diversity"
+    ]
+  },
+  {
+    "id": "asq-046",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the term for a fraudulent email designed to trick people into revealing their passwords?"
+    },
+    "acceptedAnswers": [
+      "phishing",
+      "a phishing email",
+      "phishing email",
+      "phishing scam",
+      "phishing attack"
+    ]
+  },
+  {
+    "id": "asq-047",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What is the name for a three-dimensional work of art carved from stone or wood?"
+    },
+    "acceptedAnswers": [
+      "sculpture",
+      "a sculpture",
+      "sculptures",
+      "statue",
+      "a statue",
+      "carving",
+      "a carving"
+    ]
+  },
+  {
+    "id": "asq-048",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What is the term for an organism's ability to keep its internal conditions stable despite outside changes?"
+    },
+    "acceptedAnswers": [
+      "homeostasis"
+    ]
+  },
+  {
+    "id": "asq-049",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call the protein in red blood cells that carries oxygen around the body?"
+    },
+    "acceptedAnswers": [
+      "haemoglobin",
+      "hemoglobin"
+    ]
+  },
+  {
+    "id": "asq-050",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the term for the layer of permanently frozen ground found in polar regions?"
+    },
+    "acceptedAnswers": [
+      "permafrost"
+    ]
+  },
+  {
+    "id": "asq-051",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call the branch of engineering concerned with designing machines that sense and act on their own?"
+    },
+    "acceptedAnswers": [
+      "robotics",
+      "robotic engineering",
+      "robotics engineering"
+    ]
+  },
+  {
+    "id": "asq-052",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What term describes a fourteen-line poem that follows a fixed rhyme scheme?"
+    },
+    "acceptedAnswers": [
+      "sonnet",
+      "a sonnet",
+      "sonnets"
+    ]
+  },
+  {
+    "id": "asq-053",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call a group of stars that forms a recognisable pattern in the night sky?"
+    },
+    "acceptedAnswers": [
+      "constellation",
+      "a constellation",
+      "constellations",
+      "asterism",
+      "an asterism"
+    ]
+  },
+  {
+    "id": "asq-054",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the name of the discipline that studies how diseases spread and can be controlled within populations?"
+    },
+    "acceptedAnswers": [
+      "epidemiology"
+    ]
+  },
+  {
+    "id": "asq-055",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call the regular seasonal journey of animals, such as birds, from one region to another?"
+    },
+    "acceptedAnswers": [
+      "migration",
+      "migrations",
+      "animal migration",
+      "seasonal migration"
+    ]
+  },
+  {
+    "id": "asq-056",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What term describes a material that conducts electricity only partly and is used to make computer chips?"
+    },
+    "acceptedAnswers": [
+      "semiconductor",
+      "a semiconductor",
+      "semiconductors"
+    ]
+  }
+]

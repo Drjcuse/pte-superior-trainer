@@ -1,0 +1,886 @@
+[
+  {
+    "id": "asq-057",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call a general rise in prices across an economy over a period of time?"
+    },
+    "acceptedAnswers": [
+      "inflation"
+    ]
+  },
+  {
+    "id": "asq-058",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What term describes a sustained fall in the general price level of goods and services?"
+    },
+    "acceptedAnswers": [
+      "deflation"
+    ]
+  },
+  {
+    "id": "asq-059",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call a market controlled by a single seller that faces no real competition?"
+    },
+    "acceptedAnswers": [
+      "monopoly",
+      "a monopoly"
+    ]
+  },
+  {
+    "id": "asq-060",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the name for a tax that a government imposes on goods brought in from abroad?"
+    },
+    "acceptedAnswers": [
+      "tariff",
+      "tariffs",
+      "a tariff",
+      "import duty",
+      "an import duty",
+      "import tax",
+      "customs duty",
+      "customs duties",
+      "import duties"
+    ]
+  },
+  {
+    "id": "asq-061",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Which term describes the value of the best alternative you give up when making a choice?"
+    },
+    "acceptedAnswers": [
+      "opportunity cost",
+      "an opportunity cost",
+      "the opportunity cost",
+      "opportunity costs"
+    ]
+  },
+  {
+    "id": "asq-062",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do economists call a significant decline in economic activity lasting at least several months?"
+    },
+    "acceptedAnswers": [
+      "recession",
+      "a recession"
+    ]
+  },
+  {
+    "id": "asq-063",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What term describes a market in which supply is dominated by just a few large firms?"
+    },
+    "acceptedAnswers": [
+      "oligopoly",
+      "an oligopoly"
+    ]
+  },
+  {
+    "id": "asq-064",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What accounting term describes the gradual loss in value of equipment through wear and age?"
+    },
+    "acceptedAnswers": [
+      "depreciation"
+    ]
+  },
+  {
+    "id": "asq-065",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What term describes exporting goods at a price below their cost in order to win foreign market share?"
+    },
+    "acceptedAnswers": [
+      "dumping",
+      "price dumping"
+    ]
+  },
+  {
+    "id": "asq-066",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call a written plan of expected income and spending for a set period?"
+    },
+    "acceptedAnswers": [
+      "budget",
+      "a budget",
+      "the budget"
+    ]
+  },
+  {
+    "id": "asq-067",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What term describes how easily an asset can be converted into cash without losing value?"
+    },
+    "acceptedAnswers": [
+      "liquidity"
+    ]
+  },
+  {
+    "id": "asq-068",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What do we call a scientist who digs up and studies the remains of ancient settlements?"
+    },
+    "acceptedAnswers": [
+      "archaeologist",
+      "an archaeologist",
+      "archeologist",
+      "an archeologist",
+      "archaeologists",
+      "archeologists"
+    ]
+  },
+  {
+    "id": "asq-069",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What is the name for a system of government headed by a king or queen?"
+    },
+    "acceptedAnswers": [
+      "monarchy",
+      "a monarchy",
+      "the monarchy"
+    ]
+  },
+  {
+    "id": "asq-070",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Which period of European history saw a revival of classical art and learning from the fourteenth century?"
+    },
+    "acceptedAnswers": [
+      "renaissance",
+      "the renaissance"
+    ]
+  },
+  {
+    "id": "asq-071",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What name is given to the era when machines and factories first transformed manufacturing in the eighteenth century?"
+    },
+    "acceptedAnswers": [
+      "industrial revolution",
+      "the industrial revolution"
+    ]
+  },
+  {
+    "id": "asq-072",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What was the medieval system in which peasants worked land held by lords in exchange for protection?"
+    },
+    "acceptedAnswers": [
+      "feudalism",
+      "feudal system",
+      "the feudal system"
+    ]
+  },
+  {
+    "id": "asq-073",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do historians call an original document created at the time of the events it describes?"
+    },
+    "acceptedAnswers": [
+      "primary source",
+      "a primary source",
+      "primary sources"
+    ]
+  },
+  {
+    "id": "asq-074",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call the practice of a powerful country taking control of a distant territory and settling it?"
+    },
+    "acceptedAnswers": [
+      "colonisation",
+      "colonization",
+      "colonialism"
+    ]
+  },
+  {
+    "id": "asq-075",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What term describes something mistakenly placed in a historical period to which it does not belong?"
+    },
+    "acceptedAnswers": [
+      "anachronism",
+      "an anachronism",
+      "anachronisms"
+    ]
+  },
+  {
+    "id": "asq-076",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the name of the long ancient fortification built across northern China to keep out invaders?"
+    },
+    "acceptedAnswers": [
+      "great wall",
+      "the great wall",
+      "great wall of china",
+      "the great wall of china"
+    ]
+  },
+  {
+    "id": "asq-077",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call the study of how history itself has been written and interpreted by scholars?"
+    },
+    "acceptedAnswers": [
+      "historiography"
+    ]
+  },
+  {
+    "id": "asq-078",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call the long period of human existence before writing was invented?"
+    },
+    "acceptedAnswers": [
+      "prehistory",
+      "prehistoric times",
+      "the prehistoric period",
+      "prehistoric period"
+    ]
+  },
+  {
+    "id": "asq-079",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call the full set of subjects and content taught in a school or course?"
+    },
+    "acceptedAnswers": [
+      "curriculum",
+      "the curriculum",
+      "a curriculum",
+      "syllabus",
+      "the syllabus",
+      "a syllabus"
+    ]
+  },
+  {
+    "id": "asq-080",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What is the long piece of original research written for a doctoral degree called?"
+    },
+    "acceptedAnswers": [
+      "thesis",
+      "a thesis",
+      "the thesis",
+      "dissertation",
+      "a dissertation",
+      "the dissertation",
+      "doctoral thesis",
+      "doctoral dissertation"
+    ]
+  },
+  {
+    "id": "asq-081",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call a university student who has not yet completed a first degree?"
+    },
+    "acceptedAnswers": [
+      "undergraduate",
+      "an undergraduate",
+      "undergrad",
+      "an undergrad",
+      "undergraduates"
+    ]
+  },
+  {
+    "id": "asq-082",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What term describes presenting someone else's words or ideas as your own without acknowledging them?"
+    },
+    "acceptedAnswers": [
+      "plagiarism",
+      "plagiarising",
+      "plagiarizing"
+    ]
+  },
+  {
+    "id": "asq-083",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call money awarded to a student for academic excellence to help pay for their studies?"
+    },
+    "acceptedAnswers": [
+      "scholarship",
+      "a scholarship",
+      "scholarships"
+    ]
+  },
+  {
+    "id": "asq-084",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What term describes the method and practice of teaching, especially when studied as an academic subject?"
+    },
+    "acceptedAnswers": [
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "asq-085",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call the ability to read and write?"
+    },
+    "acceptedAnswers": [
+      "literacy"
+    ]
+  },
+  {
+    "id": "asq-086",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What is the name for a formal talk given to a large group of students at university?"
+    },
+    "acceptedAnswers": [
+      "lecture",
+      "a lecture",
+      "lectures"
+    ]
+  },
+  {
+    "id": "asq-087",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call the list of sources that appears at the end of an academic essay?"
+    },
+    "acceptedAnswers": [
+      "bibliography",
+      "a bibliography",
+      "the bibliography",
+      "reference list",
+      "the reference list",
+      "a reference list",
+      "references",
+      "the references",
+      "works cited"
+    ]
+  },
+  {
+    "id": "asq-088",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What do we call the process in which experts in the same field evaluate a study before publication?"
+    },
+    "acceptedAnswers": [
+      "peer review",
+      "peer reviewing",
+      "peer-review"
+    ]
+  },
+  {
+    "id": "asq-089",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What term describes awareness and regulation of one's own thinking and learning processes?"
+    },
+    "acceptedAnswers": [
+      "metacognition"
+    ]
+  },
+  {
+    "id": "asq-090",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call the total number of people living in a particular place?"
+    },
+    "acceptedAnswers": [
+      "population",
+      "the population"
+    ]
+  },
+  {
+    "id": "asq-091",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call the movement of people from the countryside into towns and cities?"
+    },
+    "acceptedAnswers": [
+      "urbanisation",
+      "urbanization",
+      "rural to urban migration",
+      "rural-urban migration"
+    ]
+  },
+  {
+    "id": "asq-092",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What do we call a person who is forced to flee their country because of war or persecution?"
+    },
+    "acceptedAnswers": [
+      "refugee",
+      "a refugee",
+      "refugees",
+      "asylum seeker",
+      "an asylum seeker"
+    ]
+  },
+  {
+    "id": "asq-093",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What term describes a society governed by its elderly members, who hold most of the power?"
+    },
+    "acceptedAnswers": [
+      "gerontocracy",
+      "a gerontocracy"
+    ]
+  },
+  {
+    "id": "asq-094",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What term describes the movement of individuals or families between social classes within a society?"
+    },
+    "acceptedAnswers": [
+      "social mobility",
+      "mobility"
+    ]
+  },
+  {
+    "id": "asq-095",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call unfair treatment of a person because of their race, sex or age?"
+    },
+    "acceptedAnswers": [
+      "discrimination"
+    ]
+  },
+  {
+    "id": "asq-096",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What term describes the process by which a minority group gradually adopts the customs of the dominant culture?"
+    },
+    "acceptedAnswers": [
+      "assimilation",
+      "cultural assimilation",
+      "acculturation"
+    ]
+  },
+  {
+    "id": "asq-097",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call the official count of a country's inhabitants that is carried out at regular intervals?"
+    },
+    "acceptedAnswers": [
+      "census",
+      "a census",
+      "the census"
+    ]
+  },
+  {
+    "id": "asq-098",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What term describes the belief that one's own culture is superior to all others?"
+    },
+    "acceptedAnswers": [
+      "ethnocentrism"
+    ]
+  },
+  {
+    "id": "asq-099",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What do we call a state of society in which there is no government or ruling authority at all?"
+    },
+    "acceptedAnswers": [
+      "anarchy",
+      "a state of anarchy"
+    ]
+  },
+  {
+    "id": "asq-100",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What term describes a society in which descent and inheritance are traced through the mother's line?"
+    },
+    "acceptedAnswers": [
+      "matrilineal",
+      "matrilineal society",
+      "a matrilineal society",
+      "matriliny",
+      "matrilineality",
+      "matrilineal descent"
+    ]
+  },
+  {
+    "id": "asq-101",
+    "type": "answer-short-question",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call a building with a stage where audiences gather to watch live drama?"
+    },
+    "acceptedAnswers": [
+      "theatre",
+      "a theatre",
+      "the theatre",
+      "theater",
+      "a theater",
+      "the theater",
+      "playhouse",
+      "a playhouse"
+    ]
+  },
+  {
+    "id": "asq-102",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What is the name for a curved structure that spans an opening, such as a doorway or bridge?"
+    },
+    "acceptedAnswers": [
+      "arch",
+      "an arch",
+      "arches"
+    ]
+  },
+  {
+    "id": "asq-103",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What is the name for a large picture painted directly onto a wall?"
+    },
+    "acceptedAnswers": [
+      "mural",
+      "a mural",
+      "murals",
+      "fresco",
+      "a fresco",
+      "wall painting",
+      "a wall painting"
+    ]
+  },
+  {
+    "id": "asq-104",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What term describes a literary work that ridicules human folly through humour and exaggeration?"
+    },
+    "acceptedAnswers": [
+      "satire",
+      "a satire",
+      "satires"
+    ]
+  },
+  {
+    "id": "asq-105",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Which figure of speech states that one thing is another, as in saying the world is a stage?"
+    },
+    "acceptedAnswers": [
+      "metaphor",
+      "a metaphor",
+      "metaphors"
+    ]
+  },
+  {
+    "id": "asq-106",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What term describes the dramatic use of strong contrast between light and shadow in painting?"
+    },
+    "acceptedAnswers": [
+      "chiaroscuro"
+    ]
+  },
+  {
+    "id": "asq-107",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "What is the musical term for the speed at which a piece of music is played?"
+    },
+    "acceptedAnswers": [
+      "tempo",
+      "the tempo",
+      "tempi",
+      "tempos"
+    ]
+  },
+  {
+    "id": "asq-108",
+    "type": "answer-short-question",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "What term describes a story whose characters and events symbolise a hidden moral or political meaning?"
+    },
+    "acceptedAnswers": [
+      "allegory",
+      "an allegory",
+      "allegories"
+    ]
+  },
+  {
+    "id": "asq-109",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "What do we call a person who writes plays for the theatre?"
+    },
+    "acceptedAnswers": [
+      "playwright",
+      "a playwright",
+      "dramatist",
+      "a dramatist",
+      "playwrights"
+    ]
+  },
+  {
+    "id": "asq-110",
+    "type": "answer-short-question",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "What do we call the written text of a film, including its dialogue and directions for the actors?"
+    },
+    "acceptedAnswers": [
+      "screenplay",
+      "a screenplay",
+      "the screenplay",
+      "script",
+      "a script",
+      "the script",
+      "film script",
+      "a film script",
+      "screen play"
+    ]
+  }
+]
