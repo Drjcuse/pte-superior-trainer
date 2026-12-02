@@ -26,6 +26,12 @@ describe('near-duplicate check', () => {
     expect(pairs[0]?.reason).toBe('share the sentence "coral reefs recover slowly after a severe marine heatwave"');
   });
 
+  it('lets essay prompts share the standard task instruction', () => {
+    const essay = (id: string, prompt: string) => ({ id, type: 'write-essay', ...meta, prompt, contentPoints: [], modelAnswer: 'x' }) as unknown as ContentItem;
+    const instruction = 'Discuss both views and give your own opinion.';
+    expect(findDuplicates([essay('we-001', `Cities should ban private cars from their centres. ${instruction}`), essay('we-002', `Universities should abolish written examinations. ${instruction}`)])).toEqual([]);
+  });
+
   it('flags a short item whose content words all sit inside a longer one', () => {
     const pairs = findDuplicates([
       wfd('wfd-001', 'Coral reefs recover slowly after marine heatwaves.'),

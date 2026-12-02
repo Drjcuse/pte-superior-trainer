@@ -9,6 +9,8 @@ import type { ContentItem } from './schemas.ts';
  *     removed, lightly stemmed) is above `maxJaccard` (default 0.6). Any two items, any types.
  *  2. Shared passage: they contain the same sentence (normalised, at least
  *     `minSharedSentenceWords` words long), so one item's text was lifted into another.
+ *     Two essay prompts are exempt: they legitimately share the standard task instruction
+ *     ("Discuss both views and give your own opinion.").
  *  3. Contained: the smaller item's content words (at least `minContainedWords` of them)
  *     nearly all appear in the larger one (share above `maxContainment`), e.g. a dictation
  *     sentence lifted from a reading passage with one word changed.
@@ -60,6 +62,7 @@ export interface DuplicatePair {
 
 interface Prepared {
   id: string;
+  essay: boolean;
   stems: Set<string>;
   sentences: Set<string>;
 }
@@ -69,7 +72,7 @@ function prepare(item: ContentItem, rules: DuplicateRules): Prepared {
   const long = sentences(text)
     .map((s) => tokens(s, LOOSE).join(' '))
     .filter((s) => s.split(' ').length >= rules.minSharedSentenceWords);
-  return { id: item.id, stems: new Set(contentStems(text)), sentences: new Set(long) };
+  return { id: item.id, essay: item.type === 'write-essay', stems: new Set(contentStems(text)), sentences: new Set(long) };
 }
 
 function intersection(a: Set<string>, b: Set<string>): number {
@@ -87,7 +90,7 @@ export function findDuplicates(items: readonly ContentItem[], rules: DuplicateRu
     for (let j = i + 1; j < prepared.length; j++) {
       const a = prepared[i]!;
       const b = prepared[j]!;
-      const shared = [...a.sentences].find((s) => b.sentences.has(s));
+      const shared = a.essay && b.essay ? undefined : [...a.sentences].find((s) => b.sentences.has(s));
       if (shared) {
         pairs.push({ a: a.id, b: b.id, reason: `share the sentence "${shared}"` });
         continue;
