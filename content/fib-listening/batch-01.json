@@ -1,0 +1,431 @@
+[
+  {
+    "id": "fib-l-002",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Today I want to look at how living things produce their own light. In the deep ocean, where sunlight never reaches, a remarkable proportion of animals are {{luminous}}. The light comes from a chemical reaction in which an enzyme acts on a molecule, releasing energy as visible light rather than heat. Researchers think this ability has evolved {{independently}} dozens of times, which suggests it offers a powerful {{advantage}}. Some fish use it to attract prey, dangling a glowing lure in front of their mouths. Others use it for {{camouflage}}, matching the faint light from above so that predators below cannot see their outline. And some small crustaceans release a bright cloud when attacked, which may {{startle}} or {{distract}} the attacker long enough for them to escape."
+    }
+  },
+  {
+    "id": "fib-l-003",
+    "type": "fib-listening",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "In this part of the lecture, we'll consider why sleep matters for learning. For a long time, sleep was seen as a {{passive}} state, a simple break from the activity of the day. We now know that the brain remains very busy at night. During deep sleep, memories formed during the day appear to be replayed and gradually {{strengthened}}. This process helps move information from short-term storage into more {{permanent}} networks. Students who stay up all night before an exam may therefore be working against themselves. They lose the very stage at which new material becomes {{stable}}. Regular sleep also supports {{concentration}} and mood, so a consistent routine is one of the simplest and most {{effective}} study habits you can adopt."
+    }
+  },
+  {
+    "id": "fib-l-004",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Peatlands cover only a small fraction of the planet's land surface, yet they store an enormous amount of carbon. Peat forms in waterlogged ground, where low oxygen levels slow the {{decomposition}} of dead plant material. Over thousands of years, these partly decayed remains build up into thick layers. The difficulty is that this carbon is held in a fragile {{equilibrium}}. When peatlands are drained for farming or forestry, air penetrates the soil and the stored material starts to break down, releasing carbon dioxide into the {{atmosphere}}. Dry peat is also highly {{flammable}}, and fires can smoulder underground for months. For these reasons, many conservation groups now argue that {{restoring}} water levels in damaged bogs is one of the most cost-effective climate measures available."
+    }
+  },
+  {
+    "id": "fib-l-005",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Let me turn now to a concept that economists call moral hazard. It describes situations in which one party is {{insulated}} from the consequences of a risk and therefore behaves less cautiously than it otherwise would. Insurance offers the textbook illustration: a driver who is fully covered may be marginally less {{vigilant}} about where the car is parked. The problem arises because the insurer cannot {{monitor}} behaviour perfectly, so the contract cannot be written to reward care directly. Financial regulators worry about the same mechanism on a much larger scale. If banks expect to be rescued when they fail, they may take on {{excessive}} risk during good times. Deductibles, co-payments and capital requirements are all attempts to {{realign}} incentives so that those who take risks also bear a meaningful share of the {{downside}}."
+    }
+  },
+  {
+    "id": "fib-l-006",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "When movable type printing arrived in fifteenth-century Europe, its effects were neither immediate nor {{uniform}}. Early printers concentrated on texts they could sell reliably, such as religious works, grammars and legal handbooks. Within a few decades, however, presses had spread to hundreds of towns, and the cost of books fell {{dramatically}}. Historians debate how far this shift was {{revolutionary}}. Some stress that a far larger reading public could now compare texts and spot {{inconsistencies}}, which encouraged a more critical attitude to authority. Others point out that literacy remained limited, and that manuscripts continued to {{circulate}} alongside printed books for generations. What seems clear is that printing made it much harder for any single institution to {{suppress}} ideas once they had appeared in print."
+    }
+  },
+  {
+    "id": "fib-l-007",
+    "type": "fib-listening",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "One of the most useful findings from learning research concerns the value of testing yourself. Many students revise by rereading their notes, which feels {{productive}} but often leads to weak recall. A more effective {{strategy}} is retrieval practice: closing the book and trying to write down what you remember. The effort of recalling information makes the memory more {{durable}}, even when you get some answers wrong. It also shows you exactly where the gaps in your {{knowledge}} are. Combining this with spacing, so that you return to a topic after a few days rather than {{repeating}} it all at once, gives better results still. These methods feel harder at first, but that difficulty is a sign that real learning is {{occurring}}."
+    }
+  },
+  {
+    "id": "fib-l-008",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Rechargeable batteries in phones and laptops lose capacity over time, and it's worth understanding why. Each time a battery charges, charged particles move from one {{electrode}} to the other through a liquid called the electrolyte. With every cycle, small side reactions consume some of these particles and form a thin layer on the electrode surface. This layer is partly {{protective}}, but as it thickens it increases internal {{resistance}} and reduces the energy the battery can store. Heat {{accelerates}} these reactions, which is why leaving a device in a hot car is particularly {{harmful}}. Keeping a battery permanently at full charge also adds stress. That is why some devices now pause charging at around eighty per cent, a simple setting that can noticeably {{extend}} battery life."
+    }
+  },
+  {
+    "id": "fib-l-009",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In ancient Greek tragedy, the chorus was a group of performers who sang and danced between the main episodes of the play. Modern audiences sometimes find this {{convention}} puzzling, because the chorus rarely changes the course of events. Yet it served several important functions. It could provide background information, {{reflect}} on the moral meaning of what had just happened, or voice the fears of ordinary citizens. In this sense the chorus acted as a kind of {{intermediary}} between the heroes on stage and the audience in the theatre. Over time, playwrights gave it a smaller role, and individual actors became more {{prominent}}. Directors today face a genuine {{dilemma}}: whether to stage the chorus in full, reduce it to a single speaker, or {{abandon}} it altogether."
+    }
+  },
+  {
+    "id": "fib-l-010",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Sociologists use the term social capital to describe the networks of trust and {{reciprocity}} that allow people to cooperate. Unlike money, it cannot be held by a single individual; it exists only in relationships. Researchers often distinguish between bonding ties, which connect people who are already similar, and bridging ties, which link otherwise {{disparate}} groups. Both matter, but in different ways. Bonding ties provide emotional support and practical help in a crisis, whereas bridging ties tend to open up {{access}} to information and opportunities. A community rich in the first kind but poor in the second may be close-knit yet {{insular}}. Some scholars argue that the decline of local clubs and associations has {{eroded}} both forms, although others contend that online networks are simply reconfiguring them rather than causing a {{wholesale}} loss."
+    }
+  },
+  {
+    "id": "fib-l-011",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Earthquakes occur because the rigid outer shell of the planet is fragmented into plates that move extremely slowly. In most places this motion is {{gradual}} and causes no harm. Along certain boundaries, however, friction can leave rocks {{locked}} together while the surrounding plates keep moving. Strain accumulates over decades or centuries until the rock abruptly fails, releasing energy as seismic waves. The magnitude of the resulting earthquake depends largely on how much of the fault {{ruptures}} at once. Scientists still cannot {{forecast}} the precise timing of individual earthquakes, but they can map {{hazardous}} zones with considerable confidence, which allows engineers to design more resilient {{structures}}."
+    }
+  },
+  {
+    "id": "fib-l-012",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Antibiotic resistance is often described as a slow-moving crisis. Whenever bacteria are exposed to an antibiotic, the most {{susceptible}} cells die first, while a few that happen to carry protective mutations survive. These survivors then multiply, and over time the population becomes dominated by {{resistant}} strains. Bacteria can also share resistance genes directly with one another, which speeds up the process considerably. Overuse makes matters worse. Prescribing antibiotics for viral infections, against which they are entirely {{ineffective}}, adds selective pressure without any {{therapeutic}} benefit. The same is true of their routine use in livestock. Tackling the problem therefore requires both more careful prescribing and new {{incentives}} for drug development, since few novel classes of antibiotic have reached the market in recent {{decades}}."
+    }
+  },
+  {
+    "id": "fib-l-013",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Ecologists use the term trophic cascade for effects that ripple down through a food web when a top predator is removed or reintroduced. Consider a coastal kelp forest. Where sea otters are abundant, they keep sea urchin numbers in check. When otters {{disappear}}, urchins multiply and graze the kelp so heavily that whole forests can be reduced to barren rock. The loss is not merely aesthetic. Kelp provides shelter for fish, dampens wave energy and {{sequesters}} carbon, so its collapse has {{repercussions}} far beyond the urchins themselves. Cascades of this kind illustrate a broader principle: the {{abundance}} of a species is rarely determined in isolation, and conservation strategies that ignore these {{interdependencies}} may produce outcomes that are both {{unexpected}} and difficult to reverse."
+    }
+  },
+  {
+    "id": "fib-l-014",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The principle of comparative advantage is one of the most important, and most often misunderstood, ideas in economics. It states that two parties can both gain from trade even if one of them is more {{efficient}} at producing every good. What matters is not absolute skill but the relative {{sacrifice}} involved. Imagine a lawyer who types faster than her assistant. It may still make sense for her to {{delegate}} the typing, because every hour spent typing is an hour not spent on legal work, which earns far more. Applied to countries, the idea suggests that nations benefit by concentrating on goods they produce at relatively low cost and {{importing}} the rest. Critics note, however, that the theory says little about how the gains are {{distributed}} within each country."
+    }
+  },
+  {
+    "id": "fib-l-015",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The plague that swept across Europe in the mid-fourteenth century killed a substantial share of the population, and its economic consequences were {{profound}}. With far fewer workers available, surviving labourers found themselves in an unusually strong bargaining position. Wages rose in many regions, and landowners struggled to {{retain}} tenants who could simply move elsewhere. Authorities in several kingdoms responded with legislation that attempted to fix wages at their earlier levels, but such measures proved difficult to {{enforce}}. Some historians argue that these pressures {{hastened}} the decline of serfdom in western Europe, though the pattern was far from {{universal}}; in parts of eastern Europe, obligations on peasants actually intensified in later centuries. The episode is often cited as a {{striking}} example of how demographic shocks can reshape social hierarchies."
+    }
+  },
+  {
+    "id": "fib-l-016",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Immersion programmes, in which children are taught ordinary school subjects through a second language, have grown in popularity in many countries. Parents sometimes fear that learning mathematics or history in an unfamiliar language will slow their children's progress. On the whole, research is {{reassuring}}. Pupils in well-run programmes usually reach high levels of {{proficiency}} in the new language without falling behind in their first. There are, however, important conditions. Teachers need to be skilled at making content {{accessible}}, using visual support and careful repetition. Learners also need plenty of opportunities to speak, not just to listen, because {{comprehension}} tends to develop faster than accurate production. Without that balance, students may understand a great deal yet {{struggle}} to express complex ideas with {{precision}}."
+    }
+  },
+  {
+    "id": "fib-l-017",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Public key cryptography solved a problem that had troubled codemakers for centuries: how two parties who have never met can communicate {{securely}}. Each user generates a pair of mathematically linked keys. One is published openly, while the other is kept strictly {{confidential}}. A message locked with the public key can only be unlocked with the matching private key, so anyone can send a secret message, but only the intended recipient can read it. The security of the scheme rests on certain mathematical operations being easy to perform in one direction yet {{prohibitively}} difficult to reverse. If sufficiently powerful quantum computers are ever built, some of these {{assumptions}} may no longer hold, which is why researchers are already developing alternative {{algorithms}} intended to remain {{robust}} against such machines."
+    }
+  },
+  {
+    "id": "fib-l-018",
+    "type": "fib-listening",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Film music often works best when the audience hardly notices it. A composer's main task is not to show off but to {{support}} the story. Music can tell us how to feel about a scene before anything has happened on screen. A few low notes can create a sense of {{tension}}, while a sudden silence can be even more {{dramatic}}. Many scores also use short {{recurring}} themes linked to particular characters or places. When such a theme returns later in the film, it can remind viewers of earlier events without any words being spoken. For this reason, directors and composers usually work closely together from an early stage, and good {{communication}} between them is {{essential}}."
+    }
+  },
+  {
+    "id": "fib-l-019",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Many wealthy countries are experiencing a steady rise in the average age of their populations. This shift results from two trends: people are living longer, and families are having fewer children. The consequences are {{considerable}}. As the share of older residents grows, so does demand for health care and pensions, while the number of people of working age who {{finance}} these services may decline. Governments have responded in different ways, from raising the retirement age to encouraging {{immigration}}. Yet an older society is not simply a burden. Older adults contribute a great deal through volunteering, caring for grandchildren and passing on {{expertise}}. The real challenge is to design workplaces and cities that allow people to remain {{active}} and {{independent}} for longer."
+    }
+  },
+  {
+    "id": "fib-l-020",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The second law of thermodynamics is often summarised by saying that entropy tends to increase. Entropy is sometimes loosely described as disorder, but a more {{rigorous}} definition relates it to the number of microscopic arrangements consistent with a system's overall state. Put simply, there are vastly more ways for energy to be spread out than {{concentrated}}, so isolated systems drift towards {{dispersed}} configurations purely as a matter of probability. This explains why heat flows {{spontaneously}} from hot objects to cold ones and never the reverse. Living organisms might appear to {{defy}} the law, since they build highly ordered structures. However, they do so only by consuming energy and releasing heat to their surroundings, so the total entropy of the organism and its environment still {{increases}}."
+    }
+  },
+  {
+    "id": "fib-l-021",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The placebo effect refers to genuine improvements in symptoms that arise from a patient's expectations rather than from any active ingredient. It is most {{pronounced}} for subjective outcomes such as pain, nausea and fatigue, and far weaker for conditions that can be measured objectively, such as tumour growth. Imaging studies suggest that expecting relief can trigger the release of the body's own pain-relieving chemicals, which helps explain why the effect is not merely {{imaginary}}. Curiously, even the colour and price of a tablet can {{modulate}} the response. This poses an {{ethical}} puzzle for clinicians. Deliberately prescribing an inert pill seems {{deceptive}}, yet some trials have reported benefits even when patients were told openly that they were receiving a placebo, a finding that remains {{contentious}}."
+    }
+  },
+  {
+    "id": "fib-l-022",
+    "type": "fib-listening",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "On a hot summer afternoon, a city centre can be several degrees warmer than the countryside around it. This is known as the urban heat island effect. Dark surfaces such as roads and roofs {{absorb}} sunlight during the day and release the heat slowly at night. Tall buildings can also trap warm air and reduce {{ventilation}}. In addition, cities have fewer trees and less open soil, so there is less natural cooling from {{evaporation}}. The effect is not just {{uncomfortable}}; it can be dangerous for elderly people during heatwaves. Fortunately, there are practical {{solutions}}. Planting trees, creating green roofs and using lighter paving materials can all {{reduce}} temperatures noticeably."
+    }
+  },
+  {
+    "id": "fib-l-023",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Traditional economic models assume that people weigh their options carefully and choose whatever best serves their interests. Behavioural economists have shown that real decisions are often shaped by apparently {{trivial}} details. One of the most powerful is the default option. When employees are {{automatically}} enrolled in a workplace pension scheme and must actively opt out, participation tends to be far higher than when they must sign up themselves. Nothing about the underlying choice has changed; only the {{framing}} is different. Policies that exploit this tendency are sometimes called nudges. Supporters see them as a low-cost way to improve outcomes while preserving freedom of choice. Critics worry that they can be {{manipulative}}, particularly when the {{rationale}} behind a default is not made {{transparent}}."
+    }
+  },
+  {
+    "id": "fib-l-024",
+    "type": "fib-listening",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The routes we now call the Silk Road were never a single road. They formed a vast {{network}} of paths linking China, Central Asia, the Middle East and the Mediterranean. Few traders travelled the whole distance. Instead, goods passed from one merchant to another, often changing hands many times. Silk was only one of many {{valuable}} products. Spices, glass, horses and precious metals also moved along these routes. Perhaps even more important was the {{exchange}} of ideas. Religions, scientific knowledge and new {{techniques}} for farming and making paper passed from region to region. Unfortunately, disease could travel in the same way, and some historians believe that trade routes allowed plague to move across the {{continent}}."
+    }
+  },
+  {
+    "id": "fib-l-025",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Assessment is frequently equated with examinations, but educational researchers draw a {{fundamental}} distinction between summative and formative purposes. Summative assessment judges what a student has achieved at the end of a unit, whereas formative assessment is embedded in teaching and is intended to {{inform}} the next step. Its value depends less on the task itself than on how the resulting evidence is used. A quiz that merely generates a mark achieves little, whereas one that prompts the teacher to {{revisit}} a misunderstood concept can be highly {{consequential}}. Some studies suggest that comments without grades encourage students to engage with feedback, since a numerical score tends to {{overshadow}} the written advice. Implementing this well, however, demands considerable time and pedagogical {{sophistication}}."
+    }
+  },
+  {
+    "id": "fib-l-026",
+    "type": "fib-listening",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Satellite navigation has become so common that we rarely think about how it works. A group of satellites circles the Earth, each one constantly sending out a signal that includes the exact time it was {{transmitted}}. A receiver in your phone picks up signals from several satellites at once. Because radio waves travel at a known speed, the receiver can {{calculate}} how far away each satellite is. By combining these distances, it can work out your {{position}} with impressive {{accuracy}}. The system depends on extremely precise clocks, since even a tiny {{error}} in timing would place you far from where you really are. Buildings and mountains can block signals, which is why {{reception}} is sometimes poor in narrow city streets."
+    }
+  },
+  {
+    "id": "fib-l-027",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "An unreliable narrator is a storyteller whose account the reader gradually learns to {{distrust}}. The unreliability may stem from deliberate deceit, from limited understanding, or from self-deception so {{pervasive}} that the narrator cannot recognise it. The technique places unusual demands on the reader, who must attend not only to what is said but to what is {{omitted}}, and to the gap between events and their interpretation. Subtle {{contradictions}}, a defensive tone or the puzzled reactions of other characters often serve as clues. When handled skilfully, the device can be profoundly {{unsettling}}, because it reveals how {{readily}} we accept a confident voice as an authority, and how much of what we call truth depends on who is telling the story."
+    }
+  },
+  {
+    "id": "fib-l-028",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Gentrification refers to the process by which lower-income urban neighbourhoods attract wealthier residents and investment. Its effects are hotly {{debated}}. On the positive side, it can bring renovated housing, new businesses and improved public services to areas that had long been {{neglected}}. On the other hand, rising rents and property prices may {{displace}} long-standing residents, who often have the least ability to absorb higher costs. Even those who stay can feel that the character of their community has been {{transformed}} around them, as familiar shops close and new ones aimed at affluent customers appear. Researchers find it surprisingly {{difficult}} to measure displacement accurately, partly because people who move away are hard to {{trace}}."
+    }
+  },
+  {
+    "id": "fib-l-029",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Almost every atom heavier than hydrogen and helium in your body was forged inside a star. Stars shine because of nuclear {{fusion}}: in their cores, intense heat and pressure force light nuclei together to form heavier ones, releasing {{tremendous}} amounts of energy. A star like the Sun converts hydrogen into helium for most of its life. More massive stars go further, building up carbon, oxygen and eventually iron. Fusion beyond iron, however, consumes energy rather than releasing it, so the process {{halts}} there. Many heavier elements, such as gold, are thought to be produced in {{violent}} events like the collision of extremely dense stellar remnants. When stars die, they {{scatter}} these elements into space, where they are eventually {{incorporated}} into new stars and planets."
+    }
+  },
+  {
+    "id": "fib-l-030",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The human gut contains trillions of microorganisms, collectively known as the microbiome. Far from being mere passengers, these microbes perform functions that our own cells cannot. They help to {{digest}} certain carbohydrates, produce some vitamins and train the immune system to distinguish between {{harmless}} and dangerous substances. The composition of the microbiome varies considerably between individuals and is shaped by diet, medication and early life experiences. A course of antibiotics, for instance, can {{disrupt}} this community for weeks or months. Researchers have found links between the microbiome and conditions ranging from obesity to depression, but establishing whether these {{associations}} reflect cause or effect is notoriously {{complicated}}. Popular claims about miracle supplements should therefore be treated with {{caution}}."
+    }
+  },
+  {
+    "id": "fib-l-031",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "A substantial share of the carbon dioxide released by human activity is absorbed by the oceans. This slows the warming of the atmosphere, but it comes at a {{cost}}. When carbon dioxide dissolves in seawater, it forms a weak acid, gradually making the water more {{acidic}}. This change reduces the availability of carbonate, an essential {{ingredient}} that corals, shellfish and some plankton need to build their shells and skeletons. In more acidic water, these organisms must expend more energy on {{calcification}}, leaving less for growth and reproduction. Because many of them sit near the base of marine food webs, the effects could {{propagate}} through entire ecosystems. Some species may adapt, yet the current pace of change is thought to be unusually {{rapid}} by geological standards."
+    }
+  },
+  {
+    "id": "fib-l-032",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Markets function smoothly only when buyers and sellers have reasonably similar information. Where this condition fails, the consequences can be {{severe}}. Consider the market for second-hand cars. Sellers know whether their vehicle is reliable, but buyers often cannot tell, so they are willing to pay only an average price. Owners of good cars find that price {{unattractive}} and withdraw, which lowers the average quality of what remains and {{depresses}} prices further. In extreme cases the market may {{unravel}} entirely. This analysis, which proved {{remarkably}} influential, helps explain the existence of warranties, inspections and reputation systems, all of which are institutions designed to {{mitigate}} informational {{asymmetry}}."
+    }
+  },
+  {
+    "id": "fib-l-033",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The aqueducts built under the Roman Empire are often admired for their arches, but the arches were only a small part of the system. Most of an aqueduct's length ran underground or along the surface in covered channels. The real achievement lay in maintaining a gentle and remarkably {{steady}} gradient over many kilometres, so that water flowed by gravity alone. Surveyors relied on simple but {{ingenious}} instruments to plan these routes. Once in a city, the water supplied public fountains, baths and the homes of wealthy citizens. Some channels carried water for very long distances, and their {{maintenance}} required a permanent workforce. The scale of these projects reflects not only {{engineering}} skill but also the political {{ambition}} of rulers who wished to display their {{generosity}}."
+    }
+  },
+  {
+    "id": "fib-l-034",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Open online courses were once expected to transform higher education by making lectures from leading institutions {{available}} to anyone with an internet connection. Enrolment figures were certainly impressive. Completion rates, however, have often been {{disappointing}}, with only a small fraction of registered learners finishing a course. Several factors seem to {{contribute}}. Without fixed deadlines or a peer group, many people find it hard to stay {{motivated}}. Learners who succeed tend to be those who already hold degrees and possess strong habits of independent study. This suggests that online provision may {{reinforce}}, rather than reduce, existing educational {{inequalities}}, unless it is combined with structured support such as mentoring, study groups and regular contact with tutors."
+    }
+  },
+  {
+    "id": "fib-l-035",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Systems that learn from data are only as good as the examples they are given. If certain groups are {{scarce}} in the training data, a model may perform noticeably worse for them. This is not because the software holds prejudices of its own, but because it has absorbed the {{patterns}}, and the gaps, in historical records. A hiring tool trained on past decisions, for instance, could {{replicate}} earlier discrimination even though no one intended it. Detecting such problems is not {{straightforward}}, since a system may appear accurate overall while failing badly for a particular {{minority}}. Responsible developers therefore test performance across different groups and keep humans {{accountable}} for important decisions."
+    }
+  },
+  {
+    "id": "fib-l-036",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Gothic cathedrals are famous for their soaring interiors and vast stained-glass windows. These features depended on a series of structural {{innovations}}. The pointed arch directed weight more steeply downwards than the rounded arch, which allowed builders to raise vaults to greater heights. Ribbed vaults concentrated the load onto a few {{slender}} columns rather than spreading it along thick walls. Most {{distinctive}} of all were flying buttresses, external supports that carried the outward {{thrust}} of the roof away from the building. Because the walls no longer had to bear the full weight, they could be opened up with {{enormous}} windows, flooding the interior with coloured light that medieval worshippers associated with the {{divine}}."
+    }
+  },
+  {
+    "id": "fib-l-037",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Considerable attention has been paid to the claim that digital platforms trap users in echo chambers, sealed environments in which they encounter only opinions that {{confirm}} their own. The empirical picture is more {{nuanced}}. Several studies suggest that most people are exposed to a wider range of viewpoints online than the metaphor implies. Exposure, however, does not guarantee {{receptiveness}}. Encountering opposing arguments can even {{entrench}} existing beliefs, particularly when those arguments are presented in a hostile or {{mocking}} tone. Some researchers therefore argue that the more pressing problem is not isolation but {{antagonism}}: a style of interaction that rewards outrage and treats political opponents as adversaries to be defeated rather than {{persuaded}}."
+    }
+  },
+  {
+    "id": "fib-l-038",
+    "type": "fib-listening",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Honeybees have evolved a remarkable way of sharing information about food. When a forager discovers a rich source of nectar, she returns to the hive and performs a {{repetitive}} movement known as the waggle dance. The angle of the dance relative to vertical {{indicates}} the direction of the food in relation to the sun, while the duration of the waggling conveys {{approximate}} distance. Other bees follow the dancer closely, detecting her movements through touch and vibration in the darkness of the hive. Remarkably, foragers {{compensate}} for the movement of the sun across the sky during the day. Experiments in which hives were moved or flowers {{relocated}} have broadly confirmed that recruits use this information, although they also rely heavily on {{scent}}."
+    }
+  },
+  {
+    "id": "fib-l-039",
+    "type": "fib-listening",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Inflation means a general rise in prices across an economy over time. When inflation is high, each unit of money buys fewer goods and services, so people's savings lose {{value}}. Moderate inflation is not necessarily a problem, and many central banks aim to keep it low and {{predictable}} rather than at zero. Rapid inflation, however, causes real difficulties. Workers on fixed incomes may find that their wages no longer {{cover}} basic costs, and businesses find it harder to plan {{investment}}. To bring inflation down, a central bank will usually raise {{interest}} rates. This makes borrowing more {{expensive}}, which tends to reduce spending and slow price rises."
+    }
+  },
+  {
+    "id": "fib-l-040",
+    "type": "fib-listening",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The word meritocracy was coined in the twentieth century as a warning rather than an ideal. Its originator imagined a society in which status was allocated strictly according to measured ability, and he foresaw that such an order could become {{oppressive}}. Those at the top, convinced that their position was {{deserved}}, would feel little obligation towards those below, while those who failed would have no {{grievance}} to voice except their own supposed inadequacy. Today the term is used almost entirely with approval. Critics argue, however, that what passes for merit is heavily shaped by family resources, from private tutoring to unpaid internships. Credentials may therefore {{perpetuate}} privilege while lending it an air of {{legitimacy}}, which makes inequality far harder to {{contest}}."
+    }
+  }
+]
