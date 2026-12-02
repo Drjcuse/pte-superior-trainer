@@ -1,0 +1,2453 @@
+[
+  {
+    "id": "di-044",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "economics",
+    "image": {
+      "kind": "bar",
+      "title": "Online and in-store sales of a small retailer, by quarter",
+      "xLabel": "Quarter",
+      "yLabel": "Sales",
+      "unit": "$ thousand",
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "series": [
+        {
+          "name": "Online",
+          "values": [
+            42,
+            55,
+            61,
+            88
+          ]
+        },
+        {
+          "name": "In-store",
+          "values": [
+            120,
+            104,
+            97,
+            115
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Online sales more than doubled over the year",
+        "keywords": [
+          "online",
+          "doubled"
+        ]
+      },
+      "comparison": {
+        "point": "In-store sales stayed larger, but the gap between the channels narrowed",
+        "keywords": [
+          "gap",
+          "narrowed",
+          "in-store"
+        ]
+      },
+      "conclusion": {
+        "point": "The retailer's growth now comes mainly from online customers",
+        "keywords": [
+          "growth",
+          "customers"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart compares a small retailer's online and in-store sales across the four quarters of one year, in thousands of dollars. In-store sales remained much larger throughout, although they dipped from 120 in the first quarter to 97 in the third before recovering to 115. Online sales, by contrast, more than doubled, climbing from 42 to 88. As a result, the gap between the two channels narrowed from 78 to just 27 thousand dollars, suggesting that the shop's growth is now coming mainly from online customers."
+  },
+  {
+    "id": "di-045",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "history",
+    "image": {
+      "kind": "line",
+      "title": "Population of a market town and its surrounding villages, 1700–1900",
+      "xLabel": "Year",
+      "yLabel": "Population",
+      "unit": "thousand",
+      "categories": [
+        "1700",
+        "1750",
+        "1800",
+        "1850",
+        "1900"
+      ],
+      "series": [
+        {
+          "name": "Town",
+          "values": [
+            4,
+            6,
+            11,
+            24,
+            41
+          ]
+        },
+        {
+          "name": "Villages",
+          "values": [
+            18,
+            20,
+            21,
+            17,
+            12
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The town grew rapidly while the villages shrank",
+        "keywords": [
+          "town",
+          "grew",
+          "villages",
+          "shrank"
+        ]
+      },
+      "comparison": {
+        "point": "The town overtook the villages before 1850",
+        "keywords": [
+          "overtook",
+          "1850"
+        ]
+      },
+      "conclusion": {
+        "point": "People were migrating from the countryside into the town",
+        "keywords": [
+          "migration",
+          "rural"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph tracks the population of a market town and its surrounding villages between 1700 and 1900. The town grew dramatically, from just 4 thousand residents to 41 thousand, with the steepest rise coming after 1800. The villages, meanwhile, peaked at 21 thousand in 1800 and then shrank to 12 thousand. The town overtook its villages shortly before 1850, and by 1900 it held more than three times as many people. This divergence points to large-scale migration from rural villages into the expanding town."
+  },
+  {
+    "id": "di-046",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "education",
+    "image": {
+      "kind": "pie",
+      "title": "How first-year students at a mid-sized university travel to campus",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Bus",
+          "value": 34
+        },
+        {
+          "label": "Walking",
+          "value": 22
+        },
+        {
+          "label": "Car",
+          "value": 18
+        },
+        {
+          "label": "Cycling",
+          "value": 15
+        },
+        {
+          "label": "Train",
+          "value": 11
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The bus is the most popular way to travel",
+        "keywords": [
+          "bus",
+          "popular"
+        ]
+      },
+      "comparison": {
+        "point": "Walking comes second, ahead of the car and cycling",
+        "keywords": [
+          "walking",
+          "car",
+          "cycling"
+        ]
+      },
+      "conclusion": {
+        "point": "Buses and walking together make up over half of all journeys",
+        "keywords": [
+          "half",
+          "journeys"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart shows how first-year students at a mid-sized university travel to campus. The bus is the most popular choice, used by 34 percent of students. Walking comes second at 22 percent, followed by the car at 18 percent and cycling at 15 percent. The train is the least common option, at only 11 percent. Taken together, buses and walking account for more than half of all journeys, which suggests that most first-year students live close to campus or along bus routes."
+  },
+  {
+    "id": "di-047",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "society",
+    "image": {
+      "kind": "table",
+      "title": "Volunteering by age group in a medium-sized town",
+      "columns": [
+        "Age group",
+        "Share who volunteer (%)",
+        "Average hours per week",
+        "Most common activity"
+      ],
+      "rows": [
+        [
+          "18–29",
+          14,
+          2,
+          "Sport coaching"
+        ],
+        [
+          "30–44",
+          21,
+          3,
+          "School support"
+        ],
+        [
+          "45–64",
+          27,
+          4,
+          "Charity shops"
+        ],
+        [
+          "65 and over",
+          33,
+          6,
+          "Care visits"
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Participation in volunteering rises with age",
+        "keywords": [
+          "rises",
+          "age"
+        ]
+      },
+      "comparison": {
+        "point": "Younger volunteers coach sport while the oldest make care visits",
+        "keywords": [
+          "sport",
+          "care visits"
+        ]
+      },
+      "conclusion": {
+        "point": "Retired residents contribute the most time",
+        "keywords": [
+          "retired",
+          "time"
+        ]
+      }
+    },
+    "modelAnswer": "This table sets out volunteering patterns across four age groups in a medium-sized town. Participation rises steadily with age: only 14 percent of 18 to 29 year olds volunteer, compared with 33 percent of those aged 65 and over. Time commitment follows the same pattern, increasing from 2 hours a week to 6. Younger volunteers mostly coach sport, whereas the oldest group concentrates on care visits. Retired residents therefore give far more of their time than anyone else, making them the backbone of the town's volunteering."
+  },
+  {
+    "id": "di-048",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "arts",
+    "image": {
+      "kind": "process",
+      "title": "Casting a bronze sculpture by the lost-wax method",
+      "cyclic": false,
+      "steps": [
+        {
+          "label": "Sculpt model",
+          "detail": "The artist shapes the original in clay or wax"
+        },
+        {
+          "label": "Make mould",
+          "detail": "A rubber mould captures every surface detail"
+        },
+        {
+          "label": "Wax copy",
+          "detail": "Molten wax forms a hollow replica inside the mould"
+        },
+        {
+          "label": "Ceramic shell",
+          "detail": "The wax copy is dipped repeatedly in ceramic slurry"
+        },
+        {
+          "label": "Burnout",
+          "detail": "Heat melts the wax away, leaving a cavity"
+        },
+        {
+          "label": "Pour bronze",
+          "detail": "Molten bronze fills the empty shell"
+        },
+        {
+          "label": "Finish",
+          "detail": "The shell is broken off and the surface polished"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Casting moves through seven stages built around a wax copy",
+        "keywords": [
+          "seven stages",
+          "wax"
+        ]
+      },
+      "comparison": {
+        "point": "Burnout melts the wax so that bronze can take its place",
+        "keywords": [
+          "burnout",
+          "bronze",
+          "melts"
+        ]
+      },
+      "conclusion": {
+        "point": "The wax is a sacrificial placeholder that the metal replaces",
+        "keywords": [
+          "sacrificial",
+          "replaces"
+        ]
+      }
+    },
+    "modelAnswer": "This flow chart outlines the seven stages of casting a bronze sculpture by the lost-wax method. The artist first sculpts an original model in clay or wax, from which a rubber mould is made. A hollow wax copy is then formed and dipped repeatedly in ceramic slurry to build a shell. During burnout, heat melts the wax away, leaving a cavity into which molten bronze is poured. Finally, the shell is broken off and the surface finished. Essentially, the wax copy is a sacrificial placeholder that the bronze ultimately replaces."
+  },
+  {
+    "id": "di-049",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "economics",
+    "image": {
+      "kind": "line",
+      "title": "Annual inflation and wage growth in a hypothetical economy, 2019–2024",
+      "xLabel": "Year",
+      "yLabel": "Annual change",
+      "unit": "%",
+      "categories": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Inflation",
+          "values": [
+            1.8,
+            1.2,
+            4.6,
+            8.9,
+            6.3,
+            3.4
+          ]
+        },
+        {
+          "name": "Wage growth",
+          "values": [
+            3.1,
+            2.6,
+            3.1,
+            5.2,
+            5.0,
+            5.6
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Inflation surged to a peak in 2022 before easing",
+        "keywords": [
+          "inflation",
+          "surged",
+          "peak"
+        ]
+      },
+      "comparison": {
+        "point": "Prices outpaced wages from 2021 to 2023",
+        "keywords": [
+          "outpaced",
+          "wages"
+        ]
+      },
+      "conclusion": {
+        "point": "Real incomes fell and then recovered in 2024",
+        "keywords": [
+          "real incomes",
+          "purchasing power"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph contrasts annual inflation with wage growth in a hypothetical economy from 2019 to 2024. Inflation was subdued at first, dipping to 1.2 percent in 2020, but then surged to a peak of 8.9 percent in 2022 before easing to 3.4 percent. Wage growth was far more stable, edging up from 3.1 to 5.6 percent. Consequently, prices outpaced wages in 2021, 2022 and 2023, eroding real incomes, and only in 2024 did pay regain the lead, restoring workers' purchasing power."
+  },
+  {
+    "id": "di-050",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "history",
+    "image": {
+      "kind": "bar",
+      "title": "Adult literacy among men and women in a rural county, 1750–1900",
+      "xLabel": "Year",
+      "yLabel": "Adults able to read",
+      "unit": "%",
+      "categories": [
+        "1750",
+        "1800",
+        "1850",
+        "1900"
+      ],
+      "series": [
+        {
+          "name": "Men",
+          "values": [
+            48,
+            60,
+            72,
+            94
+          ]
+        },
+        {
+          "name": "Women",
+          "values": [
+            30,
+            41,
+            58,
+            91
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Both men and women became steadily more literate",
+        "keywords": [
+          "literate",
+          "steadily"
+        ]
+      },
+      "comparison": {
+        "point": "Women's literacy rose faster than men's",
+        "keywords": [
+          "women",
+          "faster"
+        ]
+      },
+      "conclusion": {
+        "point": "The gender gap had almost disappeared by 1900",
+        "keywords": [
+          "gender gap",
+          "disappeared"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart compares adult literacy among men and women in a rural county at four points between 1750 and 1900. Both men and women became steadily more literate over the period. Men began well ahead, with 48 percent able to read compared with only 30 percent of women. However, female literacy rose faster, so by 1900 the figures for men and women were almost identical, at 94 and 91 percent respectively. In short, the gender gap of 18 points recorded in 1750 had virtually disappeared by the close of the century."
+  },
+  {
+    "id": "di-051",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "education",
+    "image": {
+      "kind": "map",
+      "title": "Plan of a proposed secondary school campus",
+      "regions": [
+        {
+          "label": "Teaching block",
+          "x": 5,
+          "y": 5,
+          "width": 50,
+          "height": 30
+        },
+        {
+          "label": "Sports hall",
+          "x": 60,
+          "y": 5,
+          "width": 35,
+          "height": 30
+        },
+        {
+          "label": "Library",
+          "x": 5,
+          "y": 40,
+          "width": 25,
+          "height": 25
+        },
+        {
+          "label": "Science labs",
+          "x": 35,
+          "y": 40,
+          "width": 20,
+          "height": 25
+        },
+        {
+          "label": "Playing field",
+          "x": 60,
+          "y": 40,
+          "width": 35,
+          "height": 55
+        },
+        {
+          "label": "Car park",
+          "x": 5,
+          "y": 70,
+          "width": 25,
+          "height": 25
+        },
+        {
+          "label": "Main entrance",
+          "x": 35,
+          "y": 80,
+          "width": 20,
+          "height": 15
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The teaching block is the largest building",
+        "keywords": [
+          "teaching block",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "The playing field and sports hall are on the east side",
+        "keywords": [
+          "playing field",
+          "sports hall",
+          "east"
+        ]
+      },
+      "conclusion": {
+        "point": "Study spaces are grouped in the west, separate from sport",
+        "keywords": [
+          "grouped",
+          "western",
+          "separate"
+        ]
+      }
+    },
+    "modelAnswer": "This plan shows the layout of a proposed secondary school campus. The teaching block is the largest building and stretches across the north-west, with the sports hall to its east. The playing field occupies the whole south-eastern quarter, giving pupils plenty of outdoor space. In the centre, the library sits beside the science labs, while the car park lies in the south-west corner, close to the main entrance. Overall, classrooms, labs and the library are grouped on the western side, separate from the sports facilities in the east."
+  },
+  {
+    "id": "di-052",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "society",
+    "image": {
+      "kind": "pie",
+      "title": "Household types in a newly built residential district",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Single person",
+          "value": 31
+        },
+        {
+          "label": "Couple only",
+          "value": 24
+        },
+        {
+          "label": "Couple with kids",
+          "value": 22
+        },
+        {
+          "label": "Shared house",
+          "value": 14
+        },
+        {
+          "label": "Single parent",
+          "value": 9
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "People living alone form the largest group",
+        "keywords": [
+          "alone",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "Couples without children outnumber couples with children",
+        "keywords": [
+          "couples",
+          "children"
+        ]
+      },
+      "conclusion": {
+        "point": "More than half of households contain no children",
+        "keywords": [
+          "half",
+          "no children"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart breaks down the household types in a newly built residential district. Strikingly, people living alone in single-person households form the largest group, at 31 percent, while couples without children account for a further 24 percent. Couples with children make up only 22 percent, and shared houses 14 percent. Single parents represent the smallest category, at 9 percent. Since more than half of these households have no children whatsoever, the district's planners ought arguably to prioritise adult amenities over additional schools and playgrounds."
+  },
+  {
+    "id": "di-053",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "arts",
+    "image": {
+      "kind": "bar",
+      "title": "Visitors to five venues of a regional arts festival",
+      "xLabel": "Venue",
+      "yLabel": "Visitors",
+      "unit": "thousand",
+      "categories": [
+        "Concert hall",
+        "Open-air stage",
+        "Gallery",
+        "Theatre",
+        "Cinema tent"
+      ],
+      "series": [
+        {
+          "name": "Last year",
+          "values": [
+            12,
+            18,
+            9,
+            15,
+            6
+          ]
+        },
+        {
+          "name": "This year",
+          "values": [
+            14,
+            27,
+            8,
+            16,
+            11
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The open-air stage was the most popular venue and grew most",
+        "keywords": [
+          "open-air stage",
+          "popular"
+        ]
+      },
+      "comparison": {
+        "point": "The cinema tent nearly doubled while the gallery declined",
+        "keywords": [
+          "cinema tent",
+          "doubled",
+          "gallery"
+        ]
+      },
+      "conclusion": {
+        "point": "Outdoor and informal venues drove the festival's growth",
+        "keywords": [
+          "outdoor",
+          "growth"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart compares visitor numbers at five venues of a regional arts festival last year and this year, in thousands. The open-air stage was the most popular venue in both years and saw the biggest increase, jumping from 18 to 27 thousand. The cinema tent nearly doubled, from 6 to 11 thousand, while the concert hall and theatre grew only slightly. The gallery was the sole venue to decline, slipping from 9 to 8 thousand. Outdoor and informal venues, then, were what drove the festival's growth."
+  },
+  {
+    "id": "di-054",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "economics",
+    "image": {
+      "kind": "pie",
+      "title": "How each dollar of revenue is spent at a small bakery",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Wages",
+          "value": 35
+        },
+        {
+          "label": "Ingredients",
+          "value": 28
+        },
+        {
+          "label": "Rent",
+          "value": 14
+        },
+        {
+          "label": "Energy",
+          "value": 9
+        },
+        {
+          "label": "Profit",
+          "value": 8
+        },
+        {
+          "label": "Other costs",
+          "value": 6
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Wages take the largest share of revenue",
+        "keywords": [
+          "wages",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "Profit is smaller than the energy bill",
+        "keywords": [
+          "profit",
+          "energy"
+        ]
+      },
+      "conclusion": {
+        "point": "The bakery operates on a thin margin",
+        "keywords": [
+          "margin",
+          "thin"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart illustrates how each dollar of revenue at a small bakery is spent. Wages absorb the largest share at 35 percent, followed by ingredients at 28 percent. Rent takes 14 percent, while energy consumes 9 percent. Strikingly, profit amounts to just 8 percent, less than the energy bill and only slightly more than the 6 percent spent on other costs. Wages and ingredients alone swallow almost two thirds of revenue, leaving the bakery with a thin margin that a modest rise in energy prices could easily wipe out."
+  },
+  {
+    "id": "di-055",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "history",
+    "image": {
+      "kind": "process",
+      "title": "Three-field crop rotation on a medieval estate",
+      "cyclic": true,
+      "steps": [
+        {
+          "label": "Winter grain",
+          "detail": "Wheat or rye is sown in autumn"
+        },
+        {
+          "label": "Spring crop",
+          "detail": "Oats, barley or beans are sown in spring"
+        },
+        {
+          "label": "Fallow",
+          "detail": "The land rests while animals graze and manure it"
+        },
+        {
+          "label": "Ploughing",
+          "detail": "The field is ploughed ready for autumn sowing"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Each field goes through a repeating cycle of crop rotation",
+        "keywords": [
+          "rotation",
+          "cycle"
+        ]
+      },
+      "comparison": {
+        "point": "A winter grain is followed by a spring crop and then a fallow year",
+        "keywords": [
+          "winter",
+          "spring",
+          "fallow"
+        ]
+      },
+      "conclusion": {
+        "point": "Resting the land lets the soil recover its fertility",
+        "keywords": [
+          "soil",
+          "fertility"
+        ]
+      }
+    },
+    "modelAnswer": "This diagram shows the cycle of three-field crop rotation on a medieval estate. First, a field is sown with a winter grain such as wheat or rye in autumn. The next year, it grows a spring crop like oats, barley or beans. In the third year, the field lies fallow, so it rests while animals graze and manure it. Finally, the land is ploughed again ready for autumn sowing. Because the rotation repeats, two of the three fields produce food every year while the soil recovers its fertility."
+  },
+  {
+    "id": "di-056",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "education",
+    "image": {
+      "kind": "line",
+      "title": "In-person and online lecture viewing at a university, 2019–2024",
+      "xLabel": "Year",
+      "yLabel": "Share of lectures",
+      "unit": "%",
+      "categories": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "In person",
+          "values": [
+            88,
+            34,
+            61,
+            70,
+            72,
+            74
+          ]
+        },
+        {
+          "name": "Online",
+          "values": [
+            12,
+            66,
+            39,
+            30,
+            28,
+            26
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "In-person attendance plummeted in 2020 and then partly reversed",
+        "keywords": [
+          "plummeted",
+          "2020",
+          "reversed"
+        ]
+      },
+      "comparison": {
+        "point": "Online viewing remained more than double its 2019 level",
+        "keywords": [
+          "online",
+          "double"
+        ]
+      },
+      "conclusion": {
+        "point": "The disruption permanently entrenched an online minority",
+        "keywords": [
+          "permanently",
+          "online minority"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph charts the proportion of lectures that students at a mid-sized university attended in person or watched online between 2019 and 2024. In-person attendance plummeted from 88 percent to 34 percent in 2020, when online viewing correspondingly soared to 66 percent. Thereafter the pattern largely reversed, yet attendance plateaued at around 74 percent rather than regaining its earlier level, leaving online viewing at 26 percent, more than double its original 12 percent. Evidently, the upheaval of 2020 permanently entrenched a substantial online minority among lecture audiences."
+  },
+  {
+    "id": "di-057",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "society",
+    "image": {
+      "kind": "bar",
+      "title": "Average one-way commute time by mode of transport in Town North",
+      "xLabel": "Mode of transport",
+      "yLabel": "Commute time",
+      "unit": "minutes",
+      "categories": [
+        "Car",
+        "Bus",
+        "Train",
+        "Bicycle",
+        "Walking"
+      ],
+      "series": [
+        {
+          "name": "Commute time",
+          "values": [
+            34,
+            47,
+            52,
+            22,
+            18
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Train journeys are the longest",
+        "keywords": [
+          "train",
+          "longest"
+        ]
+      },
+      "comparison": {
+        "point": "Train commutes take almost three times as long as walking",
+        "keywords": [
+          "three times",
+          "walking"
+        ]
+      },
+      "conclusion": {
+        "point": "Walkers and cyclists probably live nearer to work",
+        "keywords": [
+          "live",
+          "nearer"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart shows the average one-way commute time for each mode of transport in Town North. Train passengers have the longest journeys, at 52 minutes, followed closely by bus users at 47 minutes. Car drivers spend 34 minutes, while those travelling by bicycle need 22 minutes. Walkers have the shortest commute of all, just 18 minutes, so a train journey takes almost three times as long as walking to work. This probably reflects the fact that people who walk or cycle tend to live much nearer to their workplaces."
+  },
+  {
+    "id": "di-058",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "arts",
+    "image": {
+      "kind": "line",
+      "title": "Pupils taking art, music and drama exams in Region A, 2016–2024",
+      "xLabel": "Year",
+      "yLabel": "Exam entries",
+      "unit": "pupils",
+      "categories": [
+        "2016",
+        "2018",
+        "2020",
+        "2022",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Art",
+          "values": [
+            5200,
+            5000,
+            4800,
+            4500,
+            4300
+          ]
+        },
+        {
+          "name": "Music",
+          "values": [
+            3100,
+            2800,
+            2500,
+            2200,
+            1900
+          ]
+        },
+        {
+          "name": "Drama",
+          "values": [
+            700,
+            800,
+            900,
+            1000,
+            1100
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Art stayed most popular while music declined sharply",
+        "keywords": [
+          "art",
+          "popular",
+          "music",
+          "decline"
+        ]
+      },
+      "comparison": {
+        "point": "Drama was the only subject to grow, narrowing the gap with music",
+        "keywords": [
+          "drama",
+          "grow",
+          "gap"
+        ]
+      },
+      "conclusion": {
+        "point": "Drama could overtake music if the trends continue",
+        "keywords": [
+          "overtake"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph tracks how many pupils in Region A took exams in art, music and drama between 2016 and 2024. Art remained by far the most popular subject, although entries slipped from 5,200 to 4,300. Music suffered the sharpest decline, falling steadily from 3,100 to 1,900. Drama was the only subject to grow, rising from 700 to 1,100, so the gap between music and drama shrank from 2,400 to 800. If these trends continue, drama entries could overtake music within a few years."
+  },
+  {
+    "id": "di-059",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "economics",
+    "image": {
+      "kind": "table",
+      "title": "Economic indicators for four hypothetical regions",
+      "columns": [
+        "Region",
+        "Output per head ($000)",
+        "Unemployment (%)",
+        "Average house price ($000)"
+      ],
+      "rows": [
+        [
+          "Region A",
+          48,
+          4,
+          410
+        ],
+        [
+          "Region B",
+          31,
+          9,
+          190
+        ],
+        [
+          "Region C",
+          39,
+          6,
+          280
+        ],
+        [
+          "Region D",
+          26,
+          12,
+          150
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Prosperity is uneven, with Region A highest and Region D lowest",
+        "keywords": [
+          "uneven",
+          "highest",
+          "lowest"
+        ]
+      },
+      "comparison": {
+        "point": "Region D has the highest unemployment and cheapest house prices",
+        "keywords": [
+          "Region D",
+          "unemployment",
+          "house prices"
+        ]
+      },
+      "conclusion": {
+        "point": "Wealthier regions have less affordable housing",
+        "keywords": [
+          "affordability",
+          "inversely"
+        ]
+      }
+    },
+    "modelAnswer": "This table juxtaposes three economic indicators for four hypothetical regions. Prosperity is markedly uneven: Region A combines the highest output per head, 48 thousand dollars, with the lowest unemployment, just 4 percent, whereas Region D records the weakest output, 26 thousand, and joblessness of 12 percent. House prices mirror this hierarchy, ranging from 410 thousand dollars in Region A down to 150 thousand in Region D. Evidently, wealthier regions command far costlier housing, so regional income and housing affordability appear to be inversely related."
+  },
+  {
+    "id": "di-060",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "history",
+    "image": {
+      "kind": "pie",
+      "title": "Occupations recorded in a nineteenth-century village census",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Farm labourers",
+          "value": 38
+        },
+        {
+          "label": "Craft trades",
+          "value": 17
+        },
+        {
+          "label": "Domestic service",
+          "value": 16
+        },
+        {
+          "label": "Shopkeeping",
+          "value": 12
+        },
+        {
+          "label": "Farmers",
+          "value": 9
+        },
+        {
+          "label": "Other",
+          "value": 8
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Agriculture dominated, led by farm labourers",
+        "keywords": [
+          "farm labourers",
+          "agriculture"
+        ]
+      },
+      "comparison": {
+        "point": "Craft trades and domestic service were almost equal",
+        "keywords": [
+          "craft trades",
+          "domestic service"
+        ]
+      },
+      "conclusion": {
+        "point": "Nearly half the villagers depended on the land in a rural economy",
+        "keywords": [
+          "land",
+          "rural"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart presents the occupations of working adults recorded in a nineteenth-century village census. Agriculture clearly dominated, since farm labourers made up 38 percent of the workforce and farmers a further 9 percent. Craft trades such as blacksmithing accounted for 17 percent, almost matching domestic service at 16 percent. Shopkeeping employed 12 percent, while other occupations formed the remaining 8 percent. Altogether, nearly half the villagers were farmers or farm labourers who depended on the land, reflecting a rural economy that factories had not yet transformed."
+  },
+  {
+    "id": "di-061",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "education",
+    "image": {
+      "kind": "bar",
+      "title": "Weekly taught and independent study hours by faculty at a university",
+      "xLabel": "Faculty",
+      "yLabel": "Hours per week",
+      "unit": "hours",
+      "categories": [
+        "Medicine",
+        "Engineering",
+        "Law",
+        "Arts",
+        "Business"
+      ],
+      "series": [
+        {
+          "name": "Taught",
+          "values": [
+            22,
+            18,
+            10,
+            8,
+            12
+          ]
+        },
+        {
+          "name": "Independent",
+          "values": [
+            20,
+            14,
+            24,
+            16,
+            11
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Medicine is the most demanding faculty overall",
+        "keywords": [
+          "medicine",
+          "demanding"
+        ]
+      },
+      "comparison": {
+        "point": "Law has few taught hours but the most independent study",
+        "keywords": [
+          "law",
+          "independently",
+          "taught"
+        ]
+      },
+      "conclusion": {
+        "point": "Business students have the lightest workload",
+        "keywords": [
+          "business",
+          "lightest",
+          "workload"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart compares weekly taught hours and independent study hours across five faculties at a university. Medicine is the most demanding overall, with 22 taught hours and 20 hours of private study. Law students receive only 10 hours of teaching but study independently for 24 hours, the highest single figure on the chart. Arts follows a similar pattern to law, whereas engineering relies more heavily on timetabled classes. Business students carry the lightest total workload, at 23 hours, so weekly effort varies widely between faculties."
+  },
+  {
+    "id": "di-062",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "society",
+    "image": {
+      "kind": "line",
+      "title": "Adults aged 25–34 living with their parents in two regions, 2000–2025",
+      "xLabel": "Year",
+      "yLabel": "Share of age group",
+      "unit": "%",
+      "categories": [
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "North",
+          "values": [
+            12,
+            14,
+            17,
+            21,
+            24,
+            26
+          ]
+        },
+        {
+          "name": "South",
+          "values": [
+            6,
+            7,
+            9,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The share living with parents increased in both regions",
+        "keywords": [
+          "increase",
+          "parents"
+        ]
+      },
+      "comparison": {
+        "point": "Young adults in the North were twice as likely as in the South",
+        "keywords": [
+          "North",
+          "South",
+          "twice"
+        ]
+      },
+      "conclusion": {
+        "point": "Higher housing costs may explain the difference",
+        "keywords": [
+          "housing costs"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph shows the percentage of adults aged 25 to 34 who still live with their parents in two regions between 2000 and 2025. Both regions saw a steady increase over the period. In the North, the figure more than doubled, from 12 to 26 percent, while in the South it rose from 6 to 13 percent. Consequently, young adults in the North remained twice as likely to live with their parents throughout. This persistent difference may reflect higher housing costs in the North."
+  },
+  {
+    "id": "di-063",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "arts",
+    "image": {
+      "kind": "pie",
+      "title": "Sources of funding for a small theatre company",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Ticket sales",
+          "value": 46
+        },
+        {
+          "label": "Public grants",
+          "value": 22
+        },
+        {
+          "label": "Donations",
+          "value": 14
+        },
+        {
+          "label": "Sponsorship",
+          "value": 10
+        },
+        {
+          "label": "Workshops",
+          "value": 8
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Ticket sales are the main source of funding",
+        "keywords": [
+          "ticket sales",
+          "main source"
+        ]
+      },
+      "comparison": {
+        "point": "Ticket sales bring in more than double the public grants",
+        "keywords": [
+          "double",
+          "grants"
+        ]
+      },
+      "conclusion": {
+        "point": "The company still relies heavily on outside support",
+        "keywords": [
+          "outside support",
+          "relies"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart shows where a small theatre company's funding comes from. Ticket sales are the main source, providing 46 percent, which is more than double the 22 percent received in public grants. Private donations contribute 14 percent and business sponsorship 10 percent, while educational workshops bring in the remaining 8 percent. Together, grants, donations and sponsorship supply 46 percent, exactly as much as ticket sales, so the company relies on outside support for nearly half its income."
+  },
+  {
+    "id": "di-064",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "economics",
+    "image": {
+      "kind": "process",
+      "title": "The four phases of the business cycle",
+      "cyclic": true,
+      "steps": [
+        {
+          "label": "Expansion",
+          "detail": "Output, jobs and spending rise"
+        },
+        {
+          "label": "Peak",
+          "detail": "Growth tops out and prices climb"
+        },
+        {
+          "label": "Contraction",
+          "detail": "Demand weakens and firms cut jobs"
+        },
+        {
+          "label": "Trough",
+          "detail": "Activity bottoms out before recovery"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The business cycle moves through four repeating phases",
+        "keywords": [
+          "business cycle",
+          "repeating"
+        ]
+      },
+      "comparison": {
+        "point": "Expansion and contraction move the economy in opposite directions",
+        "keywords": [
+          "expansion",
+          "contraction"
+        ]
+      },
+      "conclusion": {
+        "point": "Growth and decline alternate continuously",
+        "keywords": [
+          "alternate",
+          "growth",
+          "decline"
+        ]
+      }
+    },
+    "modelAnswer": "This diagram illustrates the business cycle, which moves through four repeating phases. During expansion, output, jobs and spending all rise. The economy then reaches a peak, where growth tops out and prices tend to climb. This is followed by contraction, as demand weakens and firms cut jobs. Eventually activity bottoms out at the trough, from which recovery begins and a fresh expansion starts. In essence, phases of growth and decline alternate continuously, so the economy never follows a straight upward path."
+  },
+  {
+    "id": "di-065",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "history",
+    "image": {
+      "kind": "map",
+      "title": "Layout of a walled medieval town",
+      "regions": [
+        {
+          "label": "Castle",
+          "x": 5,
+          "y": 5,
+          "width": 30,
+          "height": 30
+        },
+        {
+          "label": "Cathedral",
+          "x": 40,
+          "y": 5,
+          "width": 25,
+          "height": 25
+        },
+        {
+          "label": "Market square",
+          "x": 40,
+          "y": 35,
+          "width": 25,
+          "height": 20
+        },
+        {
+          "label": "Craft quarter",
+          "x": 70,
+          "y": 5,
+          "width": 25,
+          "height": 50
+        },
+        {
+          "label": "Houses",
+          "x": 5,
+          "y": 40,
+          "width": 30,
+          "height": 55
+        },
+        {
+          "label": "River quay",
+          "x": 40,
+          "y": 60,
+          "width": 55,
+          "height": 15
+        },
+        {
+          "label": "Town gate",
+          "x": 55,
+          "y": 82,
+          "width": 20,
+          "height": 13
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The castle dominates the north-west corner",
+        "keywords": [
+          "castle",
+          "dominates",
+          "north-west"
+        ]
+      },
+      "comparison": {
+        "point": "The market square lies at the centre with the craft quarter to its east",
+        "keywords": [
+          "market square",
+          "craft quarter",
+          "east"
+        ]
+      },
+      "conclusion": {
+        "point": "Authority sits in the north while trade occupies the centre",
+        "keywords": [
+          "authority",
+          "trade",
+          "centre"
+        ]
+      }
+    },
+    "modelAnswer": "This plan depicts the layout of a walled medieval town. The castle dominates the north-west corner, with the cathedral beside it, so secular and religious power were concentrated along the northern edge. Directly south of the cathedral lies the market square, flanked to the east by the craft quarter. Houses fill the entire western strip below the castle, while the river quay runs across the south-east, just above the town gate. Ultimately, the castle and cathedral embody authority in the north, while the market square anchors trade at the centre."
+  },
+  {
+    "id": "di-066",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "education",
+    "image": {
+      "kind": "table",
+      "title": "Results of a reading programme at four primary schools",
+      "columns": [
+        "School",
+        "Pupils taking part",
+        "Reading age gain (months)",
+        "Pupils reaching target (%)"
+      ],
+      "rows": [
+        [
+          "School A",
+          60,
+          14,
+          82
+        ],
+        [
+          "School B",
+          45,
+          9,
+          64
+        ],
+        [
+          "School C",
+          72,
+          11,
+          71
+        ],
+        [
+          "School D",
+          38,
+          16,
+          89
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "School D achieved the best results",
+        "keywords": [
+          "School D",
+          "best",
+          "target"
+        ]
+      },
+      "comparison": {
+        "point": "School B recorded the weakest results",
+        "keywords": [
+          "School B",
+          "weakest"
+        ]
+      },
+      "conclusion": {
+        "point": "School size alone does not explain the outcomes",
+        "keywords": [
+          "size",
+          "explain"
+        ]
+      }
+    },
+    "modelAnswer": "This table summarises the results of a reading programme at four primary schools. School D achieved the best outcomes, with pupils gaining 16 months in reading age and 89 percent reaching their target, despite having the smallest group of 38 pupils. School B, in contrast, recorded the weakest results, a gain of only 9 months and 64 percent at target, even though it was the second smallest. Schools A and C fell in between. Since the two smallest schools diverged so sharply, size alone cannot explain how well the programme worked."
+  },
+  {
+    "id": "di-067",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "society",
+    "image": {
+      "kind": "line",
+      "title": "How residents of Town North mainly get local news, 2000–2024",
+      "xLabel": "Year",
+      "yLabel": "Share of residents",
+      "unit": "%",
+      "categories": [
+        "2000",
+        "2006",
+        "2012",
+        "2018",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Printed newspaper",
+          "values": [
+            62,
+            50,
+            36,
+            22,
+            12
+          ]
+        },
+        {
+          "name": "Online",
+          "values": [
+            8,
+            22,
+            48,
+            66,
+            79
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Printed newspapers underwent a steep decline",
+        "keywords": [
+          "newspapers",
+          "decline"
+        ]
+      },
+      "comparison": {
+        "point": "Online sources grew almost tenfold and overtook print",
+        "keywords": [
+          "online",
+          "tenfold",
+          "intersected"
+        ]
+      },
+      "conclusion": {
+        "point": "Print has become a niche medium for loyal readers",
+        "keywords": [
+          "niche",
+          "loyal readers"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph traces the main source of local news for residents of Town North between 2000 and 2024. Printed newspapers underwent a relentless decline, their share collapsing from 62 percent to a mere 12 percent. Online sources followed the opposite trajectory, expanding almost tenfold from 8 percent to 79 percent. The two lines intersected around 2010, after which online news became dominant. This reversal suggests that the printed local newspaper has been reduced to a niche medium, sustained largely by a shrinking core of loyal readers."
+  },
+  {
+    "id": "di-068",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "arts",
+    "image": {
+      "kind": "table",
+      "title": "Visitors, prices and exhibitions at four local galleries",
+      "columns": [
+        "Gallery",
+        "Visitors per week",
+        "Entry price ($)",
+        "Exhibitions per year"
+      ],
+      "rows": [
+        [
+          "Gallery A",
+          2400,
+          0,
+          6
+        ],
+        [
+          "Gallery B",
+          900,
+          12,
+          4
+        ],
+        [
+          "Gallery C",
+          1500,
+          5,
+          8
+        ],
+        [
+          "Gallery D",
+          600,
+          15,
+          3
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Gallery A is the busiest and is free",
+        "keywords": [
+          "busiest",
+          "free"
+        ]
+      },
+      "comparison": {
+        "point": "Gallery D charges the highest price and has the fewest visitors",
+        "keywords": [
+          "highest price",
+          "fewest"
+        ]
+      },
+      "conclusion": {
+        "point": "Cheaper galleries attract more visitors",
+        "keywords": [
+          "cheaper",
+          "price"
+        ]
+      }
+    },
+    "modelAnswer": "This table compares four local galleries by weekly visitors, entry price and number of exhibitions each year. Gallery A is the busiest, with 2,400 visitors a week, and it is also free to enter. Gallery D, on the other hand, charges the highest price at 15 dollars and has the fewest visitors, only 600. Gallery C, which costs 5 dollars, holds the most exhibitions, 8 a year. In general, the cheaper a gallery is, the more visitors it attracts, so a high entry price seems to keep people away."
+  },
+  {
+    "id": "di-069",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "economics",
+    "image": {
+      "kind": "bar",
+      "title": "Share of household spending on essentials, by income group",
+      "xLabel": "Income group",
+      "yLabel": "Share of spending",
+      "unit": "%",
+      "categories": [
+        "Bottom fifth",
+        "Second fifth",
+        "Middle fifth",
+        "Fourth fifth",
+        "Top fifth"
+      ],
+      "series": [
+        {
+          "name": "Housing",
+          "values": [
+            38,
+            33,
+            29,
+            26,
+            22
+          ]
+        },
+        {
+          "name": "Food and energy",
+          "values": [
+            30,
+            24,
+            20,
+            17,
+            12
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The share spent on essentials diminishes as income rises",
+        "keywords": [
+          "diminish",
+          "income"
+        ]
+      },
+      "comparison": {
+        "point": "The bottom fifth spends twice the share of the top fifth",
+        "keywords": [
+          "bottom fifth",
+          "top fifth",
+          "twice"
+        ]
+      },
+      "conclusion": {
+        "point": "The poorest households are most exposed to rising living costs",
+        "keywords": [
+          "poorest",
+          "exposed"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart depicts the proportion of household spending devoted to housing and to food and energy across five income groups. Both shares diminish consistently as income rises. The bottom fifth allocates 38 percent of its budget to housing and 30 percent to food and energy, a combined 68 percent, whereas the top fifth spends merely 22 and 12 percent respectively. Housing, food and energy therefore consume twice the share of spending for the poorest households, leaving them disproportionately exposed to any rise in living costs."
+  },
+  {
+    "id": "di-070",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "history",
+    "image": {
+      "kind": "line",
+      "title": "Daily wages of skilled and unskilled workers in a port town, 1820–1900",
+      "xLabel": "Year",
+      "yLabel": "Average daily wage",
+      "unit": "pence",
+      "categories": [
+        "1820",
+        "1840",
+        "1860",
+        "1880",
+        "1900"
+      ],
+      "series": [
+        {
+          "name": "Skilled",
+          "values": [
+            36,
+            40,
+            46,
+            54,
+            62
+          ]
+        },
+        {
+          "name": "Unskilled",
+          "values": [
+            18,
+            20,
+            22,
+            25,
+            28
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Skilled wages climbed steadily",
+        "keywords": [
+          "skilled",
+          "climbed"
+        ]
+      },
+      "comparison": {
+        "point": "The gap between skilled and unskilled pay widened",
+        "keywords": [
+          "unskilled",
+          "gap",
+          "widened"
+        ]
+      },
+      "conclusion": {
+        "point": "Industrial growth rewarded expertise more than manual labour",
+        "keywords": [
+          "expertise",
+          "labour"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph plots the average daily wage of skilled and unskilled workers in a port town from 1820 to 1900, measured in pence. Both skilled and unskilled workers enjoyed sustained wage gains, yet the benefits were distributed unevenly. Skilled earnings climbed from 36 to 62 pence, an increase of roughly 72 percent, whereas unskilled pay rose more modestly from 18 to 28 pence. As a result, the absolute gap between skilled and unskilled wages widened from 18 to 34 pence, implying that the port's expansion rewarded expertise far more generously than manual labour."
+  },
+  {
+    "id": "di-071",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "education",
+    "image": {
+      "kind": "pie",
+      "title": "Main reasons adults gave for joining evening classes at a college",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Personal interest",
+          "value": 30
+        },
+        {
+          "label": "Career change",
+          "value": 27
+        },
+        {
+          "label": "Promotion",
+          "value": 21
+        },
+        {
+          "label": "Meeting people",
+          "value": 12
+        },
+        {
+          "label": "Employer required",
+          "value": 10
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Personal interest is the most common single reason",
+        "keywords": [
+          "personal interest",
+          "common"
+        ]
+      },
+      "comparison": {
+        "point": "Work-related reasons together account for 58 percent",
+        "keywords": [
+          "career",
+          "58 percent"
+        ]
+      },
+      "conclusion": {
+        "point": "Most adults return to study for work rather than curiosity",
+        "keywords": [
+          "work",
+          "curiosity"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart shows the main reasons adults gave for joining evening classes at a college. Personal interest was the single most common motive, cited by 30 percent of learners. Work-related reasons nevertheless dominated overall: 27 percent hoped to change career, 21 percent sought promotion and 10 percent attended because their employer required it, a combined 58 percent. Only 12 percent enrolled mainly to meet people. So although curiosity is the top individual reason, most of these adult learners return to the classroom for the sake of their work."
+  },
+  {
+    "id": "di-072",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "society",
+    "image": {
+      "kind": "process",
+      "title": "A neighbourhood planning consultation cycle",
+      "cyclic": true,
+      "steps": [
+        {
+          "label": "Survey",
+          "detail": "Residents give their views on local priorities"
+        },
+        {
+          "label": "Draft plan",
+          "detail": "Officers turn feedback into proposals"
+        },
+        {
+          "label": "Public meeting",
+          "detail": "Residents debate the draft"
+        },
+        {
+          "label": "Revision",
+          "detail": "The plan is amended"
+        },
+        {
+          "label": "Implementation",
+          "detail": "Agreed projects are funded and built"
+        },
+        {
+          "label": "Review",
+          "detail": "Results are checked a year later"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Planning follows a six-stage cycle",
+        "keywords": [
+          "cycle",
+          "six stages"
+        ]
+      },
+      "comparison": {
+        "point": "The draft is debated at a public meeting and then revised",
+        "keywords": [
+          "public meeting",
+          "revision"
+        ]
+      },
+      "conclusion": {
+        "point": "Residents get repeated chances to shape their area",
+        "keywords": [
+          "residents",
+          "repeated"
+        ]
+      }
+    },
+    "modelAnswer": "This flow chart presents a neighbourhood planning cycle made up of six stages. It begins with a survey that collects residents' views on local priorities. Officers then turn this feedback into a draft plan, which is debated at a public meeting and amended during revision. Next, in implementation, the agreed projects are funded and built. Finally, a review checks the results a year later, and its findings feed into the next survey. Because the consultation loops back, residents get repeated opportunities to shape their neighbourhood rather than a single say."
+  },
+  {
+    "id": "di-073",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "arts",
+    "image": {
+      "kind": "map",
+      "title": "Floor plan of a contemporary art gallery",
+      "regions": [
+        {
+          "label": "Sculpture hall",
+          "x": 5,
+          "y": 5,
+          "width": 45,
+          "height": 45
+        },
+        {
+          "label": "Painting room",
+          "x": 55,
+          "y": 5,
+          "width": 40,
+          "height": 30
+        },
+        {
+          "label": "Video room",
+          "x": 55,
+          "y": 40,
+          "width": 40,
+          "height": 20
+        },
+        {
+          "label": "Gift shop",
+          "x": 5,
+          "y": 55,
+          "width": 25,
+          "height": 18
+        },
+        {
+          "label": "Cafe",
+          "x": 5,
+          "y": 77,
+          "width": 25,
+          "height": 18
+        },
+        {
+          "label": "Entrance",
+          "x": 35,
+          "y": 80,
+          "width": 25,
+          "height": 15
+        },
+        {
+          "label": "Print studio",
+          "x": 65,
+          "y": 65,
+          "width": 30,
+          "height": 30
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The sculpture hall is the largest space",
+        "keywords": [
+          "sculpture hall",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "The painting room sits above the video room on the east side",
+        "keywords": [
+          "painting room",
+          "video room"
+        ]
+      },
+      "conclusion": {
+        "point": "The shop and cafe cluster near the entrance",
+        "keywords": [
+          "shop",
+          "cafe",
+          "entrance"
+        ]
+      }
+    },
+    "modelAnswer": "This floor plan shows the layout of a contemporary art gallery. The sculpture hall is by far the largest space, filling the north-west quarter. To its east is the painting room, with the video room directly beneath it. The gift shop and the cafe are stacked in the south-west corner, beside the entrance on the southern wall, while the print studio occupies the south-east. Overall, the shop and cafe cluster near the entrance, leaving the main exhibition rooms in the quieter northern half of the gallery."
+  },
+  {
+    "id": "di-074",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "economics",
+    "image": {
+      "kind": "line",
+      "title": "Monthly sales of umbrellas and sunglasses at a seaside shop",
+      "xLabel": "Month",
+      "yLabel": "Items sold",
+      "unit": "items",
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "series": [
+        {
+          "name": "Umbrellas",
+          "values": [
+            420,
+            380,
+            300,
+            210,
+            120,
+            80
+          ]
+        },
+        {
+          "name": "Sunglasses",
+          "values": [
+            60,
+            90,
+            180,
+            330,
+            450,
+            520
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Umbrella sales fell while sunglasses sales kept rising",
+        "keywords": [
+          "umbrella",
+          "fell",
+          "sunglasses",
+          "rising"
+        ]
+      },
+      "comparison": {
+        "point": "The two lines crossed between March and April",
+        "keywords": [
+          "crossed",
+          "April"
+        ]
+      },
+      "conclusion": {
+        "point": "Demand depends on the season and the weather",
+        "keywords": [
+          "season",
+          "weather"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph shows monthly sales of umbrellas and sunglasses at a seaside shop from January to June. Umbrella sales fell steadily, from 420 in January to just 80 in June. Sunglasses moved in the opposite direction, rising from 60 to 520. The two lines crossed between March and April, when sunglasses became the better seller. By June, the shop sold more than six times as many sunglasses as umbrellas. Clearly, demand for umbrellas and sunglasses depends on the season and the weather."
+  },
+  {
+    "id": "di-075",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "history",
+    "image": {
+      "kind": "table",
+      "title": "Growth of a hypothetical railway network, 1840–1900",
+      "columns": [
+        "Year",
+        "Track length (km)",
+        "Stations",
+        "Passenger journeys (millions)"
+      ],
+      "rows": [
+        [
+          "1840",
+          120,
+          9,
+          0.4
+        ],
+        [
+          "1860",
+          940,
+          58,
+          6
+        ],
+        [
+          "1880",
+          2300,
+          141,
+          21
+        ],
+        [
+          "1900",
+          3100,
+          196,
+          38
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Track expansion was explosive at first, nearly eightfold by 1860",
+        "keywords": [
+          "track",
+          "expansion",
+          "eightfold"
+        ]
+      },
+      "comparison": {
+        "point": "Passenger journeys accelerated even as track growth slowed",
+        "keywords": [
+          "passenger",
+          "accelerated"
+        ]
+      },
+      "conclusion": {
+        "point": "The network was used more intensively once main routes were built",
+        "keywords": [
+          "intensively",
+          "routes"
+        ]
+      }
+    },
+    "modelAnswer": "This table documents the growth of a hypothetical railway network between 1840 and 1900. Expansion was explosive at first: track length multiplied almost eightfold between 1840 and 1860, from 120 to 940 kilometres, before growth moderated to reach 3,100 kilometres by 1900. Passenger traffic, however, accelerated rather than slowed, soaring from 0.4 million to 38 million journeys. Consequently, each kilometre of line carried far more travellers by 1900, indicating that the railway was used ever more intensively once its main routes were complete."
+  },
+  {
+    "id": "di-076",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "education",
+    "image": {
+      "kind": "bar",
+      "title": "Graduate destinations six months after finishing, by degree subject",
+      "xLabel": "Degree subject",
+      "yLabel": "Share of graduates",
+      "unit": "%",
+      "categories": [
+        "Nursing",
+        "Computing",
+        "Economics",
+        "History",
+        "Fine art"
+      ],
+      "series": [
+        {
+          "name": "Full-time job",
+          "values": [
+            91,
+            74,
+            68,
+            49,
+            41
+          ]
+        },
+        {
+          "name": "Further study",
+          "values": [
+            4,
+            9,
+            15,
+            28,
+            18
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Vocational subjects lead to the most employment",
+        "keywords": [
+          "nursing",
+          "employment",
+          "vocational"
+        ]
+      },
+      "comparison": {
+        "point": "History graduates are the most likely to go on to further study",
+        "keywords": [
+          "history",
+          "further study"
+        ]
+      },
+      "conclusion": {
+        "point": "Humanities graduates often defer entering the labour market",
+        "keywords": [
+          "humanities",
+          "defer"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart contrasts the destinations of graduates in five degree subjects six months after finishing their studies. Vocational courses clearly secure the most immediate employment: 91 percent of nursing graduates hold full-time jobs, compared with only 41 percent in fine art. History graduates, by contrast, are the most inclined to pursue further study, at 28 percent, seven times the nursing figure of 4 percent. This suggests that humanities graduates frequently defer entry into the labour market, so early job figures may understate their eventual prospects."
+  },
+  {
+    "id": "di-077",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "society",
+    "image": {
+      "kind": "pie",
+      "title": "How community grants in Town South were allocated",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Elderly care",
+          "value": 31
+        },
+        {
+          "label": "Youth clubs",
+          "value": 26
+        },
+        {
+          "label": "Sports groups",
+          "value": 18
+        },
+        {
+          "label": "Arts projects",
+          "value": 15
+        },
+        {
+          "label": "Environment",
+          "value": 10
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Elderly care received the largest share",
+        "keywords": [
+          "elderly care",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "Elderly care and youth clubs together took over half",
+        "keywords": [
+          "youth clubs",
+          "over half"
+        ]
+      },
+      "conclusion": {
+        "point": "The youngest and oldest residents were prioritised",
+        "keywords": [
+          "youngest",
+          "oldest"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart shows how community grants in Town South were divided among five causes. Elderly care received the largest portion, at 31 percent, ahead of youth clubs with 26 percent, so these two causes together took well over half of the funding. Sports groups were given 18 percent and arts projects 15 percent, while environmental schemes received the smallest share, only 10 percent. These allocations indicate that the town prioritised its youngest and oldest residents over sport, culture and green initiatives."
+  },
+  {
+    "id": "di-078",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "arts",
+    "image": {
+      "kind": "bar",
+      "title": "Share of audiences aged under 35 and over 55, by type of performance",
+      "xLabel": "Performance",
+      "yLabel": "Share of audience",
+      "unit": "%",
+      "categories": [
+        "Opera",
+        "Classical",
+        "Ballet",
+        "Jazz",
+        "Comedy"
+      ],
+      "series": [
+        {
+          "name": "Under 35",
+          "values": [
+            9,
+            12,
+            21,
+            27,
+            46
+          ]
+        },
+        {
+          "name": "Over 55",
+          "values": [
+            58,
+            52,
+            38,
+            31,
+            14
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Opera audiences are overwhelmingly older",
+        "keywords": [
+          "opera",
+          "older"
+        ]
+      },
+      "comparison": {
+        "point": "Comedy is the mirror image, with mostly younger audiences",
+        "keywords": [
+          "comedy",
+          "mirror image"
+        ]
+      },
+      "conclusion": {
+        "point": "Opera and classical music need younger listeners or audiences will dwindle",
+        "keywords": [
+          "younger",
+          "dwindle"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart examines the age profile of audiences at five kinds of live performance, contrasting the shares aged under 35 and over 55. Opera audiences are overwhelmingly older, with 58 percent over 55 and a mere 9 percent under 35. Comedy presents the mirror image, drawing 46 percent of its audience from the under-35s. Jazz is the most evenly balanced, at 27 and 31 percent. Unless opera and classical concerts cultivate younger listeners, their audiences may dwindle considerably over the coming decades."
+  },
+  {
+    "id": "di-079",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "society",
+    "image": {
+      "kind": "bar",
+      "title": "Weekly hours of unpaid housework by age group and gender",
+      "xLabel": "Age group",
+      "yLabel": "Hours per week",
+      "unit": "hours",
+      "categories": [
+        "18–29",
+        "30–44",
+        "45–64",
+        "65+"
+      ],
+      "series": [
+        {
+          "name": "Women",
+          "values": [
+            14,
+            24,
+            21,
+            18
+          ]
+        },
+        {
+          "name": "Men",
+          "values": [
+            9,
+            13,
+            12,
+            14
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Women do more housework than men in every age group",
+        "keywords": [
+          "women",
+          "men",
+          "every"
+        ]
+      },
+      "comparison": {
+        "point": "The gap is largest at 30 to 44, with 24 hours against 13",
+        "keywords": [
+          "largest",
+          "24 hours",
+          "13 hours"
+        ]
+      },
+      "conclusion": {
+        "point": "Raising a family puts the greatest extra burden on women",
+        "keywords": [
+          "family",
+          "burden"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart compares the weekly hours that women and men spend on unpaid housework in four age groups. In every age group, women do more housework than men. The difference is largest among people aged 30 to 44, where women spend 24 hours a week compared with 13 hours for men. The gap is smallest after 65, at 18 and 14 hours. Both women and men do the least housework when they are young. This suggests that the busy years of raising a family put the greatest extra burden on women."
+  },
+  {
+    "id": "di-080",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "arts",
+    "image": {
+      "kind": "line",
+      "title": "Weekly visitors to two art exhibitions over a six-week run",
+      "xLabel": "Week",
+      "yLabel": "Visitors",
+      "unit": "visitors",
+      "categories": [
+        "Week 1",
+        "Week 2",
+        "Week 3",
+        "Week 4",
+        "Week 5",
+        "Week 6"
+      ],
+      "series": [
+        {
+          "name": "Exhibition A",
+          "values": [
+            8200,
+            6900,
+            5400,
+            4300,
+            3500,
+            3100
+          ]
+        },
+        {
+          "name": "Exhibition B",
+          "values": [
+            1200,
+            1800,
+            2700,
+            3200,
+            4600,
+            5800
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Exhibition A started strongly but dwindled steadily",
+        "keywords": [
+          "Exhibition A",
+          "dwindled"
+        ]
+      },
+      "comparison": {
+        "point": "Exhibition B followed the inverse path and the lines crossed",
+        "keywords": [
+          "Exhibition B",
+          "inverse",
+          "crossed"
+        ]
+      },
+      "conclusion": {
+        "point": "Word-of-mouth sustained B better than launch publicity sustained A",
+        "keywords": [
+          "word-of-mouth",
+          "publicity"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph compares weekly attendance at two art exhibitions over a six-week run. Exhibition A opened strongly with 8,200 visitors but then dwindled steadily to 3,100, suggesting that interest was concentrated in its opening weeks. Exhibition B followed the inverse trajectory, starting modestly at 1,200 and gathering momentum to reach 5,800 by the final week. The lines crossed between weeks 4 and 5, after which B consistently outperformed A. Evidently, word-of-mouth recommendation kept Exhibition B growing far more effectively than launch publicity sustained Exhibition A."
+  }
+]

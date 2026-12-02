@@ -1,0 +1,2511 @@
+[
+  {
+    "id": "di-007",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "science",
+    "image": {
+      "kind": "bar",
+      "title": "Seeds germinating within ten days at five soil temperatures",
+      "xLabel": "Soil temperature",
+      "yLabel": "Seeds germinated",
+      "unit": "%",
+      "categories": [
+        "5 degrees",
+        "10 degrees",
+        "15 degrees",
+        "20 degrees",
+        "25 degrees"
+      ],
+      "series": [
+        {
+          "name": "Germinated",
+          "values": [
+            12,
+            38,
+            71,
+            88,
+            64
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Germination rises with warmth to a peak at 20 degrees",
+        "keywords": [
+          "rises",
+          "peak",
+          "20 degrees"
+        ]
+      },
+      "comparison": {
+        "point": "At 20 degrees about seven times as many seeds germinate as at 5 degrees",
+        "keywords": [
+          "seven times",
+          "5 degrees"
+        ]
+      },
+      "conclusion": {
+        "point": "Moderate warmth is the optimum; excess heat lowers germination",
+        "keywords": [
+          "optimum",
+          "heat"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart shows the percentage of seeds germinating within ten days at five soil temperatures. Germination rises sharply with warmth, from just 12 percent at 5 degrees to a peak of 88 percent at 20 degrees. At that optimum, roughly seven times as many seeds sprout as in the coldest soil. Beyond this point, however, the rate slips back to 64 percent at 25 degrees. This suggests that excessive heat in the soil begins to hold back germinating seeds rather than speed them up."
+  },
+  {
+    "id": "di-008",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "health",
+    "image": {
+      "kind": "line",
+      "title": "Monthly clinic visits for chest infections in a mid-sized town",
+      "xLabel": "Month",
+      "yLabel": "Visits",
+      "unit": "",
+      "categories": [
+        "January",
+        "March",
+        "May",
+        "July",
+        "September",
+        "November"
+      ],
+      "series": [
+        {
+          "name": "Children",
+          "values": [
+            420,
+            310,
+            150,
+            110,
+            260,
+            450
+          ]
+        },
+        {
+          "name": "Adults",
+          "values": [
+            210,
+            170,
+            80,
+            40,
+            120,
+            230
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Visits peak in winter and fall to a summer low",
+        "keywords": [
+          "winter",
+          "summer",
+          "low"
+        ]
+      },
+      "comparison": {
+        "point": "Children's visits are roughly double adults' throughout",
+        "keywords": [
+          "children",
+          "double",
+          "adults"
+        ]
+      },
+      "conclusion": {
+        "point": "The pattern is seasonal, with demand returning by November",
+        "keywords": [
+          "seasonal",
+          "November"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph tracks monthly clinic visits for chest infections among children and adults in a mid-sized town. Visits in both groups follow a clear seasonal curve, peaking in winter and sinking to a summer low. Children's visits drop from 420 in January to only 110 in July, then climb to 450 by November. Adult visits move in parallel but stay at roughly half that level, ending at 230. Clinics should therefore expect children to need about double the appointments that adults do once winter returns."
+  },
+  {
+    "id": "di-009",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "environment",
+    "image": {
+      "kind": "pie",
+      "title": "Household waste collected in a small town, by material",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Food waste",
+          "value": 34
+        },
+        {
+          "label": "Paper and card",
+          "value": 22
+        },
+        {
+          "label": "Plastics",
+          "value": 18
+        },
+        {
+          "label": "Glass",
+          "value": 11
+        },
+        {
+          "label": "Garden waste",
+          "value": 9
+        },
+        {
+          "label": "Metals",
+          "value": 6
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Food waste is the largest share",
+        "keywords": [
+          "food waste",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "Food waste is nearly double plastics",
+        "keywords": [
+          "plastics",
+          "double"
+        ]
+      },
+      "conclusion": {
+        "point": "Much of the waste is organic and could be composted",
+        "keywords": [
+          "organic",
+          "composted"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart breaks down the household waste collected in a small town by material. Food waste forms the largest share at 34 percent, followed by paper and card at 22 percent. Plastics make up 18 percent, so food waste is nearly double the plastics figure. Glass, garden waste and metals are smaller, at 11, 9 and 6 percent respectively. Together, food and garden waste reach 43 percent, so a large part of the town's waste is organic material that could be composted instead of buried."
+  },
+  {
+    "id": "di-010",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "technology",
+    "image": {
+      "kind": "table",
+      "title": "Battery performance of four hypothetical laptop models",
+      "columns": [
+        "Model",
+        "Battery life (hours)",
+        "Charge time (minutes)",
+        "Weight (kg)"
+      ],
+      "rows": [
+        [
+          "Model A",
+          14,
+          150,
+          1.6
+        ],
+        [
+          "Model B",
+          9,
+          70,
+          1.2
+        ],
+        [
+          "Model C",
+          11,
+          95,
+          1.4
+        ],
+        [
+          "Model D",
+          18,
+          210,
+          2.1
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Longer battery life comes with longer charging and more weight",
+        "keywords": [
+          "battery life",
+          "charge",
+          "weight"
+        ]
+      },
+      "comparison": {
+        "point": "Model D lasts twice as long as Model B but takes three times as long to charge",
+        "keywords": [
+          "Model D",
+          "Model B",
+          "three times"
+        ]
+      },
+      "conclusion": {
+        "point": "There is a trade-off between endurance and portability",
+        "keywords": [
+          "trade-off",
+          "portability"
+        ]
+      }
+    },
+    "modelAnswer": "This table compares the battery life, charge time and weight of four laptop models. Longer battery life generally comes at a cost: Model D runs for 18 hours but needs 210 minutes to charge and weighs 2.1 kilograms. Model B, by contrast, lasts only 9 hours yet recharges in 70 minutes and weighs just 1.2 kilograms. In other words, Model D offers twice the battery life of Model B but takes three times as long to charge. These four models reveal a clear trade-off between endurance and portability."
+  },
+  {
+    "id": "di-011",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "arts",
+    "image": {
+      "kind": "process",
+      "title": "How a bronze sculpture is cast by the lost-wax method",
+      "cyclic": false,
+      "steps": [
+        {
+          "label": "Clay model",
+          "detail": "The artist sculpts the original form"
+        },
+        {
+          "label": "Mould",
+          "detail": "A rubber and plaster mould is taken"
+        },
+        {
+          "label": "Wax copy",
+          "detail": "A hollow wax version is made from the mould"
+        },
+        {
+          "label": "Ceramic shell",
+          "detail": "The wax is coated in heat-resistant material"
+        },
+        {
+          "label": "Burnout",
+          "detail": "A kiln melts the wax away"
+        },
+        {
+          "label": "Pouring",
+          "detail": "Molten bronze fills the empty cavity"
+        },
+        {
+          "label": "Finishing",
+          "detail": "The shell is broken off and the metal polished"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Casting moves through seven stages from model to finished bronze",
+        "keywords": [
+          "seven stages",
+          "wax"
+        ]
+      },
+      "comparison": {
+        "point": "The wax is melted out and replaced by bronze",
+        "keywords": [
+          "melts",
+          "bronze"
+        ]
+      },
+      "conclusion": {
+        "point": "The method reproduces every detail of the original",
+        "keywords": [
+          "detail",
+          "original"
+        ]
+      }
+    },
+    "modelAnswer": "This diagram outlines the seven stages of casting a bronze sculpture by the lost-wax method. The artist first sculpts an original clay model, from which a rubber and plaster mould is taken. A hollow wax copy is then produced and coated in a heat-resistant ceramic shell. During burnout, a kiln melts the wax away, leaving a cavity that molten bronze fills. Finally, the shell is broken off and the metal polished, so every fine detail of the original clay survives in bronze."
+  },
+  {
+    "id": "di-012",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "science",
+    "image": {
+      "kind": "map",
+      "title": "Floor plan of a proposed university research laboratory",
+      "regions": [
+        {
+          "label": "Clean room",
+          "x": 5,
+          "y": 5,
+          "width": 30,
+          "height": 35
+        },
+        {
+          "label": "Wet lab",
+          "x": 40,
+          "y": 5,
+          "width": 55,
+          "height": 35
+        },
+        {
+          "label": "Cold storage",
+          "x": 5,
+          "y": 45,
+          "width": 25,
+          "height": 20
+        },
+        {
+          "label": "Microscopy",
+          "x": 5,
+          "y": 70,
+          "width": 25,
+          "height": 25
+        },
+        {
+          "label": "Offices",
+          "x": 35,
+          "y": 45,
+          "width": 35,
+          "height": 50
+        },
+        {
+          "label": "Fume hoods",
+          "x": 75,
+          "y": 45,
+          "width": 20,
+          "height": 25
+        },
+        {
+          "label": "Entrance",
+          "x": 75,
+          "y": 75,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The wet lab is the largest area, in the north-east",
+        "keywords": [
+          "wet lab",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "The clean room is in the north-west, far from the fume hoods on the east side",
+        "keywords": [
+          "clean room",
+          "fume hoods",
+          "east"
+        ]
+      },
+      "conclusion": {
+        "point": "The entrance beside the offices lets visitors avoid the laboratory areas",
+        "keywords": [
+          "entrance",
+          "offices"
+        ]
+      }
+    },
+    "modelAnswer": "This plan sets out the layout of a proposed university research laboratory. The wet lab is the largest area, stretching across the north-east of the building, while the clean room occupies the north-west corner. Along the west side, cold storage and microscopy are stacked one above the other. The fume hoods, by contrast, sit against the east wall, as far as possible from the clean room. With the entrance in the south-east beside the offices, visitors can arrive without crossing any sensitive laboratory space."
+  },
+  {
+    "id": "di-013",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "health",
+    "image": {
+      "kind": "bar",
+      "title": "Patients taking medication as prescribed, by dosing frequency",
+      "xLabel": "Doses per day",
+      "yLabel": "Patients adhering",
+      "unit": "%",
+      "categories": [
+        "Once daily",
+        "Twice daily",
+        "Three times",
+        "Four times"
+      ],
+      "series": [
+        {
+          "name": "Under 60",
+          "values": [
+            84,
+            71,
+            58,
+            43
+          ]
+        },
+        {
+          "name": "60 and over",
+          "values": [
+            91,
+            80,
+            62,
+            50
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Adherence falls as doses become more frequent",
+        "keywords": [
+          "adherence",
+          "falls",
+          "frequent"
+        ]
+      },
+      "comparison": {
+        "point": "Patients aged 60 and over show higher adherence on every schedule",
+        "keywords": [
+          "60 and over",
+          "higher"
+        ]
+      },
+      "conclusion": {
+        "point": "Simplifying regimens to once daily dosing would help",
+        "keywords": [
+          "simplifying",
+          "once daily"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart compares how many patients take medication as prescribed under four dosing frequencies, split into those under 60 and those aged 60 and over. Adherence falls markedly as doses become more frequent: among younger patients it slides from 84 percent with one daily dose to just 43 percent at four. Patients aged 60 and over prove consistently more conscientious, posting higher rates on every schedule, from 91 down to 50 percent. Simplifying regimens to once daily dosing would therefore seem the surest way to keep patients on their medication."
+  },
+  {
+    "id": "di-014",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "environment",
+    "image": {
+      "kind": "line",
+      "title": "Tree cover in two neighbouring districts, 1990 to 2020",
+      "xLabel": "Year",
+      "yLabel": "Tree cover",
+      "unit": "km²",
+      "categories": [
+        "1990",
+        "1995",
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "District A",
+          "values": [
+            820,
+            770,
+            700,
+            630,
+            580,
+            550,
+            530
+          ]
+        },
+        {
+          "name": "District B",
+          "values": [
+            300,
+            310,
+            340,
+            380,
+            410,
+            440,
+            420
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "District A declined while District B grew",
+        "keywords": [
+          "District A",
+          "declined",
+          "District B",
+          "grew"
+        ]
+      },
+      "comparison": {
+        "point": "The gap between the districts narrowed sharply",
+        "keywords": [
+          "gap",
+          "narrowed"
+        ]
+      },
+      "conclusion": {
+        "point": "The two districts may soon converge",
+        "keywords": [
+          "converge"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph charts tree cover in two neighbouring districts between 1990 and 2020. District A declined steadily from 820 to 530 square kilometres, losing over a third of its tree cover. Meanwhile District B grew from 300 to a high of 440 in 2015, before slipping to 420. As a result, the gap between the two districts narrowed dramatically, from 520 square kilometres to just 110. Should these opposing trajectories persist, tree cover in the two districts could converge within a decade."
+  },
+  {
+    "id": "di-015",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "technology",
+    "image": {
+      "kind": "pie",
+      "title": "Electricity use in a typical data centre, by function",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Servers",
+          "value": 48
+        },
+        {
+          "label": "Cooling",
+          "value": 33
+        },
+        {
+          "label": "Data storage",
+          "value": 7
+        },
+        {
+          "label": "Networking",
+          "value": 6
+        },
+        {
+          "label": "Lighting and other",
+          "value": 6
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Servers and cooling dominate electricity use",
+        "keywords": [
+          "servers",
+          "cooling",
+          "dominate"
+        ]
+      },
+      "comparison": {
+        "point": "Cooling uses more than two thirds as much as the servers",
+        "keywords": [
+          "two thirds"
+        ]
+      },
+      "conclusion": {
+        "point": "More efficient cooling would bring the biggest savings",
+        "keywords": [
+          "efficient cooling",
+          "savings"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart apportions the electricity consumed by a typical data centre among five functions. Servers and cooling dominate overwhelmingly, absorbing 48 and 33 percent respectively, or 81 percent combined. Strikingly, cooling alone draws more than two thirds as much electricity as the servers it protects. Data storage, networking, and lighting and other uses are marginal by comparison, at 7, 6 and 6 percent. Consequently, more efficient cooling would arguably yield far greater savings than economising on networking or lighting."
+  },
+  {
+    "id": "di-016",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "arts",
+    "image": {
+      "kind": "table",
+      "title": "Visitors, length of stay and spending at four regional galleries",
+      "columns": [
+        "Gallery",
+        "Visitors (thousands)",
+        "Average stay (minutes)",
+        "Spend per visit ($)"
+      ],
+      "rows": [
+        [
+          "Modern art",
+          320,
+          48,
+          14
+        ],
+        [
+          "Portrait",
+          145,
+          62,
+          9
+        ],
+        [
+          "Sculpture park",
+          270,
+          95,
+          6
+        ],
+        [
+          "Photography",
+          90,
+          40,
+          11
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The modern art gallery draws the most visitors",
+        "keywords": [
+          "modern art",
+          "most visitors"
+        ]
+      },
+      "comparison": {
+        "point": "Sculpture park visitors stay longest but spend least",
+        "keywords": [
+          "sculpture park",
+          "longest",
+          "least"
+        ]
+      },
+      "conclusion": {
+        "point": "Length of stay does not predict spending",
+        "keywords": [
+          "length",
+          "spending"
+        ]
+      }
+    },
+    "modelAnswer": "This table sets out annual visitors, average length of stay and spending per visit at four regional galleries. The modern art gallery attracts the most visitors, 320 thousand a year, and its guests also spend the most, at 14 dollars each. The sculpture park is a curious case: people stay longest there, 95 minutes on average, yet spend least, only 6 dollars. Photography draws the smallest number of visitors, 90 thousand. Clearly, the length of a gallery visit is a poor guide to how much visitors end up spending."
+  },
+  {
+    "id": "di-017",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "science",
+    "image": {
+      "kind": "process",
+      "title": "The life cycle of a frog",
+      "cyclic": true,
+      "steps": [
+        {
+          "label": "Eggs",
+          "detail": "Laid in clusters in water"
+        },
+        {
+          "label": "Tadpole",
+          "detail": "Hatches and breathes through gills"
+        },
+        {
+          "label": "Tadpole with legs",
+          "detail": "Back legs grow, then front legs"
+        },
+        {
+          "label": "Froglet",
+          "detail": "The tail shrinks and lungs develop"
+        },
+        {
+          "label": "Adult frog",
+          "detail": "Lives on land and returns to water to breed"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "A frog develops from eggs in water to an adult frog on land",
+        "keywords": [
+          "eggs",
+          "adult frog"
+        ]
+      },
+      "comparison": {
+        "point": "Tadpoles breathe through gills, but froglets develop lungs",
+        "keywords": [
+          "gills",
+          "lungs"
+        ]
+      },
+      "conclusion": {
+        "point": "The cycle repeats when adults lay eggs",
+        "keywords": [
+          "repeats",
+          "lay"
+        ]
+      }
+    },
+    "modelAnswer": "This diagram illustrates the life cycle of a frog in five stages. It begins with eggs, which are laid in clusters in water. Each egg hatches into a tadpole that breathes through gills. Back legs and then front legs gradually grow, and the tadpole becomes a froglet as its tail shrinks and lungs develop. The adult frog lives mainly on land but returns to the water to lay its own eggs, so the cycle repeats."
+  },
+  {
+    "id": "di-018",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "environment",
+    "image": {
+      "kind": "bar",
+      "title": "Average daily water use per person in five housing types",
+      "xLabel": "Housing type",
+      "yLabel": "Water use",
+      "unit": "litres",
+      "categories": [
+        "Flat",
+        "Terraced house",
+        "Semi-detached",
+        "Detached",
+        "Farmhouse"
+      ],
+      "series": [
+        {
+          "name": "Indoor",
+          "values": [
+            110,
+            128,
+            135,
+            142,
+            150
+          ]
+        },
+        {
+          "name": "Garden",
+          "values": [
+            5,
+            18,
+            32,
+            58,
+            40
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Water use rises with property size",
+        "keywords": [
+          "rises",
+          "detached"
+        ]
+      },
+      "comparison": {
+        "point": "Garden use is tiny for flats but over a quarter of the total for detached houses",
+        "keywords": [
+          "garden",
+          "flats",
+          "quarter"
+        ]
+      },
+      "conclusion": {
+        "point": "Outdoor watering explains most of the difference",
+        "keywords": [
+          "outdoor",
+          "difference"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart compares average daily indoor and garden water use per person across five housing types. Water use rises with property size: residents of flats use 110 litres indoors and a mere 5 in the garden, whereas those in detached houses use 142 and 58 litres respectively. Garden watering therefore accounts for over a quarter of the total in detached homes. Farmhouse residents use the most water indoors, 150 litres. It is largely outdoor garden use that explains the difference between housing types."
+  },
+  {
+    "id": "di-019",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "technology",
+    "image": {
+      "kind": "line",
+      "title": "Online purchases by device type in a hypothetical marketplace",
+      "xLabel": "Year",
+      "yLabel": "Share of purchases",
+      "unit": "%",
+      "categories": [
+        "2010",
+        "2013",
+        "2016",
+        "2019",
+        "2022",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Desktop",
+          "values": [
+            80,
+            72,
+            64,
+            34,
+            26,
+            20
+          ]
+        },
+        {
+          "name": "Mobile",
+          "values": [
+            16,
+            24,
+            32,
+            62,
+            70,
+            76
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Mobile overtook desktop",
+        "keywords": [
+          "mobile",
+          "overtook",
+          "desktop"
+        ]
+      },
+      "comparison": {
+        "point": "The crossover happened between 2016 and 2019",
+        "keywords": [
+          "2016",
+          "2019"
+        ]
+      },
+      "conclusion": {
+        "point": "Mobile is now dominant, with almost four times desktop's share",
+        "keywords": [
+          "four times",
+          "dominant"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph traces the share of purchases made on desktop and mobile devices in a hypothetical online marketplace from 2010 to 2025. Desktop began overwhelmingly ahead at 80 percent, against a modest 16 percent for mobile. The decisive reversal came between 2016 and 2019, when mobile overtook desktop in a single abrupt leap. By 2025 the positions were inverted, with mobile at 76 percent and desktop at a residual 20. Mobile purchasing has thus become dominant, with almost four times the desktop share."
+  },
+  {
+    "id": "di-020",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "arts",
+    "image": {
+      "kind": "pie",
+      "title": "How a community theatre company spends its annual budget",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Performers' fees",
+          "value": 36
+        },
+        {
+          "label": "Venue hire",
+          "value": 24
+        },
+        {
+          "label": "Sets and costumes",
+          "value": 15
+        },
+        {
+          "label": "Marketing",
+          "value": 10
+        },
+        {
+          "label": "Administration",
+          "value": 9
+        },
+        {
+          "label": "Education work",
+          "value": 6
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Performers' fees are the largest cost",
+        "keywords": [
+          "performers",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "Fees and venue hire together take three fifths of the budget",
+        "keywords": [
+          "venue",
+          "three fifths"
+        ]
+      },
+      "conclusion": {
+        "point": "Education work receives the smallest share",
+        "keywords": [
+          "education",
+          "smallest"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart shows how a community theatre company divides its annual budget. Performers' fees are the largest item at 36 percent, and venue hire comes second at 24 percent, so these two costs alone absorb three fifths of the budget. Sets and costumes take 15 percent, marketing 10 percent and administration 9 percent. Education work receives the smallest share, just 6 percent, which suggests that the company's outreach is squeezed by the basic costs of staging performances."
+  },
+  {
+    "id": "di-021",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "science",
+    "image": {
+      "kind": "table",
+      "title": "Properties of four experimental alloys tested in a laboratory",
+      "columns": [
+        "Alloy",
+        "Density (g/cm³)",
+        "Tensile strength (MPa)",
+        "Melting point (°C)",
+        "Cost index"
+      ],
+      "rows": [
+        [
+          "Alloy W",
+          2.8,
+          310,
+          640,
+          1
+        ],
+        [
+          "Alloy X",
+          4.5,
+          950,
+          1650,
+          6.5
+        ],
+        [
+          "Alloy Y",
+          7.9,
+          620,
+          1420,
+          1.8
+        ],
+        [
+          "Alloy Z",
+          8.9,
+          420,
+          1080,
+          3.2
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Alloy X is the strongest",
+        "keywords": [
+          "Alloy X",
+          "strongest"
+        ]
+      },
+      "comparison": {
+        "point": "Alloy X is far lighter than Alloy Y yet much stronger",
+        "keywords": [
+          "Alloy Y",
+          "denser"
+        ]
+      },
+      "conclusion": {
+        "point": "Alloy X's performance comes at a high cost",
+        "keywords": [
+          "cost index",
+          "price"
+        ]
+      }
+    },
+    "modelAnswer": "This table compares the density, tensile strength, melting point and relative cost of four experimental alloys. Alloy X is unequivocally the strongest, withstanding 950 megapascals, and it also has the highest melting point at 1,650 degrees. Remarkably, it achieves this despite being considerably lighter than Alloy Y, which is denser at 7.9 grams per cubic centimetre yet reaches only 620 megapascals. Alloy W is the lightest but weakest. However, Alloy X carries a cost index of 6.5, so its exceptional strength comes at a steep price."
+  },
+  {
+    "id": "di-022",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "health",
+    "image": {
+      "kind": "map",
+      "title": "Ground floor plan of a proposed health clinic",
+      "regions": [
+        {
+          "label": "Consulting",
+          "x": 5,
+          "y": 5,
+          "width": 40,
+          "height": 30
+        },
+        {
+          "label": "Treatment",
+          "x": 50,
+          "y": 5,
+          "width": 45,
+          "height": 30
+        },
+        {
+          "label": "X-ray",
+          "x": 5,
+          "y": 40,
+          "width": 25,
+          "height": 25
+        },
+        {
+          "label": "Waiting area",
+          "x": 35,
+          "y": 40,
+          "width": 30,
+          "height": 25
+        },
+        {
+          "label": "Blood tests",
+          "x": 70,
+          "y": 40,
+          "width": 25,
+          "height": 25
+        },
+        {
+          "label": "Staff room",
+          "x": 5,
+          "y": 70,
+          "width": 25,
+          "height": 25
+        },
+        {
+          "label": "Reception",
+          "x": 35,
+          "y": 70,
+          "width": 30,
+          "height": 25
+        },
+        {
+          "label": "Pharmacy",
+          "x": 70,
+          "y": 70,
+          "width": 25,
+          "height": 25
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Reception and the waiting area form a central spine",
+        "keywords": [
+          "reception",
+          "waiting area",
+          "centre"
+        ]
+      },
+      "comparison": {
+        "point": "Consulting and treatment rooms occupy the north side",
+        "keywords": [
+          "consulting",
+          "treatment",
+          "north"
+        ]
+      },
+      "conclusion": {
+        "point": "Patients flow from reception northwards and leave via the pharmacy",
+        "keywords": [
+          "flow",
+          "pharmacy"
+        ]
+      }
+    },
+    "modelAnswer": "This plan shows the ground floor of a proposed health clinic. Reception sits in the centre of the south side, directly below the waiting area, so together they form a central spine. The pharmacy is to the south-east, while the staff room occupies the south-west corner. The X-ray suite and blood tests room flank the waiting area on either side. Along the north, consulting and treatment rooms run the full width of the clinic. Patients would therefore flow northwards from reception and collect medicines from the pharmacy as they leave."
+  },
+  {
+    "id": "di-023",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "technology",
+    "image": {
+      "kind": "bar",
+      "title": "Average daily screen time by age group",
+      "xLabel": "Age group",
+      "yLabel": "Hours per day",
+      "unit": "hours",
+      "categories": [
+        "Age 10-14",
+        "Age 15-19",
+        "Age 20-34",
+        "Age 35-54",
+        "Age 55+"
+      ],
+      "series": [
+        {
+          "name": "Weekdays",
+          "values": [
+            5.1,
+            7.4,
+            6.8,
+            5.2,
+            3.9
+          ]
+        },
+        {
+          "name": "Weekends",
+          "values": [
+            6.9,
+            9.2,
+            7.5,
+            4.8,
+            4.1
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Older teenagers spend the most time on screens",
+        "keywords": [
+          "teenagers",
+          "most"
+        ]
+      },
+      "comparison": {
+        "point": "Most groups use screens more at weekends than on weekdays",
+        "keywords": [
+          "weekends",
+          "weekdays"
+        ]
+      },
+      "conclusion": {
+        "point": "Screen time falls with age after the late teens",
+        "keywords": [
+          "falls",
+          "age"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart shows the average daily screen time of five age groups on weekdays and at weekends. Older teenagers aged 15 to 19 spend the most time on screens, 7.4 hours on weekdays and 9.2 hours at weekends. Young people use screens more at weekends than on weekdays, but adults aged 35 to 54 actually use them slightly less, 4.8 hours compared with 5.2. The over-55s spend the fewest hours, under 4 on weekdays. Overall, screen time falls steadily with age after the late teens."
+  },
+  {
+    "id": "di-024",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "arts",
+    "image": {
+      "kind": "line",
+      "title": "Tickets sold for three types of event at a regional arts centre",
+      "xLabel": "Year",
+      "yLabel": "Tickets sold",
+      "unit": "thousands",
+      "categories": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Concerts",
+          "values": [
+            52,
+            58,
+            61,
+            66,
+            72
+          ]
+        },
+        {
+          "name": "Theatre",
+          "values": [
+            34,
+            36,
+            31,
+            29,
+            27
+          ]
+        },
+        {
+          "name": "Comedy",
+          "values": [
+            10,
+            15,
+            20,
+            40,
+            46
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Concerts grew steadily and stayed the most popular",
+        "keywords": [
+          "concerts",
+          "most popular"
+        ]
+      },
+      "comparison": {
+        "point": "Comedy overtook theatre in 2024",
+        "keywords": [
+          "comedy",
+          "overtook",
+          "theatre"
+        ]
+      },
+      "conclusion": {
+        "point": "Theatre is the only event type in decline",
+        "keywords": [
+          "theatre",
+          "decline"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph compares ticket sales for concerts, theatre and comedy at a regional arts centre over five years. Concerts remained the most popular throughout, growing steadily from 52 to 72 thousand tickets. Comedy was the fastest riser, climbing from just 10 thousand tickets in 2021 to 46 thousand by 2025, and it overtook theatre in 2024. Theatre itself peaked at 36 thousand in 2022 before slipping to 27 thousand. Theatre is therefore the only event type in decline, a trend the arts centre may need to address."
+  },
+  {
+    "id": "di-025",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "science",
+    "image": {
+      "kind": "pie",
+      "title": "Research funding at a mid-sized university, by scientific field",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Life sciences",
+          "value": 38
+        },
+        {
+          "label": "Physical sciences",
+          "value": 22
+        },
+        {
+          "label": "Engineering",
+          "value": 18
+        },
+        {
+          "label": "Earth sciences",
+          "value": 12
+        },
+        {
+          "label": "Mathematics",
+          "value": 10
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Life sciences receive the largest share",
+        "keywords": [
+          "life sciences",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "Life sciences get nearly four times as much as mathematics",
+        "keywords": [
+          "four times",
+          "mathematics"
+        ]
+      },
+      "conclusion": {
+        "point": "Funding is concentrated in laboratory-based fields",
+        "keywords": [
+          "concentrated",
+          "laboratory"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart divides research funding at a mid-sized university among five scientific fields. Life sciences command the largest share by a wide margin, 38 percent, followed by physical sciences at 22 percent and engineering at 18. Earth sciences receive 12 percent, while mathematics trails with 10 percent, meaning life sciences obtain nearly four times as much as mathematics. Funding is thus concentrated in costly laboratory sciences, leaving mathematics, which needs little equipment, with a comparatively modest budget."
+  },
+  {
+    "id": "di-026",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "health",
+    "image": {
+      "kind": "table",
+      "title": "Outcomes of four treatment programmes for lower back pain",
+      "columns": [
+        "Programme",
+        "Pain reduction (%)",
+        "Return to work (weeks)",
+        "Cost per patient ($)"
+      ],
+      "rows": [
+        [
+          "Physiotherapy",
+          46,
+          6,
+          900
+        ],
+        [
+          "Medication only",
+          28,
+          9,
+          350
+        ],
+        [
+          "Surgery",
+          58,
+          14,
+          12500
+        ],
+        [
+          "Exercise classes",
+          41,
+          5,
+          400
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Surgery gives the greatest pain reduction but the slowest return to work",
+        "keywords": [
+          "surgery",
+          "greatest",
+          "slowest"
+        ]
+      },
+      "comparison": {
+        "point": "Exercise classes nearly match physiotherapy at under half the cost",
+        "keywords": [
+          "exercise classes",
+          "physiotherapy",
+          "half"
+        ]
+      },
+      "conclusion": {
+        "point": "Exercise classes offer the best value",
+        "keywords": [
+          "value",
+          "exercise"
+        ]
+      }
+    },
+    "modelAnswer": "This table evaluates four treatment programmes for lower back pain by pain reduction, return to work and cost. Surgery produces the greatest relief, cutting pain by 58 percent, yet it entails the slowest return to work, 14 weeks, and costs a prohibitive 12,500 dollars per patient. Exercise classes, meanwhile, rival physiotherapy, reducing pain by 41 percent against 46, at less than half the cost. Medication only performs worst on pain reduction. On this evidence, exercise classes represent by far the best value among the four programmes."
+  },
+  {
+    "id": "di-027",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "environment",
+    "image": {
+      "kind": "process",
+      "title": "The carbon cycle in a forest ecosystem",
+      "cyclic": true,
+      "steps": [
+        {
+          "label": "Photosynthesis",
+          "detail": "Trees absorb carbon dioxide from the air"
+        },
+        {
+          "label": "Growth",
+          "detail": "Carbon is stored in wood and leaves"
+        },
+        {
+          "label": "Leaf fall",
+          "detail": "Dead material reaches the soil"
+        },
+        {
+          "label": "Decomposition",
+          "detail": "Fungi and microbes break it down"
+        },
+        {
+          "label": "Respiration",
+          "detail": "Carbon dioxide returns to the air"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Carbon circulates between the atmosphere, trees and soil",
+        "keywords": [
+          "carbon",
+          "atmosphere",
+          "soil"
+        ]
+      },
+      "comparison": {
+        "point": "Photosynthesis removes carbon dioxide, while respiration releases it",
+        "keywords": [
+          "photosynthesis",
+          "release"
+        ]
+      },
+      "conclusion": {
+        "point": "A forest is a carbon store only while uptake exceeds release",
+        "keywords": [
+          "store",
+          "exceeds"
+        ]
+      }
+    },
+    "modelAnswer": "This diagram depicts the carbon cycle in a forest ecosystem as a continuous loop of five stages. Through photosynthesis, trees absorb carbon dioxide from the atmosphere, and during growth that carbon is locked away in wood and leaves. Leaf fall then transfers dead material to the soil, where fungi and microbes carry out decomposition. Finally, respiration by these organisms and by the trees themselves releases carbon dioxide back into the air. Consequently, a forest functions as a carbon store only while its uptake exceeds this release."
+  },
+  {
+    "id": "di-028",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "arts",
+    "image": {
+      "kind": "bar",
+      "title": "Hours of arts teaching per term in four types of school",
+      "xLabel": "Type of school",
+      "yLabel": "Hours per term",
+      "unit": "hours",
+      "categories": [
+        "Primary",
+        "Secondary",
+        "Independent",
+        "Special needs"
+      ],
+      "series": [
+        {
+          "name": "Music",
+          "values": [
+            18,
+            12,
+            24,
+            20
+          ]
+        },
+        {
+          "name": "Visual art",
+          "values": [
+            22,
+            14,
+            26,
+            24
+          ]
+        },
+        {
+          "name": "Drama",
+          "values": [
+            10,
+            6,
+            16,
+            15
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Independent schools offer the most arts teaching",
+        "keywords": [
+          "independent",
+          "most"
+        ]
+      },
+      "comparison": {
+        "point": "Secondary schools provide the least in every subject",
+        "keywords": [
+          "secondary",
+          "least"
+        ]
+      },
+      "conclusion": {
+        "point": "Drama is the most marginal subject everywhere",
+        "keywords": [
+          "drama",
+          "marginal"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart contrasts the hours of music, visual art and drama teaching per term across four types of school. Independent schools offer the most provision in every discipline, peaking at 26 hours of visual art. Secondary schools, conversely, provide the least, with drama dwindling to a meagre 6 hours. Special needs schools are notably generous, devoting 24 hours to visual art and 20 to music. In all four types of school, drama remains the most marginal subject, consistently trailing music and visual art."
+  },
+  {
+    "id": "di-029",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "science",
+    "image": {
+      "kind": "line",
+      "title": "Numbers of a prey species and its predator on an island",
+      "xLabel": "Year",
+      "yLabel": "Number of animals",
+      "unit": "",
+      "categories": [
+        "Year 1",
+        "Year 2",
+        "Year 3",
+        "Year 4",
+        "Year 5",
+        "Year 6",
+        "Year 7"
+      ],
+      "series": [
+        {
+          "name": "Prey",
+          "values": [
+            400,
+            620,
+            780,
+            520,
+            300,
+            450,
+            650
+          ]
+        },
+        {
+          "name": "Predator",
+          "values": [
+            60,
+            90,
+            150,
+            210,
+            140,
+            80,
+            100
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Both populations rise and fall in cycles",
+        "keywords": [
+          "cycles",
+          "rise",
+          "fall"
+        ]
+      },
+      "comparison": {
+        "point": "The predator peak lags a year behind the prey peak",
+        "keywords": [
+          "predator",
+          "lags",
+          "prey"
+        ]
+      },
+      "conclusion": {
+        "point": "Each population regulates the other",
+        "keywords": [
+          "regulate"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph follows the numbers of a prey species and its predator on an island over seven years. Both prey and predator numbers rise and fall in repeating cycles. Prey numbers climb from 400 to a peak of 780 in Year 3, then crash to 300 by Year 5 before recovering. The predator lags one year behind, peaking at 210 in Year 4 while prey is plentiful, then falling once prey becomes scarce. Predator and prey therefore regulate each other's numbers, producing linked oscillations."
+  },
+  {
+    "id": "di-030",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "health",
+    "image": {
+      "kind": "pie",
+      "title": "Causes of sports injuries treated at a university clinic",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Running",
+          "value": 31
+        },
+        {
+          "label": "Football",
+          "value": 24
+        },
+        {
+          "label": "Gym training",
+          "value": 18
+        },
+        {
+          "label": "Cycling",
+          "value": 12
+        },
+        {
+          "label": "Racket sports",
+          "value": 9
+        },
+        {
+          "label": "Other",
+          "value": 6
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Running causes the most injuries",
+        "keywords": [
+          "running",
+          "most"
+        ]
+      },
+      "comparison": {
+        "point": "Running and football together cause more than half",
+        "keywords": [
+          "football",
+          "half"
+        ]
+      },
+      "conclusion": {
+        "point": "Racket sports cause the fewest injuries of the named sports",
+        "keywords": [
+          "racket sports",
+          "fewest"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart shows the causes of sports injuries treated at a university clinic. Running causes the most injuries, at 31 percent, and football is next with 24 percent, so together these two sports account for more than half of all injuries. Gym training is responsible for 18 percent and cycling for 12 percent. Racket sports cause the fewest injuries of the named sports, at 9 percent, while other activities make up 6 percent. The clinic could therefore focus its prevention advice on running and football."
+  },
+  {
+    "id": "di-031",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "environment",
+    "image": {
+      "kind": "table",
+      "title": "Energy use and emissions of four office buildings",
+      "columns": [
+        "Building",
+        "Floor area (m²)",
+        "Energy use (MWh)",
+        "Solar share (%)",
+        "Emissions (tonnes)"
+      ],
+      "rows": [
+        [
+          "Office A",
+          4000,
+          820,
+          5,
+          310
+        ],
+        [
+          "Office B",
+          6500,
+          910,
+          35,
+          210
+        ],
+        [
+          "Office C",
+          3000,
+          700,
+          0,
+          290
+        ],
+        [
+          "Office D",
+          8000,
+          1250,
+          20,
+          400
+        ]
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Office B has the lowest emissions despite its size",
+        "keywords": [
+          "Office B",
+          "lowest emissions"
+        ]
+      },
+      "comparison": {
+        "point": "Office C is the smallest but emits more than Office B",
+        "keywords": [
+          "Office C",
+          "smallest"
+        ]
+      },
+      "conclusion": {
+        "point": "Solar share matters more than building size",
+        "keywords": [
+          "solar",
+          "size"
+        ]
+      }
+    },
+    "modelAnswer": "This table compares four office buildings by floor area, annual energy use, solar share and emissions. Office B stands out: although it has 6,500 square metres of floor area, it records the lowest emissions, 210 tonnes, because 35 percent of its energy comes from solar power. Office C, the smallest building at 3,000 square metres, still emits 290 tonnes, as it uses no solar energy at all. Office D, the largest, produces the most emissions, 400 tonnes. The solar share therefore seems to matter more than building size."
+  },
+  {
+    "id": "di-032",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "technology",
+    "image": {
+      "kind": "map",
+      "title": "Layout of a hypothetical electronics assembly plant",
+      "regions": [
+        {
+          "label": "Goods in",
+          "x": 5,
+          "y": 5,
+          "width": 20,
+          "height": 25
+        },
+        {
+          "label": "Parts store",
+          "x": 5,
+          "y": 35,
+          "width": 20,
+          "height": 30
+        },
+        {
+          "label": "Assembly line",
+          "x": 30,
+          "y": 5,
+          "width": 40,
+          "height": 60
+        },
+        {
+          "label": "Testing",
+          "x": 75,
+          "y": 5,
+          "width": 20,
+          "height": 30
+        },
+        {
+          "label": "Packing",
+          "x": 75,
+          "y": 40,
+          "width": 20,
+          "height": 25
+        },
+        {
+          "label": "Dispatch",
+          "x": 75,
+          "y": 70,
+          "width": 20,
+          "height": 25
+        },
+        {
+          "label": "Offices",
+          "x": 5,
+          "y": 70,
+          "width": 40,
+          "height": 25
+        },
+        {
+          "label": "Canteen",
+          "x": 50,
+          "y": 70,
+          "width": 20,
+          "height": 25
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The assembly line is the largest zone, in the centre",
+        "keywords": [
+          "assembly line",
+          "largest",
+          "centre"
+        ]
+      },
+      "comparison": {
+        "point": "Goods come in on the west side and leave from dispatch on the east",
+        "keywords": [
+          "goods in",
+          "west",
+          "dispatch",
+          "east"
+        ]
+      },
+      "conclusion": {
+        "point": "The west-to-east flow minimises handling",
+        "keywords": [
+          "flow",
+          "handling"
+        ]
+      }
+    },
+    "modelAnswer": "This plan depicts the layout of an electronics assembly plant, organised around a linear production flow. The assembly line is by far the largest zone, dominating the centre of the plant. Materials arrive at goods in, at the northern end of the west side, and pass through the adjacent parts store before reaching the line. On the east side, testing, packing and dispatch are arranged in sequence from north to south. Offices and a canteen occupy the southern strip, segregated from the assembly line. This arrangement minimises unnecessary handling between the parts store and dispatch."
+  },
+  {
+    "id": "di-033",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "science",
+    "image": {
+      "kind": "bar",
+      "title": "Approximate boiling point of water at different altitudes",
+      "xLabel": "Altitude",
+      "yLabel": "Boiling point",
+      "unit": "°C",
+      "categories": [
+        "Sea level",
+        "1,500 m",
+        "3,000 m",
+        "4,500 m",
+        "6,000 m"
+      ],
+      "series": [
+        {
+          "name": "Boiling point",
+          "values": [
+            100,
+            95,
+            90,
+            85,
+            80
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "The boiling point falls as altitude rises",
+        "keywords": [
+          "boiling point",
+          "falls",
+          "altitude"
+        ]
+      },
+      "comparison": {
+        "point": "At 6,000 metres water boils 20 degrees lower than at sea level",
+        "keywords": [
+          "20 degrees",
+          "sea level"
+        ]
+      },
+      "conclusion": {
+        "point": "Lower air pressure means cooking takes longer at height",
+        "keywords": [
+          "pressure",
+          "cooking"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart shows the approximate boiling point of water at five altitudes, from sea level to 6,000 metres. The boiling point falls steadily as altitude increases, dropping by about 5 degrees for every 1,500 metres. At sea level water boils at 100 degrees, but at 6,000 metres its boiling point is only 80, which is 20 degrees lower. This happens because air pressure decreases with altitude, so cooking food in boiling water high in the mountains takes noticeably longer."
+  },
+  {
+    "id": "di-034",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "health",
+    "image": {
+      "kind": "line",
+      "title": "Blood glucose after two breakfasts in a hypothetical trial",
+      "xLabel": "Time after eating",
+      "yLabel": "Blood glucose",
+      "unit": "mmol/L",
+      "categories": [
+        "15 min",
+        "30 min",
+        "45 min",
+        "60 min",
+        "90 min",
+        "120 min"
+      ],
+      "series": [
+        {
+          "name": "Sugary cereal",
+          "values": [
+            7.4,
+            9.0,
+            8.2,
+            7.6,
+            4.6,
+            4.3
+          ]
+        },
+        {
+          "name": "Oat porridge",
+          "values": [
+            5.9,
+            6.6,
+            6.8,
+            6.4,
+            5.9,
+            5.5
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Sugary cereal causes a sharp spike in glucose",
+        "keywords": [
+          "spike",
+          "sugary cereal"
+        ]
+      },
+      "comparison": {
+        "point": "Oat porridge gives a flatter, steadier curve",
+        "keywords": [
+          "porridge",
+          "steadier"
+        ]
+      },
+      "conclusion": {
+        "point": "By 90 minutes the cereal group falls below the porridge group",
+        "keywords": [
+          "below",
+          "90 minutes"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph plots mean blood glucose over two hours after participants ate either sugary cereal or oat porridge. The sugary cereal provokes a pronounced spike, peaking at 9.0 millimoles per litre after just 30 minutes. Porridge, by contrast, yields a far steadier glucose curve, never exceeding 6.8. Strikingly, by 90 minutes the cereal group has plunged to 4.6, below the porridge group's 5.9, before declining further to 4.3. Such a rebound dip implies that a sugary breakfast may leave people hungrier sooner."
+  },
+  {
+    "id": "di-035",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "environment",
+    "image": {
+      "kind": "pie",
+      "title": "Plastic litter collected on a stretch of coastline, by type",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Bottles and caps",
+          "value": 29
+        },
+        {
+          "label": "Food wrappers",
+          "value": 21
+        },
+        {
+          "label": "Fishing gear",
+          "value": 17
+        },
+        {
+          "label": "Bags",
+          "value": 13
+        },
+        {
+          "label": "Cigarette filters",
+          "value": 12
+        },
+        {
+          "label": "Other",
+          "value": 8
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Bottles and caps are the largest category",
+        "keywords": [
+          "bottles",
+          "largest"
+        ]
+      },
+      "comparison": {
+        "point": "Single-use packaging makes up almost two thirds of the litter",
+        "keywords": [
+          "single-use",
+          "packaging"
+        ]
+      },
+      "conclusion": {
+        "point": "Fishing gear is a significant sea-based source",
+        "keywords": [
+          "fishing gear",
+          "sea"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart breaks down the plastic litter collected along a stretch of coastline by type. Bottles and caps form the largest category at 29 percent, ahead of food wrappers at 21 percent. Combined with bags at 13 percent, this single-use packaging accounts for almost two thirds of the litter. Fishing gear, at 17 percent, is a sizeable sea-based source, while cigarette filters contribute 12 percent. Cleaner coastlines would therefore require action both on packaging from land and on fishing gear lost at sea."
+  },
+  {
+    "id": "di-036",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "technology",
+    "image": {
+      "kind": "process",
+      "title": "The life cycle of a smartphone in a circular economy",
+      "cyclic": true,
+      "steps": [
+        {
+          "label": "Design",
+          "detail": "Built to be repaired and reused"
+        },
+        {
+          "label": "Manufacture",
+          "detail": "Recycled metals replace newly mined ones"
+        },
+        {
+          "label": "Sale",
+          "detail": "Sold with spare parts available"
+        },
+        {
+          "label": "Use and repair",
+          "detail": "Battery and screen can be swapped"
+        },
+        {
+          "label": "Collection",
+          "detail": "Old phones are returned, not thrown away"
+        },
+        {
+          "label": "Material recovery",
+          "detail": "Metals are extracted for new phones"
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Materials move in a circular loop back into production",
+        "keywords": [
+          "circular",
+          "loop"
+        ]
+      },
+      "comparison": {
+        "point": "Old phones are collected instead of going to landfill",
+        "keywords": [
+          "collected",
+          "landfill"
+        ]
+      },
+      "conclusion": {
+        "point": "Recovered metals feed manufacture again",
+        "keywords": [
+          "recovered",
+          "manufacture"
+        ]
+      }
+    },
+    "modelAnswer": "This diagram presents the life cycle of a smartphone in a circular economy, shown as a closed loop of six stages. Design comes first, with phones built to be repaired and reused. During manufacture, recycled metals replace newly mined ones, and after sale the phone enters use and repair, when the battery or screen can be swapped. Instead of ending up in landfill, old phones are then collected. Finally, in material recovery, metals are recovered and returned to manufacture, closing the loop."
+  },
+  {
+    "id": "di-037",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "health",
+    "image": {
+      "kind": "bar",
+      "title": "Average nightly sleep of pupils in four school year groups",
+      "xLabel": "Year group",
+      "yLabel": "Sleep per night",
+      "unit": "hours",
+      "categories": [
+        "Year 7",
+        "Year 9",
+        "Year 11",
+        "Year 13"
+      ],
+      "series": [
+        {
+          "name": "School nights",
+          "values": [
+            9.1,
+            8.3,
+            7.4,
+            6.9
+          ]
+        },
+        {
+          "name": "Weekends",
+          "values": [
+            10.0,
+            9.6,
+            9.2,
+            9.0
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Sleep on school nights falls with age",
+        "keywords": [
+          "school nights",
+          "falls"
+        ]
+      },
+      "comparison": {
+        "point": "The gap between weekend and school-night sleep widens",
+        "keywords": [
+          "weekends",
+          "gap",
+          "widens"
+        ]
+      },
+      "conclusion": {
+        "point": "Older pupils build up a sleep debt",
+        "keywords": [
+          "older",
+          "sleep debt"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart compares how long pupils in four school year groups sleep on school nights and at weekends. Sleep on school nights falls steadily with age, from 9.1 hours in Year 7 to just 6.9 hours in Year 13. Weekend sleep declines far less, staying at 9 hours or more in every year group. Consequently, the gap between school nights and weekends widens from under one hour to over two hours. This suggests that older pupils build up a sleep debt during the week and try to repay it at weekends."
+  },
+  {
+    "id": "di-038",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "arts",
+    "image": {
+      "kind": "line",
+      "title": "Works performed by a regional orchestra, by date of composition",
+      "xLabel": "Year",
+      "yLabel": "Share of works",
+      "unit": "%",
+      "categories": [
+        "1980",
+        "1990",
+        "2000",
+        "2010",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Pre-1900",
+          "values": [
+            72,
+            68,
+            63,
+            62,
+            50
+          ]
+        },
+        {
+          "name": "1900-1970",
+          "values": [
+            24,
+            25,
+            26,
+            24,
+            16
+          ]
+        },
+        {
+          "name": "After 1970",
+          "values": [
+            4,
+            7,
+            11,
+            14,
+            34
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Pre-1900 works dominated but declined",
+        "keywords": [
+          "pre-1900",
+          "declined"
+        ]
+      },
+      "comparison": {
+        "point": "Works composed after 1970 overtook mid-century works by 2020",
+        "keywords": [
+          "after 1970",
+          "overtaking"
+        ]
+      },
+      "conclusion": {
+        "point": "Programming is diversifying towards contemporary works",
+        "keywords": [
+          "contemporary",
+          "diversifying"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph charts the share of works performed by a regional orchestra according to their date of composition, from 1980 to 2020. Pre-1900 works remained dominant throughout but declined persistently, from 72 percent to exactly half. Works written between 1900 and 1970 hovered around a quarter before sliding to 16 percent in the final decade. Most strikingly, works composed after 1970 surged from a negligible 4 percent to 34, overtaking the mid-century repertoire. The orchestra has thus been diversifying markedly towards contemporary works."
+  },
+  {
+    "id": "di-039",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "technology",
+    "image": {
+      "kind": "pie",
+      "title": "Causes of unplanned downtime in a hypothetical cloud service",
+      "unit": "%",
+      "slices": [
+        {
+          "label": "Software bugs",
+          "value": 31
+        },
+        {
+          "label": "Hardware failure",
+          "value": 27
+        },
+        {
+          "label": "Human error",
+          "value": 22
+        },
+        {
+          "label": "Network outages",
+          "value": 12
+        },
+        {
+          "label": "Power faults",
+          "value": 8
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Software bugs are the leading cause",
+        "keywords": [
+          "software bugs",
+          "leading"
+        ]
+      },
+      "comparison": {
+        "point": "Software bugs and human error together outweigh physical causes",
+        "keywords": [
+          "human error",
+          "physical"
+        ]
+      },
+      "conclusion": {
+        "point": "Better testing and automation would reduce downtime most",
+        "keywords": [
+          "testing",
+          "automation"
+        ]
+      }
+    },
+    "modelAnswer": "This pie chart attributes the unplanned downtime of a hypothetical cloud service to five causes. Software bugs are the leading culprit at 31 percent, narrowly ahead of hardware failure at 27 percent. Human error accounts for a further 22 percent, so software bugs and operator mistakes together outweigh the physical causes, namely hardware failure, network outages at 12 percent and power faults at 8 percent. The implication is that rigorous software testing and greater automation would curb downtime more effectively than additional hardware."
+  },
+  {
+    "id": "di-040",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "environment",
+    "image": {
+      "kind": "bar",
+      "title": "Bird species recorded in five habitats in spring and winter",
+      "xLabel": "Habitat",
+      "yLabel": "Number of species",
+      "unit": "",
+      "categories": [
+        "Woodland",
+        "Wetland",
+        "Farmland",
+        "Grassland",
+        "Town park"
+      ],
+      "series": [
+        {
+          "name": "Spring",
+          "values": [
+            48,
+            55,
+            26,
+            30,
+            19
+          ]
+        },
+        {
+          "name": "Winter",
+          "values": [
+            32,
+            61,
+            18,
+            15,
+            14
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Wetland and woodland have the most species",
+        "keywords": [
+          "wetland",
+          "woodland",
+          "most"
+        ]
+      },
+      "comparison": {
+        "point": "Most habitats have fewer species in winter than in spring",
+        "keywords": [
+          "winter",
+          "fewer",
+          "spring"
+        ]
+      },
+      "conclusion": {
+        "point": "Protecting wetlands matters for winter birds",
+        "keywords": [
+          "protecting",
+          "wetlands"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart shows the number of bird species recorded in five habitats in spring and winter. Wetland and woodland have the most species, while town parks have the fewest, only 19 in spring and 14 in winter. Most habitats have fewer species in winter than in spring; grassland, for example, falls from 30 to 15. Wetland is the exception, rising from 55 species in spring to 61 in winter. This suggests that protecting wetlands is especially valuable for birds in winter."
+  },
+  {
+    "id": "di-041",
+    "type": "describe-image",
+    "difficulty": "C2",
+    "topic": "science",
+    "image": {
+      "kind": "line",
+      "title": "Stem height of seedlings grown in light and in darkness",
+      "xLabel": "Days after sowing",
+      "yLabel": "Stem height",
+      "unit": "cm",
+      "categories": [
+        "Day 3",
+        "Day 6",
+        "Day 9",
+        "Day 12",
+        "Day 15",
+        "Day 18"
+      ],
+      "series": [
+        {
+          "name": "Darkness",
+          "values": [
+            8,
+            14,
+            21,
+            26,
+            30,
+            31
+          ]
+        },
+        {
+          "name": "Light",
+          "values": [
+            3,
+            6,
+            10,
+            13,
+            16,
+            19
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Seedlings in darkness grow taller at first, then plateau",
+        "keywords": [
+          "darkness",
+          "taller",
+          "plateau"
+        ]
+      },
+      "comparison": {
+        "point": "Light-grown seedlings grow slowly but steadily",
+        "keywords": [
+          "light",
+          "steadily"
+        ]
+      },
+      "conclusion": {
+        "point": "Dark seedlings use up seed reserves; light ones can photosynthesise",
+        "keywords": [
+          "reserves",
+          "photosynthesis"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph contrasts the stem height of seedlings grown in light and in darkness over eighteen days. Counterintuitively, seedlings kept in darkness grow far taller at first, reaching 26 centimetres by Day 12, whereas their light-grown counterparts measure only 13. Thereafter, however, the dark-grown stems plateau at 31 centimetres, while those in light keep rising steadily to 19. This divergence reflects the fact that seedlings in darkness elongate on stored seed reserves but cannot sustain growth without photosynthesis."
+  },
+  {
+    "id": "di-042",
+    "type": "describe-image",
+    "difficulty": "B2",
+    "topic": "arts",
+    "image": {
+      "kind": "bar",
+      "title": "Girls and boys attending five arts clubs at a secondary school",
+      "xLabel": "Club",
+      "yLabel": "Members",
+      "unit": "",
+      "categories": [
+        "Choir",
+        "Painting",
+        "Drama club",
+        "Photography",
+        "Dance"
+      ],
+      "series": [
+        {
+          "name": "Girls",
+          "values": [
+            34,
+            22,
+            28,
+            15,
+            30
+          ]
+        },
+        {
+          "name": "Boys",
+          "values": [
+            16,
+            18,
+            20,
+            24,
+            9
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Choir is the most popular club",
+        "keywords": [
+          "choir",
+          "most popular"
+        ]
+      },
+      "comparison": {
+        "point": "Girls outnumber boys except in photography",
+        "keywords": [
+          "photography",
+          "boys"
+        ]
+      },
+      "conclusion": {
+        "point": "Dance has the largest gender gap",
+        "keywords": [
+          "dance",
+          "gap"
+        ]
+      }
+    },
+    "modelAnswer": "This bar chart shows how many girls and boys attend five arts clubs at a secondary school. Choir is the most popular club overall, with 34 girls and 16 boys, making 50 members in total. Girls outnumber boys in most clubs, but photography is different, because 24 boys join compared with only 15 girls. Painting has a similar number of each, 22 girls and 18 boys. The biggest gap is in dance, where girls outnumber boys by more than three to one."
+  },
+  {
+    "id": "di-043",
+    "type": "describe-image",
+    "difficulty": "C1",
+    "topic": "health",
+    "image": {
+      "kind": "line",
+      "title": "Average emergency department wait by time of arrival",
+      "xLabel": "Time of arrival",
+      "yLabel": "Waiting time",
+      "unit": "minutes",
+      "categories": [
+        "6 am",
+        "9 am",
+        "12 pm",
+        "3 pm",
+        "6 pm",
+        "9 pm",
+        "12 am"
+      ],
+      "series": [
+        {
+          "name": "Weekdays",
+          "values": [
+            55,
+            95,
+            130,
+            150,
+            170,
+            140,
+            90
+          ]
+        },
+        {
+          "name": "Weekends",
+          "values": [
+            25,
+            60,
+            85,
+            100,
+            125,
+            180,
+            150
+          ]
+        }
+      ]
+    },
+    "rubric": {
+      "mainTrend": {
+        "point": "Waits lengthen through the day",
+        "keywords": [
+          "lengthen",
+          "day"
+        ]
+      },
+      "comparison": {
+        "point": "The weekend peak comes later, at 9 pm, and is higher",
+        "keywords": [
+          "weekends",
+          "9 pm",
+          "later"
+        ]
+      },
+      "conclusion": {
+        "point": "Staffing should shift towards the evening",
+        "keywords": [
+          "staffing",
+          "evening"
+        ]
+      }
+    },
+    "modelAnswer": "This line graph shows the average wait at an emergency department according to time of arrival, on weekdays and at weekends. In both cases waiting times lengthen through the day from an early-morning low. On weekdays the wait climbs from 55 minutes at 6 am to a peak of 170 at 6 pm. At weekends the peak comes later and is higher, reaching 180 minutes at 9 pm. Staffing could therefore be shifted towards the evening, particularly at weekends, when late arrivals wait longest."
+  }
+]
