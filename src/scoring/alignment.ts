@@ -1,4 +1,5 @@
 import type { AppConfig } from '../config.ts';
+import { spokenWords } from './spoken-form.ts';
 import { LOOSE, spellingKey, tokens } from './tokens.ts';
 
 export type AlignmentOp =
@@ -65,11 +66,15 @@ export interface SpokenContent {
   errors: number;
 }
 
+/**
+ * Both sides are compared in spoken form, so "15th" matches "fifteenth" and "long term"
+ * matches "long-term". `words` is the reference's own word count, as written.
+ */
 function align(referenceText: string, transcript: string) {
-  const reference = tokens(referenceText, LOOSE);
-  const ops = alignWords(reference, tokens(transcript, LOOSE));
+  const reference = spokenWords(referenceText);
+  const ops = alignWords(reference, spokenWords(transcript));
   const matched = ops.filter((op) => op.kind === 'match').length;
-  return { reference, ops, matched, errors: ops.length - matched };
+  return { reference, words: tokens(referenceText, LOOSE).length, ops, matched, errors: ops.length - matched };
 }
 
 /**
@@ -81,8 +86,8 @@ export function scoreReadAloudContent(
   transcript: string,
   config: Pick<AppConfig, 'readAloudContentMax'>,
 ): SpokenContent {
-  const { reference, ops, matched, errors } = align(passage, transcript);
-  const max = config.readAloudContentMax.kind === 'fixed' ? config.readAloudContentMax.max : reference.length;
+  const { words, ops, matched, errors } = align(passage, transcript);
+  const max = config.readAloudContentMax.kind === 'fixed' ? config.readAloudContentMax.max : words;
   // Saying nothing from the passage is Content 0 whatever the maximum.
   const score = matched === 0 ? 0 : Math.max(0, max - errors);
   return { score, max, ops, matched, errors };
