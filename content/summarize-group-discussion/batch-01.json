@@ -1,0 +1,2310 @@
+[
+  {
+    "id": "sgd-002",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Amara",
+          "voice": "uk-female",
+          "text": "Right, so the question for our seminar is whether first-year chemistry labs should drop the step-by-step worksheets. I think they should. At the moment we follow a recipe, get the expected colour change and learn almost nothing about how science actually works. If we had to design our own procedure, even a simple one, we'd have to think about variables and controls."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "uk-male",
+          "text": "I'm not convinced, Amara. Plenty of first years have never handled concentrated acid before. Open-ended labs sound wonderful, but if students are improvising with hazardous chemicals, the risk goes up sharply, and the demonstrators can't supervise twenty different experiments at once. Somebody could get seriously hurt."
+        },
+        {
+          "speaker": "Sofia",
+          "voice": "us-female",
+          "text": "Can I come in there? I think you're both partly right. Callum's point about safety is real, but Amara is describing something I noticed too. We finished the titration practical without a single person asking why the method works."
+        },
+        {
+          "speaker": "Amara",
+          "voice": "uk-female",
+          "text": "Exactly, and that's my whole point. We're trained to follow instructions, not to question them."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "uk-male",
+          "text": "Sorry, but I disagree that the worksheets teach nothing. You can't design an experiment until you've mastered basic technique, things like pipetting accurately or keeping a proper lab notebook. Those skills only come from repetition."
+        },
+        {
+          "speaker": "Sofia",
+          "voice": "us-female",
+          "text": "So what if we staged it? Structured labs in the first term to build technique, and then an inquiry project in the second term, where each group proposes its own question and a demonstrator checks the plan before anyone touches a reagent. That way nobody is improvising with anything dangerous."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "uk-male",
+          "text": "Well, if the plans are checked in advance, I can accept that. My objection was really about safety, not about inquiry as such."
+        },
+        {
+          "speaker": "Amara",
+          "voice": "uk-female",
+          "text": "And I agree that technique has to come first. I'd still push for at least one small open question in the first term, though, even if it's only choosing which variable to change."
+        },
+        {
+          "speaker": "Sofia",
+          "voice": "us-female",
+          "text": "That sounds reasonable. So we'd recommend a gradual shift: guided practicals early on, then supervised inquiry projects once students have the basics."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether first-year chemistry labs should replace step-by-step worksheets with open-ended inquiry",
+        "keywords": [
+          "worksheets",
+          "inquiry"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Amara",
+          "points": [
+            {
+              "point": "Wants students to design their own procedure because recipe-style labs teach little",
+              "keywords": [
+                "design",
+                "procedure"
+              ]
+            },
+            {
+              "point": "Still wants one small open question in the first term",
+              "keywords": [
+                "first term",
+                "open question"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Callum",
+          "points": [
+            {
+              "point": "Worried about safety and supervising beginners with hazardous chemicals",
+              "keywords": [
+                "safety",
+                "hazardous"
+              ]
+            },
+            {
+              "point": "Argues basic technique must be mastered first through repetition",
+              "keywords": [
+                "technique",
+                "repetition"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Sofia",
+          "points": [
+            {
+              "point": "Proposes structured labs first, then a second-term inquiry project with plans checked in advance",
+              "keywords": [
+                "second term",
+                "checked"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree that technique comes first, followed by supervised inquiry",
+          "keywords": [
+            "technique",
+            "supervised"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Amara and Callum dispute whether the worksheets teach anything useful",
+          "keywords": [
+            "worksheets",
+            "worthless"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The group debated whether first-year chemistry labs should abandon step-by-step worksheets in favour of open-ended inquiry. Amara argued that recipe-style practicals teach little, so students should design their own procedure and reason about variables and controls. Callum objected on grounds of safety, since beginners handling hazardous chemicals are hard to supervise, and he disputed the claim that the worksheets were worthless, because accurate technique comes only from repetition. Sofia saw merit in both views and proposed a staged model: structured labs in the first term, followed by a second-term inquiry project whose plans are checked by a demonstrator beforehand. Callum accepted this once his safety concern was met, and Amara agreed that technique must come first, though she still wanted one small open question early on. They therefore recommended guided practicals leading to supervised inquiry."
+  },
+  {
+    "id": "sgd-003",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Nadia",
+          "voice": "us-female",
+          "text": "Okay, our case study this week is the proposal to add a surcharge on sugary drinks sold in the campus cafes and put the money into cheaper fruit and salads. I'm broadly in favour. Price is one of the few levers that reliably changes what people buy, and the extra revenue goes straight back into healthier options. We've seen this with plastic bag charges: a tiny cost made a surprisingly large difference to people's habits."
+        },
+        {
+          "speaker": "Gareth",
+          "voice": "uk-male",
+          "text": "My problem is that it's regressive. Students on tight budgets pay the same surcharge as everyone else, so the burden falls hardest on the people with the least money. And it feels paternalistic, frankly. We're adults; we can decide what to drink."
+        },
+        {
+          "speaker": "Marcus",
+          "voice": "us-male",
+          "text": "Hang on, Gareth, I'm not sure the paternalism argument holds up. The cafes already make choices for us, about what goes at eye level and what's on offer. The question is only which direction they nudge. Putting fizzy drinks next to the till is already a nudge, just in the wrong direction."
+        },
+        {
+          "speaker": "Gareth",
+          "voice": "uk-male",
+          "text": "Fair enough, I'll grant you that the environment is never neutral. But I still don't accept that a price rise is the right tool. Why not simply move the fizzy drinks out of the checkout area and give the healthy options the prime spots?"
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "us-female",
+          "text": "I'd agree that placement matters, but on its own the effect tends to be modest. If the surcharge funds discounts on fruit, students on low incomes could actually come out ahead, as long as they switch."
+        },
+        {
+          "speaker": "Marcus",
+          "voice": "us-male",
+          "text": "That's the key condition, though. We'd need to check whether people switch or just pay more. I'd suggest a one-term pilot, with sales data tracked before and after, and the surcharge kept small. Otherwise we're arguing about something nobody has measured."
+        },
+        {
+          "speaker": "Gareth",
+          "voice": "uk-male",
+          "text": "If every penny is ring-fenced for discounts and the results are published, I could support a pilot. I'm still sceptical it'll change much."
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "us-female",
+          "text": "That's all I'd ask. Combine the small surcharge with better placement, ring-fence the revenue, and judge it on the evidence after one term."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether campus cafes should add a surcharge on sugary drinks to fund cheaper healthy food",
+        "keywords": [
+          "surcharge",
+          "sugary drinks"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Nadia",
+          "points": [
+            {
+              "point": "Supports the surcharge because price changes buying and the revenue funds healthier options",
+              "keywords": [
+                "price",
+                "revenue"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Gareth",
+          "points": [
+            {
+              "point": "Argues the surcharge is regressive and paternalistic",
+              "keywords": [
+                "regressive",
+                "paternalistic"
+              ]
+            },
+            {
+              "point": "Prefers moving drinks away from the checkout",
+              "keywords": [
+                "placement",
+                "checkout"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Marcus",
+          "points": [
+            {
+              "point": "Says the cafes already nudge choices, so paternalism is not the real issue",
+              "keywords": [
+                "nudge"
+              ]
+            },
+            {
+              "point": "Proposes a one-term pilot with sales tracked",
+              "keywords": [
+                "pilot",
+                "sales data"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All accept a small pilot with ring-fenced revenue and better placement",
+          "keywords": [
+            "pilot",
+            "ring-fenced"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Gareth and Nadia disagree on whether a price rise is the right tool",
+          "keywords": [
+            "price rise"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "This discussion concerned a proposed surcharge on sugary drinks in campus cafes, with the proceeds subsidising fruit and salads. Nadia favoured it, arguing that price reliably shifts behaviour and that the revenue would flow back into healthier food. Gareth countered that the levy is regressive, hitting students with the least money, and paternalistic towards adults. Marcus challenged that second point, observing that cafes already nudge customers through what they stock and display. Gareth conceded this but still rejected a price rise, suggesting instead that drinks be moved away from the checkout in favour of better placement for healthy items. Nadia agreed placement helps, though she thought its effect modest alone. Marcus then proposed a one-term pilot with sales data tracked, and Gareth, while sceptical, accepted it provided the money was ring-fenced for discounts and the results published."
+  },
+  {
+    "id": "sgd-004",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Oscar",
+          "voice": "us-male",
+          "text": "So the sustainability committee wants to ban disposable coffee cups across campus from next year. Honestly, I think it's overdue. Most of those cups have a plastic lining, so they can't go in ordinary paper recycling, and thousands end up in landfill every week. Reusable cups exist, they're cheap, and the cafes already give a small discount for bringing one, but hardly anyone bothers."
+        },
+        {
+          "speaker": "Beatrice",
+          "voice": "uk-female",
+          "text": "I don't disagree with the goal, Oscar, but an outright ban worries me. What about someone who rushes in between lectures without a reusable cup? They either go without or buy yet another cup they don't need, which rather defeats the purpose."
+        },
+        {
+          "speaker": "Hana",
+          "voice": "us-female",
+          "text": "Couldn't we use a deposit scheme instead? You pay a small deposit for a sturdy cup, drop it at any cafe on campus, and get the money back. It's been tried in some towns, and from what I've read it works when there are enough return points."
+        },
+        {
+          "speaker": "Oscar",
+          "voice": "us-male",
+          "text": "That's a good idea, but deposit schemes have their own footprint. Those cups have to be washed, collected and transported. If people keep them at home and never return them, you've just made a heavier cup. A reusable cup has to be used many times before it beats a disposable one."
+        },
+        {
+          "speaker": "Hana",
+          "voice": "us-female",
+          "text": "True, the return rate is everything. But you could say the same about people losing reusable cups they bought themselves."
+        },
+        {
+          "speaker": "Beatrice",
+          "voice": "uk-female",
+          "text": "Can I just jump in? I think the deposit idea solves my objection. Nobody is left stranded, and the default changes without anyone being punished. I'd happily back that over a straight ban. It's a nudge rather than a prohibition."
+        },
+        {
+          "speaker": "Oscar",
+          "voice": "us-male",
+          "text": "Okay, I'll soften my position a little. I'd accept a deposit scheme first, provided there's a deadline. If the return rate is poor after a year, we go ahead with the ban."
+        },
+        {
+          "speaker": "Hana",
+          "voice": "us-female",
+          "text": "I agree with that. A deposit system with plenty of return points, a public target for returns and the ban kept in reserve."
+        },
+        {
+          "speaker": "Beatrice",
+          "voice": "uk-female",
+          "text": "Agreed, though I'd want the target set by the committee before launch, not invented afterwards."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the campus should ban disposable coffee cups",
+        "keywords": [
+          "disposable",
+          "cups"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Oscar",
+          "points": [
+            {
+              "point": "Supports a ban because lined cups cannot be recycled and go to landfill",
+              "keywords": [
+                "ban",
+                "landfill"
+              ]
+            },
+            {
+              "point": "Accepts a deposit scheme first, with the ban kept in reserve",
+              "keywords": [
+                "in reserve"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Beatrice",
+          "points": [
+            {
+              "point": "Worries a ban strands people without reusable cups",
+              "keywords": [
+                "reusable"
+              ]
+            },
+            {
+              "point": "Wants the return target set before launch",
+              "keywords": [
+                "target"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Hana",
+          "points": [
+            {
+              "point": "Proposes a deposit scheme with many return points",
+              "keywords": [
+                "deposit",
+                "return points"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree on a deposit scheme with a return target and the ban held back",
+          "keywords": [
+            "deposit",
+            "return rate"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Oscar and Hana dispute whether deposit cups have their own environmental footprint",
+          "keywords": [
+            "footprint"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The three students considered a proposal to ban disposable coffee cups on campus. Oscar initially welcomed the ban, pointing out that the plastic lining prevents recycling, so vast numbers of cups end up in landfill. Beatrice shared the aim but feared that people without a reusable cup would simply be stranded or forced into extra purchases. Hana suggested a deposit scheme, in which customers pay for a durable cup and reclaim the money at return points around campus. Oscar questioned this, arguing that washing and transporting such cups carries its own footprint, and that unreturned cups waste resources; Hana replied that everything hinges on the return rate. Persuaded by the deposit idea, Beatrice backed it, and Oscar moderated his stance, keeping the ban in reserve if returns disappoint. All three agreed, with Beatrice insisting the target be fixed before launch."
+  },
+  {
+    "id": "sgd-005",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Felix",
+          "voice": "uk-male",
+          "text": "Let's get started. The faculty is drafting a policy on generative writing tools in assessed essays, and they've asked for student input. My instinct is that a blanket prohibition is unenforceable. Detection software is notoriously unreliable, and you'd end up accusing honest students on the strength of a probability score. And the tools are already embedded in ordinary word processors, so the boundary is far from clear."
+        },
+        {
+          "speaker": "Imogen",
+          "voice": "uk-female",
+          "text": "I'd go further, actually. Prohibition also misrepresents the world we're entering. Every profession is going to integrate these tools, so surely the pedagogically defensible position is to teach discerning use rather than pretend they don't exist."
+        },
+        {
+          "speaker": "Samir",
+          "voice": "us-male",
+          "text": "I have to disagree with both of you there. An essay isn't merely a product; it's evidence of a cognitive process. If the scaffolding of an argument is outsourced, the grade certifies a competence the student may simply not possess. That undermines the credential for everyone. Employers and admissions tutors rely on the assumption that the work reflects the student's own reasoning."
+        },
+        {
+          "speaker": "Imogen",
+          "voice": "uk-female",
+          "text": "But Samir, isn't that equally true of a diligent proofreader or a well-read flatmate? We've always tolerated a certain amount of assistance."
+        },
+        {
+          "speaker": "Samir",
+          "voice": "us-male",
+          "text": "Not on this scale, though. A flatmate doesn't draft three thousand fluent words in a minute. The difference in degree has become a difference in kind."
+        },
+        {
+          "speaker": "Felix",
+          "voice": "uk-male",
+          "text": "Sorry, can I bring us back to something practical? Perhaps the answer lies in assessment design rather than surveillance. If a proportion of the grade came from an oral defence, where students explain their reasoning, then outsourcing becomes self-defeating."
+        },
+        {
+          "speaker": "Samir",
+          "voice": "us-male",
+          "text": "That's a genuinely persuasive point. I'm still uneasy about permissive rules, but if understanding is verified orally, my objection about the credential largely falls away. It's the verification I care about, not the tool itself."
+        },
+        {
+          "speaker": "Imogen",
+          "voice": "uk-female",
+          "text": "And I'd concede that disclosure should be mandatory. Students should declare exactly how a tool was used, with prompts appended, so markers can judge it. Transparency seems the minimum price of permission."
+        },
+        {
+          "speaker": "Felix",
+          "voice": "uk-male",
+          "text": "So we're converging on permitted but declared use, combined with a short viva for major assignments."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "What policy the faculty should adopt on generative writing tools in assessed essays",
+        "keywords": [
+          "generative",
+          "essays"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Felix",
+          "points": [
+            {
+              "point": "Argues a ban is unenforceable because detection is unreliable",
+              "keywords": [
+                "unenforceable",
+                "detection"
+              ]
+            },
+            {
+              "point": "Proposes an oral defence as part of assessment design",
+              "keywords": [
+                "oral defence"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Imogen",
+          "points": [
+            {
+              "point": "Believes students should be taught discerning use for future professions",
+              "keywords": [
+                "discerning",
+                "professions"
+              ]
+            },
+            {
+              "point": "Concedes that disclosure should be mandatory",
+              "keywords": [
+                "disclosure"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Samir",
+          "points": [
+            {
+              "point": "Warns that outsourcing undermines what the credential certifies",
+              "keywords": [
+                "credential",
+                "outsourcing"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All converge on permitted but declared use with a viva for major work",
+          "keywords": [
+            "declared",
+            "viva"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Samir disagrees with Imogen that the help is comparable to traditional assistance",
+          "keywords": [
+            "assistance",
+            "scale"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Felix, Imogen and Samir debated how the faculty should regulate generative writing tools in assessed essays. Felix opened by calling a prohibition unenforceable, since detection software is unreliable and risks wrongly accusing honest students. Imogen went further, maintaining that because professions will absorb these tools, universities should teach discerning use instead. Samir dissented sharply: an essay evidences a thinking process, so outsourcing the argument means the credential certifies abilities a student may lack. When Imogen likened the tools to ordinary assistance from proofreaders or friends, Samir rejected the comparison on grounds of scale. Felix then reframed the issue around assessment design, proposing an oral defence in which students explain their reasoning. This largely dissolved Samir's objection, while Imogen accepted that disclosure, including appended prompts, should be compulsory. They converged on permitted but declared use, supported by a short viva for major assignments."
+  },
+  {
+    "id": "sgd-006",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Hugo",
+          "voice": "uk-male",
+          "text": "So the topic is the landscape painting that was left to the college by a former student decades ago. The governors are considering selling it at auction to endow a scholarship fund. I think they should. It hangs in a corridor nobody visits, and the money could pay for dozens of students from poorer backgrounds. Frankly, most students don't even know it exists."
+        },
+        {
+          "speaker": "Rosa",
+          "voice": "uk-female",
+          "text": "I strongly disagree, Hugo. The painting was a gift on the understanding that it would stay in the college. Selling it breaks faith with the donor, and it tells every future benefactor that their gift could be turned into cash the moment it's convenient. Universities depend on that kind of trust far more than on any single painting."
+        },
+        {
+          "speaker": "Yasmin",
+          "voice": "us-female",
+          "text": "I see Rosa's point about trust, but I'm not sure a donor from that long ago would want the picture kept in a dim corridor either. Do we know what the original bequest actually says?"
+        },
+        {
+          "speaker": "Hugo",
+          "voice": "uk-male",
+          "text": "Apparently it doesn't set any conditions. Legally the college is free to sell."
+        },
+        {
+          "speaker": "Rosa",
+          "voice": "uk-female",
+          "text": "Legally, yes, but that isn't the same as ethically. And once it goes to a private buyer, it may disappear from public view altogether. At least now any student can walk past it. Art locked away in a private house benefits nobody but the owner."
+        },
+        {
+          "speaker": "Yasmin",
+          "voice": "us-female",
+          "text": "That's what bothers me too, the loss of public access. What if the college offered it first to a public gallery, even at a lower price? The scholarship would still get funding, and the painting would remain on display."
+        },
+        {
+          "speaker": "Hugo",
+          "voice": "uk-male",
+          "text": "I'd accept that. I'm not attached to the highest bid; I just want the money working for students instead of sitting on a wall. A gallery sale would probably still raise enough for several scholarships each year."
+        },
+        {
+          "speaker": "Rosa",
+          "voice": "uk-female",
+          "text": "I'm still uneasy about selling at all. But if it goes to a public collection, with the donor's name credited and the scholarship named after them, I could live with it."
+        },
+        {
+          "speaker": "Yasmin",
+          "voice": "us-female",
+          "text": "I agree, and that might actually honour the donor more than the corridor does."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the college should sell a donated painting to fund scholarships",
+        "keywords": [
+          "painting",
+          "scholarship"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Hugo",
+          "points": [
+            {
+              "point": "Supports selling because the painting is unseen and the money would help poorer students",
+              "keywords": [
+                "auction",
+                "poorer"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Rosa",
+          "points": [
+            {
+              "point": "Opposes the sale as breaking faith with the donor and deterring benefactors",
+              "keywords": [
+                "donor",
+                "benefactors"
+              ]
+            },
+            {
+              "point": "Distinguishes what is legal from what is ethical",
+              "keywords": [
+                "ethical"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Yasmin",
+          "points": [
+            {
+              "point": "Proposes offering the painting first to a public gallery to keep public access",
+              "keywords": [
+                "public gallery",
+                "public access"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All accept a sale to a public collection with the donor credited",
+          "keywords": [
+            "public collection",
+            "credited"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Hugo and Rosa disagree on whether the painting should be sold at all",
+          "keywords": [
+            "sold"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students discussed whether their college should auction a landscape painting bequeathed by a former student in order to endow a scholarship. Hugo favoured the sale, noting that the picture hangs in an unvisited corridor while the proceeds could support many poorer students. Rosa firmly opposed it, arguing that selling would break faith with the donor and deter future benefactors, and she stressed that being legally free to sell did not make it ethical. Yasmin sympathised with Rosa's concern about trust but was chiefly worried that a private buyer would end public access. She therefore proposed offering the work first to a public gallery. Hugo agreed, as his priority was funding rather than the top bid. Rosa remained uneasy about the painting being sold, yet accepted a sale to a public collection if the donor were credited and the scholarship named in their honour."
+  },
+  {
+    "id": "sgd-007",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Vera",
+          "voice": "us-female",
+          "text": "Our reading this week was on the so-called file drawer problem: studies that find no effect rarely get published, so the literature systematically overstates how well things work. I'd argue journals have an obligation to publish null results, provided the methodology is sound. Reviews built on that skewed record then mislead clinicians and policymakers."
+        },
+        {
+          "speaker": "Theo",
+          "voice": "uk-male",
+          "text": "In principle I agree, but journals operate under severe constraints on space and reviewer time. If they're inundated with inconclusive findings, readers will drown in noise. A null result from an underpowered study tells you almost nothing. Editors have to make choices, and novelty is part of what makes a paper worth reading."
+        },
+        {
+          "speaker": "Karim",
+          "voice": "us-male",
+          "text": "That's precisely why preregistration matters, though. If researchers commit to their hypotheses and analysis plan before collecting data, and the journal accepts the paper at that stage, then publication no longer depends on whether the result is exciting."
+        },
+        {
+          "speaker": "Theo",
+          "voice": "uk-male",
+          "text": "Hold on, Karim. Preregistration can become a straitjacket. Some of the most fruitful discoveries were serendipitous; somebody noticed an anomaly they hadn't predicted. Rigid protocols could suppress exactly that kind of exploration. Penicillin is the classic example of a discovery nobody planned."
+        },
+        {
+          "speaker": "Vera",
+          "voice": "us-female",
+          "text": "I'd dispute that. Preregistration doesn't prohibit exploratory analysis; it simply requires you to label it as exploratory, so nobody mistakes a post hoc pattern for a confirmed hypothesis."
+        },
+        {
+          "speaker": "Theo",
+          "voice": "uk-male",
+          "text": "Fine, if the distinction is transparent, I'm much less troubled. My concern was really about reviewers penalising anything outside the original plan. Transparency is the real safeguard."
+        },
+        {
+          "speaker": "Karim",
+          "voice": "us-male",
+          "text": "And to address your point about noise, Theo, journals could insist on adequate statistical power at the registration stage. Then the null results that get published are genuinely informative. An underpowered design would simply be sent back before any data were collected."
+        },
+        {
+          "speaker": "Theo",
+          "voice": "uk-male",
+          "text": "That I can endorse. A well-powered null is a finding in its own right."
+        },
+        {
+          "speaker": "Vera",
+          "voice": "us-female",
+          "text": "So we agree: registered reports with power requirements, and exploratory work allowed but clearly labelled. The disagreement that remains is how far journals should be compelled rather than encouraged. I'd still argue for compulsion, at least for publicly funded trials."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether journals should publish null results to address the file drawer problem",
+        "keywords": [
+          "null results",
+          "file drawer"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Vera",
+          "points": [
+            {
+              "point": "Argues journals have an obligation to publish sound null results",
+              "keywords": [
+                "obligation"
+              ]
+            },
+            {
+              "point": "Says preregistration still allows exploratory analysis if labelled",
+              "keywords": [
+                "exploratory",
+                "labelled"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Theo",
+          "points": [
+            {
+              "point": "Worries about limited space and noise from underpowered studies",
+              "keywords": [
+                "underpowered",
+                "noise"
+              ]
+            },
+            {
+              "point": "Fears preregistration could suppress serendipitous discovery",
+              "keywords": [
+                "serendipitous"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Karim",
+          "points": [
+            {
+              "point": "Advocates preregistration with acceptance before data collection",
+              "keywords": [
+                "preregistration"
+              ]
+            },
+            {
+              "point": "Proposes requiring adequate statistical power at registration",
+              "keywords": [
+                "statistical power"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All endorse registered reports with power requirements and labelled exploratory work",
+          "keywords": [
+            "registered reports"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Theo and Vera dispute whether preregistration restricts exploration",
+          "keywords": [
+            "straitjacket"
+          ]
+        },
+        {
+          "point": "Unresolved whether journals should be compelled or encouraged",
+          "keywords": [
+            "compelled"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The seminar addressed the file drawer problem, whereby studies with null results go unpublished and the literature inflates apparent effects. Vera contended that journals have an obligation to publish methodologically sound null findings. Theo agreed in principle but cited limited space and reviewer time, warning that underpowered studies would add noise rather than knowledge. Karim advocated preregistration, under which journals accept papers before data collection, decoupling publication from striking results. Theo objected that this could become a straitjacket, stifling serendipitous discoveries, but Vera disputed this, explaining that exploratory analysis remains permissible provided it is labelled as such. Reassured, Theo softened his stance, and he welcomed Karim's further proposal to demand adequate statistical power at registration, so that published nulls would be informative. They ultimately endorsed registered reports with power thresholds, though they left unresolved whether journals should be compelled or merely encouraged to adopt them."
+  },
+  {
+    "id": "sgd-008",
+    "type": "summarize-group-discussion",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Ben",
+          "voice": "us-male",
+          "text": "Okay, so the question is whether the university gym should be free for all students. Right now a yearly pass costs quite a lot, and I know people who'd use it but just can't afford it. I think it should be free. Exercise is good for your health and for your studies. Lots of students sit at desks all day and hardly move."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "uk-female",
+          "text": "I agree that exercise helps, Ben, but nothing is really free. If the gym stops charging, the money has to come from somewhere, probably from higher fees or cuts to other services. Students who never go to the gym would end up paying for those who do."
+        },
+        {
+          "speaker": "Leila",
+          "voice": "us-female",
+          "text": "Sorry, can I add something? I used to go, and the problem wasn't only the price. At six in the evening it's so crowded you have to wait for every machine. If it became free, it would be even busier. I actually stopped going in the end because of the queues."
+        },
+        {
+          "speaker": "Ben",
+          "voice": "us-male",
+          "text": "That's true, but that's a reason to make it bigger, not to keep people out with a high price."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "uk-female",
+          "text": "I don't think that's realistic. A bigger gym would cost even more. What about a cheaper pass for students on low incomes, instead of making it free for everyone? The university would have to find space and pay for new equipment."
+        },
+        {
+          "speaker": "Leila",
+          "voice": "us-female",
+          "text": "I like that idea. And maybe free sessions at quiet times, like early morning or mid afternoon. That would spread people out across the day. Lots of people have free time then anyway."
+        },
+        {
+          "speaker": "Ben",
+          "voice": "us-male",
+          "text": "Okay, I can see that. I still think free is the best goal in the long run, but a lower price for students who need it would be a good first step. And free off-peak hours would help people try it."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "uk-female",
+          "text": "Yes, I'd support that. Then the people who really need help get it, without everyone else paying more. It seems fairer to me."
+        },
+        {
+          "speaker": "Leila",
+          "voice": "us-female",
+          "text": "So we agree on a discounted pass for low-income students and free off-peak sessions."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the university gym should be free for all students",
+        "keywords": [
+          "gym",
+          "free"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Ben",
+          "points": [
+            {
+              "point": "Wants the gym free because exercise helps health and studies, and the pass is too expensive",
+              "keywords": [
+                "afford",
+                "exercise"
+              ]
+            },
+            {
+              "point": "Still sees free access as the long-term goal",
+              "keywords": [
+                "long run"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Chloe",
+          "points": [
+            {
+              "point": "Argues free access would be paid for by other students through fees or cuts",
+              "keywords": [
+                "fees",
+                "cuts"
+              ]
+            },
+            {
+              "point": "Suggests a cheaper pass for low-income students",
+              "keywords": [
+                "low-income"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Leila",
+          "points": [
+            {
+              "point": "Points out the gym is already crowded at busy times",
+              "keywords": [
+                "crowded"
+              ]
+            },
+            {
+              "point": "Suggests free sessions at quiet times",
+              "keywords": [
+                "off-peak"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree on a discounted pass for low-income students and free off-peak sessions",
+          "keywords": [
+            "discounted",
+            "off-peak"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Ben and Chloe disagree on making the gym bigger",
+          "keywords": [
+            "bigger"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students talked about whether the university gym should be free for everyone. Ben said it should, because many students cannot afford the yearly pass, and exercise is good for both health and study. Chloe agreed that exercise matters, but she argued that free access would really be paid for through higher fees or cuts to other services, so non-users would cover the cost. Leila added that the gym is already crowded in the evening and would become even busier if it were free. Ben thought this meant the gym should be made bigger, but Chloe disagreed, saying expansion would cost even more. Instead, she suggested a cheaper pass for low-income students, and Leila proposed free sessions at off-peak times. Ben still saw free entry as the goal in the long run, but they all agreed on a discounted pass plus free off-peak sessions."
+  },
+  {
+    "id": "sgd-009",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Tamsin",
+          "voice": "uk-female",
+          "text": "So the proposal is to take the large arable field on the university farm out of cultivation and rewild it: stop ploughing, remove the drainage and let natural succession take its course, perhaps with a few grazing animals. I find it compelling. Intensive monoculture has eroded biodiversity, and a rewilded site would be an invaluable living laboratory for ecology students."
+        },
+        {
+          "speaker": "Elliot",
+          "voice": "uk-male",
+          "text": "I'm sceptical, I'm afraid. That field underpins long-term crop trials, some of which have run for many years. Abandoning it would sever datasets that are irreplaceable precisely because of their continuity. You can rewild somewhere else; you can't recreate a time series. Some of those records are used by researchers all over the country."
+        },
+        {
+          "speaker": "Rafael",
+          "voice": "us-male",
+          "text": "Can I interject? I think there's a broader question about food security. If every institution converts productive land into scrubland, we simply displace production elsewhere, potentially onto more ecologically sensitive land. That's the leakage problem."
+        },
+        {
+          "speaker": "Tamsin",
+          "voice": "uk-female",
+          "text": "I'd dispute the scale of that, Rafael. One field won't shift global supply. And the trials themselves rely on synthetic inputs that degrade the soil they're measuring. Biodiversity loss is a crisis too, and it rarely gets weighed properly against yield."
+        },
+        {
+          "speaker": "Elliot",
+          "voice": "uk-male",
+          "text": "That's a fair criticism of some trials, though not all. Several of them actually measure soil health under reduced inputs. Throwing them all out would lose that evidence as well."
+        },
+        {
+          "speaker": "Rafael",
+          "voice": "us-male",
+          "text": "Here's a thought. The farm has marginal strips along the river that flood every winter and barely yield anything. Rewilding those would create a wetland corridor without touching the trial plots."
+        },
+        {
+          "speaker": "Tamsin",
+          "voice": "uk-female",
+          "text": "I hadn't considered the riverside land. It's less dramatic than rewilding the whole field, but wetlands are disproportionately valuable for biodiversity, so I'd certainly accept that as a starting point."
+        },
+        {
+          "speaker": "Elliot",
+          "voice": "uk-male",
+          "text": "I agree entirely. That preserves the continuity of the trials while giving ecologists their site. I'd even suggest monitoring both, so the contrast becomes research in itself. A wetland right next to a cultivated field is an unusual opportunity."
+        },
+        {
+          "speaker": "Rafael",
+          "voice": "us-male",
+          "text": "Agreed. Although I'd still want the farm to report any lost yield, so the trade-off is transparent."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether an arable field on the university farm should be rewilded",
+        "keywords": [
+          "rewild",
+          "arable field"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Tamsin",
+          "points": [
+            {
+              "point": "Supports rewilding for biodiversity and as a living laboratory",
+              "keywords": [
+                "biodiversity",
+                "living laboratory"
+              ]
+            },
+            {
+              "point": "Accepts riverside wetland as a starting point",
+              "keywords": [
+                "wetland"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Elliot",
+          "points": [
+            {
+              "point": "Opposes losing long-term crop trials whose continuity is irreplaceable",
+              "keywords": [
+                "crop trials",
+                "continuity"
+              ]
+            },
+            {
+              "point": "Suggests monitoring both sites as research",
+              "keywords": [
+                "monitoring"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Rafael",
+          "points": [
+            {
+              "point": "Raises food security and the leakage problem",
+              "keywords": [
+                "food security",
+                "leakage"
+              ]
+            },
+            {
+              "point": "Proposes rewilding the flood-prone riverside strips",
+              "keywords": [
+                "riverside"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree to rewild the riverside strips and keep the trial plots",
+          "keywords": [
+            "riverside",
+            "trial plots"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Tamsin disputes the scale of Rafael's leakage concern",
+          "keywords": [
+            "scale"
+          ]
+        },
+        {
+          "point": "Tamsin and Elliot disagree over whether the trials degrade the soil",
+          "keywords": [
+            "synthetic inputs"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The discussion centred on whether to rewild a large arable field on the university farm. Tamsin championed the idea, citing the biodiversity lost to intensive monoculture and the value of a living laboratory for ecologists. Elliot resisted, since the field hosts long-term crop trials whose continuity makes their data irreplaceable. Rafael widened the debate to food security, warning of leakage, whereby production simply moves onto more fragile land. Tamsin disputed the scale of that risk and criticised the trials for relying on synthetic inputs, a charge Elliot accepted only partly, noting that some trials study reduced inputs. Rafael then suggested rewilding the flood-prone riverside strips instead, which yield little. Tamsin welcomed a wetland as a starting point, and Elliot endorsed it because the trial plots would remain intact, proposing that monitoring both sites could itself be research. Rafael concurred, asking only that any yield loss be reported."
+  },
+  {
+    "id": "sgd-010",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Jonah",
+          "voice": "uk-male",
+          "text": "So, lecture recordings. The department is thinking of stopping them because attendance has dropped, and some lecturers blame the recordings. I can understand why. Half the seats in our statistics module are empty by the third week. Lecturers find it quite demoralising to talk to a room that's mostly empty."
+        },
+        {
+          "speaker": "Marisol",
+          "voice": "us-female",
+          "text": "But that's a correlation, Jonah, not proof. Attendance might have fallen for all sorts of reasons: timetable clashes, longer commutes, more students working. Removing recordings could just punish the people who already can't be there."
+        },
+        {
+          "speaker": "Greta",
+          "voice": "uk-female",
+          "text": "Exactly. I rely on them, and not because I'm lazy. English is my second language, and being able to pause and replay a difficult explanation makes a huge difference. For students with disabilities they're often essential. Taking recordings away would hit those students hardest."
+        },
+        {
+          "speaker": "Jonah",
+          "voice": "uk-male",
+          "text": "I agree that accessibility matters, Greta, and I'm not arguing for abolishing them for everyone. But there's something lost when a lecture hall is almost empty. You can't ask a question of a video, and lecturers say the atmosphere has gone flat."
+        },
+        {
+          "speaker": "Marisol",
+          "voice": "us-female",
+          "text": "Then maybe the issue is what happens in the room, not the recording. If lectures were more interactive, with problems to work through in groups, people would have a reason to turn up. At the moment the lecture is basically the recording, just live."
+        },
+        {
+          "speaker": "Jonah",
+          "voice": "uk-male",
+          "text": "That's a fair point. Though I still think recordings make it too easy to put things off. Some people plan to watch twelve hours the night before the exam."
+        },
+        {
+          "speaker": "Greta",
+          "voice": "uk-female",
+          "text": "Sorry, but I don't think it's the university's job to protect us from bad study habits by removing a useful resource. We're adults, and we're responsible for how we manage our time."
+        },
+        {
+          "speaker": "Marisol",
+          "voice": "us-female",
+          "text": "What if the recordings stay, but some in-class activities aren't recorded and count towards a small part of the grade? Then there's a reason to attend without excluding anyone."
+        },
+        {
+          "speaker": "Jonah",
+          "voice": "uk-male",
+          "text": "I could support that, as long as students with genuine reasons for missing class get an alternative task."
+        },
+        {
+          "speaker": "Greta",
+          "voice": "uk-female",
+          "text": "Agreed. That keeps accessibility while giving the lecture itself more value."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the department should stop recording lectures because attendance has fallen",
+        "keywords": [
+          "recordings",
+          "attendance"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Jonah",
+          "points": [
+            {
+              "point": "Believes recordings contribute to empty lecture halls and procrastination",
+              "keywords": [
+                "empty",
+                "put off"
+              ]
+            },
+            {
+              "point": "Wants an alternative task for students with genuine reasons",
+              "keywords": [
+                "alternative task"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Marisol",
+          "points": [
+            {
+              "point": "Says the drop is a correlation, not proof of cause",
+              "keywords": [
+                "correlation"
+              ]
+            },
+            {
+              "point": "Proposes unrecorded in-class activities counting towards the grade",
+              "keywords": [
+                "interactive",
+                "grade"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Greta",
+          "points": [
+            {
+              "point": "Relies on recordings as a second-language speaker; essential for accessibility",
+              "keywords": [
+                "second language",
+                "accessibility"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree to keep recordings while adding graded in-class activities",
+          "keywords": [
+            "keep",
+            "in-class"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Greta and Jonah disagree on whether the university should guard against bad study habits",
+          "keywords": [
+            "study habits"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The group examined a plan to stop recording lectures after a fall in attendance. Jonah sympathised with the plan, describing a statistics module that is half empty, and argued that a video cannot answer questions. Marisol cautioned that the link was a correlation rather than proof, as timetable clashes, commuting or paid work could explain the decline. Greta defended recordings on grounds of accessibility, explaining that as a second language speaker she depends on replaying explanations, and that many disabled students need them. Jonah accepted this but maintained that recordings let students put off revision, whereas Greta insisted it was not the university's role to police study habits by withdrawing resources. Marisol suggested making lectures more interactive, with some unrecorded in-class activities counting towards the grade. They agreed to keep the recordings on that basis, with Jonah adding that students with legitimate absences should receive an alternative task."
+  },
+  {
+    "id": "sgd-011",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Petra",
+          "voice": "us-female",
+          "text": "Right, the case for today is the mural that appeared overnight on the old boiler house. Nobody commissioned it, and the building is due to be renovated. The estates office wants to paint over it. I think that would be a mistake. It's an exceptionally accomplished piece, and it's become something of a landmark for students."
+        },
+        {
+          "speaker": "Henry",
+          "voice": "uk-male",
+          "text": "I appreciate its quality, but I'm wary of the precedent. If the university preserves unauthorised work because it happens to be good, it's effectively rewarding trespass. And who decides what counts as good enough to keep? That's an arbitrary aesthetic judgement dressed up as policy. Other buildings would be tagged within weeks."
+        },
+        {
+          "speaker": "Pablo",
+          "voice": "us-male",
+          "text": "With respect, Henry, institutions make aesthetic judgements all the time. Every gallery acquisition is one. The transgressive origin of street art is part of its meaning. Sanitising it out of existence erases a genuine form of vernacular expression. Some of the most celebrated art of the last century began on walls exactly like that one."
+        },
+        {
+          "speaker": "Henry",
+          "voice": "uk-male",
+          "text": "But a gallery acquires work through a transparent process. This would be ad hoc, driven by whichever piece attracts the most enthusiasm online. That isn't curation; it's a popularity contest."
+        },
+        {
+          "speaker": "Petra",
+          "voice": "us-female",
+          "text": "Then let's make the process transparent. A panel, including students and someone from the art history department, could assess pieces case by case. That way it's not about online popularity."
+        },
+        {
+          "speaker": "Pablo",
+          "voice": "us-male",
+          "text": "I'm not entirely comfortable with that either, to be honest. Institutionalising street art arguably neutralises it. Perhaps the more authentic response is to photograph it thoroughly and accept its impermanence."
+        },
+        {
+          "speaker": "Petra",
+          "voice": "us-female",
+          "text": "That's a surprising turn from you, Pablo! But I take the point that ephemerality is part of the tradition. You've just argued for its meaning."
+        },
+        {
+          "speaker": "Henry",
+          "voice": "uk-male",
+          "text": "Interestingly, I agree with Pablo there. Documentation respects the work without endorsing the act. I'd add a legal wall elsewhere on campus, so artists have a sanctioned outlet."
+        },
+        {
+          "speaker": "Petra",
+          "voice": "us-female",
+          "text": "I'd still argue this particular mural deserves to survive. But a high-quality archive and a designated wall would be a reasonable compromise if the renovation genuinely can't accommodate it."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the university should preserve an unauthorised mural on a building due for renovation",
+        "keywords": [
+          "mural",
+          "unauthorised"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Petra",
+          "points": [
+            {
+              "point": "Wants the mural preserved as an accomplished landmark",
+              "keywords": [
+                "landmark"
+              ]
+            },
+            {
+              "point": "Proposes a transparent panel to assess pieces",
+              "keywords": [
+                "panel"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Henry",
+          "points": [
+            {
+              "point": "Fears preserving it rewards trespass and relies on arbitrary judgement",
+              "keywords": [
+                "trespass",
+                "arbitrary"
+              ]
+            },
+            {
+              "point": "Suggests a legal wall as a sanctioned outlet",
+              "keywords": [
+                "legal wall"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Pablo",
+          "points": [
+            {
+              "point": "Argues street art's transgressive origin is part of its meaning",
+              "keywords": [
+                "transgressive"
+              ]
+            },
+            {
+              "point": "Shifts to documenting it and accepting its impermanence",
+              "keywords": [
+                "impermanence",
+                "photograph"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All accept documentation plus a designated legal wall as a compromise",
+          "keywords": [
+            "archive",
+            "legal wall"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Henry and Pablo dispute whether institutions can legitimately judge which street art to keep",
+          "keywords": [
+            "aesthetic judgement"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "This debate concerned an unauthorised mural on a campus building awaiting renovation. Petra wanted it preserved, describing it as an accomplished work that has become a student landmark. Henry objected that keeping it would reward trespass and rest on an arbitrary aesthetic judgement. Pablo countered that institutions make such judgements constantly and that the transgressive origin of street art is integral to its meaning. When Henry criticised the ad hoc nature of the decision, Petra proposed a transparent panel to assess works individually. Unexpectedly, Pablo then questioned whether institutional protection neutralises street art, suggesting instead that the university photograph the mural and accept its impermanence. Henry agreed with this, since documentation honours the work without condoning the act, and he added a legal wall elsewhere as a sanctioned outlet. Petra still believed this mural merited survival, but accepted a thorough archive and a designated wall as a compromise."
+  },
+  {
+    "id": "sgd-012",
+    "type": "summarize-group-discussion",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Isaac",
+          "voice": "us-male",
+          "text": "Okay, so the faculty wants every science student to do some public outreach before they graduate, like running a stand at a school science fair or helping at the observatory open nights. I think it's a great idea. Explaining your subject to people who aren't experts is a skill every scientist needs. It also helps the public trust science more."
+        },
+        {
+          "speaker": "Esther",
+          "voice": "uk-female",
+          "text": "I agree it's a useful skill, Isaac, but I don't think it should be compulsory. Our timetable is already full of lab work. If outreach takes up ten hours a term, something else has to go, and for some people that's paid work they need. Lots of students already struggle to fit everything in."
+        },
+        {
+          "speaker": "Zara",
+          "voice": "us-female",
+          "text": "Can I add something? I did a few school visits last year, and the kids were amazing. But I also saw a student who obviously didn't want to be there, and the children noticed. Forcing people might give a bad impression of science. Children can tell straight away if you're bored."
+        },
+        {
+          "speaker": "Isaac",
+          "voice": "us-male",
+          "text": "That's fair, but lots of things in a degree are compulsory and people still do them well. And outreach helps with jobs. Employers like to see communication experience."
+        },
+        {
+          "speaker": "Esther",
+          "voice": "uk-female",
+          "text": "Sorry, but I disagree with the idea that everyone needs the same activity for that. You can learn communication by giving presentations or writing for the student newspaper. Not everyone is comfortable with children, and that's okay."
+        },
+        {
+          "speaker": "Zara",
+          "voice": "us-female",
+          "text": "So maybe the answer is a choice. Students have to show some communication experience, but they can pick outreach or another option."
+        },
+        {
+          "speaker": "Isaac",
+          "voice": "us-male",
+          "text": "Hmm. I wanted outreach for everyone, but I can see why a choice is better. As long as outreach is clearly the main option and well supported. Most people would probably choose it anyway if it's well organised."
+        },
+        {
+          "speaker": "Esther",
+          "voice": "uk-female",
+          "text": "I'm happy with that. And the hours should count as part of a module, so it doesn't take time from paid work."
+        },
+        {
+          "speaker": "Zara",
+          "voice": "us-female",
+          "text": "Agreed. A communication requirement with outreach as one option, counted inside the timetable. That seems fair to everyone."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether public outreach should be compulsory for science students",
+        "keywords": [
+          "outreach",
+          "compulsory"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Isaac",
+          "points": [
+            {
+              "point": "Supports compulsory outreach because explaining science is a key skill and helps with jobs",
+              "keywords": [
+                "explaining",
+                "employers"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Esther",
+          "points": [
+            {
+              "point": "Opposes compulsion because the timetable is full and some students need paid work",
+              "keywords": [
+                "timetable",
+                "paid work"
+              ]
+            },
+            {
+              "point": "Wants the hours counted within a module",
+              "keywords": [
+                "module"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Zara",
+          "points": [
+            {
+              "point": "Warns that unwilling students give a bad impression of science",
+              "keywords": [
+                "bad impression"
+              ]
+            },
+            {
+              "point": "Suggests a choice between outreach and other communication options",
+              "keywords": [
+                "choice"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree on a communication requirement with outreach as one option",
+          "keywords": [
+            "communication",
+            "option"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Isaac and Esther disagree on whether everyone should do the same activity",
+          "keywords": [
+            "same activity"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students discussed whether outreach, such as school visits or observatory open nights, should be compulsory for all science students. Isaac supported the plan, saying that explaining science to non-experts is an essential skill and that employers value communication experience. Esther agreed the skill matters but argued the timetable is already full and that some students need time for paid work. Zara, who had done school visits, warned that an unwilling student can give children a bad impression of science. Esther also disagreed with Isaac that everyone should do the same activity, because presentations or student journalism can build the same skills. Zara therefore suggested a choice: a communication requirement that students could meet through outreach or another option. Isaac changed his view and accepted this, provided outreach stayed the main route, and Esther asked that the hours count as part of a module."
+  },
+  {
+    "id": "sgd-013",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Wesley",
+          "voice": "us-male",
+          "text": "Our topic is consumer health wearables, the wristbands and rings that track sleep, heart rate and so on. I'm fairly enthusiastic. Continuous monitoring empowers individuals to notice patterns that an annual check-up would miss, and there are cases where an irregular rhythm was flagged early enough to matter. People are taking a more active interest in their own health."
+        },
+        {
+          "speaker": "Keira",
+          "voice": "uk-female",
+          "text": "I'm genuinely ambivalent. Anecdotes of early detection are compelling, but we hear far less about false alarms. A device that generates spurious warnings can provoke considerable anxiety and send healthy people to doctors for reassurance, which burdens an already stretched system. Nobody counts those costs."
+        },
+        {
+          "speaker": "Tomas",
+          "voice": "uk-male",
+          "text": "And there's a subtler problem. These devices encourage people to outsource their perception of their own bodies. I know people who feel exhausted only after their app tells them they slept badly. It's a kind of medicalisation of ordinary life. Feeling tired should come from your body, not a screen."
+        },
+        {
+          "speaker": "Wesley",
+          "voice": "us-male",
+          "text": "Hold on, Tomas, that strikes me as rather paternalistic. Plenty of people find the data motivating. Seeing your resting heart rate fall as you get fitter is genuinely rewarding."
+        },
+        {
+          "speaker": "Tomas",
+          "voice": "uk-male",
+          "text": "I don't deny that, but I'd contest the idea that more data automatically means better health. Interpretation is everything, and most users have no training in it. A number on a screen can mislead as easily as it informs."
+        },
+        {
+          "speaker": "Keira",
+          "voice": "uk-female",
+          "text": "That's where I'd locate the real issue. The technology isn't inherently harmful; the problem is how the information is presented. Devices that display alarming metrics without context invite misreading."
+        },
+        {
+          "speaker": "Wesley",
+          "voice": "us-male",
+          "text": "I'd concede that. Manufacturers do have an incentive to make every fluctuation feel significant, because engagement sells. That's a fair criticism of the industry."
+        },
+        {
+          "speaker": "Tomas",
+          "voice": "uk-male",
+          "text": "So perhaps the line is this: wearables can be valuable for fitness and motivation, but anything framed as a diagnosis should meet clinical standards of validation."
+        },
+        {
+          "speaker": "Keira",
+          "voice": "uk-female",
+          "text": "I'd endorse that, with clearer guidance about what counts as a normal variation, so users aren't alarmed unnecessarily."
+        },
+        {
+          "speaker": "Wesley",
+          "voice": "us-male",
+          "text": "Agreed. I'm still more optimistic than either of you, though."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether consumer health wearables benefit users or cause harm",
+        "keywords": [
+          "wearables",
+          "monitoring"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Wesley",
+          "points": [
+            {
+              "point": "Enthusiastic: continuous monitoring catches patterns and motivates fitness",
+              "keywords": [
+                "early",
+                "motivating"
+              ]
+            },
+            {
+              "point": "Concedes manufacturers profit from making fluctuations seem significant",
+              "keywords": [
+                "engagement"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Keira",
+          "points": [
+            {
+              "point": "Worries false alarms cause anxiety and burden health services",
+              "keywords": [
+                "false alarms",
+                "anxiety"
+              ]
+            },
+            {
+              "point": "Locates the problem in presentation without context",
+              "keywords": [
+                "context"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Tomas",
+          "points": [
+            {
+              "point": "Argues devices medicalise ordinary life and users cannot interpret data",
+              "keywords": [
+                "medicalisation",
+                "interpret"
+              ]
+            },
+            {
+              "point": "Proposes clinical validation for diagnostic claims",
+              "keywords": [
+                "clinical",
+                "validation"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree diagnostic claims need clinical validation and clearer guidance",
+          "keywords": [
+            "clinical",
+            "guidance"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Wesley and Tomas disagree on whether more data means better health",
+          "keywords": [
+            "paternalistic",
+            "more data"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The discussion examined consumer health wearables that track sleep and heart rate. Wesley was enthusiastic, arguing that continuous monitoring reveals patterns a routine check-up misses and can provide early warning of heart problems. Keira felt ambivalent, noting that false alarms receive less attention yet generate anxiety and send healthy users to already stretched services. Tomas raised a subtler concern: the devices encourage a medicalisation of everyday life, as people let apps define how they feel. Wesley called this paternalistic, since many find the data motivating, but Tomas rejected the assumption that more data yields better health, stressing that most users cannot interpret it. Keira located the core problem in presentation, criticising metrics displayed without context, and Wesley conceded that firms profit from engagement. They agreed that any diagnostic claim should require clinical validation, alongside clearer guidance on normal variation, though Wesley remained the most optimistic."
+  },
+  {
+    "id": "sgd-014",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Victor",
+          "voice": "uk-male",
+          "text": "So the geography department runs a field trip abroad every year, to study volcanic landscapes, and it involves flights for about forty people. There's a proposal to keep the trip but buy carbon offsets for the flights. I think that's a sensible balance. Students get the experience, and the emissions are compensated. For many students it's the highlight of the whole degree."
+        },
+        {
+          "speaker": "Mei",
+          "voice": "us-female",
+          "text": "I'm not sure offsets really compensate, though. Some tree-planting projects store carbon for decades, but the emissions from the flight happen immediately. And there have been reports of projects that would have happened anyway, so the offset adds nothing. Planted trees can also be lost to fire or disease."
+        },
+        {
+          "speaker": "Joanna",
+          "voice": "uk-female",
+          "text": "That's my concern too. Offsetting can become a way of feeling virtuous without changing behaviour. Why not run the trip somewhere reachable by train? There are excellent coastal and upland sites within a few hours. And travelling by train is part of the experience of seeing how landscapes change."
+        },
+        {
+          "speaker": "Victor",
+          "voice": "uk-male",
+          "text": "But that's not the same thing, Joanna. If the course is about active volcanoes, you can't study them in a place that doesn't have any. The trip exists for a specific scientific reason. Reading about lava flows is no substitute for standing on one."
+        },
+        {
+          "speaker": "Mei",
+          "voice": "us-female",
+          "text": "Fair point. Though maybe not every year group needs to fly. What if the overseas trip ran every other year, and the alternate years used a train-based trip to a different landscape?"
+        },
+        {
+          "speaker": "Joanna",
+          "voice": "uk-female",
+          "text": "I'd go along with that. It halves the flights without losing the volcanic fieldwork entirely. And students would still get proper fieldwork every year."
+        },
+        {
+          "speaker": "Victor",
+          "voice": "uk-male",
+          "text": "I can accept alternating years. But I disagree that offsets are worthless. If the department chooses certified projects that remove carbon permanently, they still reduce the harm of the flights that do happen. Doing nothing about those flights would be worse."
+        },
+        {
+          "speaker": "Mei",
+          "voice": "us-female",
+          "text": "I'd agree to offsets on that condition, as long as they're seen as a last step, not an excuse."
+        },
+        {
+          "speaker": "Joanna",
+          "voice": "uk-female",
+          "text": "So, fewer flights first, then high-quality offsets for whatever remains."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether an overseas field trip should continue with flights offset by carbon credits",
+        "keywords": [
+          "field trip",
+          "offsets"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Victor",
+          "points": [
+            {
+              "point": "Supports keeping the trip with offsets because volcanoes cannot be studied locally",
+              "keywords": [
+                "volcanic",
+                "compensated"
+              ]
+            },
+            {
+              "point": "Defends certified permanent-removal offsets",
+              "keywords": [
+                "certified"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Mei",
+          "points": [
+            {
+              "point": "Doubts offsets because of timing and projects that would happen anyway",
+              "keywords": [
+                "decades",
+                "anyway"
+              ]
+            },
+            {
+              "point": "Proposes alternating overseas and train-based trips",
+              "keywords": [
+                "every other year"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Joanna",
+          "points": [
+            {
+              "point": "Says offsetting lets people feel virtuous without changing behaviour; suggests train destinations",
+              "keywords": [
+                "virtuous",
+                "train"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree to reduce flights first and offset what remains",
+          "keywords": [
+            "fewer flights",
+            "remains"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Victor and Mei disagree on whether offsets genuinely compensate",
+          "keywords": [
+            "worthless"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The group debated whether the geography department's annual overseas field trip should continue with its flights compensated by carbon offsets. Victor considered this a sensible balance, arguing that volcanic landscapes cannot be studied at home. Mei questioned whether offsets truly compensate, since trees absorb carbon over decades while flight emissions are immediate, and some projects would have gone ahead anyway. Joanna agreed, warning that offsetting lets people feel virtuous without altering behaviour, and she proposed destinations reachable by train. Victor rejected this as scientifically unsuitable for a course on active volcanoes. Mei then suggested running the overseas trip every other year, alternating with a train-based trip, which Joanna accepted because it halves the flights. Victor accepted the alternation too but disputed that offsets were worthless, provided they are certified and permanent. Mei agreed on that condition, and they settled on fewer flights first, with quality offsets for what remains."
+  },
+  {
+    "id": "sgd-015",
+    "type": "summarize-group-discussion",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Olivia",
+          "voice": "us-female",
+          "text": "So the library wants to make the whole third floor a phone-free zone, where you leave your phone in a locker at the entrance. I really like the idea. When my phone is on the desk, I check it every few minutes, even when I'm trying to concentrate. My grades suffered last term because of it."
+        },
+        {
+          "speaker": "Dev",
+          "voice": "us-male",
+          "text": "I get that, Olivia, but I use my phone for studying. I've got my flashcards on an app, and I use it to look up words. Taking it away completely seems like a step too far. Paper dictionaries aren't really practical any more."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "uk-male",
+          "text": "And what about emergencies? I've got a younger brother who's sometimes ill, and my mum needs to be able to reach me. I wouldn't feel comfortable locking my phone away for hours. It's not about social media for me at all."
+        },
+        {
+          "speaker": "Olivia",
+          "voice": "us-female",
+          "text": "Hmm, I hadn't really thought about that. But nobody is forcing anyone to go to the third floor. The other floors would stay the same."
+        },
+        {
+          "speaker": "Dev",
+          "voice": "us-male",
+          "text": "That's true. If it's only one floor and it's a choice, it's different. I thought it was the whole library. One quiet floor sounds fine."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "uk-male",
+          "text": "I still disagree with the lockers, though. Couldn't people just keep their phones on silent and in their bags? That should be enough."
+        },
+        {
+          "speaker": "Olivia",
+          "voice": "us-female",
+          "text": "I don't think it is. Even a phone in your bag is distracting, because you know it's there. That's why I'd choose the locker floor myself. Part of your brain is always waiting for it to buzz."
+        },
+        {
+          "speaker": "Dev",
+          "voice": "us-male",
+          "text": "What if the lockers had a small window, so you could see if someone was calling, and a staff member could pass on urgent messages? That might solve Liam's problem."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "uk-male",
+          "text": "Okay, that would help. If there's a way to be contacted in an emergency, I'm happy for it to go ahead, since it's only one floor. It's a good compromise."
+        },
+        {
+          "speaker": "Olivia",
+          "voice": "us-female",
+          "text": "Great. So we support one phone-free floor, with lockers and a way to get urgent messages."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether a library floor should become a phone-free zone with lockers",
+        "keywords": [
+          "phone-free",
+          "lockers"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Olivia",
+          "points": [
+            {
+              "point": "Supports the idea because phones on the desk break concentration",
+              "keywords": [
+                "concentrate",
+                "distracting"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Dev",
+          "points": [
+            {
+              "point": "Uses his phone for study apps and thought the ban went too far",
+              "keywords": [
+                "flashcards"
+              ]
+            },
+            {
+              "point": "Suggests lockers with a window and staff passing on urgent messages",
+              "keywords": [
+                "window",
+                "urgent messages"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Liam",
+          "points": [
+            {
+              "point": "Needs to be reachable in emergencies for family",
+              "keywords": [
+                "emergency",
+                "family"
+              ]
+            },
+            {
+              "point": "Prefers phones on silent in bags instead of lockers",
+              "keywords": [
+                "silent"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All support one phone-free floor with a way to receive urgent messages",
+          "keywords": [
+            "one floor",
+            "urgent messages"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Liam and Olivia disagree on whether a silent phone in a bag is enough",
+          "keywords": [
+            "silent",
+            "bag"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students discussed a plan to turn the library's third floor into a phone-free zone, with phones left in lockers. Olivia liked the idea because she checks her phone constantly and finds it hard to concentrate. Dev was against it at first, since he uses flashcards and dictionary apps for studying, and Liam worried about an emergency, as his family needs to contact him. Olivia replied that it was only one floor and nobody had to use it, which changed Dev's mind. Liam still disagreed with the lockers and suggested keeping phones silent in a bag, but Olivia argued that a phone in your bag is still distracting. Dev then proposed lockers with a small window and staff who could pass on urgent messages. Liam accepted this, and all three supported one floor without phones, as long as urgent messages could get through."
+  },
+  {
+    "id": "sgd-016",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Noah",
+          "voice": "us-male",
+          "text": "So the drama society has funding for three productions next year, and the question is whether they should all be new plays written by students. I'm strongly in favour. Students can study the classics in seminars. The society should be a place to create something original, not just repeat famous scripts. Where else will new writers get a chance to see their work performed?"
+        },
+        {
+          "speaker": "Delia",
+          "voice": "uk-female",
+          "text": "I disagree, Noah. Classic plays are the training ground for actors and directors. Working on a demanding text, with complex verse or layered characters, develops skills that a first draft by a student often can't. And let's be honest, the classics sell tickets. The society needs that money to survive."
+        },
+        {
+          "speaker": "Lucia",
+          "voice": "us-female",
+          "text": "Can I just pick up on the ticket point? Last year the student-written comedy actually sold out, while the period drama played to half-empty houses. So I'm not sure audiences only want familiar titles."
+        },
+        {
+          "speaker": "Delia",
+          "voice": "uk-female",
+          "text": "That's one example, Lucia. It might have been the cast, or the publicity, rather than the fact that it was new. A good review in the student paper helps too."
+        },
+        {
+          "speaker": "Lucia",
+          "voice": "us-female",
+          "text": "Maybe, but it suggests there's an appetite. My worry is different. New writing needs time to develop. If you put an unfinished script straight on stage, you risk a weak production that discourages the writer. Writers need to hear their lines read aloud and then rewrite them."
+        },
+        {
+          "speaker": "Noah",
+          "voice": "us-male",
+          "text": "That's a good point, and I'll admit I hadn't thought about the development side. Perhaps the society could run readings of new scripts during the year and only fully stage the strongest one."
+        },
+        {
+          "speaker": "Delia",
+          "voice": "uk-female",
+          "text": "I could agree with that. So two established plays and one new work that's been through a proper development process? That protects the writers and the budget."
+        },
+        {
+          "speaker": "Noah",
+          "voice": "us-male",
+          "text": "I'd prefer two new plays, to be honest. But one fully staged new play, plus regular script readings, is a reasonable start."
+        },
+        {
+          "speaker": "Lucia",
+          "voice": "us-female",
+          "text": "I agree. And we could review the balance after a year, depending on audiences and how the writers feel. We could also invite feedback from the audience at the readings."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the drama society should stage only new student-written plays",
+        "keywords": [
+          "drama society",
+          "student-written"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Noah",
+          "points": [
+            {
+              "point": "Supports new student plays because the society should create original work",
+              "keywords": [
+                "original"
+              ]
+            },
+            {
+              "point": "Proposes readings during the year to develop scripts",
+              "keywords": [
+                "readings"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Delia",
+          "points": [
+            {
+              "point": "Argues classic plays train performers and sell tickets",
+              "keywords": [
+                "classics",
+                "tickets"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Lucia",
+          "points": [
+            {
+              "point": "Points out a student comedy sold out, showing an appetite for new work",
+              "keywords": [
+                "sold out",
+                "appetite"
+              ]
+            },
+            {
+              "point": "Warns new writing needs time to develop",
+              "keywords": [
+                "develop"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree on two established plays and one developed new play, reviewed after a year",
+          "keywords": [
+            "established",
+            "review"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Delia and Lucia dispute whether audiences prefer familiar titles",
+          "keywords": [
+            "familiar titles"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The three students considered whether their drama society should devote all three of next year's productions to student-written plays. Noah argued it should, since the classics are covered in seminars and the society should be a space for original work. Delia disagreed, saying that demanding classics train actors and directors and that they sell more tickets. Lucia challenged this, pointing out that a new student comedy had sold out while a period drama had not, which suggested an appetite beyond familiar titles; Delia, however, attributed that success to casting or publicity. Lucia then raised a separate concern: new scripts need time to develop, or weak productions may discourage writers. Noah accepted this and suggested holding readings throughout the year. Delia agreed to two established plays and one developed new play, and although Noah preferred more new writing, all three agreed to review the balance after a year."
+  },
+  {
+    "id": "sgd-017",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Arjun",
+          "voice": "uk-male",
+          "text": "The question for this tutorial is whether public research funding should prioritise applied projects with foreseeable benefits over curiosity-driven basic research. I'd lean towards applied work. Public money is finite, and taxpayers can reasonably expect tangible returns, whether that's a vaccine, a cheaper battery or a more resilient crop. Researchers should be able to explain who benefits from their work."
+        },
+        {
+          "speaker": "Ingrid",
+          "voice": "uk-female",
+          "text": "I couldn't disagree more, Arjun. Historically, many transformative technologies emerged from research that had no obvious application at the time. The physics of how electrons behave in solids was pursued for its own sake, and decades later it underpinned modern electronics. You simply can't predict which inquiry will prove useful."
+        },
+        {
+          "speaker": "Kenji",
+          "voice": "us-male",
+          "text": "Can I interject? I think that argument, though compelling, suffers from survivorship bias. We remember the basic research that paid off spectacularly and forget the vast amount that led nowhere. Countless projects were perfectly rigorous and simply produced nothing useful."
+        },
+        {
+          "speaker": "Ingrid",
+          "voice": "uk-female",
+          "text": "But that's the nature of exploration. If you only fund what's guaranteed to succeed, you're no longer doing research; you're doing engineering. Failure is part of the price."
+        },
+        {
+          "speaker": "Arjun",
+          "voice": "uk-male",
+          "text": "Fair, though I'd point out that applied research also produces fundamental insights. Trying to solve a practical problem often reveals gaps in theory."
+        },
+        {
+          "speaker": "Kenji",
+          "voice": "us-male",
+          "text": "Which suggests the dichotomy itself is somewhat artificial. Perhaps the real question is about the portfolio. A funding body could protect a fixed share for open-ended inquiry, insulated from short-term political pressure, while directing the rest towards defined challenges."
+        },
+        {
+          "speaker": "Arjun",
+          "voice": "uk-male",
+          "text": "That's persuasive. I'd been framing it as an either-or choice, but a protected share for basic research seems entirely reasonable, provided the applied share remains the larger one. Short-term politics shouldn't be able to raid it."
+        },
+        {
+          "speaker": "Ingrid",
+          "voice": "uk-female",
+          "text": "I'd contest that proportion. Basic research is chronically underfunded relative to its long-term yield. But I agree with Kenji that a ring-fenced allocation is the essential principle."
+        },
+        {
+          "speaker": "Kenji",
+          "voice": "us-male",
+          "text": "So we agree on the structure, a protected allocation for basic science, and disagree on the exact balance. That's probably the right place to end up."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether public research funding should prioritise applied over basic research",
+        "keywords": [
+          "applied",
+          "basic research"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Arjun",
+          "points": [
+            {
+              "point": "Favours applied work because public money should bring tangible returns",
+              "keywords": [
+                "taxpayers",
+                "tangible"
+              ]
+            },
+            {
+              "point": "Accepts a protected share for basic research if applied remains larger",
+              "keywords": [
+                "larger"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Ingrid",
+          "points": [
+            {
+              "point": "Argues transformative technologies came from unpredictable curiosity-driven research",
+              "keywords": [
+                "curiosity-driven",
+                "unpredictable"
+              ]
+            },
+            {
+              "point": "Believes basic research is underfunded",
+              "keywords": [
+                "underfunded"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Kenji",
+          "points": [
+            {
+              "point": "Identifies survivorship bias in the historical argument",
+              "keywords": [
+                "survivorship bias"
+              ]
+            },
+            {
+              "point": "Proposes a portfolio with a ring-fenced share for open-ended inquiry",
+              "keywords": [
+                "portfolio",
+                "ring-fenced"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree on a protected allocation for basic science",
+          "keywords": [
+            "protected allocation"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Arjun and Ingrid disagree on the proportion given to each type",
+          "keywords": [
+            "proportion"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The tutorial addressed whether public funding should favour applied research over curiosity-driven basic science. Arjun initially leaned towards applied projects, arguing that finite public money should yield tangible returns for taxpayers. Ingrid strongly disagreed, contending that breakthroughs are unpredictable and citing how the study of electrons in solids made modern electronics possible. Kenji cautioned that her argument reflected survivorship bias, since unproductive research is forgotten, although Ingrid replied that exploration inevitably involves failure. Arjun added that applied work also generates theoretical insight, prompting Kenji to call the dichotomy artificial and to recast the issue as a portfolio, with a ring-fenced share for open-ended inquiry shielded from political pressure. Arjun abandoned his either-or framing and accepted this, provided the applied share stayed larger. Ingrid, who considers basic research underfunded, contested that proportion but endorsed the principle, so they agreed on a protected allocation while differing on its size."
+  },
+  {
+    "id": "sgd-018",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Farah",
+          "voice": "us-female",
+          "text": "So the students' union is campaigning for mental health days: up to three days a term when you can miss compulsory classes without a doctor's note. I fully support it. Getting an appointment can take weeks, and by then the crisis has usually passed. Students shouldn't have to prove they're struggling. Lots of students just push on until they burn out."
+        },
+        {
+          "speaker": "Yusuf",
+          "voice": "uk-male",
+          "text": "I understand the intention, Farah, but I think it could be misused. If no evidence is needed, some people will use those days to finish an essay or go home early for the weekend. Then the staff will start treating the whole scheme with suspicion."
+        },
+        {
+          "speaker": "Una",
+          "voice": "uk-female",
+          "text": "Sorry to interrupt, but isn't that a bit cynical, Yusuf? Most students don't miss class lightly. And even if a few people use a day to catch up on an essay, maybe that's because they're overwhelmed, which is exactly the point. Burnout looks a lot like laziness from the outside."
+        },
+        {
+          "speaker": "Yusuf",
+          "voice": "uk-male",
+          "text": "Maybe, but I'm not convinced it helps the people who are really unwell. Three days off doesn't replace proper support. My worry is the university uses this as a cheap alternative to hiring more counsellors. Waiting lists for counselling are already long."
+        },
+        {
+          "speaker": "Farah",
+          "voice": "us-female",
+          "text": "I agree with you there, actually. Mental health days shouldn't be the whole answer. But they're something that could start next term, while better counselling takes years to build."
+        },
+        {
+          "speaker": "Una",
+          "voice": "uk-female",
+          "text": "What if taking a day triggered a short, optional check-in with a personal tutor? Not to question the student, but to offer help and point them towards services."
+        },
+        {
+          "speaker": "Yusuf",
+          "voice": "uk-male",
+          "text": "That would ease my concern a lot. It turns the absence into a chance to connect people with support, rather than just a day off. Tutors would need some training, of course."
+        },
+        {
+          "speaker": "Farah",
+          "voice": "us-female",
+          "text": "As long as it's truly optional. If it feels like an interrogation, students won't use the scheme at all."
+        },
+        {
+          "speaker": "Una",
+          "voice": "uk-female",
+          "text": "Agreed. So we'd support the days, with an optional check-in, and keep pushing for more counsellors alongside them. Both things matter."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether students should be allowed mental health days without a doctor's note",
+        "keywords": [
+          "mental health days",
+          "doctor's note"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Farah",
+          "points": [
+            {
+              "point": "Supports the days because appointments take weeks and students should not have to prove struggling",
+              "keywords": [
+                "appointment",
+                "prove"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Yusuf",
+          "points": [
+            {
+              "point": "Fears misuse and staff suspicion",
+              "keywords": [
+                "misused",
+                "suspicion"
+              ]
+            },
+            {
+              "point": "Worries it becomes a cheap substitute for counsellors",
+              "keywords": [
+                "counsellors",
+                "cheap"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Una",
+          "points": [
+            {
+              "point": "Thinks Yusuf is cynical; proposes an optional tutor check-in",
+              "keywords": [
+                "check-in",
+                "tutor"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "Farah and Yusuf agree the days must not replace counselling; all support the days with an optional check-in",
+          "keywords": [
+            "optional",
+            "counselling"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Una and Yusuf disagree on whether students would misuse the days",
+          "keywords": [
+            "cynical"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students debated a union campaign for mental health days, allowing up to three absences a term without a doctor's note. Farah strongly supported it, explaining that an appointment can take weeks and that students should not need to prove they are struggling. Yusuf feared the days would be misused for essays or long weekends, breeding suspicion among staff. Una called this cynical, suggesting that a student catching up on work may well be overwhelmed. Yusuf then shifted to a different worry, that the university might treat the scheme as a cheap substitute for hiring counsellors, and Farah agreed that the days could not replace proper counselling. Una proposed that each absence prompt an optional check-in with a personal tutor to offer support. This largely satisfied Yusuf, and once Farah stressed that it must be optional, they all endorsed the scheme while continuing to press for more counsellors."
+  }
+]

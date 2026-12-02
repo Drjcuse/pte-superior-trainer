@@ -1,0 +1,2436 @@
+[
+  {
+    "id": "sgd-019",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Hannah",
+          "voice": "uk-female",
+          "text": "Right, the question for this week's seminar is whether a town council should run a basic income pilot, paying every adult a modest monthly sum with no conditions attached. I'm broadly in favour. The current benefits system is buried in paperwork, and people lose support the moment they earn a little extra, which actually discourages them from taking on more work."
+        },
+        {
+          "speaker": "Oskar",
+          "voice": "us-male",
+          "text": "That's the theory, Hannah, but I'm not convinced. If you hand out money unconditionally, some people will simply work fewer hours. And a pilot in one town tells you very little, because everyone knows it ends after a couple of years. People behave differently when they know the payments are temporary."
+        },
+        {
+          "speaker": "Saskia",
+          "voice": "us-female",
+          "text": "Sorry, can I come in there? Oskar, I agree that a short pilot has limits, but the evidence from earlier trials, as far as I've read, suggests the fall in working hours is small, and it's mostly parents of young children and students who cut back. Is that really such a bad outcome?"
+        },
+        {
+          "speaker": "Oskar",
+          "voice": "us-male",
+          "text": "It depends who pays for it. Taxpayers outside the town would be funding people inside it to study or stay at home. I just don't think that's fair."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "uk-female",
+          "text": "But the pilot is cheap compared with the cost of running means-tested benefits. Fewer caseworkers, fewer appeals, less time spent investigating fraud. The savings on administration are enormous."
+        },
+        {
+          "speaker": "Saskia",
+          "voice": "us-female",
+          "text": "I'd be careful with that argument. The savings on administration are real, but they'd never cover the full cost if you scaled it up nationally. That's where I part company with you, Hannah. The pilot might work beautifully and still be unaffordable across a whole country."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "uk-female",
+          "text": "Okay, that's fair. I'll concede the national cost is the weak point. Maybe the realistic version is a smaller payment that tops up existing benefits rather than replacing them altogether."
+        },
+        {
+          "speaker": "Oskar",
+          "voice": "us-male",
+          "text": "Now that I could support. If it's targeted, and you measure what happens to employment and wellbeing, then the pilot has a clear purpose. My objection was really to the idea that it replaces everything."
+        },
+        {
+          "speaker": "Saskia",
+          "voice": "us-female",
+          "text": "So we're agreeing on a pilot after all, but one designed to answer the affordability question as well as the question about how people behave."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether a town should pilot a basic income",
+        "keywords": [
+          "basic income",
+          "pilot"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Hannah",
+          "points": [
+            {
+              "point": "Supports it because the benefits system is bureaucratic and discourages work",
+              "keywords": [
+                "benefits system",
+                "paperwork"
+              ]
+            },
+            {
+              "point": "Concedes the national cost and proposes a smaller top-up payment",
+              "keywords": [
+                "top up"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Oskar",
+          "points": [
+            {
+              "point": "Fears people will work fewer hours and that a temporary scheme distorts behaviour",
+              "keywords": [
+                "work fewer hours",
+                "temporary"
+              ]
+            },
+            {
+              "point": "Thinks it is unfair on outside taxpayers",
+              "keywords": [
+                "taxpayers"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Saskia",
+          "points": [
+            {
+              "point": "Says evidence shows only a small fall in working hours",
+              "keywords": [
+                "evidence",
+                "small"
+              ]
+            },
+            {
+              "point": "Argues a national version would be unaffordable",
+              "keywords": [
+                "unaffordable"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All accept a targeted pilot that also tests affordability",
+          "keywords": [
+            "targeted",
+            "affordability"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Oskar and Hannah disagree on whether unconditional payments reduce work",
+          "keywords": [
+            "unconditional"
+          ]
+        },
+        {
+          "point": "Saskia rejects Hannah's claim that administrative savings cover the cost",
+          "keywords": [
+            "administration"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Three students debated whether a town should run a basic income pilot. Hannah favoured it, arguing that a benefits system full of paperwork penalises people for earning more. Oskar disagreed, warning that unconditional payments might make people work fewer hours, that a temporary scheme distorts behaviour, and that outside taxpayers would carry the cost. Saskia cited evidence that the reduction in hours is small and mostly involves parents and students, yet she challenged Hannah's claim that savings on administration would offset the expense, insisting a national scheme would be unaffordable. Hannah conceded this point and proposed a smaller payment to top up existing benefits. Oskar welcomed that compromise, so the group settled on a targeted pilot designed to test affordability as well as the effects on employment and wellbeing."
+  },
+  {
+    "id": "sgd-020",
+    "type": "summarize-group-discussion",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Declan",
+          "voice": "uk-male",
+          "text": "Okay, our case study is a restaurant owner who wants to stop accepting tips and raise menu prices instead, so that staff get a higher fixed wage. Honestly, I'm all for it. Tips depend on luck, on which tables you get and how generous people feel. A fixed wage is fairer and easier to plan around."
+        },
+        {
+          "speaker": "Pilar",
+          "voice": "us-female",
+          "text": "I see your point, Declan, but I worked as a waitress for three summers, and on a good night tips doubled what I earned. The best servers would almost certainly lose money under this plan. Why would they stay?"
+        },
+        {
+          "speaker": "Declan",
+          "voice": "uk-male",
+          "text": "Because the kitchen staff never see those tips at all. The cooks work just as hard, and..."
+        },
+        {
+          "speaker": "Pilar",
+          "voice": "us-female",
+          "text": "Hang on, in a lot of places the tips are shared with the kitchen. That's not a reason to scrap them."
+        },
+        {
+          "speaker": "Ellis",
+          "voice": "us-male",
+          "text": "Can I bring in the customer side? If the menu suddenly looks fifteen percent more expensive, people comparing restaurants online will assume this one is overpriced, even though the final bill is the same. That's a real risk for a small business."
+        },
+        {
+          "speaker": "Declan",
+          "voice": "uk-male",
+          "text": "That's true, I hadn't thought about how the prices look from outside. But the owner could explain it clearly on the menu."
+        },
+        {
+          "speaker": "Ellis",
+          "voice": "us-male",
+          "text": "Maybe, but most customers don't read the small print. I agree with Declan about fairness, though. Relying on tips means some staff earn far more for reasons that have nothing to do with how well they work."
+        },
+        {
+          "speaker": "Pilar",
+          "voice": "us-female",
+          "text": "I'll accept that it's unfair to the kitchen. But I still disagree that a fixed wage alone keeps good servers motivated. What if the owner raised wages and added a small bonus based on team performance?"
+        },
+        {
+          "speaker": "Ellis",
+          "voice": "us-male",
+          "text": "That sounds like a sensible middle ground. You keep an incentive, but everyone shares it."
+        },
+        {
+          "speaker": "Declan",
+          "voice": "uk-male",
+          "text": "Fine, I'm happy to go with that. A higher fixed wage plus a team bonus, and a clear note on the menu explaining the new prices."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether a restaurant should replace tips with higher wages and prices",
+        "keywords": [
+          "tips",
+          "wage"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Declan",
+          "points": [
+            {
+              "point": "Supports a fixed wage as fairer and more predictable",
+              "keywords": [
+                "fixed wage",
+                "fairer"
+              ]
+            },
+            {
+              "point": "Points out that kitchen staff miss out on tips",
+              "keywords": [
+                "kitchen"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Pilar",
+          "points": [
+            {
+              "point": "Says the best servers would lose income and leave",
+              "keywords": [
+                "servers",
+                "lose"
+              ]
+            },
+            {
+              "point": "Proposes a team bonus to keep motivation",
+              "keywords": [
+                "bonus"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Ellis",
+          "points": [
+            {
+              "point": "Warns higher menu prices may look overpriced to customers",
+              "keywords": [
+                "menu",
+                "overpriced"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree that relying on tips is unfair and settle on a wage plus team bonus",
+          "keywords": [
+            "unfair",
+            "team bonus"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Pilar and Declan disagree on whether a fixed wage keeps servers motivated",
+          "keywords": [
+            "motivated"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students discussed a restaurant owner who wants to replace tips with higher menu prices and a fixed wage. Declan backed the plan, saying a fixed wage is fairer than relying on luck and that kitchen staff never benefit from tips. Pilar, drawing on her own experience as a waitress, argued that the best servers would lose a large share of their income and might leave. Ellis raised the customer side, warning that higher menu prices could make the restaurant look overpriced online, although he agreed with Declan that tips are unfair because earnings depend on chance. Pilar accepted the point about the kitchen but still doubted that a wage alone keeps good staff motivated, so she suggested a team bonus. In the end all three supported a higher wage, a team bonus and a clear explanation for customers."
+  },
+  {
+    "id": "sgd-021",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Kwame",
+          "voice": "uk-male",
+          "text": "So, the reading this week was about firms moving to a four-day working week without cutting pay. My view is that the productivity case is stronger than people assume. When staff know they have one less day, they cut pointless meetings and concentrate harder. Tired workers make expensive mistakes."
+        },
+        {
+          "speaker": "Ruth",
+          "voice": "uk-female",
+          "text": "I'd push back a little. That works in an office where output is flexible, but think of a hospital ward or a bus company. Someone has to be there every day. For those employers, a shorter week just means hiring more people, and that's a straightforward rise in labour costs."
+        },
+        {
+          "speaker": "Elena",
+          "voice": "us-female",
+          "text": "Exactly, and that's what the enthusiastic articles tend to skip. Most of the trials were in knowledge work, and the firms volunteered, so they were probably the ones most likely to succeed. There's a selection problem."
+        },
+        {
+          "speaker": "Kwame",
+          "voice": "uk-male",
+          "text": "Fair enough, Elena, the samples weren't random. But even allowing for that, the firms reported lower staff turnover. Recruiting and training replacements is costly, so some of the extra expense pays for itself."
+        },
+        {
+          "speaker": "Ruth",
+          "voice": "uk-female",
+          "text": "I'll grant you the point about turnover. Retention is a genuine saving. I'm just not convinced it scales to sectors where..."
+        },
+        {
+          "speaker": "Elena",
+          "voice": "us-female",
+          "text": "Sorry, Ruth, can I add something? I think we're treating it as all or nothing. Shift-based services could offer compressed hours, four longer days, or rotating schedules. The principle of fewer working days doesn't have to look the same everywhere."
+        },
+        {
+          "speaker": "Ruth",
+          "voice": "uk-female",
+          "text": "That's a reasonable distinction. Compressed hours might suit some nurses, though longer shifts bring their own fatigue problems, so I wouldn't assume it's an improvement."
+        },
+        {
+          "speaker": "Kwame",
+          "voice": "uk-male",
+          "text": "So perhaps my original claim was too broad. I'd now say the four-day week clearly benefits office-based firms, while other sectors need to experiment with their own versions and measure the results."
+        },
+        {
+          "speaker": "Elena",
+          "voice": "us-female",
+          "text": "I'm comfortable with that. Where we still differ, I think, is how far the evidence so far can be generalised, and Ruth is more doubtful than either of us."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether firms should adopt a four-day working week",
+        "keywords": [
+          "four-day",
+          "week"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Kwame",
+          "points": [
+            {
+              "point": "Argues productivity rises and staff turnover falls",
+              "keywords": [
+                "productivity",
+                "turnover"
+              ]
+            },
+            {
+              "point": "Narrows his claim to office-based firms",
+              "keywords": [
+                "office"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Ruth",
+          "points": [
+            {
+              "point": "Says services needing daily cover face higher labour costs",
+              "keywords": [
+                "labour costs",
+                "hospital"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Elena",
+          "points": [
+            {
+              "point": "Points out a selection problem in the trials",
+              "keywords": [
+                "selection",
+                "volunteered"
+              ]
+            },
+            {
+              "point": "Suggests compressed hours or rotating schedules",
+              "keywords": [
+                "compressed hours",
+                "rotating"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree the policy suits offices but other sectors must experiment",
+          "keywords": [
+            "experiment"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "They disagree on how far the trial evidence can be generalised",
+          "keywords": [
+            "generalised",
+            "evidence"
+          ]
+        },
+        {
+          "point": "Ruth doubts compressed hours help because of fatigue",
+          "keywords": [
+            "fatigue"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The group considered whether employers should move to a four-day week without reducing pay. Kwame argued that productivity improves because staff work more intensely, and that lower turnover cuts recruitment costs. Ruth objected that a hospital ward or bus company needs daily cover, so a shorter week simply raises labour costs, although she granted the saving from retention. Elena noted a selection problem, since most trial firms volunteered and worked in knowledge-based jobs. She then suggested that shift-based services could use compressed hours or rotating schedules instead. Ruth found this reasonable but warned that longer shifts cause fatigue. Kwame eventually limited his claim to office firms, and everyone agreed that other sectors should experiment and measure results. They still disagreed over how far the existing evidence can be generalised, with Ruth the most sceptical."
+  },
+  {
+    "id": "sgd-022",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Thea",
+          "voice": "uk-female",
+          "text": "Shall we start with the central claim of the chapter, that governments should use nudges, things like making pension saving the default option, rather than mandates or taxes? I find it fairly persuasive. Default enrolment changes behaviour dramatically while leaving everyone free to opt out."
+        },
+        {
+          "speaker": "Tobias",
+          "voice": "us-male",
+          "text": "I'm uneasy about it, frankly. A nudge works precisely because people don't notice it. If the state is exploiting inertia and cognitive biases, that's a subtle form of manipulation, however benign the intention. At least a tax is transparent: you can see it and argue against it. And people who are poorly served by the default, say those with irregular incomes, may never realise they ought to opt out."
+        },
+        {
+          "speaker": "Matthias",
+          "voice": "uk-male",
+          "text": "But Tobias, there's no neutral design. Every form has a default; every canteen puts some food at eye level. If the choice architecture is inevitable, surely it's better that someone designs it deliberately and in people's interests."
+        },
+        {
+          "speaker": "Tobias",
+          "voice": "us-male",
+          "text": "Deliberately, yes, but whose interests? Officials are just as prone to bias as everyone else, and they're shielded from the consequences of their mistakes."
+        },
+        {
+          "speaker": "Thea",
+          "voice": "uk-female",
+          "text": "That's a fair worry, but it argues for scrutiny, not abandonment. Nudges could be published, debated and evaluated like any other policy. Then your transparency objection largely dissolves."
+        },
+        {
+          "speaker": "Matthias",
+          "voice": "uk-male",
+          "text": "I agree with Thea there. Although I'd add a caveat of my own: the effects are often modest and sometimes fade. Defaults on pensions are the celebrated success, but plenty of nudges have achieved almost nothing once tested rigorously. They're a complement to conventional policy, not a substitute."
+        },
+        {
+          "speaker": "Tobias",
+          "voice": "us-male",
+          "text": "Well, if they're published and evaluated, I'm less troubled by the paternalism. I still think they've been oversold as a cheap way to avoid politically difficult decisions, like raising contributions directly."
+        },
+        {
+          "speaker": "Thea",
+          "voice": "uk-female",
+          "text": "I'd dispute that slightly. Cheapness is a virtue, not a vice. But I accept that they shouldn't become an excuse for timidity."
+        },
+        {
+          "speaker": "Matthias",
+          "voice": "uk-male",
+          "text": "So the consensus seems to be transparent nudges, rigorously evaluated, alongside rather than instead of conventional instruments, with the evidence published so that anyone can check whether a particular nudge is actually working."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether governments should use behavioural nudges instead of mandates or taxes",
+        "keywords": [
+          "nudges",
+          "government"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Thea",
+          "points": [
+            {
+              "point": "Supports nudges such as default pension enrolment because people can opt out",
+              "keywords": [
+                "default",
+                "opt out"
+              ]
+            },
+            {
+              "point": "Wants nudges published and scrutinised",
+              "keywords": [
+                "scrutiny"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Tobias",
+          "points": [
+            {
+              "point": "Sees nudges as manipulation that exploits biases and lacks transparency",
+              "keywords": [
+                "manipulation",
+                "transparent"
+              ]
+            },
+            {
+              "point": "Thinks they are oversold as a way to avoid hard decisions",
+              "keywords": [
+                "oversold"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Matthias",
+          "points": [
+            {
+              "point": "Argues no neutral choice design exists",
+              "keywords": [
+                "choice architecture",
+                "neutral"
+              ]
+            },
+            {
+              "point": "Says effects are often modest and nudges complement conventional policy",
+              "keywords": [
+                "modest",
+                "complement"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All agree on transparent, rigorously evaluated nudges alongside conventional policy",
+          "keywords": [
+            "evaluated",
+            "alongside"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Tobias and Thea disagree about whether cheapness is a strength",
+          "keywords": [
+            "cheap"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "This seminar examined whether governments should rely on nudges, such as default pension enrolment, rather than taxes or mandates. Thea found the approach persuasive because a default alters behaviour while people remain free to opt out. Tobias objected that nudges amount to manipulation, exploiting biases that citizens never notice, whereas a tax is transparent and contestable. Matthias countered that no neutral design exists, since some choice architecture is unavoidable, though he cautioned that many nudges produce only modest effects and should complement conventional policy rather than replace it. Thea answered Tobias by calling for public scrutiny, and once nudges were to be published and evaluated, his concern about paternalism eased. He nonetheless maintained they had been oversold, which Thea disputed by arguing that being cheap is an advantage. They concluded that rigorously evaluated nudges should operate alongside traditional instruments."
+  },
+  {
+    "id": "sgd-023",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Desmond",
+          "voice": "uk-male",
+          "text": "The essay question asks whether the printing press caused the Reformation. I'd argue it was close to decisive. Before movable type, a dissenting theologian could be silenced locally. Afterwards, pamphlets circulated in thousands of copies within weeks, and the authorities simply couldn't suppress them fast enough."
+        },
+        {
+          "speaker": "Clara",
+          "voice": "us-female",
+          "text": "I think decisive overstates it, Desmond. Earlier reformers had attacked the Church long before printing, and their movements had real popular support. The grievances, about clerical wealth, the sale of indulgences, and the resentment of distant authority, were already there. Printing amplified discontent; it didn't manufacture it."
+        },
+        {
+          "speaker": "Anika",
+          "voice": "uk-female",
+          "text": "I'd go further than Clara, actually. Most people in the early sixteenth century couldn't read. Ideas spread through sermons, songs and woodcut images, and those were absorbed aurally and visually in taverns and marketplaces. The visual propaganda, caricatures of the clergy for instance, probably did more to shape opinion than dense theological arguments."
+        },
+        {
+          "speaker": "Desmond",
+          "voice": "uk-male",
+          "text": "But the woodcuts were printed too, Anika. That rather supports my point. And the sermons were frequently preached from printed texts."
+        },
+        {
+          "speaker": "Anika",
+          "voice": "uk-female",
+          "text": "That's a fair rejoinder. I'll concede that print shaped the oral culture rather than standing apart from it."
+        },
+        {
+          "speaker": "Clara",
+          "voice": "us-female",
+          "text": "Even so, technology alone can't explain why the Reformation succeeded in some territories and was crushed in others. That came down to princes, cities and their political calculations. Rulers who stood to gain Church land had every incentive to protect reformers. Where a powerful prince opposed them, the presses were shut down or moved, and the movement withered."
+        },
+        {
+          "speaker": "Desmond",
+          "voice": "uk-male",
+          "text": "I accept that politics determined where it survived. Perhaps I should reframe: printing was a necessary condition for the speed and scale of the movement, but not a sufficient one. Without print, I doubt it would have spread across so many regions within a single generation."
+        },
+        {
+          "speaker": "Clara",
+          "voice": "us-female",
+          "text": "I could agree with that formulation. Necessary but not sufficient seems defensible."
+        },
+        {
+          "speaker": "Anika",
+          "voice": "uk-female",
+          "text": "I'm still not entirely persuaded it was necessary. Earlier dissent spread across considerable distances through manuscripts and itinerant preachers. It was slower, admittedly, but it happened. I'd call printing an accelerant rather than a precondition."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the printing press caused the Reformation",
+        "keywords": [
+          "printing press",
+          "Reformation"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Desmond",
+          "points": [
+            {
+              "point": "Argues print let pamphlets spread too fast to suppress",
+              "keywords": [
+                "pamphlets",
+                "suppress"
+              ]
+            },
+            {
+              "point": "Reframes printing as necessary but not sufficient",
+              "keywords": [
+                "necessary",
+                "sufficient"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Clara",
+          "points": [
+            {
+              "point": "Says existing grievances drove reform and print only amplified them",
+              "keywords": [
+                "grievances",
+                "amplified"
+              ]
+            },
+            {
+              "point": "Argues political interests of rulers decided where it survived",
+              "keywords": [
+                "rulers",
+                "political"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Anika",
+          "points": [
+            {
+              "point": "Stresses low literacy and oral and visual transmission",
+              "keywords": [
+                "literacy",
+                "sermons"
+              ]
+            },
+            {
+              "point": "Calls printing an accelerant rather than a precondition",
+              "keywords": [
+                "accelerant"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "Desmond and Clara agree printing was necessary but not sufficient",
+          "keywords": [
+            "necessary",
+            "sufficient"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Anika disputes that printing was necessary at all",
+          "keywords": [
+            "precondition"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students assessed whether the printing press caused the Reformation. Desmond initially called it decisive, since pamphlets multiplied so quickly that authorities could not suppress them. Clara considered this an overstatement, arguing that grievances over clerical wealth and indulgences long predated print, which merely amplified existing discontent. Anika emphasised that low literacy meant ideas travelled mainly through sermons, songs and woodcuts, though she conceded, after Desmond observed that woodcuts were themselves printed, that print shaped this oral culture. Clara added that political calculations by rulers hoping to seize Church land decided where reform survived. Persuaded, Desmond reframed printing as necessary but not sufficient, a formulation Clara accepted. Anika, however, remained unconvinced that it was even a precondition, pointing to earlier dissent spread by manuscripts and preachers, and described printing as an accelerant."
+  },
+  {
+    "id": "sgd-024",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Grace",
+          "voice": "uk-female",
+          "text": "Our tutor wants us to decide whether the western Roman Empire fell or gradually transformed. I lean strongly towards collapse. Archaeology from the fifth and sixth centuries shows smaller buildings, cruder pottery, fewer coins in circulation. Roof tiles, for example, disappear from many sites, and people go back to building in timber. Ordinary living standards in many provinces dropped sharply."
+        },
+        {
+          "speaker": "Anton",
+          "voice": "us-male",
+          "text": "That's true for material culture, Grace, but there's a lot of continuity too. Latin survived, the Church kept its structures, and many of the new kingdoms borrowed Roman law and administration. The ruling elites changed, but much of daily life didn't, at least not overnight. In some regions the same landowning families held their estates for generations."
+        },
+        {
+          "speaker": "Idris",
+          "voice": "uk-male",
+          "text": "I think both of you are right about different things. Anton, you're describing institutions and ideas. Grace is describing the economy. Those can move in opposite directions at the same time."
+        },
+        {
+          "speaker": "Grace",
+          "voice": "uk-female",
+          "text": "Sure, but I'd disagree that continuity in the Church outweighs a collapse in trade and housing. If people are living in poorer homes and long-distance trade has dried up, calling it a transformation sounds like a euphemism."
+        },
+        {
+          "speaker": "Anton",
+          "voice": "us-male",
+          "text": "I take your point about the language. Transformation does sound a bit too comfortable. But the word collapse suggests a single moment, and the process took centuries."
+        },
+        {
+          "speaker": "Idris",
+          "voice": "uk-male",
+          "text": "Exactly, and it varied hugely by region. Britain saw a dramatic decline, whereas parts of Italy and southern Gaul held on to Roman urban life much longer. The eastern half of the empire, of course, carried on for another thousand years. So any single label hides more than it reveals."
+        },
+        {
+          "speaker": "Grace",
+          "voice": "uk-female",
+          "text": "Okay, I'll accept that the timing and the regional differences matter. I'd still argue that economically it was a real decline, not a neutral change."
+        },
+        {
+          "speaker": "Anton",
+          "voice": "us-male",
+          "text": "I can agree with that. Economic decline, alongside a lot of cultural and religious continuity. That's not quite either label."
+        },
+        {
+          "speaker": "Idris",
+          "voice": "uk-male",
+          "text": "So maybe our answer should reject the either-or framing entirely and argue for regional and sector-by-sector analysis. That would let us acknowledge the decline in living standards without pretending nothing else survived."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the western Roman Empire collapsed or transformed",
+        "keywords": [
+          "Roman Empire",
+          "collapse"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Grace",
+          "points": [
+            {
+              "point": "Argues for collapse based on archaeological evidence of falling living standards",
+              "keywords": [
+                "archaeology",
+                "living standards"
+              ]
+            },
+            {
+              "point": "Holds that the economy really declined",
+              "keywords": [
+                "economic decline"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Anton",
+          "points": [
+            {
+              "point": "Emphasises continuity in Latin, the Church and Roman law",
+              "keywords": [
+                "continuity",
+                "Church"
+              ]
+            },
+            {
+              "point": "Says collapse wrongly suggests a single moment",
+              "keywords": [
+                "centuries"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Idris",
+          "points": [
+            {
+              "point": "Says the outcome varied greatly by region",
+              "keywords": [
+                "region",
+                "Britain"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree on economic decline with cultural continuity",
+          "keywords": [
+            "economic decline",
+            "cultural continuity"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Grace and Anton disagree on whether continuity outweighs the fall in trade",
+          "keywords": [
+            "trade"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "Three students debated whether the western Roman Empire collapsed or transformed. Grace favoured collapse, citing archaeology that reveals cruder pottery, smaller buildings and fewer coins, and therefore falling living standards. Anton stressed continuity, noting that Latin, the Church and Roman law survived under the new kingdoms, and he objected that collapse implies one moment when the process lasted centuries. Idris suggested they were addressing different things, institutions versus the economy, and added that experience differed by region, with Britain declining far more sharply than parts of Italy and Gaul. Grace disputed that continuity could outweigh the disappearance of trade and decent housing, and Anton admitted that transformation sounds too comfortable. They finally agreed on economic decline combined with cultural continuity, and Idris proposed rejecting the either-or framing in favour of regional analysis."
+  },
+  {
+    "id": "sgd-025",
+    "type": "summarize-group-discussion",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Zainab",
+          "voice": "us-female",
+          "text": "For our local history project, I think we should record interviews with older residents about the old shipyard. The official records only list ships and dates. They don't tell you what it felt like to work there, or what happened to families when it closed. My grandfather worked there, and the way he describes the final years is completely different from the version in the town museum."
+        },
+        {
+          "speaker": "Rhys",
+          "voice": "uk-male",
+          "text": "I like the idea, Zainab, but I'm worried about accuracy. People's memories change over time. Someone remembering events from fifty years ago might mix up dates or exaggerate. If we base the whole project on interviews, we could end up with stories that aren't true. And the people who agree to talk to us might not be typical of the workforce."
+        },
+        {
+          "speaker": "Wren",
+          "voice": "uk-female",
+          "text": "Can I just jump in? Memories aren't perfect, I agree, but official records aren't perfect either. Company documents were written by managers, so they leave out the workers' point of view completely."
+        },
+        {
+          "speaker": "Rhys",
+          "voice": "uk-male",
+          "text": "That's true, the company records have their own bias. I hadn't thought about that."
+        },
+        {
+          "speaker": "Zainab",
+          "voice": "us-female",
+          "text": "And we don't have to treat the interviews as plain facts. We can compare them with newspapers and records from the time, and point out where they disagree."
+        },
+        {
+          "speaker": "Wren",
+          "voice": "uk-female",
+          "text": "Exactly. Sometimes the differences are the most interesting part. If ten people remember a strike one way and the newspaper says something else, that tells you something about who controlled the story."
+        },
+        {
+          "speaker": "Rhys",
+          "voice": "uk-male",
+          "text": "Okay, I'm more positive now. But I still disagree with making the interviews the main source. I'd rather use them alongside the documents, not instead of them."
+        },
+        {
+          "speaker": "Zainab",
+          "voice": "us-female",
+          "text": "I can live with that. Maybe half and half, and we're careful to check names and dates."
+        },
+        {
+          "speaker": "Wren",
+          "voice": "uk-female",
+          "text": "There's also the time pressure. Some of the people who worked there are now very old. If we don't record them soon, their stories will be lost forever."
+        },
+        {
+          "speaker": "Rhys",
+          "voice": "uk-male",
+          "text": "That's a good argument for starting the interviews first, then. Let's contact the residents this week and look at the archives while we wait to hear back."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether a local history project should use interviews about a shipyard",
+        "keywords": [
+          "interviews",
+          "shipyard"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Zainab",
+          "points": [
+            {
+              "point": "Wants interviews because official records lack personal experience",
+              "keywords": [
+                "official records",
+                "families"
+              ]
+            },
+            {
+              "point": "Suggests comparing interviews with newspapers",
+              "keywords": [
+                "newspapers",
+                "compare"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Rhys",
+          "points": [
+            {
+              "point": "Worries that memories are unreliable",
+              "keywords": [
+                "memories",
+                "accuracy"
+              ]
+            },
+            {
+              "point": "Wants interviews used alongside documents, not as the main source",
+              "keywords": [
+                "main source",
+                "alongside"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Wren",
+          "points": [
+            {
+              "point": "Says company records are biased against workers",
+              "keywords": [
+                "managers",
+                "workers"
+              ]
+            },
+            {
+              "point": "Stresses urgency because former workers are very old",
+              "keywords": [
+                "lost",
+                "old"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree to combine interviews with archive documents and start soon",
+          "keywords": [
+            "archives",
+            "soon"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Rhys disagrees with making interviews the main source",
+          "keywords": [
+            "main source"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students planned a local history project on the old shipyard. Zainab wanted to interview older residents, because official records list only ships and dates and ignore what happened to workers and their families. Rhys was worried about accuracy, since memories change and people may exaggerate after many years. Wren replied that company records are biased too, as managers wrote them without the workers' point of view, and Rhys accepted this. Zainab suggested they compare the interviews with newspapers from the time, and Wren added that disagreements between sources can be revealing. Rhys still disagreed with treating interviews as the main source and preferred to use them alongside documents, which Zainab agreed to. Finally, Wren pointed out that many former workers are very old and their stories could be lost, so they decided to arrange interviews soon and study the archives meanwhile."
+  },
+  {
+    "id": "sgd-026",
+    "type": "summarize-group-discussion",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Noor",
+          "voice": "us-female",
+          "text": "So for the education module we're looking at whether secondary schools should ban mobile phones completely during the school day. I'm in favour. Teachers say they spend ages asking students to put phones away, and a lot of bullying now happens through messages sent during breaks. A full ban would make lessons calmer and protect younger students."
+        },
+        {
+          "speaker": "Corey",
+          "voice": "us-male",
+          "text": "I don't agree with a complete ban, Noor. Phones are useful for learning. Students look things up, take photos of the board, use dictionaries and translation apps. Banning them treats a tool as if it were the problem."
+        },
+        {
+          "speaker": "Harriet",
+          "voice": "uk-female",
+          "text": "Can I add something about safety? Lots of parents want their kids to have a phone on the way to and from school, especially if they travel a long way by bus. So any ban would need to let students bring phones and lock them away during the day."
+        },
+        {
+          "speaker": "Noor",
+          "voice": "us-female",
+          "text": "Yes, I completely agree with that, Harriet. I'm not saying students can't own a phone, just that it shouldn't be in their pocket during lessons."
+        },
+        {
+          "speaker": "Corey",
+          "voice": "us-male",
+          "text": "But what about the learning side? If a teacher plans an activity that needs a phone, it seems silly to forbid it."
+        },
+        {
+          "speaker": "Harriet",
+          "voice": "uk-female",
+          "text": "Most schools have laptops or tablets for that, though. And honestly, when students have their own phones out, it's very hard for the teacher to see whether they're researching or chatting with friends."
+        },
+        {
+          "speaker": "Corey",
+          "voice": "us-male",
+          "text": "Okay, that's a fair point. I hadn't really thought about how difficult it is to check what everyone's doing on their own screen. I suppose school devices are easier to manage."
+        },
+        {
+          "speaker": "Noor",
+          "voice": "us-female",
+          "text": "So could we agree that phones are allowed in school bags but switched off and stored away from the first bell to the last?"
+        },
+        {
+          "speaker": "Corey",
+          "voice": "us-male",
+          "text": "I'd accept that for younger students. But I still think older students, say in their final two years, should be trusted to use phones sensibly in free periods. They're nearly adults and they need to practise managing distractions themselves."
+        },
+        {
+          "speaker": "Noor",
+          "voice": "us-female",
+          "text": "I'm not sure about that. Some of the worst distraction I've seen is in the final year. But I'm willing to try it as long as the rules are clear and the school checks whether it's working."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether secondary schools should ban mobile phones",
+        "keywords": [
+          "mobile phones",
+          "ban"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Noor",
+          "points": [
+            {
+              "point": "Supports a ban to calm lessons and reduce bullying",
+              "keywords": [
+                "bullying",
+                "calmer"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Corey",
+          "points": [
+            {
+              "point": "Opposes a full ban because phones help learning",
+              "keywords": [
+                "learning",
+                "tool"
+              ]
+            },
+            {
+              "point": "Wants older students trusted in free periods",
+              "keywords": [
+                "older students",
+                "free periods"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Harriet",
+          "points": [
+            {
+              "point": "Says parents want phones for safe travel, so they should be locked away",
+              "keywords": [
+                "safety",
+                "travel"
+              ]
+            },
+            {
+              "point": "Notes school laptops are easier for teachers to monitor",
+              "keywords": [
+                "laptops"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree phones may be brought to school but stored and switched off during the day",
+          "keywords": [
+            "stored",
+            "switched off"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Noor and Corey disagree on giving older students more freedom",
+          "keywords": [
+            "older students"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The three students discussed whether secondary schools should ban mobile phones. Noor supported a ban, arguing that lessons would be calmer and that much bullying happens through messages during breaks. Corey disagreed, saying phones are a useful learning tool for research, photos and translation. Harriet raised safety, explaining that parents want children to carry a phone when they travel to school, so phones should be locked away rather than forbidden, and Noor agreed with this. Harriet also argued that school laptops are easier for teachers to monitor than personal screens, which persuaded Corey. They agreed that phones can be kept in bags but switched off and stored all day. However, Corey still wanted older students to use phones in free periods, while Noor doubted this would work, though she agreed to a trial with clear rules."
+  },
+  {
+    "id": "sgd-027",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Haruka",
+          "voice": "us-female",
+          "text": "Okay, we've been asked for feedback on how group projects are assessed on our course. At the moment every member gets the same mark, regardless of how much they contributed. I think that's fundamentally unfair. In my last project, two of us did virtually all the work, and the person who barely turned up got exactly the same grade."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "uk-male",
+          "text": "I sympathise, Haruka, but I'd defend the shared mark to some extent. The whole point of group work is learning to collaborate and to manage people who aren't pulling their weight. That's exactly what happens in a real workplace. If you individualise the grade, you're really just assessing four separate pieces of work stapled together."
+        },
+        {
+          "speaker": "Patrick",
+          "voice": "us-male",
+          "text": "Sorry to interrupt, but I don't think a workplace comparison holds. At work, a manager can deal with someone who doesn't contribute. Students have no such authority. You can't sack a classmate."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "uk-male",
+          "text": "True, though you can raise it with the tutor."
+        },
+        {
+          "speaker": "Haruka",
+          "voice": "us-female",
+          "text": "Which feels like telling tales, and most people won't do it. What I'd suggest is peer assessment: each member confidentially rates the others' contributions, and that adjusts individual marks up or down."
+        },
+        {
+          "speaker": "Patrick",
+          "voice": "us-male",
+          "text": "I agree with peer assessment in principle, but it's vulnerable to friendship groups covering for each other, or ganging up on someone they dislike. You'd need the tutor to moderate it and look at evidence, like meeting notes or the edit history of shared documents."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "uk-male",
+          "text": "That actually addresses my main concern. If there's evidence behind the adjustment, it's not just a popularity contest. I'd still want most of the mark to be shared, though, so the incentive to cooperate doesn't disappear."
+        },
+        {
+          "speaker": "Haruka",
+          "voice": "us-female",
+          "text": "How much is most? If it's ninety percent shared, the adjustment is meaningless."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "uk-male",
+          "text": "Fair. Perhaps two thirds shared and a third adjusted by peer ratings."
+        },
+        {
+          "speaker": "Patrick",
+          "voice": "us-male",
+          "text": "That seems balanced. So we recommend a mostly shared mark, with the remainder based on moderated peer assessment backed by evidence of contribution."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "How group projects should be assessed",
+        "keywords": [
+          "group projects",
+          "assessed"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Haruka",
+          "points": [
+            {
+              "point": "Thinks identical marks are unfair to those who do the work",
+              "keywords": [
+                "same mark",
+                "unfair"
+              ]
+            },
+            {
+              "point": "Proposes confidential peer assessment",
+              "keywords": [
+                "peer assessment",
+                "confidential"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Owen",
+          "points": [
+            {
+              "point": "Defends a shared mark because collaboration is the point",
+              "keywords": [
+                "collaborate",
+                "workplace"
+              ]
+            },
+            {
+              "point": "Wants most of the mark to stay shared",
+              "keywords": [
+                "two thirds"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Patrick",
+          "points": [
+            {
+              "point": "Rejects the workplace comparison because students lack authority",
+              "keywords": [
+                "authority"
+              ]
+            },
+            {
+              "point": "Warns peer ratings can be biased and need moderation and evidence",
+              "keywords": [
+                "moderate",
+                "evidence"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree on a mostly shared mark plus moderated peer assessment",
+          "keywords": [
+            "moderated",
+            "shared"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Patrick and Owen disagree on whether group work mirrors the workplace",
+          "keywords": [
+            "workplace"
+          ]
+        },
+        {
+          "point": "Haruka and Owen dispute how much of the mark should be shared",
+          "keywords": [
+            "ninety percent"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students evaluated how group projects should be assessed. Haruka argued that awarding every member the same mark is unfair, recalling a project in which one person barely contributed yet received an identical grade. Owen defended shared marking on the grounds that learning to collaborate is the purpose of group work, as in any workplace. Patrick rejected this comparison, noting that students lack a manager's authority over colleagues. Haruka proposed confidential peer assessment, which Patrick endorsed in principle while warning that friends might protect each other, so a tutor would need to moderate ratings using evidence such as meeting notes. This answered Owen's concern, although he insisted most of the mark remain shared. When Haruka objected that ninety percent shared would make adjustments meaningless, Owen suggested two thirds, and they agreed on that balance with moderated peer ratings."
+  },
+  {
+    "id": "sgd-028",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Viktor",
+          "voice": "us-male",
+          "text": "The article we were set claims that grade inflation at universities has rendered top classifications almost meaningless. I find that largely convincing. When the majority of graduates receive one of the two highest grades, employers can no longer distinguish genuine excellence from competence, and the qualification loses its signalling value. Students with genuinely outstanding work are the ones who lose out."
+        },
+        {
+          "speaker": "Eleanor",
+          "voice": "uk-female",
+          "text": "I'd be cautious about calling it inflation at all. Inflation implies the same work is being rewarded more generously. But teaching has arguably improved, students are more strategic, and assessment criteria are published in advance. Rising grades might partly reflect rising attainment."
+        },
+        {
+          "speaker": "Adaeze",
+          "voice": "us-female",
+          "text": "That's possible, Eleanor, but it's almost impossible to verify, which is rather the problem. Universities have strong incentives to award higher grades: league tables, student satisfaction scores, recruitment. When the institution marking the work also benefits from generous marks, scepticism seems entirely reasonable."
+        },
+        {
+          "speaker": "Viktor",
+          "voice": "us-male",
+          "text": "Precisely. It's a structural conflict of interest."
+        },
+        {
+          "speaker": "Eleanor",
+          "voice": "uk-female",
+          "text": "Sorry, can I come back on that? I don't dispute the incentives exist. I just object to the assumption that every increase is illegitimate. Conflating the two lets critics dismiss genuine improvements in teaching."
+        },
+        {
+          "speaker": "Adaeze",
+          "voice": "us-female",
+          "text": "That's a fair distinction, and I'll accept it. Some of the rise is probably real. The question is what proportion, and nobody can measure that reliably without some external reference point."
+        },
+        {
+          "speaker": "Viktor",
+          "voice": "us-male",
+          "text": "Which is why I'd favour external calibration, perhaps examiners from other institutions sampling scripts, or a shared benchmark assessment in core subjects."
+        },
+        {
+          "speaker": "Eleanor",
+          "voice": "uk-female",
+          "text": "Benchmark tests worry me. They tend to narrow the curriculum towards whatever is easily examined, and disciplines vary so much that a common standard may be illusory."
+        },
+        {
+          "speaker": "Adaeze",
+          "voice": "us-female",
+          "text": "I'm inclined to agree with Eleanor on benchmarks, but strengthening external examining seems uncontroversial. And universities could publish the full distribution of grades, so employers see where a student stands relative to their cohort."
+        },
+        {
+          "speaker": "Viktor",
+          "voice": "us-male",
+          "text": "I'd settle for that. Transparency about distributions plus more rigorous external examining would restore some of the signal, even if it doesn't resolve the underlying incentives."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether grade inflation has made university classifications meaningless",
+        "keywords": [
+          "grade inflation",
+          "university"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Viktor",
+          "points": [
+            {
+              "point": "Argues inflated grades lose their signalling value for employers",
+              "keywords": [
+                "employers",
+                "signalling"
+              ]
+            },
+            {
+              "point": "Proposes external calibration or benchmark assessments",
+              "keywords": [
+                "calibration",
+                "benchmark"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Eleanor",
+          "points": [
+            {
+              "point": "Suggests rising grades may reflect rising attainment",
+              "keywords": [
+                "attainment",
+                "teaching"
+              ]
+            },
+            {
+              "point": "Opposes benchmark tests for narrowing the curriculum",
+              "keywords": [
+                "narrow",
+                "curriculum"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Adaeze",
+          "points": [
+            {
+              "point": "Highlights universities' incentives and conflict of interest",
+              "keywords": [
+                "incentives",
+                "league tables"
+              ]
+            },
+            {
+              "point": "Recommends publishing grade distributions",
+              "keywords": [
+                "distribution"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree on stronger external examining and published grade distributions",
+          "keywords": [
+            "external examining",
+            "distribution"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Eleanor and Viktor disagree over whether higher grades are inflation or genuine improvement",
+          "keywords": [
+            "inflation",
+            "improvement"
+          ]
+        },
+        {
+          "point": "Eleanor and Adaeze reject Viktor's benchmark tests",
+          "keywords": [
+            "benchmark"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The discussion concerned whether grade inflation has made university classifications meaningless. Viktor maintained that when most graduates receive top grades, employers lose the signalling value of the degree. Eleanor questioned the term inflation, suggesting improved teaching and published criteria might produce genuinely higher attainment. Adaeze countered that this cannot be verified and that incentives such as league tables create a conflict of interest, a view Viktor shared. Eleanor accepted the incentives but objected to treating every increase as illegitimate, and Adaeze conceded that some improvement is real. Viktor then proposed external calibration or benchmark tests, which Eleanor opposed because they narrow the curriculum and ignore disciplinary differences; Adaeze sided with her on this. They nonetheless agreed on strengthening external examining and publishing each cohort's grade distribution, which Viktor felt would partly restore the signal without resolving the underlying incentives."
+  },
+  {
+    "id": "sgd-029",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Valentina",
+          "voice": "us-female",
+          "text": "So the prompt for today is whether students should be encouraged to take a gap year between school and university. I'm a big advocate. I took one, worked in a care home and then travelled, and I arrived at university far more focused than people who'd come straight from school. I actually knew why I'd chosen my subject."
+        },
+        {
+          "speaker": "Jasper",
+          "voice": "uk-male",
+          "text": "That's great for you, Valentina, but I think gap years are a bit of a privilege. Travelling abroad costs a fortune. Students from poorer families can't spend a year volunteering overseas, so if universities start valuing gap years, they're effectively rewarding wealth."
+        },
+        {
+          "speaker": "Dominic",
+          "voice": "us-male",
+          "text": "I agree with Jasper that the expensive version is exclusive. But a gap year doesn't have to mean travelling. Valentina worked locally for most of hers, and working for a year can actually help students save money before they start their degree."
+        },
+        {
+          "speaker": "Valentina",
+          "voice": "us-female",
+          "text": "Exactly. Mine was mostly paid work. The travelling was a few weeks at the end."
+        },
+        {
+          "speaker": "Jasper",
+          "voice": "uk-male",
+          "text": "Fair enough, I was picturing the glamorous version. My other concern is momentum, though. Some people take a year out and never come back to education. They get used to earning a wage and the idea of being a student again loses its appeal."
+        },
+        {
+          "speaker": "Dominic",
+          "voice": "us-male",
+          "text": "Sorry to cut in, Jasper, but is that necessarily a bad thing? If someone discovers they'd rather work, isn't it better they find out before taking on years of debt?"
+        },
+        {
+          "speaker": "Jasper",
+          "voice": "uk-male",
+          "text": "Hmm, I hadn't thought of it that way. I suppose it's only a problem if they later regret it and find it harder to return."
+        },
+        {
+          "speaker": "Valentina",
+          "voice": "us-female",
+          "text": "Which is why I think universities should let students defer their place. Then they've got a guaranteed route back, and the decision isn't permanent."
+        },
+        {
+          "speaker": "Dominic",
+          "voice": "us-male",
+          "text": "I'd support deferral. Where I'd differ from Valentina is the word encouraged. I don't think schools should push everyone towards a gap year. For some students, especially in subjects like maths, a year away might mean forgetting a lot."
+        },
+        {
+          "speaker": "Valentina",
+          "voice": "us-female",
+          "text": "That's reasonable. So let's say a gap year should be presented as a genuine option, with deferred places and some guidance on low-cost ways to spend it, rather than something everyone ought to do."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether students should take a gap year before university",
+        "keywords": [
+          "gap year",
+          "university"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Valentina",
+          "points": [
+            {
+              "point": "Says her gap year made her more focused",
+              "keywords": [
+                "focused"
+              ]
+            },
+            {
+              "point": "Wants universities to allow students to defer their place",
+              "keywords": [
+                "defer"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Jasper",
+          "points": [
+            {
+              "point": "Sees gap years as a privilege that rewards wealth",
+              "keywords": [
+                "privilege",
+                "wealth"
+              ]
+            },
+            {
+              "point": "Worries some students never return to education",
+              "keywords": [
+                "never come back",
+                "momentum"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Dominic",
+          "points": [
+            {
+              "point": "Points out a gap year can be paid local work that saves money",
+              "keywords": [
+                "paid work",
+                "save money"
+              ]
+            },
+            {
+              "point": "Says students should not be pushed into it, as some forget skills such as maths",
+              "keywords": [
+                "maths",
+                "forget"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree on deferred places and presenting it as an option, not a norm",
+          "keywords": [
+            "deferred places",
+            "option"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Dominic disagrees with Valentina that students should be encouraged to take one",
+          "keywords": [
+            "encouraged"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The group debated whether students should be encouraged to take a gap year before university. Valentina was strongly in favour, explaining that a year of paid work in a care home left her more focused on her degree. Jasper objected that gap years are a privilege, since travelling overseas rewards wealth, and Dominic agreed the expensive version is exclusive while pointing out that paid work locally can help students save money. Jasper's second concern was momentum, as some people never come back to education, but Dominic asked whether discovering a preference for work before taking on debt is really harmful, which made Jasper reconsider. Valentina proposed letting students defer their place. Dominic supported deferral but disagreed that schools should actively encourage gap years, noting that maths students may forget material. They concluded it should be offered as a genuine option, with deferred places and low-cost guidance."
+  },
+  {
+    "id": "sgd-030",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Nikhil",
+          "voice": "us-male",
+          "text": "Our case study is a city centre with lots of half-empty office blocks since more people started working from home, and a serious housing shortage at the same time. The council is proposing to make it much easier to convert offices into flats. To me it's an obvious win. You reuse existing buildings, avoid building on green fields, and bring life back to streets that are dead after six o'clock."
+        },
+        {
+          "speaker": "Freya",
+          "voice": "uk-female",
+          "text": "In principle, yes, but I've read about conversions where the flats were tiny, with windows only on one side and no outdoor space at all. Office buildings are deep, so the middle of the floor gets no daylight. If you relax the rules too far, you create the slums of the future."
+        },
+        {
+          "speaker": "Celeste",
+          "voice": "us-female",
+          "text": "I agree with Freya on quality. And there's another gap: schools, doctors' surgeries, play areas. A business district doesn't have any of that. Thousands of new residents suddenly need services that aren't there."
+        },
+        {
+          "speaker": "Nikhil",
+          "voice": "us-male",
+          "text": "But those problems are solvable. You set minimum space and daylight standards and require developers to contribute to local services. It's still cheaper and greener than demolishing and starting again."
+        },
+        {
+          "speaker": "Freya",
+          "voice": "uk-female",
+          "text": "Greener, I'd accept. Keeping the existing structure saves a huge amount of carbon compared with new construction. Cheaper, I'm less sure, because converting deep floor plates can be technically very complicated."
+        },
+        {
+          "speaker": "Celeste",
+          "voice": "us-female",
+          "text": "Can I raise affordability? If the converted flats are all expensive one-bedroom units aimed at young professionals, they don't really address the shortage for families or people on low incomes."
+        },
+        {
+          "speaker": "Nikhil",
+          "voice": "us-male",
+          "text": "That's a fair criticism. I'd originally said any conversion was a good thing, but I'd now attach conditions, including a share of affordable homes."
+        },
+        {
+          "speaker": "Freya",
+          "voice": "uk-female",
+          "text": "Then I'm much more comfortable. Conversions with proper standards for space and light, contributions to services and an affordable quota."
+        },
+        {
+          "speaker": "Celeste",
+          "voice": "us-female",
+          "text": "Agreed, although I still think the council should accept that some buildings simply aren't suitable and allow those to be demolished and rebuilt as proper housing."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether empty offices should be converted into housing",
+        "keywords": [
+          "offices",
+          "housing"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Nikhil",
+          "points": [
+            {
+              "point": "Supports conversions as reuse that revives the centre and avoids green fields",
+              "keywords": [
+                "reuse",
+                "green fields"
+              ]
+            },
+            {
+              "point": "Later adds conditions including affordable homes",
+              "keywords": [
+                "conditions",
+                "affordable"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Freya",
+          "points": [
+            {
+              "point": "Warns of poor-quality flats lacking daylight",
+              "keywords": [
+                "daylight",
+                "slums"
+              ]
+            },
+            {
+              "point": "Accepts it saves carbon but doubts it is cheaper",
+              "keywords": [
+                "carbon",
+                "cheaper"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Celeste",
+          "points": [
+            {
+              "point": "Says residents would lack schools and doctors",
+              "keywords": [
+                "services",
+                "schools"
+              ]
+            },
+            {
+              "point": "Argues expensive small flats do not help families",
+              "keywords": [
+                "families",
+                "low incomes"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All support conversions with space and light standards, service contributions and an affordable quota",
+          "keywords": [
+            "standards",
+            "quota"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Freya disputes Nikhil's claim that conversion is cheaper",
+          "keywords": [
+            "cheaper"
+          ]
+        },
+        {
+          "point": "Celeste believes unsuitable buildings should be demolished",
+          "keywords": [
+            "demolished"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students discussed a proposal to convert empty city-centre offices into housing. Nikhil welcomed it as sensible reuse that protects green fields and revives deserted streets. Freya warned that deep office floors leave flats without daylight, so relaxed rules could create future slums, and Celeste agreed about quality while adding that new residents would lack services such as schools and doctors. Nikhil replied that standards and developer contributions could solve these problems and that conversion is cheaper and greener. Freya accepted the carbon savings but doubted it is cheaper, given the technical complexity. Celeste then argued that small, expensive flats would not help families or people on low incomes. Nikhil therefore attached conditions, including affordable homes, and all three backed conversions with space and light standards, service contributions and an affordable quota, although Celeste wanted unsuitable blocks demolished and rebuilt."
+  },
+  {
+    "id": "sgd-031",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Alasdair",
+          "voice": "uk-male",
+          "text": "The motion we're preparing is that every young person should complete a compulsory year of civic service, whether in care homes, conservation or emergency services. I'm sympathetic. Societies are increasingly fragmented, and people seldom encounter anyone outside their own social class. A shared obligation could rebuild a sense of common purpose."
+        },
+        {
+          "speaker": "Rosalind",
+          "voice": "uk-female",
+          "text": "I find the aspiration admirable, but compulsion troubles me. Conscripting labour, even benevolently, is a serious infringement of individual liberty. And reluctant participants rarely provide good care. I wouldn't want a resentful eighteen-year-old looking after my grandmother."
+        },
+        {
+          "speaker": "Mateo",
+          "voice": "us-male",
+          "text": "There's also an economic objection. If you supply hundreds of thousands of workers on minimal allowances, you depress wages in sectors like social care, which are already chronically underpaid. Employers would simply substitute conscripts for paid staff."
+        },
+        {
+          "speaker": "Alasdair",
+          "voice": "uk-male",
+          "text": "That's a legitimate risk, Mateo, but it's a design question. You could restrict participants to supplementary roles, so they couldn't displace existing employees."
+        },
+        {
+          "speaker": "Mateo",
+          "voice": "us-male",
+          "text": "Can I stop you there? In theory, perhaps. In practice, budget pressures make substitution almost irresistible. I'm sceptical that any safeguard would survive the first funding crisis."
+        },
+        {
+          "speaker": "Rosalind",
+          "voice": "uk-female",
+          "text": "And Alasdair, regarding fragmentation: the evidence that brief mandatory programmes produce lasting changes in attitude is, as far as I understand it, fairly thin. Mixing people together can just as easily entrench prejudice if the experience is unpleasant."
+        },
+        {
+          "speaker": "Alasdair",
+          "voice": "uk-male",
+          "text": "I concede the evidence is thinner than I implied. Perhaps compulsion is the wrong mechanism. What if the service were voluntary but genuinely attractive, with a living allowance, credit towards university, and recognition from employers?"
+        },
+        {
+          "speaker": "Rosalind",
+          "voice": "uk-female",
+          "text": "That I'd endorse wholeheartedly. Incentives respect autonomy while still widening participation."
+        },
+        {
+          "speaker": "Mateo",
+          "voice": "us-male",
+          "text": "I agree that voluntary is better. Though I'd point out that the incentives you describe would mostly attract those who could afford a year on a modest allowance, which undermines your aim of mixing social classes."
+        },
+        {
+          "speaker": "Alasdair",
+          "voice": "uk-male",
+          "text": "That's a perceptive objection. The allowance would need to be generous enough that poorer participants aren't excluded, which, admittedly, makes the scheme considerably more expensive."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether young people should do a compulsory year of civic service",
+        "keywords": [
+          "civic service",
+          "compulsory"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Alasdair",
+          "points": [
+            {
+              "point": "Believes shared service could reduce social fragmentation",
+              "keywords": [
+                "fragmented",
+                "common purpose"
+              ]
+            },
+            {
+              "point": "Shifts to a voluntary scheme with incentives",
+              "keywords": [
+                "voluntary",
+                "incentives"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Rosalind",
+          "points": [
+            {
+              "point": "Sees compulsion as an infringement of liberty producing reluctant carers",
+              "keywords": [
+                "liberty",
+                "reluctant"
+              ]
+            },
+            {
+              "point": "Says evidence of lasting attitude change is thin",
+              "keywords": [
+                "attitude"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Mateo",
+          "points": [
+            {
+              "point": "Warns conscripts would depress wages and replace paid staff",
+              "keywords": [
+                "depress wages",
+                "substitute"
+              ]
+            },
+            {
+              "point": "Notes incentives may attract only those who can afford it",
+              "keywords": [
+                "afford"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All prefer a voluntary scheme to compulsion",
+          "keywords": [
+            "voluntary"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Mateo and Alasdair disagree on whether safeguards could prevent job substitution",
+          "keywords": [
+            "safeguard"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students prepared a motion proposing a compulsory year of civic service for young people. Alasdair initially supported it, arguing that an increasingly fragmented society needs a shared obligation to rebuild common purpose. Rosalind considered compulsion an infringement of liberty and doubted that reluctant participants would provide good care. Mateo added that cheap conscripts would depress wages in underpaid sectors such as social care, because employers would substitute them for paid staff. Alasdair proposed limiting participants to supplementary roles, but Mateo doubted any safeguard would survive budget pressures. Rosalind further noted that evidence of lasting attitude change is thin. Conceding this, Alasdair switched to a voluntary scheme with incentives such as allowances and university credit, which Rosalind and Mateo both preferred. Mateo, however, warned that only those able to afford a modest allowance would join, and Alasdair accepted that a generous allowance would make the scheme costlier."
+  },
+  {
+    "id": "sgd-032",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Isla",
+          "voice": "uk-female",
+          "text": "This week's topic is whether the voting age should be lowered to sixteen. I'm firmly in favour. At sixteen you can work, pay tax on your wages and, in many places, leave school. Decisions about climate, housing and university fees affect young people for decades, yet they have no say in them."
+        },
+        {
+          "speaker": "Bram",
+          "voice": "uk-male",
+          "text": "I'm not against young people having a voice, Isla, but sixteen-year-olds are still developing their judgement. Most haven't lived independently or had to manage a household budget. I'd argue eighteen is a sensible line because that's when people gain most other adult rights."
+        },
+        {
+          "speaker": "Ottilie",
+          "voice": "us-female",
+          "text": "Sorry, Bram, but that argument could apply to plenty of adults too. We don't test anyone's judgement before they vote. And there's some evidence, from places that have already lowered the age, that people who vote at sixteen are more likely to keep voting later, because they cast their first ballot while still living at home and studying politics at school."
+        },
+        {
+          "speaker": "Bram",
+          "voice": "uk-male",
+          "text": "That's an interesting point about habit. I hadn't heard that. But couldn't it also mean teenagers simply vote the way their parents do?"
+        },
+        {
+          "speaker": "Isla",
+          "voice": "uk-female",
+          "text": "Possibly, but plenty of adults vote the way their parents did, and nobody suggests taking their vote away."
+        },
+        {
+          "speaker": "Ottilie",
+          "voice": "us-female",
+          "text": "Exactly. Though I'd add that lowering the age only works if schools provide decent citizenship education. Otherwise you're asking people to vote without understanding how the system works."
+        },
+        {
+          "speaker": "Isla",
+          "voice": "uk-female",
+          "text": "I completely agree. Citizenship lessons are pretty minimal at the moment, and that would need to change first."
+        },
+        {
+          "speaker": "Bram",
+          "voice": "uk-male",
+          "text": "Well, if it came with proper education, I'd be more open to it. I'm still not fully convinced, honestly. I think there's a risk that political parties start targeting schools with campaigns, which makes me uncomfortable."
+        },
+        {
+          "speaker": "Ottilie",
+          "voice": "us-female",
+          "text": "That's a fair worry, but campaigning in schools could be regulated, just as it is near polling stations."
+        },
+        {
+          "speaker": "Bram",
+          "voice": "uk-male",
+          "text": "Maybe. Let's say I've moved from opposing it to being cautiously open, provided the education comes first and there are clear rules on campaigning."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether the voting age should be lowered to sixteen",
+        "keywords": [
+          "voting age",
+          "sixteen"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Isla",
+          "points": [
+            {
+              "point": "Argues sixteen-year-olds work, pay tax and are affected by long-term decisions",
+              "keywords": [
+                "tax",
+                "work"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Bram",
+          "points": [
+            {
+              "point": "Says judgement is still developing and eighteen matches other adult rights",
+              "keywords": [
+                "judgement",
+                "eighteen"
+              ]
+            },
+            {
+              "point": "Worries parties would campaign in schools",
+              "keywords": [
+                "campaign",
+                "schools"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Ottilie",
+          "points": [
+            {
+              "point": "Cites evidence that voting at sixteen builds a lasting habit",
+              "keywords": [
+                "habit",
+                "evidence"
+              ]
+            },
+            {
+              "point": "Says citizenship education is essential",
+              "keywords": [
+                "citizenship education"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree citizenship education must come first",
+          "keywords": [
+            "citizenship education"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Bram and Ottilie disagree on whether sixteen-year-olds lack the judgement to vote",
+          "keywords": [
+            "judgement"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The discussion addressed whether the voting age should be lowered to sixteen. Isla strongly supported the change, pointing out that sixteen-year-olds can work and pay tax and are affected for decades by decisions on climate and housing. Bram argued that their judgement is still developing and that eighteen aligns with other adult rights. Ottilie rejected this, noting that adults face no judgement test, and cited evidence that people who vote at sixteen form a lasting habit. When Bram suggested teenagers might copy their parents, Isla replied that many adults do the same. Ottilie insisted that citizenship education must improve first, and Isla agreed. Bram then admitted he was more open to the idea but worried that parties would campaign in schools, which Ottilie felt could be regulated. He ended cautiously open, provided education and campaigning rules came first."
+  },
+  {
+    "id": "sgd-033",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Cyrus",
+          "voice": "us-male",
+          "text": "Our seminar question concerns public subsidy for opera. A substantial share of a hypothetical national arts budget goes to a handful of opera houses, while their audiences are disproportionately affluent. I find that hard to justify. Younger and less affluent audiences remain stubbornly underrepresented, despite decades of support. In effect, general taxpayers are subsidising the leisure of the comparatively wealthy."
+        },
+        {
+          "speaker": "Philippa",
+          "voice": "uk-female",
+          "text": "I think that framing is rather reductive, Cyrus. Opera is extraordinarily labour-intensive: orchestras, choruses, designers, technicians. Without subsidy, ticket prices would become prohibitive, and the audience would become even more exclusive. The subsidy is arguably what keeps it accessible at all."
+        },
+        {
+          "speaker": "Laurence",
+          "voice": "uk-male",
+          "text": "There's also the question of what we're preserving. Opera houses sustain specialised skills, in stagecraft, vocal training, set construction, that would atrophy without continuous employment. Once lost, those traditions are almost impossible to reconstitute."
+        },
+        {
+          "speaker": "Cyrus",
+          "voice": "us-male",
+          "text": "I don't dispute the craftsmanship, Laurence. My objection is distributional. The same money could fund hundreds of community arts organisations that reach people who never set foot in an opera house."
+        },
+        {
+          "speaker": "Philippa",
+          "voice": "uk-female",
+          "text": "Sorry, Cyrus, but that presupposes the two are interchangeable, and they aren't. Community arts and opera serve different purposes. Starving one to feed the other is a false economy."
+        },
+        {
+          "speaker": "Laurence",
+          "voice": "uk-male",
+          "text": "I'd partly side with Cyrus, though. The subsidy shouldn't be unconditional. Houses receiving public money could reasonably be required to demonstrate genuine outreach, such as discounted tickets for younger audiences, touring productions and work in schools."
+        },
+        {
+          "speaker": "Cyrus",
+          "voice": "us-male",
+          "text": "That's a more palatable position. If the funding were explicitly tied to widening access, and the results were monitored, my objection would diminish considerably."
+        },
+        {
+          "speaker": "Philippa",
+          "voice": "uk-female",
+          "text": "I can accept conditions, provided they're realistic. Outreach targets that ignore the economics of staging opera could cripple the very institutions they're meant to improve."
+        },
+        {
+          "speaker": "Laurence",
+          "voice": "uk-male",
+          "text": "Agreed. So the consensus is conditional subsidy, tied to measurable outreach. Where we still diverge is whether the overall balance between opera and community arts ought to shift."
+        },
+        {
+          "speaker": "Cyrus",
+          "voice": "us-male",
+          "text": "And I'd still argue it should, at least modestly."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether opera deserves a large share of public arts subsidy",
+        "keywords": [
+          "opera",
+          "subsidy"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Cyrus",
+          "points": [
+            {
+              "point": "Argues taxpayers subsidise affluent audiences",
+              "keywords": [
+                "affluent",
+                "taxpayers"
+              ]
+            },
+            {
+              "point": "Wants money redirected to community arts",
+              "keywords": [
+                "community arts"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Philippa",
+          "points": [
+            {
+              "point": "Says subsidy keeps labour-intensive opera accessible",
+              "keywords": [
+                "ticket prices",
+                "accessible"
+              ]
+            },
+            {
+              "point": "Warns unrealistic outreach targets could cripple opera houses",
+              "keywords": [
+                "targets"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Laurence",
+          "points": [
+            {
+              "point": "Stresses preserving specialised skills",
+              "keywords": [
+                "skills",
+                "traditions"
+              ]
+            },
+            {
+              "point": "Proposes subsidy conditional on outreach",
+              "keywords": [
+                "outreach",
+                "conditional"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree subsidy should be conditional on measurable outreach",
+          "keywords": [
+            "conditional",
+            "outreach"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Cyrus and Philippa disagree on shifting funds from opera to community arts",
+          "keywords": [
+            "community arts",
+            "balance"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The seminar considered whether opera deserves its large share of public arts subsidy. Cyrus contended that because audiences are disproportionately affluent, general taxpayers effectively finance the leisure of the wealthy. Philippa called this reductive, explaining that opera is so labour-intensive that, without support, ticket prices would soar and the art form would become less accessible still. Laurence emphasised that opera houses preserve specialised skills and traditions which, once lost, are almost irrecoverable. Cyrus accepted the craftsmanship argument but maintained that the money could fund many community arts groups, whereas Philippa insisted the two are not interchangeable. Laurence partly sided with Cyrus by proposing that subsidy be conditional on outreach, such as discounted tickets and school work, which largely satisfied Cyrus. Philippa accepted conditions if targets were realistic. Nevertheless, they continued to disagree about whether the overall balance should shift towards community arts."
+  },
+  {
+    "id": "sgd-034",
+    "type": "summarize-group-discussion",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Niamh",
+          "voice": "uk-female",
+          "text": "Today's case is a fictional gallery deciding how to restore a sixteenth-century altarpiece. The varnish has yellowed badly, and earlier restorers overpainted damaged areas. One option is aggressive cleaning to recover the original colours; the other is minimal intervention. I'm inclined towards cleaning. The painter intended those vivid blues and reds, and at the moment visitors are seeing a murky distortion."
+        },
+        {
+          "speaker": "Ezra",
+          "voice": "us-male",
+          "text": "I'm wary of that, Niamh. We can't be certain what the painter intended. Some artists applied thin tinted glazes over the paint, and aggressive cleaning has, historically, removed those along with the varnish. Once they're gone, they're gone. Irreversibility should make us extremely cautious."
+        },
+        {
+          "speaker": "Margot",
+          "voice": "us-female",
+          "text": "I agree with Ezra about irreversibility, but I'd frame it differently. The yellowed varnish and even the old overpainting are part of the object's history. They tell us how successive generations valued and repaired it. Stripping everything back privileges one moment, the painter's, over centuries of the work's life."
+        },
+        {
+          "speaker": "Niamh",
+          "voice": "uk-female",
+          "text": "But surely the artist's conception matters more than a nineteenth-century repair? Otherwise we'd preserve every clumsy alteration indefinitely."
+        },
+        {
+          "speaker": "Margot",
+          "voice": "us-female",
+          "text": "Hold on, I never said indefinitely. But documentation should precede any removal. I'm not arguing for paralysis."
+        },
+        {
+          "speaker": "Ezra",
+          "voice": "us-male",
+          "text": "And modern techniques make a middle path possible. Imaging and analysis of pigments can reveal what lies beneath before anyone touches the surface. Conservators can also use solvents that remove the varnish selectively, and reversible retouching rather than permanent repainting."
+        },
+        {
+          "speaker": "Niamh",
+          "voice": "uk-female",
+          "text": "That's persuasive. If the analysis confirms there are no original glazes at risk, I'd support removing the varnish gradually, while keeping a full record of the overpainting."
+        },
+        {
+          "speaker": "Ezra",
+          "voice": "us-male",
+          "text": "I could accept that. Gradual, analysed, reversible wherever possible."
+        },
+        {
+          "speaker": "Margot",
+          "voice": "us-female",
+          "text": "I still disagree about removing the historic overpainting itself. Some of it was done by notable craftsmen and has its own value. I'd retain it unless it's actively damaging the original layers."
+        },
+        {
+          "speaker": "Niamh",
+          "voice": "uk-female",
+          "text": "Then that's where we differ. But on the varnish we seem to have reached a reasonable consensus."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "How a gallery should restore an old altarpiece",
+        "keywords": [
+          "restore",
+          "altarpiece"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Niamh",
+          "points": [
+            {
+              "point": "Favours cleaning to recover the painter's original colours",
+              "keywords": [
+                "original colours",
+                "cleaning"
+              ]
+            },
+            {
+              "point": "Accepts gradual varnish removal if analysis shows no risk",
+              "keywords": [
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Ezra",
+          "points": [
+            {
+              "point": "Warns cleaning can irreversibly remove glazes",
+              "keywords": [
+                "irreversible",
+                "glazes"
+              ]
+            },
+            {
+              "point": "Proposes imaging, selective solvents and reversible retouching",
+              "keywords": [
+                "imaging",
+                "reversible"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Margot",
+          "points": [
+            {
+              "point": "Values later layers as part of the object's history",
+              "keywords": [
+                "history",
+                "overpainting"
+              ]
+            },
+            {
+              "point": "Wants documentation before removal",
+              "keywords": [
+                "documentation"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "They agree on gradual, analysed removal of the varnish",
+          "keywords": [
+            "gradual",
+            "varnish"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Margot and Niamh disagree on removing the historic overpainting",
+          "keywords": [
+            "overpainting"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The students debated how a gallery should restore a sixteenth-century altarpiece. Niamh favoured thorough cleaning to recover the original colours obscured by yellowed varnish. Ezra cautioned that cleaning has historically stripped away delicate glazes, an irreversible loss. Margot agreed with Ezra but argued that the varnish and later overpainting form part of the work's history, so documentation must precede any removal. When Niamh questioned whether a nineteenth-century repair deserved such respect, Margot clarified that she opposed hasty change rather than all intervention. Ezra proposed a middle path, using imaging and pigment analysis, selective solvents and reversible retouching. Persuaded, Niamh supported gradual varnish removal if the analysis showed no glazes at risk, and Ezra concurred. Margot, however, still disagreed about removing the overpainting, which she believed had independent value, so consensus extended only to the varnish."
+  },
+  {
+    "id": "sgd-035",
+    "type": "summarize-group-discussion",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "speed": 1,
+      "turns": [
+        {
+          "speaker": "Juno",
+          "voice": "us-female",
+          "text": "So our scenario is a large mural painted without permission on the side of a derelict warehouse. It's become a local landmark, and now the building is being sold for redevelopment. Should the council try to protect the mural? I'd say yes. People take wedding photos in front of it. It's clearly become part of the neighbourhood's identity."
+        },
+        {
+          "speaker": "Ravi",
+          "voice": "uk-male",
+          "text": "I'm going to be the awkward one here. It was painted illegally on private property. If the council protects it, the owner loses control of their own wall, and you send a message that if your vandalism is popular enough, it's rewarded."
+        },
+        {
+          "speaker": "Stellan",
+          "voice": "us-male",
+          "text": "I see the logic, Ravi, but calling it vandalism feels a bit harsh when the building was abandoned for years. Nobody was harmed, and the mural arguably increased the value of the area."
+        },
+        {
+          "speaker": "Ravi",
+          "voice": "uk-male",
+          "text": "Increased the value for whom, though? That's my other concern. Street art often becomes a marketing tool. Developers advertise the creative atmosphere, rents go up, and the people who made the area interesting get priced out."
+        },
+        {
+          "speaker": "Juno",
+          "voice": "us-female",
+          "text": "That's a real issue, but it's an argument about housing policy, not about whether the mural deserves protection."
+        },
+        {
+          "speaker": "Stellan",
+          "voice": "us-male",
+          "text": "Actually, I'd partly agree with Ravi there. The two things are connected. But I don't think destroying the mural helps anyone either. What about asking the developer to keep the wall as part of the new building, maybe with some public space in front of it?"
+        },
+        {
+          "speaker": "Juno",
+          "voice": "us-female",
+          "text": "I'd be happy with that. It keeps the landmark without the council forcing anything legally."
+        },
+        {
+          "speaker": "Ravi",
+          "voice": "uk-male",
+          "text": "I could accept a voluntary agreement. My objection was mainly to the council overriding the owner's rights. If the developer chooses to keep it, that's their decision. And if they refuse, then honestly, I'd let it go. Street art is meant to be temporary. Photograph it, document it, and let artists paint somewhere new."
+        },
+        {
+          "speaker": "Juno",
+          "voice": "us-female",
+          "text": "I disagree with that. Some works outgrow their origins. If the community values it this much, I think the council should be willing to step in as a last resort."
+        }
+      ]
+    },
+    "rubric": {
+      "topic": {
+        "point": "Whether a council should protect an unauthorised mural",
+        "keywords": [
+          "mural",
+          "protect"
+        ]
+      },
+      "speakers": [
+        {
+          "speaker": "Juno",
+          "points": [
+            {
+              "point": "Wants it protected as a local landmark and part of community identity",
+              "keywords": [
+                "landmark",
+                "identity"
+              ]
+            },
+            {
+              "point": "Supports council action as a last resort",
+              "keywords": [
+                "last resort"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Ravi",
+          "points": [
+            {
+              "point": "Says it was illegal and protection would override the owner's rights",
+              "keywords": [
+                "illegal",
+                "owner"
+              ]
+            },
+            {
+              "point": "Warns street art can drive up rents and gentrification",
+              "keywords": [
+                "rents",
+                "priced out"
+              ]
+            }
+          ]
+        },
+        {
+          "speaker": "Stellan",
+          "points": [
+            {
+              "point": "Questions calling it vandalism on an abandoned building",
+              "keywords": [
+                "vandalism",
+                "abandoned"
+              ]
+            },
+            {
+              "point": "Proposes the developer keeps the wall with public space",
+              "keywords": [
+                "developer",
+                "public space"
+              ]
+            }
+          ]
+        }
+      ],
+      "agreements": [
+        {
+          "point": "All accept a voluntary agreement with the developer",
+          "keywords": [
+            "voluntary agreement"
+          ]
+        }
+      ],
+      "disagreements": [
+        {
+          "point": "Juno and Ravi disagree on what should happen if the developer refuses",
+          "keywords": [
+            "refuses",
+            "temporary"
+          ]
+        }
+      ]
+    },
+    "modelAnswer": "The group discussed whether a council should protect a mural painted without permission on a warehouse that is now being redeveloped. Juno wanted it preserved because it has become a landmark and part of the neighbourhood's identity. Ravi objected that it was illegal and that protection would override the rights of the owner and reward vandalism. Stellan felt vandalism was too harsh a word for art on an abandoned building. Ravi then argued that street art is used to market areas, pushing up rents until locals are priced out. Juno saw this as a housing issue, but Stellan partly agreed with Ravi and suggested the developer keep the wall alongside some public space. Everyone could accept such a voluntary agreement. However, if the developer refuses, Ravi would accept losing the mural, since street art is temporary, whereas Juno wanted the council to intervene as a last resort."
+  }
+]
