@@ -1,0 +1,1215 @@
+[
+  {
+    "id": "mcs-l-002",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Let's turn to a puzzle that has occupied biologists for well over a century: how do small songbirds find their way across whole continents in the dark? The stars clearly help, and so does the setting sun. But experiments with caged birds suggest something else is going on. When researchers placed birds inside a chamber and then gently altered the surrounding magnetic field, the birds shifted the direction in which they tried to hop, as if they were following an internal compass. Interestingly, this compass seems to depend on light reaching the eye, which has led some scientists to propose that a chemical reaction in the retina lets birds, in effect, see the field lines. That idea remains contested, though, and the details are far from settled."
+    },
+    "question": "What does the speaker say about the idea that birds sense the magnetic field through a reaction in the eye?",
+    "options": [
+      {
+        "text": "It is still a matter of debate among scientists",
+        "correct": true
+      },
+      {
+        "text": "It explains why birds depend on the setting sun",
+        "correct": false
+      },
+      {
+        "text": "It was confirmed by the experiments with caged birds",
+        "correct": false
+      },
+      {
+        "text": "It works only when birds fly in complete darkness",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker calls the retinal idea one that 'remains contested' with details 'far from settled'. The caged-bird experiments showed a magnetic compass, not the retinal mechanism, and the compass depends on light, so it cannot work only in darkness."
+  },
+  {
+    "id": "mcs-l-003",
+    "type": "mc-single-listening",
+    "difficulty": "B2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "During adolescence, the body's internal clock shifts later. Teenagers start producing the sleep hormone melatonin later in the evening than children or adults do, so many of them simply aren't tired at ten o'clock, even if they want to be. The problem is that school usually starts early in the morning. As a result, a lot of teenagers are short of sleep for most of the week and then try to catch up at the weekend, which tends to make Monday even harder. Some school districts have experimented with later start times, and teachers there often report that students seem more alert in morning classes. So the issue isn't laziness, as people sometimes assume. It's biology meeting an inflexible timetable."
+    },
+    "question": "What is the speaker's main point?",
+    "options": [
+      {
+        "text": "Teenagers stay up late because they lack self-discipline",
+        "correct": false
+      },
+      {
+        "text": "Catching up on sleep at weekends solves the problem",
+        "correct": false
+      },
+      {
+        "text": "Biological timing conflicts with early school schedules",
+        "correct": true
+      },
+      {
+        "text": "Teachers should move demanding lessons to the afternoon",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker concludes that the problem is 'biology meeting an inflexible timetable': a later body clock against early school starts. The speaker explicitly rejects laziness as the cause."
+  },
+  {
+    "id": "mcs-l-004",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "It's worth dwelling for a moment on peatlands, because they're so often overlooked in discussions of carbon storage. Peat forms where waterlogged conditions starve dead plant matter of oxygen, so decomposition slows to a crawl and organic material accumulates, layer upon layer, over millennia. Although these bogs and fens occupy only a small fraction of the land surface, they're widely estimated to hold more carbon than all the world's forests combined. The corollary is unsettling. Once peat is drained, whether for agriculture or forestry, oxygen penetrates the exposed layers and that ancient carbon begins to escape. Restoration, then, is less a matter of planting anything than of raising the water table again, so that the anaerobic conditions which built the peat in the first place can reassert themselves."
+    },
+    "question": "According to the speaker, what is central to restoring a drained peatland?",
+    "options": [
+      {
+        "text": "Planting trees that absorb carbon very quickly",
+        "correct": false
+      },
+      {
+        "text": "Re-wetting the ground to shut out oxygen",
+        "correct": true
+      },
+      {
+        "text": "Removing the oldest layers of exposed peat",
+        "correct": false
+      },
+      {
+        "text": "Letting farmers grow crops on the surface",
+        "correct": false
+      }
+    ],
+    "explanation": "Restoration means 'raising the water table again' so that oxygen-free conditions return. The speaker says it is 'less a matter of planting anything', which rules out tree planting."
+  },
+  {
+    "id": "mcs-l-005",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Here's a situation most of you will recognise. You've paid for a concert ticket, but on the night you feel unwell and it's pouring with rain. Many people go anyway, reasoning that otherwise the money would be wasted. Economists call this the sunk cost fallacy. The money is gone whichever choice you make, so in strict terms it shouldn't influence the decision at all. The only question that matters is whether the evening ahead is worth more to you than staying home. The same error shows up on a much larger scale, when governments or firms keep funding a failing project largely because so much has already been spent on it. Recognising the pattern doesn't make it disappear, but it does make it easier to resist."
+    },
+    "question": "According to the speaker, how should a rational person decide whether to go to the concert?",
+    "options": [
+      {
+        "text": "By making sure the price of the ticket is not wasted",
+        "correct": false
+      },
+      {
+        "text": "By considering how much the organisers have already spent",
+        "correct": false
+      },
+      {
+        "text": "By following what most other ticket holders decide to do",
+        "correct": false
+      },
+      {
+        "text": "By comparing only what the evening ahead offers with staying home",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker says the only question that matters is whether the evening ahead is worth more than staying home. Going so the money isn't wasted is exactly the fallacy being described."
+  },
+  {
+    "id": "mcs-l-006",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "The name Silk Road conjures up an image of a single highway along which camel caravans plodded from China to the Mediterranean. In reality, the term was coined only in the nineteenth century, by a European geographer, and it describes something far messier: a shifting web of overland and sea routes. Very few merchants travelled the whole distance. Goods tended to pass from hand to hand, changing owners in oasis towns and market cities along the way. And silk was only one commodity among many; spices, glass, horses and paper all moved along these networks. Arguably the most consequential cargo wasn't material at all. Religions, technologies and, unfortunately, diseases spread along the same paths."
+    },
+    "question": "What does the speaker imply about the name Silk Road?",
+    "options": [
+      {
+        "text": "It was used by the merchants who travelled the routes",
+        "correct": false
+      },
+      {
+        "text": "It refers to a highway built for carrying religious ideas",
+        "correct": false
+      },
+      {
+        "text": "It gives a false impression of the trade involved",
+        "correct": true
+      },
+      {
+        "text": "It was chosen because silk was the most valuable cargo",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker contrasts the 'single highway' image with the 'far messier' reality of many routes and many goods, so the name misleads. It was coined in the nineteenth century, not by the merchants, and silk was 'only one commodity among many'."
+  },
+  {
+    "id": "mcs-l-007",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "One of the more counterintuitive findings in the psychology of learning concerns what are sometimes called desirable difficulties. Students, understandably, gravitate towards strategies that feel fluent: rereading their notes, highlighting, reviewing material while it's still fresh. Yet a substantial body of research suggests that this sense of fluency is a poor guide to durable learning. Techniques that feel effortful, even frustrating, such as testing yourself before you feel ready, or spacing out sessions so that you've partly forgotten the material, tend to produce far better retention weeks later. The irony is that the very struggle learners interpret as evidence of failure may be precisely what consolidates the memory. So the real challenge is persuading students to distrust their own impression of how well things are going."
+    },
+    "question": "What is the speaker's main point?",
+    "options": [
+      {
+        "text": "Learners' feeling of ease can mislead them about what works",
+        "correct": true
+      },
+      {
+        "text": "Students should review material while it is still fresh",
+        "correct": false
+      },
+      {
+        "text": "Effortful study methods are frustrating and so rarely effective",
+        "correct": false
+      },
+      {
+        "text": "Highlighting notes is useful as long as sessions are spaced out",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker argues that fluency is 'a poor guide to durable learning' and students should distrust their impression of progress. Effortful methods are said to work better, not worse."
+  },
+  {
+    "id": "mcs-l-008",
+    "type": "mc-single-listening",
+    "difficulty": "B2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Most of us use satellite navigation every day without thinking about how it works. The system relies on a group of satellites, each carrying an extremely accurate clock. Every satellite constantly broadcasts a signal saying where it is and exactly what time it is. Your phone receives these signals and compares the times. Because radio waves travel at a known speed, the tiny delay before each signal arrives tells the phone how far away that satellite is. With signals from at least four satellites, it can work out your position. What surprises many people is that your phone doesn't send anything back to the satellites at all. It simply listens."
+    },
+    "question": "According to the speaker, how does a phone work out how far away a satellite is?",
+    "options": [
+      {
+        "text": "By sending a signal and waiting for a reply",
+        "correct": false
+      },
+      {
+        "text": "By measuring how strong the radio signal is",
+        "correct": false
+      },
+      {
+        "text": "By counting how many satellites are in view",
+        "correct": false
+      },
+      {
+        "text": "From how long the signal takes to reach it",
+        "correct": true
+      }
+    ],
+    "explanation": "The delay before each signal arrives, combined with the known speed of radio waves, gives the distance. The phone sends nothing back, so it cannot wait for a reply."
+  },
+  {
+    "id": "mcs-l-009",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Fresco painting, in its true form, is a race against time. The artist applies pigment mixed only with water onto fresh lime plaster, and as the plaster dries, a chemical reaction binds the colour into the wall itself. That's why a well-made fresco can survive for centuries. The catch is that the plaster stays workable for only a matter of hours. Painters therefore laid down just as much as they could finish in a single session, and if you look closely at many Renaissance walls, you can still make out the seams between these daily patches. Mistakes were difficult to correct; the usual remedy was to chip away the plaster and start that section again."
+    },
+    "question": "Why did fresco painters plaster only a limited area at a time?",
+    "options": [
+      {
+        "text": "The pigments faded quickly when exposed to air",
+        "correct": false
+      },
+      {
+        "text": "The plaster could be worked for only hours",
+        "correct": true
+      },
+      {
+        "text": "Patrons wanted to inspect each section before paying",
+        "correct": false
+      },
+      {
+        "text": "The visible seams made the wall more durable",
+        "correct": false
+      }
+    ],
+    "explanation": "The plaster 'stays workable for only a matter of hours', so painters laid only what they could finish in one session. The seams are a side effect, not the reason, and durability comes from the chemical reaction."
+  },
+  {
+    "id": "mcs-l-010",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Imagine someone collapses on a busy street. You might assume that the more people present, the more likely it is that someone will help. Yet a long line of social psychology experiments points the other way. When people believe that others have also witnessed an emergency, each individual tends to feel less personally responsible for acting. Everyone waits, glancing at everyone else, and the very calm of the crowd seems to signal that nothing serious is happening. Researchers describe this as a diffusion of responsibility. The encouraging part is that the effect can be broken quite easily. If you need help in a crowd, single out one person, make eye contact, and ask them directly."
+    },
+    "question": "What practical advice does the speaker give?",
+    "options": [
+      {
+        "text": "Direct a request for help at one particular bystander",
+        "correct": true
+      },
+      {
+        "text": "Wait for the crowd to agree on a shared response",
+        "correct": false
+      },
+      {
+        "text": "Stay calm so that other people are not alarmed",
+        "correct": false
+      },
+      {
+        "text": "Call out loudly to attract as many people as possible",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker advises singling out one person and asking them directly. A calm crowd is described as part of the problem, not as advice."
+  },
+  {
+    "id": "mcs-l-011",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "A common misconception is that people become resistant to antibiotics. They don't; bacteria do. Within any large bacterial population, random mutations mean that a handful of cells may happen to tolerate a given drug. Ordinarily they enjoy no particular advantage, but administer an antibiotic and the susceptible majority is eliminated, leaving the tolerant minority to proliferate unchecked. In other words, the drug doesn't create resistance; it selects for it. Bacteria can also exchange genetic material directly, so a resistance gene that emerges in one species may be passed to another entirely. This is why indiscriminate use, whether prescribing antibiotics for viral infections or adding them routinely to animal feed, is so corrosive: every unnecessary exposure is another round of selection."
+    },
+    "question": "According to the speaker, what role do antibiotics play in resistance?",
+    "options": [
+      {
+        "text": "They cause bacteria to mutate so as to survive the drug",
+        "correct": false
+      },
+      {
+        "text": "They make patients' bodies less responsive to treatment",
+        "correct": false
+      },
+      {
+        "text": "They favour bacteria that could already tolerate the drug",
+        "correct": true
+      },
+      {
+        "text": "They stop bacteria from exchanging genetic material",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says the drug 'doesn't create resistance; it selects for it', killing susceptible cells and leaving tolerant ones. Mutations are random and come first, and it is bacteria, not people, that become resistant."
+  },
+  {
+    "id": "mcs-l-012",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "On a summer afternoon, the centre of a large city can be several degrees warmer than the surrounding countryside. This is known as the urban heat island effect, and it has a few causes. Dark surfaces like asphalt and roofing absorb sunlight during the day and release that heat slowly into the evening. Buildings trap warm air and block breezes. And there's simply less vegetation, so there's less cooling from water evaporating off leaves. The consequences are not trivial: hotter nights in particular can be dangerous for elderly residents. Fortunately, some of the remedies are relatively cheap, such as painting roofs in pale colours and planting street trees, which provide shade as well as cooling."
+    },
+    "question": "What does the speaker say about some of the ways of reducing the effect?",
+    "options": [
+      {
+        "text": "They work mainly by blocking breezes between buildings",
+        "correct": false
+      },
+      {
+        "text": "They are fairly inexpensive to put in place",
+        "correct": true
+      },
+      {
+        "text": "They help only during the hottest part of the afternoon",
+        "correct": false
+      },
+      {
+        "text": "They involve covering roofs with darker materials",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says some remedies are 'relatively cheap', such as pale roofs and street trees. Blocking breezes and dark surfaces are named as causes of the problem."
+  },
+  {
+    "id": "mcs-l-013",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "There's a well-known principle in economics and management, often summarised as follows: when a measure becomes a target, it ceases to be a good measure. The logic is straightforward once you see it. An indicator is useful precisely because it correlates with something we care about but can't observe directly. The moment people are rewarded for moving the indicator itself, they find ways to shift it that sever that correlation. A hospital judged on waiting times may reclassify patients rather than treat them faster; a call centre judged on call length may encourage staff to hang up prematurely. None of this requires dishonesty, merely rational responses to incentives. The lesson isn't to abandon metrics altogether, but to treat them with considerable circumspection."
+    },
+    "question": "What is the speaker's attitude towards the use of metrics?",
+    "options": [
+      {
+        "text": "Dismissive, since they ought to be abandoned altogether",
+        "correct": false
+      },
+      {
+        "text": "Critical, since staff who exploit them are dishonest",
+        "correct": false
+      },
+      {
+        "text": "Enthusiastic, since they show what cannot be observed",
+        "correct": false
+      },
+      {
+        "text": "Wary, since targets can distort what they measure",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker advises treating metrics 'with considerable circumspection' because rewarding the indicator breaks its link with what matters. The speaker explicitly says not to abandon them and that no dishonesty is required."
+  },
+  {
+    "id": "mcs-l-014",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Historians have long debated the longer-term consequences of the Black Death, which killed perhaps a third or more of Europe's population in the mid-fourteenth century. One influential line of argument runs as follows. With so many labourers dead, the survivors found that their labour was suddenly scarce, so they could command higher wages or move in search of better terms. Landowners and authorities responded with legislation attempting to freeze wages at pre-plague levels, but enforcement proved patchy at best. Over subsequent generations, the argument goes, the bargaining power of ordinary workers grew, helping to erode the obligations that had bound peasants to the land. Not every historian accepts this narrative in full, but the scarcity of labour itself is rarely disputed."
+    },
+    "question": "According to the argument described, why did surviving workers gain bargaining power?",
+    "options": [
+      {
+        "text": "New laws fixed their wages at a higher level",
+        "correct": false
+      },
+      {
+        "text": "Demand for farm produce collapsed after the plague",
+        "correct": false
+      },
+      {
+        "text": "Far fewer people remained to do the work",
+        "correct": true
+      },
+      {
+        "text": "Landowners abandoned their estates to the peasants",
+        "correct": false
+      }
+    ],
+    "explanation": "With so many labourers dead, labour was scarce, so survivors could demand higher wages. The laws tried to freeze wages at the old level, not raise them."
+  },
+  {
+    "id": "mcs-l-015",
+    "type": "mc-single-listening",
+    "difficulty": "B2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Some parents worry that raising a child with two languages will confuse them or slow down their development. It's an understandable concern, but research doesn't really support it. Bilingual children may sometimes mix words from both languages in one sentence, but this is a normal stage, not a sign of confusion. They may also know slightly fewer words in each language than a child who speaks only one, yet when you count both languages together, their vocabulary is usually just as large. By school age, most bilingual children are doing well in both. So the advice to families is simple: use the languages that come naturally to you at home."
+    },
+    "question": "What does the speaker say about bilingual children's vocabulary?",
+    "options": [
+      {
+        "text": "Across both languages, it is usually as large",
+        "correct": true
+      },
+      {
+        "text": "In each language, it is usually much larger",
+        "correct": false
+      },
+      {
+        "text": "It stops growing until the child starts school",
+        "correct": false
+      },
+      {
+        "text": "Mixing words shows that it is too small",
+        "correct": false
+      }
+    ],
+    "explanation": "When both languages are counted together, their vocabulary is 'usually just as large'. In each single language they may know slightly fewer words, not more."
+  },
+  {
+    "id": "mcs-l-016",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "When you compress a file, there are two broad approaches. Lossless compression looks for patterns and repetition and stores them more efficiently, so that the original can be rebuilt exactly, bit for bit. That's essential for text or software, where a single altered character could break everything. Lossy compression goes further: it deliberately discards information that people are unlikely to notice. Audio formats, for example, can remove sounds masked by louder ones, and image formats can blur fine detail in areas the eye is less sensitive to. The results can be dramatically smaller. But the discarded data is gone for good, which is why repeatedly re-saving a compressed photo gradually degrades it."
+    },
+    "question": "Why does the speaker mention text and software?",
+    "options": [
+      {
+        "text": "To show which files benefit most from lossy methods",
+        "correct": false
+      },
+      {
+        "text": "To explain why compressed photos lose quality over time",
+        "correct": false
+      },
+      {
+        "text": "To argue that users rarely notice when data is discarded",
+        "correct": false
+      },
+      {
+        "text": "To show where a flawless copy is required",
+        "correct": true
+      }
+    ],
+    "explanation": "Text and software are given as cases where lossless compression is essential because one altered character could break everything. Photo degradation is explained later, by lossy compression."
+  },
+  {
+    "id": "mcs-l-017",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "In discussing narrative fiction, it's useful to distinguish between the author and the narrator, because the two need not share the same values, or even the same grasp of events. The so-called unreliable narrator exploits precisely that gap. The narrator recounts the story with apparent sincerity, yet details accumulate which the reader begins to interpret differently: a remark dismissed too quickly, a convenient omission, a self-justification that rings slightly hollow. The pleasure, and often the moral weight, of such novels lies in that dawning discrepancy. Crucially, the author must leave enough evidence for the reader to see past the narrator; otherwise the unreliability is simply invisible, and the effect collapses into ordinary storytelling."
+    },
+    "question": "According to the speaker, what must an author do for an unreliable narrator to work?",
+    "options": [
+      {
+        "text": "Make the narrator share the author's own values",
+        "correct": false
+      },
+      {
+        "text": "Supply clues that let readers question the account",
+        "correct": true
+      },
+      {
+        "text": "Ensure the narrator openly admits to deceiving readers",
+        "correct": false
+      },
+      {
+        "text": "Leave out details the narrator might dismiss",
+        "correct": false
+      }
+    ],
+    "explanation": "The author 'must leave enough evidence for the reader to see past the narrator'. The speaker says author and narrator need not share values, and the narrator speaks with apparent sincerity rather than admitting deception."
+  },
+  {
+    "id": "mcs-l-018",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "A rather elegant finding in network sociology concerns the value of what are termed weak ties. Our close friends, the people we see regularly, tend to know one another and to move in the same circles, so the information they possess largely overlaps with our own. Acquaintances, by contrast, inhabit different social worlds. Consequently, when people look for work, it's frequently a casual contact, someone they barely know, rather than an intimate friend, who passes on the crucial lead. The point isn't that close relationships are unimportant; they provide emotional support that acquaintances seldom can. It's that novelty, in the informational sense, tends to arrive from the edges of our networks rather than their core."
+    },
+    "question": "Why, according to the speaker, are acquaintances useful to people looking for work?",
+    "options": [
+      {
+        "text": "They often know things our close friends do not",
+        "correct": true
+      },
+      {
+        "text": "They offer more emotional support than close friends",
+        "correct": false
+      },
+      {
+        "text": "They usually move in the same circles as we do",
+        "correct": false
+      },
+      {
+        "text": "They see us regularly and know our skills well",
+        "correct": false
+      }
+    ],
+    "explanation": "Acquaintances 'inhabit different social worlds', so they carry information that close friends, whose knowledge overlaps with ours, lack. Emotional support is attributed to close friends, not acquaintances."
+  },
+  {
+    "id": "mcs-l-019",
+    "type": "mc-single-listening",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "During a storm, you'll usually see a flash of lightning a few seconds before you hear the thunder, even though both are produced at the same moment. The reason is simple: light travels enormously faster than sound. The light reaches you almost instantly, while the sound moves through the air at roughly a third of a kilometre each second. So you can use the gap to estimate how far away the storm is. Count the seconds between the flash and the rumble, then divide by three, and you have the distance in kilometres. If the gap is getting shorter each time, the storm is coming towards you, and it's time to go indoors."
+    },
+    "question": "What does it mean if the time between the flash and the thunder gets shorter?",
+    "options": [
+      {
+        "text": "The lightning is becoming more powerful",
+        "correct": false
+      },
+      {
+        "text": "Sound is travelling faster than it was before",
+        "correct": false
+      },
+      {
+        "text": "The storm is moving closer to the listener",
+        "correct": true
+      },
+      {
+        "text": "The storm is about three kilometres away",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says a shrinking gap means 'the storm is coming towards you'. The number three is used to convert seconds to kilometres, not as a fixed distance."
+  },
+  {
+    "id": "mcs-l-020",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Most people have heard of the placebo effect, where a patient improves after receiving a treatment with no active ingredient, simply because they expect to. Less well known is its mirror image, the nocebo effect. In clinical trials, a noticeable share of participants given dummy pills report side effects such as headaches or nausea, often matching the warnings they were given beforehand. Expectation, in other words, can make people feel worse as well as better. This creates a genuine dilemma for doctors. Patients have a right to be told about possible side effects, yet the way that information is framed may itself influence how many of them experience those effects."
+    },
+    "question": "What dilemma for doctors does the speaker describe?",
+    "options": [
+      {
+        "text": "Dummy pills may contain ingredients that cause headaches",
+        "correct": false
+      },
+      {
+        "text": "Warning patients of side effects may help trigger them",
+        "correct": true
+      },
+      {
+        "text": "Patients who expect to improve may refuse real treatment",
+        "correct": false
+      },
+      {
+        "text": "Clinical trials are not allowed to include any warnings",
+        "correct": false
+      }
+    ],
+    "explanation": "Patients must be told about side effects, yet how this is framed may affect how many experience them. The dummy pills have no active ingredient, so they cannot contain substances that cause headaches."
+  },
+  {
+    "id": "mcs-l-021",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Islands are home to a surprisingly large share of the world's threatened species, and one major reason is the arrival of animals that don't belong there. Many island birds evolved without any ground predators, so they never developed a fear of them. Some even stopped flying altogether. When ships brought rats, cats and other predators, these birds had no defence, and many species disappeared. In recent decades, conservation teams have removed rats from a number of small islands, and the results have often been impressive, with seabird colonies recovering within a few years. However, this work is costly and only practical where an island is small enough to clear completely."
+    },
+    "question": "Why were many island birds so vulnerable to introduced predators?",
+    "options": [
+      {
+        "text": "They were already being hunted by ships' crews",
+        "correct": false
+      },
+      {
+        "text": "They had lost their nesting sites to seabirds",
+        "correct": false
+      },
+      {
+        "text": "They could not compete with rats for food",
+        "correct": false
+      },
+      {
+        "text": "They had evolved where no such hunters existed",
+        "correct": true
+      }
+    ],
+    "explanation": "The birds 'evolved without any ground predators', so they had no fear or defence. Hunting by crews and competition for food are never mentioned."
+  },
+  {
+    "id": "mcs-l-022",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Students often find the idea of comparative advantage puzzling at first. Suppose one country is better than its neighbour at producing both cloth and wine. Surely it gains nothing by trading? Yet the classical argument shows otherwise. What matters isn't absolute efficiency but opportunity cost: what each country gives up to produce a little more of one good. If the first country is vastly better at cloth but only slightly better at wine, it can do well to concentrate on cloth and import wine, while its neighbour does the reverse. Both can then end up consuming more than they could alone. Of course, the model ignores who wins and loses within each country, which is where much of the real political argument lies."
+    },
+    "question": "According to the speaker, what determines which good a country should specialise in?",
+    "options": [
+      {
+        "text": "Whether it is the more efficient producer overall",
+        "correct": false
+      },
+      {
+        "text": "Which industries enjoy the most political support",
+        "correct": false
+      },
+      {
+        "text": "What it has to sacrifice to produce each good",
+        "correct": true
+      },
+      {
+        "text": "How much of each good its own people consume",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says what matters 'isn't absolute efficiency but opportunity cost', meaning what a country gives up. Overall efficiency is the idea the speaker explicitly sets aside."
+  },
+  {
+    "id": "mcs-l-023",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "For a long time, popular films showed the great pyramids of Egypt being built by huge crowds of slaves working under the whip. Archaeology has given us a rather different picture. Near the pyramids at Giza, excavators found the remains of a settlement where workers lived, complete with bakeries, along with tombs for workers built close to the pyramids themselves. Being buried there suggests these people were respected, not treated as slaves. Many were probably farmers who worked on the projects for part of the year, perhaps as a kind of labour duty to the state. The work was still extremely hard, and their skeletons show signs of injury and strain."
+    },
+    "question": "According to the speaker, what suggests that the pyramid builders were not slaves?",
+    "options": [
+      {
+        "text": "They were given tombs close to the monuments",
+        "correct": true
+      },
+      {
+        "text": "Their skeletons show little sign of hard labour",
+        "correct": false
+      },
+      {
+        "text": "Films from the period describe them as farmers",
+        "correct": false
+      },
+      {
+        "text": "They worked on the pyramids all year round",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says being buried near the pyramids 'suggests these people were respected, not treated as slaves'. Their skeletons do show injury and strain, and they probably worked only part of the year."
+  },
+  {
+    "id": "mcs-l-024",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "When schools set up peer tutoring schemes, where older pupils help younger ones with reading or maths, the obvious aim is to support the pupils who are struggling. What's perhaps more surprising is how much the tutors themselves tend to gain. To explain something clearly, you have to organise your own understanding, anticipate where confusion might arise and find alternative ways of putting things. Teachers sometimes notice gaps in a tutor's knowledge coming to light during sessions, gaps the tutor had never been aware of. There are social benefits too: tutors often report greater confidence and a stronger sense of responsibility. So these schemes are probably best understood not as charity flowing in one direction, but as an exchange."
+    },
+    "question": "What is the speaker's main point about peer tutoring?",
+    "options": [
+      {
+        "text": "It mainly helps teachers to identify struggling pupils",
+        "correct": false
+      },
+      {
+        "text": "It works best when tutors already have complete knowledge",
+        "correct": false
+      },
+      {
+        "text": "It is a form of charity that older pupils provide",
+        "correct": false
+      },
+      {
+        "text": "Older pupils benefit as well as younger ones",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker stresses 'how much the tutors themselves tend to gain' and calls the schemes 'an exchange'. The speaker explicitly rejects the idea of one-way charity."
+  },
+  {
+    "id": "mcs-l-025",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Recommendation systems are typically trained on records of what users clicked, watched or bought. That seems innocuous, but it introduces a subtle circularity. The system can only observe responses to items it chose to display in the first place, so its training data is shaped by its own earlier decisions. Items that were promoted early accumulate engagement, which the system then interprets as evidence of their appeal, while items that were never shown generate no data at all and are effectively invisible. Over time, this feedback loop can entrench popularity that was partly arbitrary to begin with. Some designers counteract it by deliberately reserving a small share of recommendations for exploration, showing users items the model is uncertain about."
+    },
+    "question": "What problem with recommendation systems does the speaker describe?",
+    "options": [
+      {
+        "text": "Users click on items they do not genuinely find appealing",
+        "correct": false
+      },
+      {
+        "text": "Their earlier choices shape the data they later learn from",
+        "correct": true
+      },
+      {
+        "text": "They display too many items the model is uncertain about",
+        "correct": false
+      },
+      {
+        "text": "Their records of purchases are often incomplete or lost",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says the training data 'is shaped by its own earlier decisions', creating a feedback loop. Showing uncertain items is the proposed remedy, not the problem."
+  },
+  {
+    "id": "mcs-l-026",
+    "type": "mc-single-listening",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "People sometimes ask what a conductor actually does. After all, the musicians have the music in front of them, and they're all highly trained. Keeping time is part of it, especially in large orchestras where players at the back may struggle to hear those at the front. But most of the conductor's important work happens before the concert, in rehearsals. That's when decisions are made about speed, balance and mood, so that sixty or more individuals play as one, with a single interpretation of the piece. By the time of the performance, the conductor is mainly reminding the orchestra of what they've already agreed together."
+    },
+    "question": "According to the speaker, when does a conductor do most of the important work?",
+    "options": [
+      {
+        "text": "In rehearsals ahead of the concert",
+        "correct": true
+      },
+      {
+        "text": "During the concert, by keeping time",
+        "correct": false
+      },
+      {
+        "text": "Before rehearsals, by choosing players",
+        "correct": false
+      },
+      {
+        "text": "After the concert, by giving feedback",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says 'most of the conductor's important work happens before the concert, in rehearsals'. Keeping time is only 'part of it', and during the performance the conductor mainly reminds players of decisions already made."
+  },
+  {
+    "id": "mcs-l-027",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Across much of the industrialised world, one quiet but profound demographic change has been the rise of people living alone. Several forces lie behind it. People are marrying later, if at all, divorce became more common during the second half of the twentieth century, and longer life expectancy means many older people outlive their partners. Greater prosperity matters too: living alone is, among other things, something people can afford to do. It would be a mistake, however, to equate living alone with loneliness. Plenty of people who live by themselves have rich social lives, while some who share a home feel deeply isolated. Policymakers, therefore, need to be careful about which problem they're actually trying to solve."
+    },
+    "question": "What warning does the speaker give?",
+    "options": [
+      {
+        "text": "Rising wealth will soon make shared homes unaffordable",
+        "correct": false
+      },
+      {
+        "text": "Longer life expectancy is beginning to reverse the trend",
+        "correct": false
+      },
+      {
+        "text": "Living by oneself is not the same as loneliness",
+        "correct": true
+      },
+      {
+        "text": "People who share a home rarely feel isolated",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says it would be a mistake to equate living alone with loneliness. The speaker also says some people who share a home feel deeply isolated, which contradicts the last option."
+  },
+  {
+    "id": "mcs-l-028",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Convergent evolution offers some of the most striking evidence that natural selection is not merely a matter of chance. Consider the streamlined body shape shared by sharks, which are fish, and dolphins, which are mammals. Their lineages parted hundreds of millions of years ago. Yet faced with the same physical constraints of moving rapidly through water, both arrived independently at remarkably similar solutions. The eye furnishes another example: complex, camera-like eyes evolved separately in vertebrates and in octopuses, and, tellingly, the octopus version lacks the blind spot that ours possesses, because its wiring is arranged differently. Similarity, in other words, need not imply shared ancestry; it may simply reflect shared problems."
+    },
+    "question": "What conclusion does the speaker draw?",
+    "options": [
+      {
+        "text": "Sharks and dolphins inherited their shape from a shared ancestor",
+        "correct": false
+      },
+      {
+        "text": "Living things may look alike because they face similar demands",
+        "correct": true
+      },
+      {
+        "text": "The octopus eye gradually evolved from the vertebrate eye",
+        "correct": false
+      },
+      {
+        "text": "Natural selection produces similar forms largely by chance",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker concludes that similarity 'may simply reflect shared problems' rather than shared ancestry. The eyes evolved separately, and the speaker says selection is not merely a matter of chance."
+  },
+  {
+    "id": "mcs-l-029",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "When people try to cut down on salt, they usually start by putting the salt shaker away. That's a reasonable first step, but in many diets it barely makes a dent. Most of the salt people eat is already in their food before it reaches the table, in bread, cheese, sauces, processed meats and ready meals. Bread is a particularly interesting case, because it doesn't taste especially salty, yet because people eat it so often, it can be one of the largest sources. That's why some public health campaigns have focused less on persuading individuals and more on encouraging manufacturers to reduce salt gradually, in steps small enough that consumers don't notice the difference."
+    },
+    "question": "Why does the speaker mention bread?",
+    "options": [
+      {
+        "text": "It is the saltiest of all the processed foods people eat",
+        "correct": false
+      },
+      {
+        "text": "Manufacturers have already removed most of its salt",
+        "correct": false
+      },
+      {
+        "text": "People add salt to it more often than to other foods",
+        "correct": false
+      },
+      {
+        "text": "It supplies a lot of salt although it tastes fairly mild",
+        "correct": true
+      }
+    ],
+    "explanation": "Bread 'doesn't taste especially salty' but is eaten so often that it is a major source. The speaker never says it is the saltiest food per portion."
+  },
+  {
+    "id": "mcs-l-030",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "While warming tends to dominate public debate, the oceans face a parallel and in some respects less tractable problem. Seawater absorbs a substantial share of the carbon dioxide we emit, which has slowed atmospheric warming somewhat, but at a chemical cost. Dissolved carbon dioxide forms carbonic acid, gradually making the water more acidic and, crucially, reducing the availability of carbonate. Carbonate is the raw material that corals, molluscs and many plankton use to build their shells and skeletons. Organisms can still form shells under such conditions, but doing so demands more energy, leaving less for growth and reproduction. And because ocean chemistry responds over centuries, even an abrupt halt to emissions would not swiftly reverse the change."
+    },
+    "question": "According to the speaker, how does this change in seawater affect shell-building organisms?",
+    "options": [
+      {
+        "text": "It prevents them from forming shells at all",
+        "correct": false
+      },
+      {
+        "text": "It increases the carbonate they can draw on",
+        "correct": false
+      },
+      {
+        "text": "It slows warming by reducing their numbers",
+        "correct": false
+      },
+      {
+        "text": "It drives them towards less acidic waters",
+        "correct": false
+      },
+      {
+        "text": "Building shells costs them more energy than before",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker says organisms 'can still form shells' but 'doing so demands more energy'. Carbonate availability is reduced, not increased, and shell formation is not prevented outright."
+  },
+  {
+    "id": "mcs-l-031",
+    "type": "mc-single-listening",
+    "difficulty": "B2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Inflation simply means that prices across the economy are rising over time. A small, steady amount is generally considered normal, and many central banks actually aim for it. The problem comes when inflation is high or unpredictable. Imagine you keep your savings in an account that pays very little interest. If prices are rising faster than that interest, then each year your money buys a little less than before, even though the number in your account has gone up. People on fixed incomes are often hit hardest. On the other hand, people who owe money can sometimes benefit, because the debt they have to repay is worth less in real terms."
+    },
+    "question": "According to the speaker, who may gain from inflation?",
+    "options": [
+      {
+        "text": "People who have borrowed money",
+        "correct": true
+      },
+      {
+        "text": "People who live on fixed incomes",
+        "correct": false
+      },
+      {
+        "text": "Savers whose accounts pay little interest",
+        "correct": false
+      },
+      {
+        "text": "Banks that set the rate of interest",
+        "correct": false
+      }
+    ],
+    "explanation": "People who owe money 'can sometimes benefit' because their debt is worth less in real terms. Fixed-income earners and savers are described as losing out."
+  },
+  {
+    "id": "mcs-l-032",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The arrival of movable type printing in fifteenth-century Europe is usually discussed in terms of how many more books could be produced. But one of its subtler effects was on language itself. Before printing, scribes spelled words more or less as they pronounced them, and spelling varied enormously from region to region. Printers, wanting to sell the same edition across a wide area, had good commercial reasons to settle on one form of each word. Over time, the spellings chosen by printers in major centres became accepted as correct. Ironically, some of the irregularities that frustrate English learners today date from this period, because spelling became fixed just as pronunciation was still changing."
+    },
+    "question": "Why did printers settle on one spelling for each word?",
+    "options": [
+      {
+        "text": "Scribes had already agreed on a correct form",
+        "correct": false
+      },
+      {
+        "text": "They wanted spelling to follow new pronunciation",
+        "correct": false
+      },
+      {
+        "text": "Readers in each region demanded local spellings",
+        "correct": false
+      },
+      {
+        "text": "To sell one edition across many areas",
+        "correct": true
+      }
+    ],
+    "explanation": "Printers wanted 'to sell the same edition across a wide area'. Spelling was fixed while pronunciation was still changing, so it did not follow the new pronunciation."
+  },
+  {
+    "id": "mcs-l-033",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "There's an intriguing strand of research on what happens when students receive written comments on their work together with a grade, compared with comments alone. One might expect the combination to be the most informative. Yet several classroom studies have found that when a mark is attached, many students attend to the number, compare it with their classmates', and pay scant attention to the commentary. In effect, the grade eclipses the feedback that might actually help them improve. Some schools have responded by withholding grades on interim assignments, reserving them for final evaluation. Critics counter that students and parents have a legitimate interest in knowing where they stand, so the practice remains contentious rather than settled."
+    },
+    "question": "According to the speaker, what did several classroom studies find?",
+    "options": [
+      {
+        "text": "Comments are ignored unless a grade comes with them",
+        "correct": false
+      },
+      {
+        "text": "A mark can draw students' attention away from comments",
+        "correct": true
+      },
+      {
+        "text": "Students prefer to receive grades on interim work only",
+        "correct": false
+      },
+      {
+        "text": "Marks and comments together give the most useful information",
+        "correct": false
+      }
+    ],
+    "explanation": "The studies found that when a mark is attached, students focus on the number and give 'scant attention to the commentary'. The idea that the combination is most informative is what 'one might expect', which the research contradicts."
+  },
+  {
+    "id": "mcs-l-034",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Rechargeable batteries in phones and laptops gradually lose capacity, and much of that wear comes from chemical side reactions inside the cell. Two conditions tend to speed these reactions up. The first is heat, so leaving a device in a hot car or charging it under a pillow does more harm than people realise. The second is keeping the battery at a very high or very low level of charge for long periods. That's why many devices now offer a setting that pauses charging at around eighty per cent overnight. Contrary to a widespread belief carried over from older battery types, there's no need to drain these batteries completely before recharging them; in fact, that habit is mildly harmful."
+    },
+    "question": "What does the speaker say about running these batteries completely flat?",
+    "options": [
+      {
+        "text": "It is unnecessary and slightly damaging",
+        "correct": true
+      },
+      {
+        "text": "It is needed now and then to restore capacity",
+        "correct": false
+      },
+      {
+        "text": "It reduces the heat produced during charging",
+        "correct": false
+      },
+      {
+        "text": "It is the main reason that capacity is lost",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says there is 'no need' to drain them and the habit is 'mildly harmful'. The need to drain fully is described as a belief from older battery types."
+  },
+  {
+    "id": "mcs-l-035",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "In the second half of the nineteenth century, after Japan began trading more widely with the West, Japanese woodblock prints started arriving in Europe in considerable numbers, sometimes reportedly as wrapping paper for porcelain. A number of European painters were captivated. What struck them was not the subject matter so much as the composition: flat areas of bold colour, an absence of conventional shading, unusual viewpoints from above, and figures abruptly cut off by the edge of the picture. These devices offered an alternative to the rules of perspective that European academies had taught for centuries. You can trace their influence in the cropped scenes and flattened spaces of much avant-garde painting from that period."
+    },
+    "question": "According to the speaker, what about the prints most impressed European painters?",
+    "options": [
+      {
+        "text": "The everyday subjects that the prints showed",
+        "correct": false
+      },
+      {
+        "text": "The way they were used to wrap porcelain",
+        "correct": false
+      },
+      {
+        "text": "The way each picture was arranged and framed",
+        "correct": true
+      },
+      {
+        "text": "Their careful use of academic perspective",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says what struck painters was 'not the subject matter so much as the composition'. The prints offered an alternative to academic perspective rather than following it."
+  },
+  {
+    "id": "mcs-l-036",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Sociologists sometimes talk about third places. Your first place is home, and your second is work or school. Third places are everywhere else that people regularly gather in an informal way: cafés, libraries, barber shops, parks and community centres. What makes them valuable is that people meet there as equals, without needing an invitation, and conversation happens naturally. Some researchers argue that such places help build trust between neighbours and strengthen communities. Their concern is that as more shopping and socialising move online, and as some local venues close, people have fewer of these everyday spaces where they can bump into others."
+    },
+    "question": "What concern do some researchers have about third places?",
+    "options": [
+      {
+        "text": "They are becoming too formal and exclusive",
+        "correct": false
+      },
+      {
+        "text": "Chances for casual everyday encounters are shrinking",
+        "correct": true
+      },
+      {
+        "text": "People spend too long at work or school to visit",
+        "correct": false
+      },
+      {
+        "text": "Libraries and parks are too crowded to feel welcoming",
+        "correct": false
+      }
+    ],
+    "explanation": "The researchers worry that people 'have fewer of these everyday spaces where they can bump into others'. Third places are described as informal and open, and crowding is never mentioned."
+  },
+  {
+    "id": "mcs-l-037",
+    "type": "mc-single-listening",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Radiocarbon dating relies on a neat piece of physics. While a plant or animal is alive, it keeps taking in carbon from its environment, including a tiny, steady proportion of a radioactive form of carbon. When it dies, that intake stops, and the radioactive carbon begins to decay at a known rate, with half of it disappearing every five or six thousand years. By measuring how much remains, scientists can estimate when the organism died. There are limits, though. After about ten of these half-lives, so little is left that it can't be measured reliably, which is why the method is of no use for dinosaur bones. Nor can it date volcanic rock, which never contained carbon from a living thing."
+    },
+    "question": "Why can't radiocarbon dating be used on dinosaur bones?",
+    "options": [
+      {
+        "text": "Dinosaurs did not take in carbon from their surroundings",
+        "correct": false
+      },
+      {
+        "text": "The bones are rock that never came from a living thing",
+        "correct": false
+      },
+      {
+        "text": "The rate of decay was different when dinosaurs lived",
+        "correct": false
+      },
+      {
+        "text": "Too little radioactive carbon would be left to measure",
+        "correct": true
+      }
+    ],
+    "explanation": "After about ten half-lives, too little is left to measure reliably, which is why dinosaur bones cannot be dated. The point about never containing living carbon is made about volcanic rock, not bones."
+  },
+  {
+    "id": "mcs-l-038",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Screening programmes are generally presented as an unambiguous good: find disease early, treat it early, save lives. The reality is somewhat more nuanced. Sensitive tests inevitably detect some abnormalities that, left alone, would never have progressed to cause symptoms within a person's lifetime. Because clinicians cannot reliably distinguish these indolent cases from dangerous ones, many are treated anyway, exposing patients to surgery, medication and anxiety from which they derive no benefit whatsoever. This phenomenon, termed overdiagnosis, is notoriously difficult to quantify, since no individual can ever know that their particular condition was harmless. None of this means screening is futile; for certain conditions the benefits are well established. But it does argue for presenting the trade-offs candidly."
+    },
+    "question": "Why, according to the speaker, is overdiagnosis hard to measure?",
+    "options": [
+      {
+        "text": "Sensitive tests rarely pick up abnormalities that grow slowly",
+        "correct": false
+      },
+      {
+        "text": "Clinicians usually decline to treat cases that look harmless",
+        "correct": false
+      },
+      {
+        "text": "Patients cannot know if their condition was harmless",
+        "correct": true
+      },
+      {
+        "text": "Screening has proved ineffective for most common conditions",
+        "correct": false
+      }
+    ],
+    "explanation": "Overdiagnosis is hard to quantify 'since no individual can ever know that their particular condition was harmless'. Sensitive tests are said to detect such abnormalities, and clinicians treat many of them anyway."
+  },
+  {
+    "id": "mcs-l-039",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "The classic account of shared resources predicts a bleak outcome. If a pasture, a fishery or a forest is open to all, each user has an incentive to take as much as possible before others do, and the resource is depleted. The conventional remedies, therefore, were either state control or division into private property. Yet extensive fieldwork on communities managing irrigation systems, fisheries and grazing land has complicated that picture considerably. Many such communities have sustained shared resources for generations, without either remedy, by devising their own rules: clear boundaries, monitoring by the users themselves, graduated penalties for violations, and accessible means of resolving disputes. The lesson is not that collapse never occurs, but that it is far from inevitable."
+    },
+    "question": "What does the speaker suggest about shared resources?",
+    "options": [
+      {
+        "text": "Their users can sometimes manage them well by themselves",
+        "correct": true
+      },
+      {
+        "text": "They survive only under state control or private ownership",
+        "correct": false
+      },
+      {
+        "text": "They inevitably collapse when users can take freely",
+        "correct": false
+      },
+      {
+        "text": "Their users seldom need ways of settling disputes",
+        "correct": false
+      }
+    ],
+    "explanation": "Fieldwork shows communities sustaining shared resources 'without either remedy' through their own rules, so collapse is 'far from inevitable'. This directly contradicts the claim that only state or private control works."
+  },
+  {
+    "id": "mcs-l-040",
+    "type": "mc-single-listening",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Historians use the phrase Columbian exchange for the vast transfer of plants, animals and microbes between the Americas and the rest of the world that followed the voyages of the late fifteenth century. Its consequences were profoundly asymmetrical. Europeans encountered new crops, including maize, potatoes and tomatoes, which would eventually transform diets and sustain population growth across Europe, Africa and Asia. The Americas, meanwhile, received horses, cattle and wheat, but also smallpox, measles and influenza, diseases to which Indigenous populations had no prior exposure. The resulting epidemics were catastrophic, often outpacing the European arrivals themselves, so that some communities were devastated before they had any direct contact with the newcomers."
+    },
+    "question": "What does the speaker imply about the epidemics in the Americas?",
+    "options": [
+      {
+        "text": "They were spread mainly by imported horses and cattle",
+        "correct": false
+      },
+      {
+        "text": "They also caused population decline in Europe and Asia",
+        "correct": false
+      },
+      {
+        "text": "They struck communities long exposed to such diseases",
+        "correct": false
+      },
+      {
+        "text": "Disease sometimes spread faster than the Europeans did",
+        "correct": true
+      }
+    ],
+    "explanation": "Epidemics often outpaced the European arrivals, devastating some communities before direct contact. The populations had no prior exposure, and the new crops supported growth in Europe and Asia rather than decline."
+  }
+]
