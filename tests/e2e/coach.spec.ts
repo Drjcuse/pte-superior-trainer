@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('the strategy coach has a screen per item type, reachable from Practice and from a drill', async ({ page }) => {
   await page.goto('./');
   await page.getByRole('link', { name: 'Strategy for Summarize Written Text' }).click();
-  await expect(page.getByRole('heading', { level: 2 })).toHaveText('Summarize Written Text');
+  await expect(page.getByRole('heading', { level: 2, name: 'Summarize Written Text', exact: true })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'What scores zero' })).toBeVisible();
   await expect(page.getByText('Form 0: not one sentence, under 5 or over 75 words, or all capitals')).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Top 3 mistakes' }).locator('xpath=following-sibling::ol[1]').getByRole('listitem')).toHaveCount(3);
@@ -16,6 +16,6 @@ test('the strategy coach has a screen per item type, reachable from Practice and
 
   await page.goto('./#/drill/mc-single-reading');
   await page.getByRole('link', { name: 'Strategy' }).click();
-  await expect(page.getByRole('heading', { level: 2 })).toHaveText('Multiple Choice, Single Answer (Reading)');
+  await expect(page.getByRole('heading', { level: 2, name: 'Multiple Choice, Single Answer (Reading)', exact: true })).toBeVisible();
   await expect(page.getByRole('link', { name: 'Drill Multiple Choice, Single Answer (Reading)' })).toBeVisible();
 });
