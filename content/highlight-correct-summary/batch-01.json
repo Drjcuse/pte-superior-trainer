@@ -1,0 +1,1176 @@
+[
+  {
+    "id": "hcs-002",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Today I want to look at why a correct idea can be rejected for decades. Early in the twentieth century, a German meteorologist proposed that the continents had once been joined and had slowly drifted apart. He pointed to the way the coastlines of South America and Africa seem to fit together, and to matching fossils and rock formations on opposite sides of the Atlantic. Now, his evidence was actually quite strong. The problem was that he couldn't offer a convincing mechanism; he couldn't explain what force could push entire continents through solid ocean floor. So most geologists dismissed the idea. It was only in the nineteen fifties and sixties, when surveys of the sea floor revealed spreading ridges and magnetic striping in the rocks, that a mechanism emerged. And so the lesson I'd draw is that scientists tend to resist even well-supported observations until they can see how the process actually works."
+    },
+    "options": [
+      {
+        "text": "Continental drift was dismissed because its supporting evidence, such as matching coastlines and fossils, later proved unreliable, and subsequent surveys of the ocean floor confirmed that the continents had in fact remained fixed in their present positions throughout the whole of Earth's geological history.",
+        "correct": false
+      },
+      {
+        "text": "A theory of drifting continents was first rejected not because its evidence was weak but because no one could explain what moved the landmasses; later ocean-floor discoveries supplied that mechanism, showing how researchers may resist sound observations until a process is understood.",
+        "correct": true
+      },
+      {
+        "text": "Matching coastlines between South America and Africa, together with similar fossils and rock formations on both sides of the Atlantic, led an early twentieth-century scientist to propose that the continents had once formed a single connected landmass before slowly drifting apart.",
+        "correct": false
+      },
+      {
+        "text": "The drifting-continents theory was rejected mainly because its author was a meteorologist rather than a trained geologist, and the speaker argues that professional rivalry, rather than the lack of any convincing mechanism, delayed its acceptance until the nineteen sixties.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says the evidence was strong but no mechanism was known until sea-floor surveys, and draws a general lesson about scientific resistance. The option about matching coastlines and fossils is accurate but covers only the opening part of the talk."
+  },
+  {
+    "id": "hcs-003",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Let's turn to the question of why sleep matters for learning. It's tempting to think of sleep as a period when the brain simply switches off. In fact, the research points in a rather different direction. During deep sleep, the brain appears to replay patterns of activity from the day, and this replay seems to help transfer new information from short-term storage into more durable long-term memory. Experiments in which people learn a task and are then either allowed to sleep or kept awake tend to show that the sleepers remember more the next day. Now, what's interesting is that sleep doesn't just preserve memories; it also seems to reorganise them, helping people spot hidden patterns they missed while awake. So, for students, the practical point is clear: staying up all night before an exam may actually undermine the very learning it's meant to secure."
+    },
+    "options": [
+      {
+        "text": "Sleep allows the brain to switch off and recover, which is why experiments show that people kept awake after learning a task remember just as much as those who sleep, provided they review the material carefully the following morning before any test.",
+        "correct": false
+      },
+      {
+        "text": "During deep sleep the brain seems to replay patterns of activity from the day, a process that may help move newly learned information from short-term storage into a more durable and lasting form of long-term memory.",
+        "correct": false
+      },
+      {
+        "text": "Sleep helps consolidate memory, but the speaker explains that this benefit applies mainly to physical skills, so students revising factual material for an exam gain little from sleeping rather than studying through the night, especially in the final days.",
+        "correct": false
+      },
+      {
+        "text": "Sleep is an active process in which the brain replays the day's activity, strengthening and reorganising new memories, so people who sleep after learning recall more and spot hidden patterns; giving up sleep to revise may therefore harm learning.",
+        "correct": true
+      }
+    ],
+    "explanation": "The talk argues that sleep actively consolidates and reorganises memories and concludes that all-night revision undermines learning. The option about replay in deep sleep describes only one mechanism and omits the experiments, pattern-finding and practical conclusion."
+  },
+  {
+    "id": "hcs-004",
+    "type": "highlight-correct-summary",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "For much of the last century, engineers straightened many rivers. They removed the bends, built high banks and lined the channels with concrete. The idea was to move water away quickly, protect farmland and make room for building. But over time, problems appeared. A straight river moves water faster, so during heavy rain the flood simply arrives sooner and more strongly further downstream, often in towns. Straight channels also have fewer pools, gravel beds and shallow edges, so fish and insects lose places to feed and breed. Now, many countries are trying something different. They're letting rivers bend again and allowing some fields next to them to flood in winter. These areas act like a sponge, holding water back and releasing it slowly. Of course, farmers may lose some land, so they often need to be paid for it."
+    },
+    "options": [
+      {
+        "text": "Straightening rivers to drain land quickly often pushed floods downstream and took away places where wildlife fed and bred, so many countries now let rivers bend and fields flood to slow the water, though farmers may need paying for lost land.",
+        "correct": true
+      },
+      {
+        "text": "Straight concrete channels slow rivers down and protect towns downstream from flooding, so engineers are now straightening even more rivers, although this means that fish and insects lose some of the pools and gravel beds where they feed and breed in summer.",
+        "correct": false
+      },
+      {
+        "text": "During the last century, engineers removed the bends from many rivers, built high banks and lined the channels with concrete in order to move water away quickly, protect farmland and create space for new buildings and roads.",
+        "correct": false
+      },
+      {
+        "text": "Letting rivers bend again helps wildlife and slows floods, and the speaker adds that farmers usually welcome winter flooding on their fields, because the river leaves behind rich soil that greatly improves their harvests the following year.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains that straightened rivers worsened floods downstream and harmed wildlife, and that letting rivers bend and fields flood helps, with farmers compensated. The option about farmers welcoming floods adds a claim the speaker never makes."
+  },
+  {
+    "id": "hcs-005",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Let me introduce a concept that insurers worry about constantly: moral hazard. The basic idea is that once people are protected against the cost of a risk, they may take less care to avoid it. Someone with comprehensive cover for their bicycle might be a little less careful about locking it, for instance. Now, it's important to stress that this isn't usually a matter of dishonesty. It's simply that protection changes the balance of costs and benefits each person faces. And the concept extends well beyond insurance. Some economists argue that when large banks expect governments to rescue them in a crisis, they may take on riskier investments than they otherwise would. So how do insurers respond? Mostly by making sure customers still bear part of the cost, for example through an excess that the policyholder has to pay first. The aim isn't to remove protection, but to keep some incentive to be careful."
+    },
+    "options": [
+      {
+        "text": "Moral hazard describes how insured people become more careful because they value their protection, so insurers reward customers by removing the excess they pay, and some economists argue that rescued banks behave more cautiously afterwards.",
+        "correct": false
+      },
+      {
+        "text": "Someone whose bicycle is fully covered by insurance may become slightly less careful about locking it, because the protection changes the balance of costs and benefits that the owner faces when deciding how much effort to make.",
+        "correct": false
+      },
+      {
+        "text": "Being protected against losses can weaken people's incentive to avoid risk, through altered incentives rather than dishonesty; this may also apply to banks expecting rescue, so insurers make customers bear part of any loss to keep a reason for care.",
+        "correct": true
+      },
+      {
+        "text": "The speaker argues that moral hazard is essentially a form of fraud by dishonest customers, and that insurers should therefore withdraw protection from anyone who has made a claim, rather than simply asking them to share the cost of losses.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk defines moral hazard as a change in incentives, extends it to banks, and explains that insurers use an excess to keep people careful. The option calling it fraud contradicts the speaker's point that dishonesty is not usually involved."
+  },
+  {
+    "id": "hcs-006",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "One of the more counterintuitive consequences of the Black Death, which swept across Europe in the mid fourteenth century, concerns the fortunes of ordinary labourers. The pandemic killed perhaps a third or more of the population in many regions, a staggering demographic collapse. Yet, paradoxically, for many survivors, material conditions improved. With so many workers gone, labour became scarce, and peasants and craftsmen found themselves in a position to demand higher wages or to leave for landlords offering better terms. Now, the authorities were hardly indifferent to this. In England, for instance, legislation attempted to freeze wages at pre-plague levels, and such measures fuelled resentment that contributed to later revolts. Still, over the long run, many historians contend that the shortage of labour hastened the erosion of serfdom in western Europe, although they caution that the pattern was far from uniform, and in parts of eastern Europe obligations on peasants actually intensified."
+    },
+    "options": [
+      {
+        "text": "By drastically reducing the population, the fourteenth-century plague created a surplus of land rather than labour, so wages fell sharply, and historians argue that this impoverishment strengthened serfdom across western Europe while easing obligations on peasants in the east.",
+        "correct": false
+      },
+      {
+        "text": "After the plague, authorities in England passed laws attempting to hold wages at their earlier levels, and the resentment these restrictions generated among peasants and craftsmen is regarded as one cause of subsequent popular uprisings in the following decades.",
+        "correct": false
+      },
+      {
+        "text": "Paradoxically, the plague's huge death toll strengthened many survivors' bargaining power; despite laws capping pay, which provoked unrest, the resulting labour shortage is thought to have hastened serfdom's decline in the west, though outcomes varied and some eastern peasants became more burdened.",
+        "correct": true
+      },
+      {
+        "text": "The plague raised wages for survivors, and historians agree that it brought about the uniform abolition of serfdom throughout Europe within a generation, because landlords everywhere were forced to compete for scarce workers by offering them freedom as well as higher pay.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains that labour scarcity improved survivors' position, that wage laws caused resentment, and that serfdom declined in the west but not uniformly. The option claiming uniform abolition contradicts the caution about eastern Europe."
+  },
+  {
+    "id": "hcs-007",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "When students revise, the most popular strategy is to reread their notes or textbook, often highlighting key passages. It feels productive, and the material starts to seem very familiar. The trouble is that familiarity is not the same as learning. A substantial body of research suggests that a far more effective approach is what's called retrieval practice, that is, trying to recall information from memory, for example by testing yourself with flashcards or writing down everything you can remember about a topic. Now, here's the interesting part. Retrieval practice often feels harder and less pleasant than rereading, and students frequently judge it to be less useful. Yet in experiments, those who test themselves usually remember considerably more a week later. So the lesson is that the feeling of fluency during study can be misleading, and a little struggle is often a sign that learning is actually taking place."
+    },
+    "options": [
+      {
+        "text": "Rereading notes makes material feel familiar, but research shows that recalling it through self-testing yields far better long-term retention; because this feels harder, students tend to undervalue it, suggesting that ease while revising is a poor guide to learning.",
+        "correct": true
+      },
+      {
+        "text": "Research shows that rereading and highlighting are more effective than self-testing, because growing familiarity with the material gradually builds lasting memory, whereas the struggle involved in recalling information from memory tends to make students anxious and more forgetful.",
+        "correct": false
+      },
+      {
+        "text": "Most students revise by rereading their notes and highlighting important passages in their textbooks, a strategy that feels productive because the material gradually begins to seem familiar, even though they rarely check what they can actually remember.",
+        "correct": false
+      },
+      {
+        "text": "Self-testing improves memory more than rereading, and the speaker recommends that schools replace most lectures with weekly examinations, since students who are tested and graded frequently achieve higher marks and also report enjoying their studies a great deal more than before.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk contrasts rereading with retrieval practice, reports better retention from self-testing, and warns that ease is misleading. The option about weekly examinations adds a recommendation the speaker never makes and contradicts the point that retrieval feels less pleasant."
+  },
+  {
+    "id": "hcs-008",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Satellite navigation is something most of us use without a second thought, but it relies on some surprisingly deep physics. Each satellite carries an extremely precise clock and continuously broadcasts the time. Your receiver compares signals from several satellites and, from the tiny differences in arrival times, calculates its position. Now, because radio signals travel at the speed of light, even a millionth of a second of clock error translates into hundreds of metres of position error. And here's where Einstein comes in. According to relativity, the satellites' clocks are affected in two opposing ways: their high speed makes them run slightly slow, while the weaker gravity at their altitude makes them run slightly fast. The gravitational effect is larger, so overall the onboard clocks gain a little time each day. If engineers didn't correct for this, positioning errors would build up by kilometres daily. So relativity isn't just abstract theory; it's built into everyday technology."
+    },
+    "options": [
+      {
+        "text": "Satellite clocks run slow overall because their high orbital speed matters more than the weaker gravity at their altitude, but the resulting error is so small that navigation receivers can safely ignore it without any noticeable loss of positioning accuracy.",
+        "correct": false
+      },
+      {
+        "text": "A navigation receiver determines where it is by comparing time signals broadcast from several satellites, each carrying an extremely precise clock, and then working out its position from the slight differences in when those signals arrive on the ground.",
+        "correct": false
+      },
+      {
+        "text": "The speaker argues that relativity, although elegant, is mainly of theoretical interest, and that satellite navigation achieves its accuracy by relying on ground stations and maps rather than on the precise clocks carried by the satellites in orbit.",
+        "correct": false
+      },
+      {
+        "text": "Satellite positioning relies on timing signals from orbiting clocks, so tiny timing errors cause large location errors; since relativity makes these clocks gain time overall, weaker gravity outweighing speed, engineers must correct them, proving the theory's practical value.",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker explains timing-based positioning, the two relativistic effects with gravity dominating, and the need for correction, concluding that relativity is practical. The first distractor reverses the net effect and wrongly says the error can be ignored."
+  },
+  {
+    "id": "hcs-009",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The conservation of old paintings raises questions that are as much philosophical as technical. Consider a work whose varnish has yellowed over centuries. Removing that varnish can reveal colours far brighter than viewers have known for generations, and some critics react with dismay, insisting that the restorers have destroyed the patina of age that had become part of the work's character. Restorers would counter that their aim is to recover the artist's intention, not to preserve accidental deterioration. Now, the difficulty is that intention is rarely documented, and earlier restorations may themselves have altered the surface in ways that are hard to detect. For that reason, a principle that has gained considerable ground among conservators is reversibility: any intervention should, as far as possible, be capable of being undone by future specialists who may have better techniques or different judgements. It's a striking admission of humility, acknowledging that today's certainties may be tomorrow's errors."
+    },
+    "options": [
+      {
+        "text": "Because the artist's intentions are usually well documented, restorers can confidently remove yellowed varnish, and conservators now insist that every intervention be permanent so that future specialists cannot undo careful work based on such reliable historical evidence.",
+        "correct": false
+      },
+      {
+        "text": "Restoring paintings involves disputed judgements: cleaning can uncover original brilliance yet remove a cherished patina, and artists' aims are seldom certain; consequently, many conservators now prefer treatments that later experts could undo, reflecting modesty about present knowledge.",
+        "correct": true
+      },
+      {
+        "text": "When old yellowed varnish is removed from a painting, the colours underneath can appear much brighter than audiences are used to, and some critics complain that this cleaning erases a patina they consider part of the work's character and history.",
+        "correct": false
+      },
+      {
+        "text": "The speaker sides firmly with the critics who object to cleaning, arguing that the patina of age is more valuable than the artist's original colours and that restorers should therefore leave historic paintings entirely untouched, whatever their condition.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker presents both sides of the cleaning debate, notes that intention is rarely documented, and describes reversibility as a humble response. The option siding with critics misrepresents the speaker, who takes neither side."
+  },
+  {
+    "id": "hcs-010",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "One of the quieter social changes of recent decades is the rise of people living alone. In many wealthy countries, single-person households have become one of the most common household types, particularly in large cities. It's tempting to read this as a sign of growing isolation, but researchers suggest the picture is more complicated. Many of those living alone are younger professionals who choose it, and who often maintain busy social lives outside the home. Others are older people, often widowed, for whom living alone may be less of a choice. Now, rising incomes, longer lives and changing attitudes to marriage all help explain the trend. But it has practical consequences. Housing built mainly for families may not suit demand, and services for older people living alone, from home care to transport, are likely to become more important. So the challenge is less about reversing the trend than about adapting to it."
+    },
+    "options": [
+      {
+        "text": "Solo living has grown, yet it does not simply mean isolation: many younger people choose it while older people may have less choice; driven by wealth, longevity and new attitudes, it calls for adapted housing and services, not reversal.",
+        "correct": true
+      },
+      {
+        "text": "The growth of single-person households shows that society is becoming increasingly isolated, so the speaker argues that governments should introduce policies that encourage marriage and family living in order to reverse this worrying trend as soon as possible, before it spreads further.",
+        "correct": false
+      },
+      {
+        "text": "Many people who live alone are younger professionals who have chosen to do so and who keep busy social lives outside the home, while others are older people, often widowed, for whom it is much less of a choice.",
+        "correct": false
+      },
+      {
+        "text": "Single-person households are increasing, and the speaker explains that this is mainly caused by rising housing costs, which force young people out of family homes and into small, expensive city apartments against their wishes.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker says solo living has grown, rejects a simple isolation reading, gives causes, and calls for adaptation rather than reversal. The option urging governments to reverse the trend gets the speaker's stance wrong."
+  },
+  {
+    "id": "hcs-011",
+    "type": "highlight-correct-summary",
+    "difficulty": "B2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Have you ever wondered why the sky is blue? Sunlight looks white, but it's actually a mixture of all the colours of the rainbow. When sunlight enters the atmosphere, it hits tiny gas molecules in the air. These molecules scatter short wavelengths of light, like blue, much more strongly than long wavelengths, like red. So blue light gets bounced around in every direction across the sky, and when we look up, that's the colour we see. Now, what about sunsets? When the sun is low, its light has to pass through much more air before it reaches us. By then, most of the blue has been scattered away, leaving mainly the reds and oranges. So the same process explains both the blue sky in the middle of the day and the red sky in the evening."
+    },
+    "options": [
+      {
+        "text": "Air molecules scatter red light more strongly than blue light, so the sky looks blue at midday because the red has been removed, while at sunset the sunlight travels through much less air and therefore appears orange and red.",
+        "correct": false
+      },
+      {
+        "text": "Sunlight appears white but actually contains every colour of the rainbow, and when it enters the atmosphere it meets tiny gas molecules that scatter some of the light in many different directions across the sky above us.",
+        "correct": false
+      },
+      {
+        "text": "Air molecules scatter blue, short-wavelength light much more than red, long-wavelength light, so the daytime sky looks blue; when the sun is low, its light crosses more air, losing most of the blue and leaving warmer colours.",
+        "correct": true
+      },
+      {
+        "text": "The sky is blue because air molecules scatter blue light strongly, and the speaker adds that pollution and dust are the main reason sunsets look red, since perfectly clean air would make the evening sky stay blue until dark.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains that blue light is scattered most, causing a blue sky, and that the longer path at sunset removes blue and leaves red. The option about pollution adds a cause the speaker never mentions."
+  },
+  {
+    "id": "hcs-012",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Antibiotic resistance is frequently described as though bacteria were learning to defeat our drugs, but that metaphor obscures what's really going on. In any large population of bacteria, there's natural genetic variation, and a few individuals may, purely by chance, carry mutations that let them survive a particular antibiotic. When we administer that drug, we eliminate the susceptible majority and leave the resistant minority with abundant resources and no competition. In other words, the antibiotic doesn't create resistance; it selects for it. What compounds the problem is that bacteria can also exchange genetic material directly, so resistance can spread between different species. Now, this has implications for how we use these medicines. Prescribing them for viral infections, against which they're useless, or using them routinely to promote growth in livestock, simply multiplies the occasions on which selection can operate. The upshot is that conserving the effectiveness of existing antibiotics may be as important as developing new ones."
+    },
+    "options": [
+      {
+        "text": "Antibiotics directly cause bacteria to develop protective mutations, so resistance appears only in patients who take the drugs for too long, and the speaker therefore concludes that developing new medicines is far more important than limiting the use of existing ones.",
+        "correct": false
+      },
+      {
+        "text": "Resistance arises not because bacteria learn to beat drugs but because treatment kills susceptible cells, letting rare resistant variants thrive, with genes also shared between species; needless use therefore speeds this, so protecting existing drugs matters as much as discovery.",
+        "correct": true
+      },
+      {
+        "text": "Bacteria can pass genetic material directly to one another, which means that resistance to a particular antibiotic can move between quite different species, and giving these drugs routinely to livestock to promote growth increases the opportunities for this to happen.",
+        "correct": false
+      },
+      {
+        "text": "Resistance results from natural selection among genetically varied bacteria, and the speaker reports that it can usually be reversed within a few years if doctors stop prescribing a particular drug, because resistant bacteria are weaker and soon die out without it.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains that antibiotics select for, rather than create, resistance, notes gene transfer, criticises unnecessary use and stresses conserving existing drugs. The first distractor reverses the central point that drugs do not create resistance."
+  },
+  {
+    "id": "hcs-013",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "environment",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "When people think about storing carbon in nature, they usually picture forests. But some of the most important carbon stores on land are actually peatlands, waterlogged bogs and fens where dead plant material builds up faster than it decays. Because the ground is saturated, there's very little oxygen, so the microbes that normally break down plant matter work extremely slowly. Over thousands of years, this produces deep layers of peat. Although peatlands cover only a small fraction of the world's land surface, they hold a remarkably large share of soil carbon. Now, here's the problem. When peatlands are drained for farming, forestry or fuel, oxygen reaches the peat, decomposition speeds up, and the stored carbon is released as carbon dioxide. Drained peat can also catch fire and burn for long periods. So restoring water levels in damaged bogs is increasingly seen as a cost-effective way to cut emissions."
+    },
+    "options": [
+      {
+        "text": "Peatlands store relatively little carbon because constant moisture speeds up decomposition, so draining them for farming can actually reduce emissions by allowing new forests, which hold far more carbon than bogs, to grow in their place over time.",
+        "correct": false
+      },
+      {
+        "text": "Peat forms in bogs and fens when dead plant material builds up faster than it decays, because waterlogged ground contains so little oxygen that the microbes responsible break down organic matter extremely slowly over thousands of years.",
+        "correct": false
+      },
+      {
+        "text": "Peatlands are major carbon stores that release emissions when drained, and the speaker argues that peat should nevertheless be harvested as fuel instead of coal, since burning peat produces considerably less carbon dioxide than coal and other fossil fuels do.",
+        "correct": false
+      },
+      {
+        "text": "Waterlogged peatlands hold far more carbon than their small area suggests because lack of oxygen slows decay; draining them releases this carbon and raises fire risk, so re-wetting damaged bogs is seen as an efficient way to reduce emissions.",
+        "correct": true
+      }
+    ],
+    "explanation": "The talk explains why peatlands store so much carbon, what happens when they are drained, and why re-wetting is recommended. The option about peat as fuel adds a claim the speaker never makes and contradicts the warning about drainage."
+  },
+  {
+    "id": "hcs-014",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Today's idea is one of the oldest in economics: comparative advantage. Imagine two neighbours. One is faster than the other at both cooking and gardening. You might think she should just do everything herself. But economists say that's not the best arrangement. What matters is not who is better at each task, but who gives up less to do it. If she's much better at cooking and only a little better at gardening, then it makes sense for her to focus on cooking while her neighbour does the gardening, and for them to trade. Both of them end up better off. The same principle applies to countries. Even a country that produces everything more efficiently can gain from trade by specialising in what it does relatively best. Of course, in the real world, some workers lose their jobs when trade changes, so the gains aren't always shared fairly."
+    },
+    "options": [
+      {
+        "text": "According to comparative advantage, a person or country that is better at every task should produce everything itself, since trading with a less efficient partner always means giving up more than is gained in return, whatever the goods involved.",
+        "correct": false
+      },
+      {
+        "text": "Two neighbours, one faster at both cooking and gardening, can each be better off if the more skilled neighbour concentrates on cooking while the other takes care of the gardening, and they then exchange the results of their work.",
+        "correct": false
+      },
+      {
+        "text": "The speaker explains comparative advantage but rejects it, arguing that because trade causes job losses and unfair outcomes, countries should avoid specialising and instead aim to produce all the goods they need within their own borders wherever it is at all possible.",
+        "correct": false
+      },
+      {
+        "text": "Both sides gain from specialising and trading when each focuses on what it sacrifices least to produce, even if one is better at everything; this applies to nations as well as individuals, though trade can cost some workers their jobs.",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker explains comparative advantage with neighbours, applies it to countries, and adds that gains are not shared fairly. The option rejecting the theory misreads the speaker, who accepts it while noting a cost."
+  },
+  {
+    "id": "hcs-015",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Before the nineteenth century, most towns kept their own local time, set by the position of the sun. So when it was noon in one city, it might be several minutes earlier or later in a town just to the west or east. For most of history, this didn't matter much, because travel was slow. The railways changed that. Once trains connected distant towns on fixed timetables, a patchwork of local times became a real source of confusion and even danger, as timetables were hard to coordinate. And so railway companies began adopting a single standard time across their networks, and governments eventually followed. Now, what's worth noticing is that this shift wasn't simply technical. Many people resented being told that the clock no longer matched the sun, and some towns maintained two clocks for years. In a sense, the railways changed how people experienced time itself."
+    },
+    "options": [
+      {
+        "text": "Governments introduced standard time long before the railways were built, and railway companies resisted it for decades because their timetables depended on each town continuing to keep its own local time, set by the position of the sun in the sky.",
+        "correct": false
+      },
+      {
+        "text": "Towns once kept their own solar time, which mattered little until railways linked them by timetable, making local differences confusing and risky; standard time followed, first on railways and later more widely, but it met resistance and changed how people experienced time.",
+        "correct": true
+      },
+      {
+        "text": "Before the nineteenth century, each town set its clocks by the position of the sun, so noon in one place could differ by several minutes from noon in a town lying slightly further to the east or to the west of it.",
+        "correct": false
+      },
+      {
+        "text": "Railways encouraged the adoption of standard time, which the public accepted without complaint, and the speaker argues that the telegraph rather than the train was the real reason so many towns finally abandoned their traditional local solar time.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker links railway timetables to the adoption of standard time, notes public resentment, and says it changed how time was experienced. The option crediting the telegraph adds a cause the speaker never mentions and contradicts the point about resentment."
+  },
+  {
+    "id": "hcs-016",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "One of the most persistent ideas in education is that each learner has a preferred style, visual, auditory or kinaesthetic, say, and that teaching should be matched to that style. It's intuitively appealing, and surveys suggest a large proportion of teachers endorse it. The difficulty is that when the hypothesis has been tested rigorously, by assigning students to instruction that either matches or mismatches their supposed style and then measuring outcomes, the predicted benefit has largely failed to materialise. Now, I want to be careful here. People certainly have preferences, and some content is inherently suited to a particular mode: you'd hardly teach geography without maps or music without sound. But that's a property of the material, not of the learner. The more defensible conclusion, then, is that time spent diagnosing and catering to individual styles might be better invested in approaches with stronger evidence, such as spaced practice and well-designed explanations."
+    },
+    "options": [
+      {
+        "text": "Rigorous experiments have confirmed that students learn best when instruction matches their preferred style, which is why most teachers now carefully diagnose whether each learner is visual, auditory or kinaesthetic before planning their lessons and choosing materials.",
+        "correct": false
+      },
+      {
+        "text": "Some subject matter is naturally suited to a particular mode of presentation, so geography is best taught using maps and music using sound, regardless of any preferences that individual learners in a class may happen to express to their teachers or tutors.",
+        "correct": false
+      },
+      {
+        "text": "The speaker accepts that the evidence for learning styles is weak but argues that teachers should continue matching lessons to them anyway, because doing so raises student motivation and costs little compared with adopting alternative teaching methods.",
+        "correct": false
+      },
+      {
+        "text": "Studies of learning styles have produced mixed results, and the speaker claims that students taught in a mismatched style actually perform noticeably worse, which shows that diagnosing each learner's preferences remains an essential first step for teachers.",
+        "correct": false
+      },
+      {
+        "text": "The popular belief that tailoring teaching to each student's preferred sensory mode improves learning has not survived careful testing; preferences exist and some subjects suit certain formats, but that reflects content, not learners, so effort should go to better-supported methods.",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker says matching instruction to learning styles has not been supported, attributes mode suitability to content, and recommends better-evidenced methods. The option saying teachers should continue matching gets the speaker's stance wrong."
+  },
+  {
+    "id": "hcs-017",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Recommendation algorithms decide much of what we see online, from videos to news articles. They typically work by predicting what you're likely to click on, based on your past behaviour and the behaviour of similar users. That sounds harmless, but critics have warned that it could trap people in so-called filter bubbles, where they only encounter views that confirm what they already believe. Now, what's interesting is that the evidence on this is more mixed than the popular debate suggests. Several studies have found that many users actually see a wider range of sources online than they would through a single newspaper or channel. The stronger effect may come from people's own choices: we tend to click on and share content we agree with. So while algorithms may amplify this tendency, blaming them alone probably oversimplifies the problem, and solutions may need to address user habits as well as design."
+    },
+    "options": [
+      {
+        "text": "Recommendation systems predict what users will click, prompting fears that they confine people to agreeable views; yet evidence is mixed, as many users meet varied sources and personal choice may matter more, so algorithms alone are not to blame and habits need attention too.",
+        "correct": true
+      },
+      {
+        "text": "Research has clearly shown that recommendation algorithms trap users in filter bubbles, and that people would naturally choose a wide range of viewpoints if left alone, so the problem can be solved simply by redesigning the algorithms that decide what each user sees online.",
+        "correct": false
+      },
+      {
+        "text": "Online recommendation systems work out which videos and news articles to display by predicting what each person is likely to click on, using that individual's past behaviour together with the recorded behaviour of other, broadly similar users.",
+        "correct": false
+      },
+      {
+        "text": "Although filter bubbles may be somewhat exaggerated, the speaker argues that recommendation algorithms should be banned from news websites altogether, since traditional newspapers and broadcast channels give readers a far more balanced picture of events than any online platform.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker describes how recommendation systems work, notes the filter-bubble fear, says the evidence is mixed and stresses user choice. The first distractor contradicts the speaker by claiming the evidence is clear and blaming algorithms alone."
+  },
+  {
+    "id": "hcs-018",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "There's a common assumption that improvisation in jazz means making things up from nothing, as if musicians simply played whatever came into their heads. In reality, improvisation rests on an enormous amount of preparation. Jazz players spend years absorbing the harmonic structures of standard tunes, practising scales and patterns in every key, and learning phrases from recordings of earlier musicians, often by transcribing solos note by note. Now, the interesting point is that this preparation doesn't make performances predictable. Instead, it gives musicians a vocabulary they can recombine freely in the moment, responding to what the other players are doing. Some writers compare it to conversation: we don't invent new words when we speak, yet every conversation is unique. So the freedom of improvisation is actually made possible by discipline, rather than being opposed to it."
+    },
+    "options": [
+      {
+        "text": "Jazz musicians deliberately avoid studying earlier recordings and standard harmonies because such preparation would make their solos predictable, so genuine improvisation relies on playing whatever happens to come to mind in the moment, without any prior practice or planning.",
+        "correct": false
+      },
+      {
+        "text": "Many jazz musicians learn their craft by transcribing solos from recordings note by note, practising scales and patterns in every key, and absorbing the harmonic structures of standard tunes over a period of many years before performing in public.",
+        "correct": false
+      },
+      {
+        "text": "Jazz improvisation is not invention from nothing but rests on long study of harmony, scales and earlier players' solos; this provides a vocabulary musicians recombine while responding to each other, so, as in conversation, discipline makes creative freedom possible.",
+        "correct": true
+      },
+      {
+        "text": "Improvisation depends on preparation, but the speaker argues that this makes most jazz performances largely rehearsed in advance, so audiences who believe that solos are invented in the moment are being misled about how the music is really created.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk argues that years of preparation give jazz players a vocabulary they recombine freely, so discipline enables freedom. The option saying performances are largely rehearsed contradicts the point that preparation does not make them predictable."
+  },
+  {
+    "id": "hcs-019",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "society",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Linguists estimate that a substantial proportion of the world's languages are spoken by very small communities, and many are no longer being learned by children. Once that intergenerational transmission stops, a language is, in practical terms, on a path to extinction, even if fluent elderly speakers remain. Now, it's sometimes argued that this is simply the price of a more connected world, and that a few global languages make communication more efficient. But that view tends to overlook what's at stake. Each language encodes distinctive ways of classifying the natural world, expressing relationships and remembering history; when it disappears, that knowledge often disappears with it. Revitalisation efforts, such as immersion schools, recordings and the use of the language in broadcasting, have had some notable successes, but they generally depend on the community itself being committed. External enthusiasm, however well-meant, can't substitute for speakers who want their children to use the language."
+    },
+    "options": [
+      {
+        "text": "Many languages face extinction because children no longer learn them; the speaker rejects the view that this is an acceptable price of global communication, stressing the distinct knowledge each language holds, and says revival can work but depends chiefly on communities' commitment.",
+        "correct": true
+      },
+      {
+        "text": "The speaker accepts that the disappearance of small languages is an unavoidable consequence of globalisation, arguing that the efficiency gained from using a few widely spoken languages clearly outweighs any cultural or historical knowledge that may be lost along the way as a result.",
+        "correct": false
+      },
+      {
+        "text": "Revitalisation projects such as immersion schools, archival recordings and broadcasting in minority languages have achieved some notable successes, particularly in places where communities are strongly committed to passing their language on to the next generation of children.",
+        "correct": false
+      },
+      {
+        "text": "A language remains safe as long as some fluent elderly speakers are still alive, and the speaker argues that outside experts and their funding, rather than local communities, are the decisive factor in whether revitalisation programmes eventually succeed or fail.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker links endangerment to broken transmission, rejects the efficiency argument by stressing lost knowledge, and says revival depends on community commitment. The option accepting language loss as worthwhile reverses the speaker's stance."
+  },
+  {
+    "id": "hcs-020",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "You may have encountered the claim that trees communicate through underground fungal networks, sharing nutrients with their offspring and warning neighbours of insect attack, the so-called wood wide web. It's a captivating image, and it rests on a genuine phenomenon: most plants form partnerships with mycorrhizal fungi, which colonise their roots, extend the plants' reach for water and minerals, and receive sugars in return. What's far less settled is the more ambitious contention that these networks serve as conduits through which trees deliberately cooperate. Some field studies have been reinterpreted, critics point out, and several popular accounts present tentative findings with a confidence the data can't support. Now, none of this diminishes the importance of the fungal partnerships themselves. But it is a useful case study in how a compelling metaphor can outrun the evidence, and why scientists should be wary of narratives that are almost too appealing to question."
+    },
+    "options": [
+      {
+        "text": "Field studies have now firmly established that trees deliberately exchange nutrients and warnings through underground fungal networks, and the speaker criticises the scientists who still doubt this for seriously underestimating the cooperative nature of forest ecosystems and of the many plants within them.",
+        "correct": false
+      },
+      {
+        "text": "Partnerships between roots and fungi are well established, but the popular idea that trees deliberately share resources and warnings through fungal networks is weakly supported; the speaker treats this as an appealing metaphor running ahead of the evidence, which calls for caution.",
+        "correct": true
+      },
+      {
+        "text": "Most plants form partnerships with mycorrhizal fungi that colonise their roots, helping them obtain water and minerals from a much wider area of soil, while the fungi receive sugars produced by the plants in exchange for this valuable service.",
+        "correct": false
+      },
+      {
+        "text": "Because several studies of underground fungal networks have recently been reinterpreted, the speaker concludes that the partnerships between plant roots and fungi are largely imaginary and that research into them has wasted a great deal of scientific time and money.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker accepts root-fungus partnerships but doubts claims of deliberate cooperation, using the case to warn about appealing metaphors. The option calling the partnerships imaginary contradicts the speaker, who says their importance is not diminished."
+  },
+  {
+    "id": "hcs-021",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "We've known for a long time that regular exercise is good for health. What's become clearer more recently is that the amount of time we spend sitting may be a separate issue. Several large studies have found that people who sit for very long periods each day face higher risks of conditions such as heart disease and type two diabetes, and that this association remains even among people who meet the recommended levels of exercise. In other words, an hour at the gym may not fully cancel out a day spent motionless at a desk. Now, I should add a note of caution: these are mostly observational studies, so we can't be certain that sitting itself is the cause. Still, the practical advice is fairly low-risk: break up long periods of sitting, by standing or walking for a few minutes regularly, as well as exercising."
+    },
+    "options": [
+      {
+        "text": "Research shows that people who exercise for an hour a day are fully protected from the health risks of sitting, so the speaker advises focusing on gym sessions rather than worrying about the time spent at a desk.",
+        "correct": false
+      },
+      {
+        "text": "Large studies have linked very long daily periods of sitting with higher rates of heart disease and type two diabetes, and this link persists even among people who achieve the recommended amount of physical exercise each week.",
+        "correct": false
+      },
+      {
+        "text": "The speaker states that sitting has been proven to cause heart disease and diabetes, and recommends that office workers replace exercise entirely with standing desks, since standing all day uses more energy than even a long session at the gym.",
+        "correct": false
+      },
+      {
+        "text": "Prolonged sitting appears linked to greater disease risk even in people who exercise enough, so workouts may not fully offset inactivity; though the studies are observational and cannot prove cause, regularly breaking up sitting is a sensible addition to exercise.",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker reports a link between sitting and disease that persists despite exercise, cautions that causation is unproven, and advises breaking up sitting. The option about the link persisting is accurate but omits the caution and the advice."
+  },
+  {
+    "id": "hcs-022",
+    "type": "highlight-correct-summary",
+    "difficulty": "B2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "When we think of pollution, we usually think of dirty air or water. But artificial light at night is also a kind of pollution, and it's growing in many parts of the world. One obvious effect is that most people in cities can no longer see more than a handful of stars. But the bigger problems are for wildlife. Many animals rely on darkness. For example, young sea turtles that hatch on beaches find the ocean by moving towards the brighter horizon, and street lights can lead them in the wrong direction. Night-flying insects are drawn to lamps, where many die, and this affects the birds and bats that feed on them. The encouraging thing is that light pollution is easy to reduce. Using shielded lamps that point downwards, choosing warmer colours and switching lights off when they're not needed can make a big difference quickly."
+    },
+    "options": [
+      {
+        "text": "Artificial lighting at night actually helps wildlife by guiding young sea turtles towards the ocean and giving insects more time to feed, although the speaker admits that it does make most of the stars harder to see from cities.",
+        "correct": false
+      },
+      {
+        "text": "Newly hatched sea turtles find the sea by heading towards the brightest horizon, so street lights near beaches can lead them in the wrong direction, while many night-flying insects that gather around lamps die there in large numbers.",
+        "correct": false
+      },
+      {
+        "text": "Artificial light at night is a growing pollutant that hides the stars and, more seriously, harms animals like turtles and insects that need darkness; however, it can be cut quickly with shielded, warmer lamps and by switching lights off.",
+        "correct": true
+      },
+      {
+        "text": "Light pollution harms both stargazing and wildlife, and the speaker believes it is one of the hardest environmental problems to solve, because reducing it would require cities to switch off almost all their street lighting every single night of the year.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk names light pollution, describes its effects on stars and especially wildlife, and says it is easy to reduce. The option calling it one of the hardest problems reverses the speaker's encouraging conclusion."
+  },
+  {
+    "id": "hcs-023",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "economics",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Certain products become more valuable the more people use them, a phenomenon economists term network effects. A telephone is useless if you're its only owner; its worth grows with every additional subscriber. The same logic applies to payment systems, marketplaces and social platforms. Now, the consequence that interests economists most is a tendency towards concentration. Once one network gains a lead, new users are drawn to it precisely because everyone else is already there, and that self-reinforcing dynamic can produce markets dominated by a single provider, even if a rival offers a technically superior product. Such dominance needn't result from any wrongdoing; it can emerge quite naturally. But it does pose a dilemma for regulators, because conventional competition policy assumes that challengers can enter a market on equal terms. Some economists therefore propose measures like interoperability requirements, which would let users of different networks communicate, thereby weakening the advantage of sheer size without dismantling the dominant firm."
+    },
+    "options": [
+      {
+        "text": "Network effects make products less valuable as more people join, so markets with such effects remain highly competitive, and economists argue that regulators should rarely intervene, because new challengers with better technology can easily attract users away from established providers in the market.",
+        "correct": false
+      },
+      {
+        "text": "Products such as telephones, payment systems and online marketplaces become more useful as additional people adopt them, because each new user increases the number of others with whom existing users can communicate, make payments or trade goods.",
+        "correct": false
+      },
+      {
+        "text": "Network effects lead to dominant providers, and the speaker argues that such dominance usually results from deliberate anti-competitive behaviour, so regulators should split large platforms into several smaller companies in order to restore fair competition for users.",
+        "correct": false
+      },
+      {
+        "text": "When a product's value rises with its user numbers, markets tend to tip towards one dominant network, perhaps an inferior one, without misconduct; this strains conventional competition policy, so some economists favour making networks interconnect rather than breaking up the leader.",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker defines network effects, explains how they lead to natural dominance, and describes interoperability as a remedy short of breaking firms up. The option blaming anti-competitive behaviour contradicts the point that dominance needs no wrongdoing."
+  },
+  {
+    "id": "hcs-024",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "history",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Medieval craft guilds are often described in rather romantic terms, as brotherhoods of skilled artisans. And there's some truth in that. Guilds set standards for quality, trained apprentices over many years, and supported members who fell ill or the families of those who died. Now, economic historians tend to offer a less flattering view as well. Guilds also restricted who could practise a trade, limited the number of masters, and sometimes fixed prices. In other words, they could function as monopolies that protected their members' incomes at the expense of customers and outsiders, including women and newcomers to a town, who were frequently excluded. There's an ongoing debate about whether guilds helped or hindered innovation. Some argue that their long apprenticeships passed on valuable skills; others that their rules discouraged new methods that threatened established members. The most balanced conclusion is probably that guilds did both, depending on the time, the place and the trade."
+    },
+    "options": [
+      {
+        "text": "Medieval guilds upheld quality, trained apprentices and supported members, but they also restricted entry, excluded outsiders and could act as monopolies; historians still dispute their effect on innovation, and a balanced view is that it varied with circumstances and trade.",
+        "correct": true
+      },
+      {
+        "text": "Economic historians agree that guilds kept prices low for customers and welcomed newcomers and women, and that their long apprenticeships clearly encouraged new methods, so their influence on innovation is no longer debated by most scholars of the medieval period today.",
+        "correct": false
+      },
+      {
+        "text": "Guilds set standards for the quality of goods, trained apprentices over many years, and offered support to members who became ill as well as to the families of members who had died, which explains their reputation as brotherhoods.",
+        "correct": false
+      },
+      {
+        "text": "The speaker rejects the romantic image of guilds entirely, concluding that they were simply monopolies that blocked innovation everywhere and offered no real benefits to their members, their customers or the trades that they controlled.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk presents both the benefits of guilds and their restrictive, monopolistic side, then says their effect on innovation varied. The option calling them simply harmful monopolies ignores the benefits and the balanced conclusion."
+  },
+  {
+    "id": "hcs-025",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "education",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "Feedback is one of the most powerful influences on learning, but it's also one of the most variable. Some studies have found that certain kinds of feedback actually make performance worse. So what separates helpful feedback from unhelpful feedback? One important factor is focus. Feedback that tells students specifically what to do next on the task, for example how to strengthen an argument, tends to be effective. Feedback directed at the person, such as general praise like you're so clever, tends to have little effect, and can even make students avoid challenges for fear of failing. Another factor is what students do with it. Interestingly, when work is returned with both a grade and comments, many students look at the grade and ignore the comments. That's why some teachers now give comments first and the grade later, so that students actually engage with the advice."
+    },
+    "options": [
+      {
+        "text": "Research shows that personal praise is the most effective kind of feedback because it builds students' confidence, while detailed comments on the task tend to discourage them and make them avoid difficult or challenging work in the future.",
+        "correct": false
+      },
+      {
+        "text": "Feedback can help or even hinder learning depending on its form: specific guidance on improving the task works well, while personal praise achieves little and may discourage challenge; as grades can distract from comments, some teachers delay grades so advice is used.",
+        "correct": true
+      },
+      {
+        "text": "When teachers return work with both a grade and written comments, many students check the grade and ignore the comments, which is why some teachers now provide their comments first and reveal the grade only at a later stage.",
+        "correct": false
+      },
+      {
+        "text": "Feedback is most useful when it is specific, and the speaker claims that grades should be abolished entirely in schools, since students who never receive marks consistently outperform those who do, whatever subject or level they happen to be studying at the time.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker contrasts task-focused feedback with personal praise and explains why some teachers delay grades. The option about grades and comments is accurate but covers only the final part of the talk."
+  },
+  {
+    "id": "hcs-026",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Whenever data is transmitted or stored, whether across a wireless link or on a disk, some bits will inevitably be corrupted by noise. The naive remedy would be to send everything several times and take a majority vote, but that's enormously wasteful. The insight underlying modern error-correcting codes is that by adding carefully structured redundancy, extra bits calculated from the original data, a receiver can not only detect that something has gone wrong but pinpoint and repair the damaged bits, without asking for retransmission. Now, there's a fundamental trade-off at work. The more redundancy you include, the more errors you can correct, but the less capacity remains for the actual message. Mid twentieth-century information theory established that, for a given level of noise, there's a theoretical limit to how efficiently data can be sent reliably, and much of the subsequent history of the field has been an effort to design practical codes that approach that ceiling."
+    },
+    "options": [
+      {
+        "text": "Error-correcting codes work by sending each message several times and taking a majority vote, and mid twentieth-century information theory showed that adding more redundancy actually increases the capacity available for the message itself, whatever the level of noise.",
+        "correct": false
+      },
+      {
+        "text": "Because noise inevitably corrupts some data, structured redundancy is added so receivers can find and fix errors without resending, which is far more efficient than repetition; but more redundancy leaves less room for the message, and engineers pursue codes nearing a theoretical limit.",
+        "correct": true
+      },
+      {
+        "text": "Noise inevitably corrupts some bits whenever data is sent over a wireless link or stored on a disk, and receivers therefore need some reliable way of noticing that the information they have received is no longer accurate or complete in some small but important way.",
+        "correct": false
+      },
+      {
+        "text": "Error-correcting codes add structured redundancy so that receivers can repair corrupted data, and the speaker explains that the best modern codes have now comfortably surpassed the theoretical limit on efficiency for noisy channels established by mid twentieth-century information theory.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk explains structured redundancy, the trade-off between correction and capacity, and the effort to approach a theoretical limit. The option claiming codes have surpassed the limit contradicts the idea of a ceiling that codes only approach."
+  },
+  {
+    "id": "hcs-027",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "arts",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "If you look at many European paintings from before the fifteenth century, space can seem a little strange: buildings tilt at odd angles, and figures in the background may be as large as those in front. Then, in early fifteenth-century Florence, artists and architects developed a systematic method of linear perspective. The basic idea is that parallel lines receding from the viewer appear to converge at a single vanishing point on the horizon, and objects shrink in a regular, measurable way as they move further away. Now, it's tempting to describe this as painters finally learning to see correctly. But many art historians resist that interpretation. Earlier artists weren't failing at realism; they often had different priorities, such as showing the religious importance of a figure through its size. Perspective was a powerful new tool, but it reflected particular cultural values, not simply progress."
+    },
+    "options": [
+      {
+        "text": "The speaker argues that linear perspective finally allowed painters to see correctly, and that artists before the fifteenth century had simply failed to achieve realism because they did not understand how distance affects the apparent size of objects.",
+        "correct": false
+      },
+      {
+        "text": "Linear perspective is based on the principle that parallel lines moving away from the viewer appear to meet at a single vanishing point on the horizon, while objects become smaller in a regular, measurable way as their distance increases.",
+        "correct": false
+      },
+      {
+        "text": "A geometric method for showing depth through converging lines and regularly diminishing size emerged in early fifteenth-century Florence; yet many art historians reject seeing it as a correction of earlier errors, since previous painters had other aims, such as signalling religious importance.",
+        "correct": true
+      },
+      {
+        "text": "Perspective was developed in Florence, and the speaker adds that it was quickly adopted by artists throughout the world, replacing all earlier traditions of painting within a single generation because wealthy patrons in every country demanded it from the painters and workshops they employed.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker describes the invention of linear perspective and then rejects the idea that it simply corrected earlier failures. The first distractor states the very interpretation the speaker rejects."
+  },
+  {
+    "id": "hcs-028",
+    "type": "highlight-correct-summary",
+    "difficulty": "B2",
+    "topic": "society",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Here's a puzzle that psychologists have studied for decades. You might expect that someone who collapses in a busy street is more likely to get help than someone who collapses on a quiet road. But experiments suggest the opposite can happen. When many people are present, each person tends to feel less responsible, assuming that someone else will act. People also look around to see how others are reacting, and if nobody seems worried, they decide the situation isn't serious. This is known as the bystander effect. Now, some newer studies using real camera footage have found that in actual emergencies, someone usually does step in. So the effect may be weaker than once thought. Still, the practical lesson is useful: if you need help in a crowd, point to one specific person and ask them directly."
+    },
+    "options": [
+      {
+        "text": "Psychologists have found that people in crowds are much more likely to help in an emergency, because seeing other people react quickly makes each person feel more responsible for doing something useful to help the person in trouble.",
+        "correct": false
+      },
+      {
+        "text": "In crowds, each person tends to feel less responsible and assumes that someone else will help, and people also judge how serious a situation is by watching how calmly or anxiously the others around them are behaving.",
+        "correct": false
+      },
+      {
+        "text": "Recent camera studies have shown the bystander effect to be completely false, so the speaker concludes that there is no reason at all to change the way people ask for help when they are in a crowded public place.",
+        "correct": false
+      },
+      {
+        "text": "Experiments suggest that many onlookers can make help less likely, because people feel less responsible and copy others' calm; although real camera footage shows someone usually steps in, asking one particular person for help is still good advice.",
+        "correct": true
+      }
+    ],
+    "explanation": "The talk explains the bystander effect, notes newer evidence that it may be weaker, and gives practical advice. The option calling it completely false overstates the newer studies and contradicts the speaker's advice."
+  },
+  {
+    "id": "hcs-029",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "science",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "We're taught that water freezes at zero degrees Celsius, but that's not quite the whole story. Very pure water, kept still in a smooth container, can be cooled well below zero and remain liquid. This is called supercooling. The reason is that ice crystals need somewhere to start forming, a nucleation site. In ordinary water, tiny particles of dust or scratches on a container provide these starting points. Without them, molecules can't easily organise into the first crystal, so the liquid persists. Now, here's the dramatic part. If you then tap the container or drop in a single ice crystal, freezing spreads through the water almost instantly. And this isn't just a laboratory curiosity. Supercooled droplets are common in clouds, and when they strike an aircraft's wings, they can freeze on contact, which is why de-icing systems matter in aviation."
+    },
+    "options": [
+      {
+        "text": "Water can stay liquid below its usual freezing point if it lacks impurities or surfaces where ice crystals can start forming; once triggered, it freezes almost instantly, which has real consequences, for instance for aircraft flying through clouds of such droplets.",
+        "correct": true
+      },
+      {
+        "text": "Supercooling occurs when water contains plenty of dust and scratches, because these tiny particles prevent ice crystals from forming, and adding a single crystal of ice to the water then slows the freezing process down rather than speeding it up as expected.",
+        "correct": false
+      },
+      {
+        "text": "Supercooled droplets in clouds can freeze on contact when they strike the wings of an aircraft, which is why de-icing systems are such an important part of keeping passenger flights safe when they travel through cold weather.",
+        "correct": false
+      },
+      {
+        "text": "Pure water can stay liquid below zero degrees, and the speaker explains that supercooling is mainly used in food factories, where products are frozen more slowly in order to preserve their natural flavour, colour and texture for customers.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains supercooling through the lack of nucleation sites, its sudden ending, and its relevance to aircraft. The first distractor reverses the role of dust and of the added ice crystal."
+  },
+  {
+    "id": "hcs-030",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "The so-called hygiene hypothesis proposed, in its original form, that rising rates of allergies in wealthy countries could be explained by reduced exposure to infections in early childhood: smaller families, cleaner homes, fewer childhood illnesses. It's an idea that has been enormously influential, but it has also been widely misunderstood as an argument against cleanliness itself. More recent thinking, sometimes described as the old friends hypothesis, reframes the issue. The crucial exposures, on this view, are not dangerous infections but the diverse, largely harmless microbes that humans co-evolved with, those found in soil, among animals and in varied diets. These help calibrate the developing immune system. Now, this distinction has real practical consequences. Handwashing and food hygiene protect against pathogens and have little to do with the microbial diversity in question, so abandoning them would bring risk without benefit. What may matter more is contact with nature, varied diets and avoiding unnecessary antibiotic use."
+    },
+    "options": [
+      {
+        "text": "An early theory tied rising allergies to fewer childhood infections but was misread as opposing cleanliness; newer thinking stresses varied harmless microbes instead, so basic hygiene should continue, while time in nature, diverse diets and limited antibiotic use may aid immune development.",
+        "correct": true
+      },
+      {
+        "text": "Rising allergy rates are caused mainly by excessive cleanliness, so the speaker recommends that parents reduce handwashing and food hygiene at home in order to expose their children to more infections during the early years of childhood, when the immune system is still developing.",
+        "correct": false
+      },
+      {
+        "text": "The original hygiene hypothesis suggested that allergies became more common in wealthy countries because smaller families, cleaner homes and fewer childhood illnesses meant that children experienced fewer infections when they were very young, a view that proved highly influential.",
+        "correct": false
+      },
+      {
+        "text": "Diverse microbes help shape immune development, but the speaker argues that allergies are mainly inherited, so environmental exposure plays only a minor role in causing them compared with the genes that children receive from their parents and grandparents.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker describes the original hypothesis, its misreading, and the newer emphasis on harmless microbes, concluding that hygiene should not be abandoned. The first distractor recommends exactly what the speaker warns against."
+  },
+  {
+    "id": "hcs-031",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "environment",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Ecologists use the term trophic cascade to describe how changes at the top of a food chain ripple down through lower levels. The textbook illustration involves reintroducing a large predator to an ecosystem from which it had been eliminated. The narrative runs roughly as follows: predators reduce or redistribute grazing animals, grazing pressure on young trees along riverbanks eases, vegetation recovers, and riverbanks stabilise, benefiting birds, beavers and fish. It's an elegant story, and the general principle that predators can exert far-reaching influence is well supported. Now, what's more contentious is the magnitude and simplicity of such effects in particular cases. Subsequent studies have pointed out that drought, human hunting, and the presence of other predators also shaped vegetation, and that some recovery has been patchier than early accounts suggested. The broader lesson, then, is that ecosystems rarely respond to a single lever, and restoration projects should be wary of promising dramatic, predictable outcomes from reintroducing one species."
+    },
+    "options": [
+      {
+        "text": "Studies have shown that reintroducing a large predator reliably restores an entire ecosystem on its own, so the speaker urges conservationists to prioritise predator reintroduction above all other restoration measures, whatever the local conditions may be.",
+        "correct": false
+      },
+      {
+        "text": "When large predators return, grazing animals may be reduced in number or forced to move elsewhere, allowing young trees along riverbanks to recover, which in turn stabilises the banks and benefits the birds, beavers and fish living in the area.",
+        "correct": false
+      },
+      {
+        "text": "Trophic cascades are frequently exaggerated, and the speaker argues that drought rather than predation is the real cause of vegetation change in such cases, so reintroducing large predators has no measurable ecological effect on the wider landscape.",
+        "correct": false
+      },
+      {
+        "text": "Top predators can influence whole food chains, but the speaker warns that famous reintroduction stories are often oversimplified, since other factors also shaped vegetation and recovery was uneven; restoration projects should therefore not promise dramatic results from one species.",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker accepts the principle of trophic cascades but says particular cases are oversimplified and warns against promising dramatic outcomes. The option denying any predator effect contradicts the statement that the principle is well supported."
+  },
+  {
+    "id": "hcs-032",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "economics",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "In traditional economic models, consumers judge prices according to how much a product is worth to them. But behavioural economists have shown that our judgements are easily swayed by reference points, a phenomenon known as anchoring. In one kind of experiment, participants are first asked to write down an arbitrary number, such as the last few digits of an identification number, and are then asked how much they'd pay for an item. Those with higher numbers often offer noticeably more. Retailers exploit this tendency deliberately. Displaying an extremely expensive model next to the one they actually expect to sell makes the second seem reasonable by comparison, and showing an original price crossed out makes a discount appear generous. Now, what I find striking is that knowing about anchoring doesn't fully protect you from it. The most effective defence seems to be deciding in advance what something is worth to you, before you see any prices."
+    },
+    "options": [
+      {
+        "text": "Experiments show that consumers judge prices purely according to how much products are worth to them, so displaying expensive models or original prices beside an item has little influence on what shoppers are finally willing to pay for it in the end.",
+        "correct": false
+      },
+      {
+        "text": "Contrary to traditional models, valuations are swayed by reference points, even irrelevant ones, which sellers exploit with very costly comparison items and crossed-out prices; since awareness gives limited protection, deciding what something is worth before seeing prices is the best defence.",
+        "correct": true
+      },
+      {
+        "text": "Retailers often place a very expensive model beside the one they actually hope to sell, which makes the second appear reasonable, and they show an original price crossed out so that a discount seems more generous to customers.",
+        "correct": false
+      },
+      {
+        "text": "The speaker explains anchoring and argues that simply learning about this bias is enough to protect consumers, so shoppers who understand the research can safely compare prices in shops without deciding on any limit or value in advance of their visit.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk describes anchoring, shows how retailers use it, and says awareness is not enough, recommending a prior valuation. The option saying awareness is enough reverses the speaker's point."
+  },
+  {
+    "id": "hcs-033",
+    "type": "highlight-correct-summary",
+    "difficulty": "B2",
+    "topic": "history",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The ancient Romans were remarkable builders, and some of their concrete structures, like harbour walls and domes, have survived for around two thousand years. Modern concrete, by contrast, can start to crack and crumble within a century. So what was their secret? Part of the answer lies in their ingredients. The Romans mixed lime with volcanic ash, which reacted to form very strong minerals. In structures built in seawater, the water actually helped new crystals grow inside the concrete, making it stronger over time rather than weaker. Researchers have also found small lumps of lime in Roman concrete that seem to help cracks heal themselves when water gets in. Now, Roman concrete isn't perfect: it was weaker than modern concrete when first set, so it isn't suitable for everything. But engineers are studying it to make modern materials last longer."
+    },
+    "options": [
+      {
+        "text": "Roman concrete has survived because the Romans carefully kept their structures away from seawater, which would have weakened the volcanic ash, and engineers have concluded that modern concrete is more durable than the Roman material in every way.",
+        "correct": false
+      },
+      {
+        "text": "Roman builders mixed lime with volcanic ash, which reacted to form very strong minerals, and small lumps of lime found in their concrete appear to help close cracks whenever water manages to get inside the structure.",
+        "correct": false
+      },
+      {
+        "text": "Some Roman concrete has outlasted modern concrete because ash and lime formed strong minerals, seawater helped new crystals grow and lime lumps let cracks heal; though weaker at first, it is studied by engineers seeking more durable modern materials.",
+        "correct": true
+      },
+      {
+        "text": "Roman concrete lasted longer than modern concrete, and the speaker argues that builders should now replace modern concrete entirely with the Roman recipe, since it is also stronger from the moment it first sets and suitable for every kind of building.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains why Roman concrete lasted, mentions its initial weakness, and says engineers study it. The option recommending full replacement contradicts the point that it was weaker when first set and unsuitable for everything."
+  },
+  {
+    "id": "hcs-034",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "education",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "Conventional practice in mathematics and many other subjects is to group exercises by type: a block of problems on one method, then a block on the next. This blocked practice produces smooth progress within a lesson, which teachers and students alike find reassuring. Research on what's called interleaving, however, suggests a counterintuitive alternative. When problem types are mixed together, learners must first identify which method a given problem requires before applying it, precisely the discrimination that blocked practice spares them, and precisely what an examination demands. In a number of classroom studies, interleaved practice produced markedly better performance on delayed tests, even though performance during practice itself was lower. Now, that discrepancy is the crux of the matter. Because interleaving feels less successful at the time, both learners and instructors are liable to abandon it in favour of methods that flatter immediate performance but yield weaker long-term retention. Interleaving isn't a universal remedy, though; it appears most beneficial when the problem types are easily confused."
+    },
+    "options": [
+      {
+        "text": "Blocked practice, in which problems of one type are grouped together, produces better results on delayed tests, because it allows learners to master each method thoroughly before they are ever asked to choose between several different methods in a final examination paper at the end of term.",
+        "correct": false
+      },
+      {
+        "text": "In many subjects, exercises are traditionally grouped by type so that learners practise one method in a block before moving on to the next, which leads to smooth progress within a lesson that both teachers and students find reassuring.",
+        "correct": false
+      },
+      {
+        "text": "Mixing problem types rather than blocking them forces learners to choose a method, as exams demand, and tends to improve delayed results despite weaker practice performance; because this feels less successful, people may abandon it, though it helps most with easily confused problems.",
+        "correct": true
+      },
+      {
+        "text": "The speaker recommends interleaving for every subject and every type of problem, arguing that its benefits appear immediately during practice sessions, which explains why so many students and teachers have already adopted it so enthusiastically in classrooms.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk explains how interleaving improves delayed performance though practice feels harder, why people abandon it, and where it helps most. The last distractor contradicts the speaker on immediate benefits, adoption and universality."
+  },
+  {
+    "id": "hcs-035",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "technology",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Rechargeable lithium-ion batteries power everything from phones to electric cars, yet they gradually lose capacity. Why does this happen? Each time a battery charges and discharges, lithium ions move between the two electrodes. Over many cycles, side reactions consume some of that lithium, forming a thin layer on one electrode, and the electrode materials themselves can crack as they repeatedly expand and contract. Now, what's useful to know is that how you use a battery strongly affects how quickly this happens. Heat is a major enemy, as it accelerates the unwanted chemical reactions. Keeping a battery at full charge for long periods, or regularly draining it completely, also adds stress. That's why many devices now offer settings that stop charging at around eighty percent. So, while some degradation is unavoidable, sensible habits can extend a battery's useful life considerably."
+    },
+    "options": [
+      {
+        "text": "Lithium-ion batteries lose capacity as side reactions consume lithium and electrodes crack through repeated cycling; some decline is inevitable, but it can be slowed considerably by avoiding heat and extreme charge levels, which is why some devices limit charging.",
+        "correct": true
+      },
+      {
+        "text": "Lithium-ion batteries last longest when they are kept fully charged and regularly drained completely, and heat actually helps them by speeding up the chemical reactions that allow lithium ions to move freely between the two electrodes during everyday use.",
+        "correct": false
+      },
+      {
+        "text": "When a lithium-ion battery is charged and discharged, lithium ions travel between its two electrodes, and over many cycles side reactions form a thin layer on one electrode while the materials expand and contract.",
+        "correct": false
+      },
+      {
+        "text": "Battery capacity declines through chemical side reactions and cracking, and the speaker reports that new battery designs have now eliminated this problem entirely, so charging habits no longer affect how long the batteries in modern devices last.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains the causes of capacity loss and how heat and extreme charge levels speed it, recommending sensible habits. The option about ions and side reactions omits the practical advice that forms the second half of the talk."
+  },
+  {
+    "id": "hcs-036",
+    "type": "highlight-correct-summary",
+    "difficulty": "B2",
+    "topic": "arts",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Most people think of film music as background, something you hardly notice. But composers and directors know that music shapes how we feel about what we see. In fact, the same scene can feel completely different depending on the soundtrack. Imagine a shot of a quiet house at night. With soft piano music, it feels peaceful. With low, slowly rising strings, the same image feels threatening. Music can also tell us things the characters don't know, such as warning us of danger before it appears. Now, interestingly, some of the most powerful moments in films have no music at all. When a soundtrack suddenly stops, the silence can make a scene feel shocking or very real. So good film music isn't only about what is played, but also about knowing when to stay quiet."
+    },
+    "options": [
+      {
+        "text": "Film music has little effect on how audiences feel, since viewers respond mainly to the images on screen, and the speaker argues that scenes without any music are usually less effective because the silence makes them seem empty and flat to viewers.",
+        "correct": false
+      },
+      {
+        "text": "Though often treated as background, film music strongly shapes how viewers feel about scenes and can hint at things characters do not know; removing it at the right moment can also be powerful, so good scoring includes knowing when silence works.",
+        "correct": true
+      },
+      {
+        "text": "A shot of a quiet house at night feels peaceful when it is accompanied by soft piano music but threatening when low, slowly rising strings are played, which shows how a single image can completely change its mood.",
+        "correct": false
+      },
+      {
+        "text": "Film music shapes audience emotions, and the speaker claims that many directors now prefer to make films without any soundtrack at all, because modern audiences find background music distracting, predictable and rather old-fashioned compared with natural sound.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains how music shapes emotion and gives information, then stresses the power of silence. The option about the quiet house is only one example from the talk."
+  },
+  {
+    "id": "hcs-037",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "society",
+    "audio": {
+      "voice": "us-male",
+      "speed": 1,
+      "text": "The widespread shift to remote work over recent years has prompted predictions that big cities would empty out, as people moved somewhere cheaper and greener. What's actually happened is more nuanced. Some workers did leave, but many relocated only to suburbs or nearby towns, because they still needed to travel into the office occasionally. Hybrid arrangements, mixing home and office days, have become far more common than fully remote ones. The more visible change has been within cities themselves. City-centre shops and cafés that relied on office workers have struggled, while local businesses in residential neighbourhoods have often gained customers. Now, this matters for planning. If fewer people commute daily, cities may need to rethink what central business districts are for, perhaps converting some offices into housing. The city isn't disappearing, then, but its internal geography may be changing."
+    },
+    "options": [
+      {
+        "text": "As many predicted, remote work has caused large cities to empty out, with most workers moving to distant rural areas, and local businesses in residential neighbourhoods have suffered while shops and cafés in city centres have gained many new customers.",
+        "correct": false
+      },
+      {
+        "text": "Many workers who left cities during the shift to remote working settled in suburbs or nearby towns rather than in distant places, because they still needed to travel into the office on some days of the week under hybrid arrangements.",
+        "correct": false
+      },
+      {
+        "text": "The speaker argues that converting offices into housing would be a serious mistake, because remote work is only a temporary trend and city centres will soon return to the daily commuting patterns that existed before, bringing back their busy shops and cafés.",
+        "correct": false
+      },
+      {
+        "text": "Rather than emptying cities, remote work has mostly brought moves to nearby areas and hybrid patterns; its clearest effect is a shift in spending from central districts to residential neighbourhoods, prompting planners to rethink city centres, perhaps turning offices into homes.",
+        "correct": true
+      }
+    ],
+    "explanation": "The talk says cities have not emptied, describes hybrid work and the shift of spending to neighbourhoods, and suggests planners rethink city centres. The option rejecting office conversion gets the speaker's stance wrong."
+  },
+  {
+    "id": "hcs-038",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "science",
+    "audio": {
+      "voice": "uk-female",
+      "speed": 1,
+      "text": "How migratory birds navigate across thousands of kilometres has long fascinated biologists, and the evidence indicates that they draw on multiple cues: the position of the sun, star patterns, landmarks and, remarkably, the Earth's magnetic field. Experiments in which birds are placed in funnel-shaped cages, where they hop in the direction they'd migrate, have shown that altering the surrounding magnetic field shifts their orientation. Precisely how they perceive it remains unresolved. One hypothesis implicates iron-rich particles in the beak region; another, which has attracted considerable interest, proposes that light-sensitive proteins in the eye undergo chemical reactions whose outcome is influenced by the magnetic field, so that birds might effectively see magnetic information superimposed on their vision. Now, what makes the second idea so intriguing is that it would involve quantum effects operating in a warm, wet biological system, conditions under which physicists long assumed such effects couldn't persist. Neither mechanism has been conclusively established, and both may contribute."
+    },
+    "options": [
+      {
+        "text": "Experiments have shown that altering the magnetic field around caged birds has no effect on the direction they face, so biologists now believe that migratory birds rely only on the sun, the stars and familiar landmarks to find their way across such long distances each year.",
+        "correct": false
+      },
+      {
+        "text": "One proposal is that light-sensitive proteins in birds' eyes undergo chemical reactions influenced by magnetism, which would be remarkable because it implies quantum effects in warm, wet biological conditions where physicists assumed they could not last.",
+        "correct": false
+      },
+      {
+        "text": "Birds can sense the Earth's magnetic field, and the speaker reports that recent research has conclusively identified iron-rich particles in the beak as the mechanism, ruling out the theory that proteins in the eye are involved.",
+        "correct": false
+      },
+      {
+        "text": "Migrating birds use several cues and respond to the Earth's magnetic field, but how they sense it is unresolved; explanations involve iron-rich particles or light-dependent reactions in the eye, the latter implying quantum effects in living tissue, and both may contribute.",
+        "correct": true
+      }
+    ],
+    "explanation": "The speaker says birds use several cues including magnetism, that the sensing mechanism is unresolved, and that two hypotheses may both contribute. The option claiming the beak mechanism is conclusively identified contradicts the statement that neither is established."
+  },
+  {
+    "id": "hcs-039",
+    "type": "highlight-correct-summary",
+    "difficulty": "C1",
+    "topic": "health",
+    "audio": {
+      "voice": "uk-male",
+      "speed": 1,
+      "text": "Loneliness is often treated as a purely emotional problem, something unpleasant but not really a medical matter. However, a growing body of research suggests that chronic loneliness and social isolation are associated with poorer physical health, including higher risks of heart disease, weakened immune responses and earlier death. Some researchers have even compared the size of the risk to that of well-known factors like smoking or physical inactivity, although those comparisons are debated. Now, it's important to distinguish two things. Social isolation means having few contacts, while loneliness is the painful feeling that your relationships aren't what you want them to be. You can be surrounded by people and still feel lonely. Both seem to matter for health, but in somewhat different ways. So interventions that simply increase contact, such as group activities, may not help someone whose loneliness comes from a lack of close, meaningful relationships."
+    },
+    "options": [
+      {
+        "text": "Research shows that loneliness affects emotional wellbeing but has no measurable link to physical health, and the speaker argues that group activities are the most effective cure for every kind of loneliness, whatever its underlying cause may be.",
+        "correct": false
+      },
+      {
+        "text": "Chronic loneliness and isolation, once viewed as purely emotional matters, are linked with physical illness and earlier death, though comparisons with smoking are disputed; as the two differ, simply increasing contact may not help those lacking close relationships.",
+        "correct": true
+      },
+      {
+        "text": "Social isolation refers to having few social contacts, whereas loneliness is the painful sense that one's relationships fall short of what one wants, which means a person can feel lonely even when surrounded by others.",
+        "correct": false
+      },
+      {
+        "text": "Loneliness is associated with poorer physical health, and the speaker states that it has now been proven to be more harmful than smoking, so doctors should prescribe social activities to lonely patients before considering any other kind of treatment.",
+        "correct": false
+      }
+    ],
+    "explanation": "The talk links loneliness and isolation to physical health, distinguishes the two, and warns that more contact may not cure loneliness. The option about proof that loneliness is worse than smoking contradicts the speaker's note that such comparisons are debated."
+  },
+  {
+    "id": "hcs-040",
+    "type": "highlight-correct-summary",
+    "difficulty": "C2",
+    "topic": "technology",
+    "audio": {
+      "voice": "us-female",
+      "speed": 1,
+      "text": "Software engineers use the metaphor of technical debt to describe the long-term cost of expedient decisions. When a team ships a quick fix rather than a cleaner, more robust design, it gains time in the short run, much as a borrower gains spending power. But, like financial debt, this accrues interest: each subsequent change has to work around the shortcut, so development gradually slows and defects multiply. Now, the metaphor is often invoked as though all such debt were reckless, but that misses its original intent. Taking on debt deliberately, to meet a genuine deadline or test whether a feature is wanted at all, can be entirely rational, provided the team acknowledges it and schedules time to repay it by refactoring. The genuine hazard lies in debt that accumulates unnoticed, through haste or inexperience, until the codebase becomes so convoluted that even minor modifications are prohibitively risky. Managing technical debt, then, is less about avoiding it altogether than about incurring it consciously."
+    },
+    "options": [
+      {
+        "text": "Coding shortcuts save time initially but make later work costlier, like debt accruing interest; taking them deliberately can be sensible if acknowledged and repaid, whereas unnoticed accumulation is the real danger, so the aim is conscious management rather than avoidance.",
+        "correct": true
+      },
+      {
+        "text": "The speaker argues that technical debt should be avoided entirely, since any quick fix inevitably slows development and multiplies defects, and teams that take shortcuts to meet deadlines or test new features are therefore acting irresponsibly towards their users and their colleagues.",
+        "correct": false
+      },
+      {
+        "text": "When a team releases a quick fix instead of a cleaner, more robust design, every later change must work around that shortcut, so the pace of development gradually slows and the number of defects in the software steadily rises.",
+        "correct": false
+      },
+      {
+        "text": "Technical debt arises mainly from inexperienced programmers, and the speaker claims that refactoring tends to make code even more convoluted, so teams should simply leave their shortcuts in place rather than spend valuable time trying to repay them.",
+        "correct": false
+      }
+    ],
+    "explanation": "The speaker explains how technical debt accrues interest, defends deliberate debt that is acknowledged and repaid, and identifies unnoticed debt as the danger. The option urging total avoidance is the very view the speaker says misses the metaphor's intent."
+  }
+]
