@@ -16,7 +16,7 @@
     "difficulty": "B2",
     "topic": "health",
     "audio": {
-      "voice": "au-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "Most adults need between seven and nine hours of sleep each night, yet many regularly get far less. During deep sleep, the body repairs {{muscle|tissue}} and the brain sorts the memories of the day, deciding which to keep. When rest is cut short, people often feel {{irritable|anxious}} and find it harder to {{concentrate|cooperate}}. Over months, poor sleep has also been linked to weight gain and weaker {{immunity|digestion}}. Simple habits help, such as going to bed at the same time and keeping screens out of the {{bedroom|kitchen}}."
     }
@@ -82,7 +82,7 @@
     "difficulty": "C1",
     "topic": "arts",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "Before the fifteenth century, European painters rarely attempted to show depth in a {{consistent|convincing}} way. Figures in the background were often the same size as those in front, or were arranged according to their {{importance|wealth}} rather than their distance. The development of linear perspective changed this by making all parallel lines appear to {{meet|join}} at a single point on the horizon. Artists quickly realised that the technique could also {{guide|hold}} the viewer's eye toward the most significant part of a {{scene|canvas}}."
     }
@@ -148,7 +148,7 @@
     "difficulty": "C2",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "The plague that swept across Europe in the fourteenth century killed perhaps a third of the population, and its consequences outlasted the epidemic by generations. With labour suddenly {{scarce|precious}}, surviving peasants could demand higher wages and more favourable {{tenancies|contracts}}. Landowners responded with legislation intended to {{freeze|reduce}} pay at earlier levels, but enforcement proved {{sporadic|impossible}}. Some historians argue that these tensions {{hastened|triggered}} the decline of serfdom in western Europe, though the pace of change varied considerably from one region to another."
     }

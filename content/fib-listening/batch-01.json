@@ -148,7 +148,7 @@
     "difficulty": "C2",
     "topic": "history",
     "audio": {
-      "voice": "uk-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "The plague that swept across Europe in the mid-fourteenth century killed a substantial share of the population, and its economic consequences were {{profound}}. With far fewer workers available, surviving labourers found themselves in an unusually strong bargaining position. Wages rose in many regions, and landowners struggled to {{retain}} tenants who could simply move elsewhere. Authorities in several kingdoms responded with legislation that attempted to fix wages at their earlier levels, but such measures proved difficult to {{enforce}}. Some historians argue that these pressures {{hastened}} the decline of serfdom in western Europe, though the pattern was far from {{universal}}; in parts of eastern Europe, obligations on peasants actually intensified in later centuries. The episode is often cited as a {{striking}} example of how demographic shocks can reshape social hierarchies."
     }
@@ -401,9 +401,9 @@
     "difficulty": "C1",
     "topic": "science",
     "audio": {
-      "voice": "uk-female",
+      "voice": "au-male",
       "speed": 1,
-      "text": "Honeybees have evolved a remarkable way of sharing information about food. When a forager discovers a rich source of nectar, she returns to the hive and performs a {{repetitive}} movement known as the waggle dance. The angle of the dance relative to vertical {{indicates}} the direction of the food in relation to the sun, while the duration of the waggling conveys {{approximate}} distance. Other bees follow the dancer closely, detecting her movements through touch and vibration in the darkness of the hive. Remarkably, foragers {{compensate}} for the movement of the sun across the sky during the day. Experiments in which hives were moved or flowers {{relocated}} have broadly confirmed that recruits use this information, although they also rely heavily on {{scent}}."
+      "text": "Honeybees have evolved a remarkable way of sharing information about food. When a forager discovers a rich source of nectar, she returns to the hive and performs a {{repetitive}} movement known as the waggle dance. The angle of the dance relative to vertical {{indicates}} the direction of the food in relation to the sun, while the duration of the waggling conveys {{approximate}} distance. Other bees follow the dancer closely, detecting her movements through touch and vibration in the darkness of the hive. Remarkably, foragers {{compensate}} for the movement of the sun across the sky during the day. Experiments that moved hives or {{shifted}} feeding stations have broadly confirmed that recruits use this information, although they also rely heavily on {{scent}}."
     }
   },
   {
