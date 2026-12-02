@@ -6,7 +6,7 @@ import { pendingSpeech, scorePendingSpeech } from '../../engine/speechQueue.ts';
 import { useSettings } from '../../settings.tsx';
 import { itemSpec } from '../../spec/index.ts';
 import { SKILLS, type ItemTypeId, type Skill } from '../../spec/schema.ts';
-import { attemptsOfRun, getMockRun, type Attempt } from '../../storage/db.ts';
+import { attemptsOfRun, clearUnscoredReasons, getMockRun, type Attempt } from '../../storage/db.ts';
 import { loadCalibration, type CalibrationState } from '../runData.ts';
 import styles from '../ui.module.css';
 
@@ -101,6 +101,7 @@ export function MockResults({ runId }: { runId: number }) {
   const [attempts, setAttempts] = useState<Attempt[]>([]);
   const [left, setLeft] = useState<number | null>(null);
   const [calibration, setCalibration] = useState<CalibrationState | null>(null);
+  const [retries, setRetries] = useState(0);
   // Read through a ref: changing a display setting must not start the scoring again.
   const configRef = useRef(config);
   useEffect(() => {
@@ -124,7 +125,7 @@ export function MockResults({ runId }: { runId: number }) {
     return () => {
       current = false;
     };
-  }, [runId]);
+  }, [runId, retries]);
 
   useEffect(() => {
     let current = true;
@@ -237,6 +238,15 @@ export function MockResults({ runId }: { runId: number }) {
               </li>
             ))}
           </ul>
+          {unscored.some((a) => a.unscoredReason) && (
+            <button
+              type="button"
+              className={styles.secondary}
+              onClick={() => void clearUnscoredReasons(unscored.flatMap((a) => (a.unscoredReason && a.id !== undefined ? [a.id] : []))).then(() => setRetries((n) => n + 1))}
+            >
+              Retry transcription
+            </button>
+          )}
         </>
       )}
       <p>

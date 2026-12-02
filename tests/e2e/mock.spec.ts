@@ -33,6 +33,16 @@ async function next(page: Page) {
   }).toPass({ timeout: 30_000 });
 }
 
+// Real browsers start audio and the microphone only after a click; enforce that here too.
+test.use({
+  launchOptions: { args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream', '--autoplay-policy=user-gesture-required'] },
+});
+
+/** After a reload the run waits for a click (which unlocks audio and the microphone). */
+async function continueAfterReload(page: Page) {
+  await page.getByRole('button', { name: 'Continue the test' }).click();
+}
+
 test('a full mock runs start to finish under exam rules, survives reloads, and reports L/R/W/S against 69/70/85/88 @microphone', async ({ page }) => {
   test.setTimeout(600_000);
   await page.addInitScript((factor) => {
@@ -69,7 +79,11 @@ test('a full mock runs start to finish under exam rules, survives reloads, and r
       if (!reloadedDuringRecording && title.includes('Repeat Sentence')) {
         reloadedDuringRecording = true;
         await page.reload();
+        await expect(page.getByText('could not be kept')).toBeVisible();
+        await continueAfterReload(page);
         await expect(page.getByText(`Question ${n + 1} of ${of}`)).toBeVisible({ timeout: 30_000 });
+        // The next recorded question still runs to Recording after the reload.
+        await waitForRecording(page);
         continue;
       }
     } else if (title.includes('Multiple Choice, Multiple Answers (Reading)') && !reloadedWithDraft) {
@@ -79,6 +93,7 @@ test('a full mock runs start to finish under exam rules, survives reloads, and r
       await first.check();
       await page.waitForTimeout(800);
       await page.reload();
+      await continueAfterReload(page);
       await expect(page.getByText(`Question ${n} of ${of}`)).toBeVisible({ timeout: 30_000 });
       await expect(page.getByRole('checkbox').first()).toBeChecked();
     } else if (title.includes('Re-order Paragraphs') && !waitedOutReading) {
@@ -97,6 +112,8 @@ test('a full mock runs start to finish under exam rules, survives reloads, and r
   }
 
   expect(reloadedDuringRecording && reloadedWithDraft && waitedOutReading).toBe(true);
+  // Every Write from Dictation was answered, not closed by the clock.
+  await expect(page.getByText(/Write from Dictation: time ran out/)).toHaveCount(0);
 
   // Results: every skill estimated, against the Superior targets, every estimate labelled.
   const skills = page.getByRole('table', { name: 'Skill estimates' });

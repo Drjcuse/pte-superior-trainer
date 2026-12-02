@@ -16,6 +16,8 @@ import { scoreObjective, scoreSpeaking, scoreWriting, type ObjectiveItem as Obje
 import { scorePendingSpeech } from '../../engine/speechQueue.ts';
 import { loadSpellChecker } from '../../engine/spelling.ts';
 import { traitScores } from '../../engine/traits.ts';
+import { audioContext } from '../../engine/audio.ts';
+import { openMic } from '../../engine/mic.ts';
 import { now } from '../../lib/clock.ts';
 import { carriedPronunciation } from '../../scoring/index.ts';
 import { useConfig } from '../../settings.tsx';
@@ -46,7 +48,7 @@ type Unanswered = NonNullable<Attempt['unanswered']>;
 const EMPTY_TRANSCRIPT: Transcript = { text: '', words: [] };
 
 /** Seconds left until an epoch-ms deadline on the app clock, calling `onExpire` once at zero. */
-function useDeadline(deadline: number | null, onExpire: () => void): number | null {
+function useDeadline(deadline: number | null, question: number, onExpire: () => void): number | null {
   const [, setTick] = useState(0);
   const expire = useRef(onExpire);
   useEffect(() => {
@@ -63,7 +65,8 @@ function useDeadline(deadline: number | null, onExpire: () => void): number | nu
       }
     }, 250);
     return () => window.clearInterval(timer);
-  }, [deadline]);
+    // Re-armed for every question: a section shares one deadline across its questions.
+  }, [deadline, question]);
   return deadline === null ? null : Math.max(0, Math.ceil((deadline - now()) / 1000));
 }
 
@@ -82,6 +85,8 @@ export function MockRunner({ runId }: { runId: number }) {
   const [initialDraft, setInitialDraft] = useState<unknown>(undefined);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  /** A run reopened after a reload waits for a click: audio and the microphone need a user gesture. */
+  const [paused, setPaused] = useState<MockRun | null>(null);
   const runRef = useRef<MockRun | null>(null);
   const itemRef = useRef<ContentItem | null>(null);
   const draft = useRef<unknown>(undefined);
@@ -159,6 +164,7 @@ export function MockRunner({ runId }: { runId: number }) {
     void getMockRun(runId).then((loaded) => {
       if (!current) return;
       if (!loaded) setError('This mock run does not exist.');
+      else if (loaded.status === 'in-progress' && (loaded.entered || loaded.position > 0)) setPaused(loaded);
       else void show(loaded, true).catch((reason: unknown) => setError(String(reason)));
     });
     return () => {
@@ -245,7 +251,7 @@ export function MockRunner({ runId }: { runId: number }) {
   }, [runId, show, unanswered]);
 
   const deadline = run ? deadlineOf(run) : null;
-  const secondsLeft = useDeadline(deadline, () => void next());
+  const secondsLeft = useDeadline(deadline, run?.position ?? -1, () => void next());
 
   const objectiveExam = { initial: initialDraft as ObjectiveResponse | undefined, audioPlayed: resumed, onChange: saveDraft };
   const writingExam = { initial: typeof initialDraft === 'string' ? initialDraft : undefined, audioPlayed: resumed, onChange: saveDraft };
@@ -256,6 +262,34 @@ export function MockRunner({ runId }: { runId: number }) {
   const speakingExam = useMemo(() => ({ register }), [register]);
 
   if (error) return <p role="alert">{error}</p>;
+  if (paused && !run) {
+    const cutOff = resumeAction(paused) === 'forfeit';
+    return (
+      <section className={styles.exam} aria-label="Resume the test">
+        <div className={styles.examBody}>
+          <h2>The test is ready to continue</h2>
+          <p>
+            You are at question {paused.position + 1} of {paused.slots.length}. The clock kept running while the page was away.
+            {cutOff && ' The recording that was in progress could not be kept: that question counts as unanswered.'}
+          </p>
+          <button
+            type="button"
+            className={styles.primary}
+            onClick={() => {
+              // This click unlocks audio playback and the microphone for the rest of the run.
+              audioContext();
+              void openMic()
+                .catch(() => undefined)
+                .then(() => show(paused, true))
+                .catch((reason: unknown) => setError(String(reason)));
+            }}
+          >
+            Continue the test
+          </button>
+        </div>
+      </section>
+    );
+  }
   if (!run) return <p>Loading…</p>;
   const slot = currentSlot(run);
   if (!slot) return <p>Finishing…</p>;

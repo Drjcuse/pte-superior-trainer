@@ -274,3 +274,16 @@ export async function writeImport(write: ImportWrite): Promise<void> {
   for (const entry of write.notebook) await tx.objectStore('notebook').put(entry);
   await tx.done;
 }
+
+/** Clears the recorded failure on spoken attempts, so they are transcribed again. */
+export async function clearUnscoredReasons(ids: readonly number[]): Promise<void> {
+  const tx = (await open()).transaction('attempts', 'readwrite');
+  for (const id of ids) {
+    const current = await tx.store.get(id);
+    if (current) {
+      const { unscoredReason: _reason, ...rest } = current;
+      await tx.store.put(rest);
+    }
+  }
+  await tx.done;
+}
