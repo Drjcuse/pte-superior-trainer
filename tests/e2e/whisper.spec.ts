@@ -25,6 +25,10 @@ test('a spoken answer is transcribed, scored with labelled estimates, and works 
   await expect(result.getByRole('row', { name: /Oral Fluency/ })).toContainText(/[0-5] \/ 5/);
   await expect(page.getByText(/Pace: \d+ words per minute/)).toBeVisible();
 
+  // Settings reports which backend and model the recogniser loaded, and how long it took.
+  await page.goto('./#/settings');
+  await expect(page.getByTestId('asr-diagnostics')).toHaveText(/Diagnostics: (WebGPU|WASM) · onnx-community\/whisper-tiny\.en\S* · loaded in \d+\.\d s/);
+
   // The score reaches the saved attempt.
   await page.goto('./#/history');
   await expect(page.getByRole('row', { name: /ra-001/ }).first()).toContainText(/\d+ \/ \d+/);
@@ -46,7 +50,7 @@ test('Describe Image shows the chart and a correctable content checklist @whispe
   const result = page.getByLabel('Result');
   await expect(result).toBeVisible({ timeout: 240_000 });
   await expect(result).toContainText('Score: 0 / 11');
-  await expect(result).toContainText('Pronunciation is not estimated');
+  await expect(result).toContainText('Pronunciation is n/a');
 
   // Ticking checks by hand lifts Content off 0, so the item is no longer zeroed.
   await page.getByLabel('Names the type of image').check();
