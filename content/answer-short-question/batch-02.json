@@ -131,7 +131,7 @@
     "difficulty": "C2",
     "topic": "economics",
     "audio": {
-      "voice": "uk-female",
+      "voice": "us-female",
       "speed": 1,
       "text": "What term describes exporting goods at a price below their cost in order to win foreign market share?"
     },
@@ -226,7 +226,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "us-female",
+      "voice": "uk-female",
       "speed": 1,
       "text": "What name is given to the era when machines and factories first transformed manufacturing in the eighteenth century?"
     },
@@ -694,7 +694,7 @@
     "difficulty": "C2",
     "topic": "society",
     "audio": {
-      "voice": "us-male",
+      "voice": "au-male",
       "speed": 1,
       "text": "What term describes a society in which descent and inheritance are traced through the mother's line?"
     },
@@ -770,7 +770,7 @@
     "difficulty": "C2",
     "topic": "arts",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "What term describes a literary work that ridicules human folly through humour and exaggeration?"
     },

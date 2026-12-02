@@ -133,7 +133,7 @@
     "difficulty": "C1",
     "topic": "technology",
     "audio": {
-      "voice": "uk-female",
+      "voice": "uk-male",
       "speed": 1,
       "text": "What is the term for a precise, finite sequence of steps for solving a problem or performing a calculation?"
     },
@@ -398,7 +398,7 @@
     "difficulty": "C1",
     "topic": "technology",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "What is the word for an early sample model of a product, built to test a design?"
     },
@@ -432,7 +432,7 @@
     "difficulty": "C1",
     "topic": "science",
     "audio": {
-      "voice": "au-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "What do we call the process by which a liquid slowly turns into gas at its surface, below boiling point?"
     },
@@ -530,7 +530,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "What is the term for a harmless dummy pill given in a trial in place of the real drug?"
     },
@@ -808,7 +808,7 @@
     "difficulty": "C1",
     "topic": "technology",
     "audio": {
-      "voice": "uk-female",
+      "voice": "us-female",
       "speed": 1,
       "text": "What do we call the branch of engineering concerned with designing machines that sense and act on their own?"
     },

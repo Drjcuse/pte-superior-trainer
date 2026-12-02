@@ -39,7 +39,7 @@
     "topic": "technology",
     "audio": {
       "voice": "us-male",
-      "speed": 1,
+      "speed": 1.05,
       "text": "Semiconductor fabrication requires an immaculately clean and precisely regulated environment."
     }
   },
@@ -588,7 +588,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "au-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "Asymptomatic carriers may unwittingly transmit the virus to vulnerable acquaintances."
     }
@@ -709,7 +709,7 @@
     "difficulty": "B2",
     "topic": "science",
     "audio": {
-      "voice": "uk-female",
+      "voice": "us-female",
       "speed": 1,
       "text": "Each group must submit a written report after every practical session."
     }
@@ -919,7 +919,7 @@
     "topic": "technology",
     "audio": {
       "voice": "us-male",
-      "speed": 1,
+      "speed": 1.05,
       "text": "Satellites transmit signals that allow navigation systems to determine precise locations."
     }
   }

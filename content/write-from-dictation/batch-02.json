@@ -104,7 +104,7 @@
     "difficulty": "B2",
     "topic": "arts",
     "audio": {
-      "voice": "au-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "Many famous painters were poor during their own lifetimes."
     }
@@ -566,7 +566,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "Surviving letters reveal how ordinary soldiers experienced the long campaign."
     }
@@ -698,7 +698,7 @@
     "difficulty": "C2",
     "topic": "society",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "Bureaucracy can discourage citizens from claiming benefits to which they are entitled."
     }
@@ -819,7 +819,7 @@
     "difficulty": "C2",
     "topic": "arts",
     "audio": {
-      "voice": "us-female",
+      "voice": "us-male",
       "speed": 1,
       "text": "Her idiosyncratic style resisted classification within any established movement."
     }
@@ -830,7 +830,7 @@
     "difficulty": "C2",
     "topic": "economics",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "Agricultural subsidies can distort markets and disadvantage producers in poorer countries."
     }
@@ -841,7 +841,7 @@
     "difficulty": "C2",
     "topic": "history",
     "audio": {
-      "voice": "uk-female",
+      "voice": "us-female",
       "speed": 1,
       "text": "Colonial expansion was justified by a rhetoric of moral superiority."
     }
@@ -918,7 +918,7 @@
     "difficulty": "C2",
     "topic": "society",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "Many communities reluctantly acquiesce to policies imposed without genuine consultation."
     }

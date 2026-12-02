@@ -214,7 +214,7 @@
     "difficulty": "C1",
     "topic": "arts",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "In this lecture we will look at how photography changed the way painters approached realism."
     }
@@ -302,7 +302,7 @@
     "difficulty": "C1",
     "topic": "education",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "Research indicates that regular low-stakes testing improves long-term retention more effectively than rereading."
     }
@@ -676,7 +676,7 @@
     "difficulty": "C1",
     "topic": "history",
     "audio": {
-      "voice": "au-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "The spread of railways transformed not only travel but also the way people measured time."
     }
@@ -929,7 +929,7 @@
     "difficulty": "C2",
     "topic": "arts",
     "audio": {
-      "voice": "uk-female",
+      "voice": "us-female",
       "speed": 1,
       "text": "Patronage shaped the subject matter of much early painting, constraining artists to themes that flattered their wealthy sponsors."
     }
@@ -1017,7 +1017,7 @@
     "difficulty": "C2",
     "topic": "education",
     "audio": {
-      "voice": "uk-female",
+      "voice": "uk-male",
       "speed": 1,
       "text": "Formative feedback is most effective when it is specific, timely and explicitly linked to criteria students can act upon."
     }
@@ -1116,7 +1116,7 @@
     "difficulty": "C2",
     "topic": "history",
     "audio": {
-      "voice": "au-male",
+      "voice": "uk-female",
       "speed": 1,
       "text": "The abolition of serfdom, though legally decisive, did little at first to alter the economic dependence of peasants."
     }

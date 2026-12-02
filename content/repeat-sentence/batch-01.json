@@ -159,7 +159,7 @@
     "difficulty": "B2",
     "topic": "environment",
     "audio": {
-      "voice": "au-male",
+      "voice": "us-male",
       "speed": 1,
       "text": "Please bring waterproof boots for tomorrow's practical session at the wetland."
     }
@@ -808,7 +808,7 @@
     "difficulty": "C2",
     "topic": "health",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "The placebo effect vividly demonstrates that a patient's expectations can exert a measurable influence on physiological outcomes."
     }
@@ -841,7 +841,7 @@
     "difficulty": "C2",
     "topic": "science",
     "audio": {
-      "voice": "us-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "Although the hypothesis was elegant, it collapsed once researchers accounted for the systematic error in their instruments."
     }
@@ -863,7 +863,7 @@
     "difficulty": "C2",
     "topic": "environment",
     "audio": {
-      "voice": "au-male",
+      "voice": "uk-male",
       "speed": 1,
       "text": "Rewilding initiatives seek to restore self-sustaining ecosystems rather than preserve landscapes in a fixed and idealised state."
     }
